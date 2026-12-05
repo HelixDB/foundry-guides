@@ -61,9 +61,9 @@ To give your agent Foundry, point it at the install's MCP, `http://localhost:808
 Each folder under a guide's `data/documents/` is one **document set**, and each folder under `data/tables/` holds table files.
 
 1. Open **Connectors** at the foot of the sidebar.
-2. In the Connectors explorer's `documents/` folder, press **New set**. Name it as the guide's table names it.
-3. Hover over the set and press its **Describe** button, and paste the set's description from the guide's `guide.json`. The ontology agent reads it.
-4. Hover over the set and press its **Upload into** button, and choose the folder's files. Where the guide's `guide.json` lists files under `upload_last`, upload those last, in that order: a draft shows the agent the five newest text documents of each set.
+2. Hover over the Connectors explorer's `documents/` folder and press its **New set** icon. Name the set as the guide's table names it.
+3. Hover over the set and press its **Describe** icon, and paste the set's description from the guide's table. The ontology agent reads it.
+4. Hover over the set and press its **Upload into** icon, and choose the folder's files. Where the guide's `guide.json` lists files under `upload_last`, upload those last, in that order: a draft shows the agent the five newest text documents of each set.
 5. Wait for each PDF and table file to be read: its row shows a dot when it can't be, and its tooltip says its rows or pages.
 
 Table files go into a set the same way, and each file becomes a table named after it.
@@ -98,7 +98,7 @@ On Helix Cloud, upload the guide's `data/tables/` folders as table files instead
 3. **Goal**: paste the goal the guide's step 2 shows. It is the guide's `goal.txt`, the goal an agent wrote on the recorded run.
 4. **Review and create**: under **Advanced: name and database**, name the ontology and choose a new database. Then press **Create and generate**.
 
-Either way, Foundry makes the ontology's first draft current and loads it as soon as the draft is stored. On Helix Cloud it emails you when you can ask; a local install sends no email. A draft may wait in a queue before it starts, and a new database takes a few minutes to start the first time.
+In the app, Foundry makes the ontology's first draft current and loads it as soon as the draft is stored, and on Helix Cloud emails you when you can ask (a local install sends no email). Your agent shows you the draft first, and asks before it makes it current and loads it. A draft may wait in a queue before it starts, and a new database takes a few minutes to start the first time.
 
 Then open **Founder** in the sidebar to ask, or the ontology under **Ontologies** to see its schema and its Explorer. Review the draft anyway. A change you make in a version's Edit tab saves a new version, and **Make current and load** puts it to use.
 
@@ -108,7 +108,7 @@ Drafting, loading documents and asking spend AI: on Helix Cloud, Helix's Claude 
 
 ## Who can see it
 
-On Helix Cloud, every member of a workspace reads everything in it by default. Owners and admins can restrict a member, a team or an agent's key to chosen connections, tables and document sets, and a restricted member reads only those. A local install has one owner.
+On Helix Cloud, every member of a workspace reads everything in it by default. Owners and admins can restrict a member, a team or an agent's key to chosen connections, tables and document sets, and a restricted member reads only those. A local install has one owner, who can give an agent a [scoped credential](https://github.com/HelixDB/helix-foundry/blob/main/local/README.md#scoped-credentials-for-agents) that reads only chosen document sets.
 
 ## Clean up
 
