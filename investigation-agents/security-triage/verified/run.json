@@ -1,0 +1,72 @@
+{
+  "stamp": "dev.foundry.helix-db.com",
+  "date": "2026-11-23",
+  "engine": "60686cc",
+  "contract": "4.30.0",
+  "how": "The user's agent (Claude Code) with the Helix MCP and the helix-foundry-onboarding skill set it up from the brief, as a new ontology on a new database. The files were already in the workspace from earlier runs, one set per folder, and the live document was held in a set of its own until the live beat. The questions were then asked through the Helix MCP by someone who hadn't read the data.",
+  "workspace": "Caldmoor Logistics",
+  "workspace_id": "01M72NMQBCVYYA3PVWTS7E9RR0",
+  "ontology_id": "01M84C85512RXFZE6ZKRW48CGW",
+  "brief": "Set up Foundry for Caldmoor Logistics. I run the security operations team at Caldmoor Logistics, a European freight group. We run an AI triage agent on our alerts, and every run leaves a record of what it looked at, what it concluded and what an analyst said. When an alert fires, I want to know what earlier runs on alerts like it did and how they turned out, so I can tell the agent what to do first, what to skip, whether it can close it, and who to call if it needs containing. Our SOC database tables, threat intel, run narratives, postmortems, shift handovers, playbooks, memos, Slack, email, meeting notes and threat reading are already uploaded to the Caldmoor Logistics workspace.",
+  "goal_characters": 1997,
+  "generation": {
+    "id": "01M84CCVHWS13JKE4ZAQBG67W0",
+    "queued_seconds": 7680,
+    "seconds": 1102,
+    "usd": 4.65,
+    "version_id": "01M84MRVPKXHFT7X4BWTQG3YK8",
+    "types": [
+      "Action",
+      "Alert",
+      "Asset",
+      "Detection",
+      "Exception",
+      "Identity",
+      "Incident",
+      "Memo",
+      "Playbook",
+      "PlaybookStep",
+      "Postmortem",
+      "RunStep",
+      "Service",
+      "Shift",
+      "Technique",
+      "Tool",
+      "TriageRun",
+      "VulnFinding",
+      "Vulnerability"
+    ],
+    "links": 23,
+    "rules": [
+      "exception_applies"
+    ],
+    "constraints": [],
+    "routes": [
+      "guidance",
+      "handovers",
+      "probe_01M72NMXR6K59P771TSGXK2HK1",
+      "probe_01M72NN82RWNCJRJ7AZ9TTRM83",
+      "reviews",
+      "soc_records"
+    ]
+  },
+  "load": {
+    "id": "01M84MV2848B22CJ24KVJ4V2T6",
+    "seconds": 691,
+    "usd": 0.92,
+    "documents_read": 105,
+    "reviews": 283,
+    "rule_breaks": 0,
+    "memos": 5,
+    "facts_written": 33
+  },
+  "live": {
+    "document": "FW NSF-ISAC Tomcat job script persistence, mtime reset.md",
+    "set": "Email",
+    "read_within_seconds": 503,
+    "question_id": "01M84PSD5NWAETYFFE1MVSXH9Q",
+    "follow_up_id": "01M84PVBXFH02F9BVW45YH3ZXS"
+  },
+  "questions": 10,
+  "questions_usd": 2.19
+}

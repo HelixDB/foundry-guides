@@ -1,0 +1,176 @@
+=== Re PG-WEB-2 November patch window.md
+# Re: PG-WEB-2 November patch window
+
+From: Hana Novak
+To: Yuki Tanabe, Deepak Rao
+Date: 2026-10-14
+
+Slips to 15 Nov, rate engine freeze again. And don't ask Tomasz Wrona to sign it off: he moved to the Gdansk WMS programme on 12 Oct, Lucia Ferreira has the portal pool now, portal-prd-02 included. CMDB still says Tomasz, the change is stuck behind the ITSM migration.
+
+Rest of PG-WEB-2 goes ahead on the 8th as planned. Yuki, can you tell me which of the KEV items you actually need this time, last month's list was forty lines.
+
+Hana
+
+> From: Yuki Tanabe
+> Date: 2026-10-14
+>
+> Hana, is the portal pool in the November window or not? Scanner's still showing the Tomcat finding on 01 and 02 and I've got it on the list for the CISO's monthly. Who signs it off?
+
+=== Re EDR renewal.md
+# Re: EDR renewal, quote attached
+
+From: Ingrid Solheim
+To: Hana Novak
+Cc: Rafael Quintero
+Date: 2026-06-23
+
+Hana, the uplift is 11 percent with no change in what we get. Please push back. The sensor gap on build agents is new and they should be paying attention to that, not raising prices. If they insist, I'd take a one-year term rather than three.
+
+Ingrid
+
+> From: Hana Novak
+> Date: 2026-06-22
+>
+> Quote is in. They'd like three years. Procurement has no view. Do you?
+
+=== Fwd SIEM retention.md
+# Fwd: SIEM retention proposal
+
+From: Yuki Tanabe
+To: Ingrid Solheim, Naledi Mokoena
+Date: 2026-04-02
+
+Short version: 90 days hot and a year cold costs about what we pay today if we drop netflow from hot to 30 days. Naledi, would losing netflow in the 30 to 90 day range have hurt any case this year? I can only think of the spray.
+
+Yuki
+
+=== ISO audit walkthrough dates.md
+# ISO audit walkthrough dates
+
+From: Sanjay Bhatt
+To: Ingrid Solheim
+Cc: Rafael Quintero
+Date: 2026-08-18
+
+Ingrid, the walkthrough for A.5.24 to A.5.28 will be 21 to 22 September. They'll want sample incidents with evidence, the exception register, and your evidence of alert review within target, which I gather is the verdict dashboard. Could you have someone export it monthly from March?
+
+Sanjay Bhatt
+Internal Audit
+
+=== Re Agent budget Q4.md
+# Re: Agent budget Q4
+
+From: Rafael Quintero
+To: Ingrid Solheim, Emeka Obi
+Date: 2026-09-29
+
+Fine with Q4 as proposed. I'd like one slide for the board on what the agent has done for us this year. Confirmation rate and analyst hours saved, and please not the portal incident on the same slide unless we can say what's changed.
+
+R.
+
+> From: Emeka Obi
+> Date: 2026-09-28
+>
+> Q4 ask is flat on Q3. Agent worked 394 runs in Q3 with a 92 percent confirmation rate, and 97 percent on the portal's carrier resends, its commonest alert. Reputation calls remain the biggest cost.
+
+=== Tabletop 13 May logistics.md
+# Tabletop 13 May, logistics
+
+From: Naledi Mokoena
+To: SOC, platform owners
+Date: 2026-05-04
+
+Room 3.12, 10:00 to 12:30, Rotterdam people on video. The scenario is a ransomware precursor on a file server, and I'd like the owners there because the bit we never practise is the phone call. Bring your on-call details and check they're right before you come, last time two weren't.
+
+Naledi
+
+=== Lookalike domain takedown.md
+# Lookalike domain takedown
+
+From: Greta Olsen
+To: Farah Haddad
+Date: 2026-04-24
+
+Farah, registrar has taken down the lookalike of the customer portal after the second letter. Please close SEC-3381 and keep the evidence in the case. We don't need to notify anyone: nobody entered anything as far as the logs show. If the same people register another next month, tell me before you do anything else.
+
+Greta Olsen
+Data Protection Officer
+
+=== Contractor offboarding list.md
+# Contractor offboarding list
+
+From: Hana Novak
+To: HR Operations
+Cc: Yuki Tanabe
+Date: 2026-05-12
+
+Following the VPN incident, could you confirm the leaver feed now raises a ticket for every contractor end date? We've had two more show up in this week's sweep with end dates in March, so I'd like to see the feed working before I tell the CISO it's fixed.
+
+Thanks
+Hana
+
+=== Re Laptop refresh, security build.md
+# Re: Laptop refresh, security build
+
+From: Aisling Byrne
+To: Priya Venkataraman
+Date: 2026-07-30
+
+The new Commercial build goes out in December. Browser password saving stays on for now because the CRM vendor's plugin needs it, or says it does. I've asked them. If you have a real example of this hurting us, it would help.
+
+Aisling
+
+=== Fwd Carrier credentials rotation.md
+# Fwd: Carrier credentials rotation
+
+From: Lucia Ferreira
+To: Naledi Mokoena, Tomasz Wrona
+Date: 2026-09-16
+
+All carrier API credentials on the portal rotated as of last Friday except HANZ, whose portal is down until Monday. New ones are in the vault under the platform team's path, not the old one. From now on they rotate every 90 days on a schedule I've put in the integration team's calendar. I'll run that even after the portal review, whichever way that goes.
+
+Lucia
+
+=== Vendor maintenance, reputation API.md
+# Vendor maintenance: reputation API
+
+From: Emeka Obi
+To: SOC
+Date: 2026-07-09
+
+Reputation vendor has maintenance on 12 July, 01:00 to 03:00 UTC. The agent will see errors and retry, which will make runs look slow. Nothing to do. Separately we got the higher call cap in the renewal, so the rate-limit retries should mostly stop.
+
+Emeka
+
+=== Re Scanner credentials expired.md
+# Re: Scanner credentials expired on the depot range
+
+From: Yuki Tanabe
+To: Marit Dahl
+Date: 2026-03-17
+
+Thanks Marit. That explains why the Gdansk depots dropped to zero findings last week, which I'd been enjoying. Please could you put the new credential in, and I'll re-run. Real numbers will be worse.
+
+Yuki
+
+=== Board pack, security page.md
+# Board pack, security page
+
+From: Rafael Quintero
+To: Ingrid Solheim
+Date: 2026-10-20
+
+Draft attached. I've used 92 percent as the agent's confirmation rate per Emeka's numbers. Audit found nothing on the alert review control. Portal incident is in the incident section with the memo as the remediation. Tell me by Friday if anything here shouldn't go to the board.
+
+R.
+
+=== Parental leave cover, IR.md
+# Leave cover, incident response
+
+From: Naledi Mokoena
+To: Farah Haddad, Ingrid Solheim
+Date: 2026-06-15
+
+I'm away 3 to 14 August. Farah has duty lead for the first week and Callum Reid the second. Anything on a Tier 1 host, they make the containment call, same as I would. Numbers are on the rota. Please don't ring me unless the building's on fire, and then ring the fire brigade first.
+
+Naledi

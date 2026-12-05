@@ -1,0 +1,26 @@
+exception_id,detection_id,asset_class,reason,ticket,approved_by,approved_on,expires_on,status
+EXC-0003,DET-0324,security_tooling,Directory checks by the access review tool.,SEC-3274,ID-10013,2023-03-19,2024-04-10,expired
+EXC-0004,DET-0101,workstation,Travelling sales staff on the company VPN egress.,SEC-2141,ID-10013,2025-02-05,2026-04-25,expired
+EXC-0005,DET-0227,workstation,Printer driver helper.,SEC-3615,ID-10017,2026-04-24,2027-02-25,live
+EXC-0006,DET-0071,ci_runner,Bootstrap scripts for Windows build images.,SEC-3868,ID-10017,2024-12-20,2025-11-17,expired
+EXC-0007,DET-0283,internal_app,Certificate renewal task on the old intranet.,SEC-2925,ID-10017,2024-06-03,2025-09-24,expired
+EXC-0008,DET-0305,workstation,Vendor support accounts on kiosk builds.,SEC-2293,ID-10013,2025-05-13,2025-11-29,expired
+EXC-0009,DET-0256,jump_host,Just-in-time admin group membership.,SEC-3092,ID-10017,2024-01-03,2025-08-18,expired
+EXC-0010,DET-0090,network_appliance,Quarterly password audit by Internal Audit.,SEC-3442,ID-10013,2024-06-03,2025-09-24,expired
+EXC-0018,DET-0117,ci_runner,Integration test suites on build agents start Tomcat and run shell fixtures. Retired with the rule.,SEC-2231,ID-10017,2024-08-19,2026-05-31,expired
+EXC-0021,DET-0117,internet_facing_app,Carrier rate job: ops re-run carrier-sync on the Partner Portal when a carrier resends a file. Retired with the rule.,SEC-2604,ID-10017,2025-02-18,2026-05-31,expired
+EXC-0031,DET-0412,ci_runner,Integration test suites on build agents start Tomcat and run shell fixtures. Carried over from EXC-0018 when DET-0412 replaced the old rule.,SEC-3390,ID-10017,2026-05-28,2027-05-31,live
+EXC-0044,DET-0412,internal_app,Intranet migration: the old report runner shelled out from Tomcat until cutover.,SEC-3512,ID-10017,2026-06-22,2026-08-31,expired
+EXC-0047,DET-0412,internet_facing_app,Carrier rate job: ops re-run carrier-sync on the Partner Portal when a carrier resends a file. Carried over from EXC-0021 when DET-0412 replaced the old rule.,SEC-3391,ID-10017,2026-05-28,2027-05-31,live
+EXC-0050,DET-0298,ci_runner,Build scripts encode PowerShell arguments as a matter of course.,SEC-3658,ID-10013,2024-06-30,2025-01-18,expired
+EXC-0051,DET-0298,security_tooling,Credentialed scans run encoded PowerShell checks.,SEC-2370,ID-10017,2024-11-14,2025-06-13,expired
+EXC-0052,DET-0318,security_tooling,The vulnerability scanners scan.,SEC-2967,ID-10013,2024-03-12,2026-04-15,expired
+EXC-0053,DET-0188,security_tooling,Credentialed scans install a short-lived service.,SEC-3080,ID-10017,2023-05-19,2024-03-13,expired
+EXC-0054,DET-0188,jump_host,Patch orchestration installs its agent from the jump hosts.,SEC-2320,ID-10013,2024-03-19,2026-01-05,expired
+EXC-0055,DET-0201,jump_host,Administrators connect through the jump hosts by design.,SEC-3126,ID-10017,2024-02-29,2025-08-24,expired
+EXC-0056,DET-0152,security_tooling,EDR's own memory scanner opens LSASS on the scanners.,SEC-3121,ID-10013,2023-10-19,2025-04-21,expired
+EXC-0057,DET-0239,file_server,Nightly departmental archive job.,SEC-2721,ID-10017,2026-01-20,2027-01-20,live
+EXC-0058,DET-0244,db_server,Encrypted backups to cloud storage.,SEC-1896,ID-10013,2024-01-23,2024-09-09,expired
+EXC-0059,DET-0277,workstation,The endpoint update client polls on a fixed interval.,SEC-3095,ID-10013,2023-08-10,2024-11-21,expired
+EXC-0060,DET-0215,workstation,Software distribution creates scheduled tasks during rollouts.,SEC-2170,ID-10013,2024-12-04,2025-07-01,expired
+EXC-0061,DET-0447,ci_runner,Approved mirror for the base image scripts.,SEC-2406,ID-10017,2025-04-15,2025-12-27,expired

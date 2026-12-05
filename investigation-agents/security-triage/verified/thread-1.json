@@ -1,0 +1,783 @@
+[
+  {
+    "id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "thread_id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+    "status": "answered",
+    "seconds": 95,
+    "usd": 0.54,
+    "answer": "Reading: what should the agent do first and skip, and can it close ALR-2026-118755, based on its earlier runs on the same host, detection and chain. In short, it should not close this alert the way those runs did.\n\nWhat the earlier runs did. ALR-2026-118755 is a high-severity DET-0412 alert on portal-prd-02, java>sh>curl, running carrier-sync.sh for carrier NRTH, still new [c1]. Sixteen earlier alerts fired on portal-prd-02 [c2]. In my read all 16 have the same chain, were closed as benign true positives with the agent closing them, and had analyst verdicts of confirmed except two unreviewed. That read is of a result the load marks with claims on two runs' root cause, which I checked below. The latest, RUN-2026-04045 on ALR-2026-118501 (29 October), concluded benign with 0.94 confidence, closed by the agent, verdict unreviewed. Its root cause 'scheduled_job' is the row's value, and an analyst note on that run (document, 29 October) says 'carrier sync' and 'leaving for the monday queue' [c3][c4]. RUN-2026-01321 concluded benign at 0.91 and was confirmed. Its root-cause value carries an unsure document claim [c5]. A recent run did two steps: edr_process_tree (named the scheduled job) and web_access_log_search (0 matching requests) [c6]. An analyst in February confirmed the pattern is the ops carrier re-run job [c7].\n\nWhy it can't close this one the same way. The same pattern was wrongly closed on portal-prd-04 (RUN-2026-03546): the postmortem says the process tree shows whose job it is, not whether the job is still ours, and carrier-sync.sh had been modified [c8]. Memo SOC-MEMO-2026-014 (22 September) says PB-017 step 4.2 no longer closes anything by itself on internet-facing app hosts, and an EXC-0047 match is context, not a reason to close [c9]. EXC-0047 (internet-facing apps) is live to 2027-05-31, so the rule flags this alert as covered [c1][c10]. The load holds no settled value for whether EXC-0047 closes alerts: a document claim of 22 September is held back as unsure, so I give the memo's wording as the document's statement [c10]. A Slack post of 12 October describes analysts bulk-closing DET-0412 agent closures unopened [c11]. The detection's 90-day false-positive rate is 71% [c12].\n\nDo first: run edr_file_timeline on /opt/portal/bin and check whether carrier-sync.sh was modified recently. The agent's default paths for that tool would miss it, so it must be told [c13]. Also check with the portal owners whether ops re-ran the carrier job at about 06:41 on 2 November [c1][c7]. I did not read PB-017's full step list (v3.2); confirm the order against it [c14].\n\nSkip or distrust: web_access_log_search on this host is recorded as unreliable [c15], and Slack says access logs have not reached the SIEM since the 26 October cutover, so a zero is blind [c16]. This alert fired after the cutover. Don't run yara_sweep on production hosts; PB-017 step 4.5 is withdrawn [c17].\n\nWho to ring: the asset is tier-1, production and internet-facing [c15]. The graph's owner is Tomasz Wrona, but an October email says he moved on 12 October and Lucia Ferreira now has the portal pool including portal-prd-02, and that the CMDB is stale. The graph holds a conflicting claim on that link [c15][c18]. For Tier 1 containment the duty lead decides. The only duty-lead email I found covers August and is out of date [c19], so check the rota for today's duty lead.\n\nVulnerabilities: one known-exploited finding is open on the host, CVE-2025-24813 (Tomcat), with a KEV due date of 2025-04-22, so it is overdue [c20]. The postmortem and an October email say the Tomcat upgrade was pending and slipped to 15 November [c21][c18]. I did not check whether it happened. The detection maps to technique T1505.003 and one other [c12].\n\nCoverage: I read the SOC memos, Slack, email and meetings sets whole, and the postmortems, run narratives and shift handovers in part. The graph holds no overturns-run or memo-amends links, so those points come from document text. The postmortem's follow-ups, such as making the bin directory read-only, are assigned to Tomasz Wrona and waiting on the upgrade [c22]. Another reading: all 136 DET-0412 alerts across hosts, not just portal-prd-02.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "entity": {
+            "id": "sALR-2026-118755",
+            "type": "Alert"
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "entity": {
+            "id": "sAST-40005",
+            "type": "Asset"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "entity": {
+            "id": "sRUN-2026-04045",
+            "type": "TriageRun"
+          }
+        },
+        "evidence_id": "e34"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NPA41Z81R19TFDRZF9FN3",
+            "end": 288,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "entity": {
+            "id": "sRUN-2026-01321",
+            "type": "TriageRun"
+          }
+        },
+        "evidence_id": "e36"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "result": {
+            "evidence_id": "e16"
+          }
+        },
+        "evidence_id": "e16"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NNA35SGFRRF7N5QY3ZQ4J",
+            "end": 613,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 314,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e15"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "end": 247,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e25"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "entity": {
+            "id": "sEXC-0047",
+            "type": "Exception"
+          }
+        },
+        "evidence_id": "e35"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NPZYJREYKESDWQFC61WP8",
+            "end": 202,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "entity": {
+            "id": "sDET-0412",
+            "type": "Detection"
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c13",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 322,
+            "section": 4,
+            "start": 0
+          }
+        },
+        "evidence_id": "e22"
+      },
+      {
+        "marker": "c14",
+        "target": {
+          "entity": {
+            "id": "spb017",
+            "type": "Playbook"
+          }
+        },
+        "evidence_id": "e17"
+      },
+      {
+        "marker": "c15",
+        "target": {
+          "entity": {
+            "id": "sAST-40005",
+            "type": "Asset"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c16",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NQZ6PVEG3NH70M1YDKND6",
+            "end": 490,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e28"
+      },
+      {
+        "marker": "c17",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "end": 241,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e24"
+      },
+      {
+        "marker": "c18",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NREH3EKM8HQC0CCEEV38W",
+            "end": 762,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e29"
+      },
+      {
+        "marker": "c19",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NR935WR83Y93725D3FA69",
+            "end": 396,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e27"
+      },
+      {
+        "marker": "c20",
+        "target": {
+          "result": {
+            "evidence_id": "e31"
+          }
+        },
+        "evidence_id": "e31"
+      },
+      {
+        "marker": "c21",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 573,
+            "section": 10,
+            "start": 334
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c22",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 466,
+            "section": 11,
+            "start": 226
+          }
+        },
+        "evidence_id": "e10"
+      }
+    ]
+  },
+  {
+    "id": "01M84NNT57R7RG0KETMJ91T2G2",
+    "thread_id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "question": "You said to check the rota for the duty lead, but you only found an August email. Did you read the memos and the recent shift handovers on the rota? Who is the duty lead I'd actually ring for a Tier 1 containment on 2 November, and is Lucia Ferreira definitely the portal-prd-02 owner now, not Tomasz?",
+    "status": "answered",
+    "seconds": 37,
+    "usd": 0.16,
+    "answer": "Short answer: I can't name the duty lead for 2 November from anything the graph or the documents hold, and I won't guess one. Lucia Ferreira is very probably the portal-prd-02 owner now, but the graph still says Tomasz Wrona, and the move is stated only in documents.\n\nWhat I read this time: the SOC memos set whole, the shift handovers set whole (21 documents), and the Slack, email and meetings sets whole. My earlier answer only read the handovers in part, and it was wrong to suggest the August email was current. The new reads change two things. The rota itself, in the SOC wiki, is not in the graph, so I can't read it. And a memo from 1 October sets out how duty lead works.\n\n- Memo SOC-MEMO-2026-015 (Rota and duty lead, Naledi Mokoena, 1 October) says the duty lead is on the rota, in UTC, in the SOC wiki. The duty lead decides containment on a Tier 1 host. Whoever is duty lead rings the asset's platform owner, the person, not the CMDB's generic group, and the number should be checked beforehand [c1][c2]. portal-prd-02 is tier-1, production and internet-facing, so this applies [c3].\n- The only named duty-lead cover I found is the August leave email: Farah Haddad then Callum Reid, for 3 to 14 August [c4]. A Slack/handover note says Naledi Mokoena has duty lead on Farah's weeks [c5]. All of these predate 2 November and say nothing about it.\n- The shift handovers I found are dated up to 30 October (Nights, Mateus Oliveira). None names a duty lead, and none covers 2 November [c6]. The graph holds only one shift staffing fact, Nights 15 Oct, with Mateus Oliveira [c7]. Whoever the rota shows for 2 November is the person to ring; check it in the SOC wiki.\n\nIs Lucia Ferreira definitely the owner? Not definitely, because the sources conflict. The graph's owned_by fact for portal-prd-02 still says Tomasz Wrona, from the 10 November sync, and it carries a conflicting document claim that the load holds back [c3]. An email dated 14 October says Tomasz moved to the Gdansk WMS programme on 12 October, that Lucia Ferreira has the portal pool now, portal-prd-02 included, and that the CMDB still says Tomasz [c8]. A 16 October Slack post has Lucia saying she is taking over from Tomasz, and a colleague thinks the on-call for the pool is now hers too [c9]. A 29 October handover says Tomasz rang asking to stop being sent portal things [c10]. All of that points to Lucia, and nothing I read says otherwise. But it is document text against a CMDB row, and no later document or row settles it. Ring Lucia, but confirm her number on the rota first, as the memo advises.\n\nNot covered: the rota and any handover after 30 October. The Threat reading set and postmortems were not re-read for this question.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSHGF280DYJFGD6YNCNMZ",
+            "end": 271,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e8"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSHGF280DYJFGD6YNCNMZ",
+            "end": 80,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "entity": {
+            "id": "sAST-40005",
+            "type": "Asset"
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NR935WR83Y93725D3FA69",
+            "end": 396,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NPPEG7XAR82K6VE6XTA7Y",
+            "end": 378,
+            "section": 0,
+            "start": 205
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NQ93DJY10QKX3BME9HH1J",
+            "end": 271,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e17"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "result": {
+            "evidence_id": "e4"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NREH3EKM8HQC0CCEEV38W",
+            "end": 318,
+            "section": 0,
+            "start": 78
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NQF7MB9EGPZ5XT38V6KZB",
+            "end": 393,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e16"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NQ7SKZQJKQ91W1J4AWQAM",
+            "end": 169,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e10"
+      }
+    ]
+  },
+  {
+    "id": "01M84NR475KK72FGN9PGVWC3P3",
+    "thread_id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "question": "OK, I'll ring Lucia and check the wiki for the duty lead. You said you didn't read PB-017's step list. Read PB-017 itself, the portal-prd-04 postmortem and the run narratives for the portal hosts, and give me the exact order of steps I should hand the agent for this alert, with what memo 014 changed and what those earlier runs missed.",
+    "status": "answered",
+    "seconds": 72,
+    "usd": 0.24,
+    "answer": "This order is my recommendation, built from PB-017 and the documents you named. PB-017 numbers its steps 4.1 to 4.8, and I mark where I depart from that. I read the whole PB-017 triage section, memo SOC-MEMO-2026-014, the portal-prd-04 postmortem and the portal run narratives. I did not re-check the owner or duty lead here. Ring Lucia once you've confirmed her number on the rota.\n\nWhat PB-017 (v3.2, issued 2026-04-14) prescribes, in its own order:\n\n- 4.1 edr_process_tree. If the child belongs to a known scheduled job, the agent may close as benign_true_positive [c1].\n- 4.2 exception_lookup. If a live entry matches, close as benign and stop [c2].\n- 4.3 ti_reputation_lookup. A listed address raises the alert to high [c3].\n- 4.4 web_access_log_search, for what the server was asked just before the spawn [c4].\n- 4.5 yara_sweep, the full webshell ruleset [c5].\n- 4.6 edr_file_timeline, only if the steps above haven't settled it. Its default paths are webapps, work and temp [c6].\n- 4.7 release_manifest_diff, for Tier 1 hosts and only when the duty lead asks. It holds a read lock for about five minutes [c7].\n- 4.8 ask_owner, with a ten-minute wait [c8].\n- Containment is a person's decision, the duty incident response lead's, with the owner consulted. The agent recommends and never acts. Isolating a Tier 1 host needs a named approver, and a host under investigation must not be rebooted [c9].\n\nWhat memo SOC-MEMO-2026-014 changed (22 September, after INC-2026-0147):\n\n- Step 4.5 is withdrawn on production hosts. yara_sweep pegged the portal pool's disks and took the portal down for 40 minutes [c10].\n- Step 4.2 no longer closes anything by itself on internet_facing_app hosts. EXC-0047 stays on the register, but a match is context, not a reason to close [c11].\n- Prompt v16 applies this from the memo's date, with no other change to the agent's plan [c12]. The memo leaves 4.1's wording alone, so PB-017 still says a known scheduled job lets the agent close. The postmortem argues against that.\n\nOrder to hand the agent:\n\n- 1. Run edr_process_tree (4.1), but have it record the tree and not close on it. The tree says whose job it is, not whether the job is still ours [c13].\n- 2. Run exception_lookup (4.2). Treat an EXC-0047 match as context only [c11].\n- 3. Move edr_file_timeline (4.6) up to third, pointed at /opt/portal/bin. This departs from PB-017's order. In the portal-prd-04 incident it was the first thing the analyst looked at, took under a minute, and showed carrier-sync.sh written at 01:53 with no release that day. The agent's default paths would have missed it [c14]. On portal-prd-03 an empty timeline on that path was the only thing that cleared the alert [c15].\n- 4. Run ti_reputation_lookup (4.3). Don't read a clean result as reassurance. The second-stage bucket sat on a provider the allowlist passes and every reputation source rates clean [c16].\n- 5. Run web_access_log_search (4.4) only with a tight window: 120 seconds before the spawn and 10 after, POST and PUT only, on the application's own virtual host. A 15-minute all-method search returned only scanner noise [c17]. My earlier answer recorded this tool as unreliable on portal-prd-02, and Slack said logs have not reached the SIEM since the 26 October cutover. I did not re-read those here, so treat a zero as blind.\n- 6. Run ask_owner (4.8) in parallel, within its ten minutes.\n- 7. Run release_manifest_diff (4.7) only if the duty lead asks. On portal-prd-03 it took 5m 50s, locked the deploy folder so that ops noticed, and found no differences [c18].\n- 8. Skip yara_sweep (4.5) [c10].\n\nWhat the earlier runs missed:\n\n- RUN-2026-03546 (portal-prd-04) took the tree as decisive and closed an attack as benign. The attacker had appended two lines to carrier-sync.sh and the curl ran inside the real job [c13]. The alert store still says benign_true_positive, because it refuses changes more than 72 hours after closure without a Tier 2 override [c19]. The run's verdict still reads confirmed, and the case tool can't reopen a verdict [c20]. The analyst's note says not to use that run as an example of anything [c21].\n- RUN-2026-03072 (portal-prd-01) was overturned. The agent said scheduled job, but someone had run the script by hand over SSH. The tree is near-identical, so the agent can't tell the two apart from what it reads [c22].\n- RUN-2026-01321 (portal-prd-02, February) was confirmed after an analyst asked the owner. The job runs nightly at 00:10, and ops re-run it when a carrier sends a corrected file, which fires the alert about twice a week [c23]. That explanation holds only if the script is unmodified.\n- RUN-2026-04045 (portal-prd-02, 29 October) was at 0.94 confidence. The tree said carrier sync and the access log showed zero requests. The ops channel was quiet, and the analyst left it for the Monday queue [c24]. Nobody confirmed that anyone ran the job.\n\nCoverage: I read the SOC playbooks and memos sets whole, and searched the Postmortems and Run narratives sets whole. I read only the sections named above. I did not re-read Slack, email, meetings or handovers for this question.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 224,
+            "section": 5,
+            "start": 0
+          }
+        },
+        "evidence_id": "e8"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 176,
+            "section": 6,
+            "start": 0
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 159,
+            "section": 7,
+            "start": 0
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 128,
+            "section": 8,
+            "start": 0
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 177,
+            "section": 9,
+            "start": 0
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 149,
+            "section": 10,
+            "start": 0
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 183,
+            "section": 11,
+            "start": 0
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 148,
+            "section": 12,
+            "start": 0
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NS6QJJA7E9S0QTRPXKQZD",
+            "end": 318,
+            "section": 13,
+            "start": 0
+          }
+        },
+        "evidence_id": "e16"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "end": 241,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "end": 247,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "end": 83,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e15"
+      },
+      {
+        "marker": "c13",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 314,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e18"
+      },
+      {
+        "marker": "c14",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 322,
+            "section": 4,
+            "start": 0
+          }
+        },
+        "evidence_id": "e19"
+      },
+      {
+        "marker": "c15",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NP8V44TXSD4WCHDZ7S0G5",
+            "end": 456,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e28"
+      },
+      {
+        "marker": "c16",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 336,
+            "section": 5,
+            "start": 0
+          }
+        },
+        "evidence_id": "e20"
+      },
+      {
+        "marker": "c17",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NNQ8B812AGHT2B1H32H9F",
+            "end": 727,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e27"
+      },
+      {
+        "marker": "c18",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NP62BSXTCV8PVW4QB72JT",
+            "end": 461,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e29"
+      },
+      {
+        "marker": "c19",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 261,
+            "section": 6,
+            "start": 0
+          }
+        },
+        "evidence_id": "e22"
+      },
+      {
+        "marker": "c20",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "end": 267,
+            "section": 7,
+            "start": 0
+          }
+        },
+        "evidence_id": "e23"
+      },
+      {
+        "marker": "c21",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NP4SK3C3KE0QSD03GB7EF",
+            "end": 288,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e21"
+      },
+      {
+        "marker": "c22",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NNWJBWYBFQMJN5MEV7ZFM",
+            "end": 529,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e31"
+      },
+      {
+        "marker": "c23",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NNA35SGFRRF7N5QY3ZQ4J",
+            "end": 613,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e26"
+      },
+      {
+        "marker": "c24",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NPA41Z81R19TFDRZF9FN3",
+            "end": 288,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e30"
+      }
+    ]
+  },
+  {
+    "id": "01M84NVEJ4T59RS6H8SX60QF3M",
+    "thread_id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "question": "That's the order I'll give it. What would change the call? Spell out what the file timeline and Lucia's answer would have to show for the agent to close this as the carrier re-run, and what should make me ring the duty lead to contain portal-prd-02 straight away. And was the Tomcat hole on portal-prd-02 still open on 2 November?",
+    "status": "answered",
+    "seconds": 34,
+    "usd": 0.1,
+    "answer": "Yes, the Tomcat hole was still open on 2 November. The scanner finding VF-700005 on portal-prd-02 (CVE-2025-24813) is open with no fixed date, first seen 2025-03-18. Its known-exploited due date of 2025-04-22 is long past [c1]. A 14 October email says the portal pool's patch slipped to 15 November because of the rate-engine freeze, and that the scanner was still showing the Tomcat finding on portal-prd-01 and portal-prd-02 [c2]. The finding is still open in the graph today, so I can't confirm the 15 November patch happened.\n\nThe close and contain conditions below are my judgement. They come from the earlier postmortem and run-narrative reads in this thread, which I did not re-read here. The graph doesn't hold the file timeline for this alert or Lucia's reply, so I can't say what they show.\n\nTo close this as the carrier re-run, all of these must hold:\n\n- File timeline: edr_file_timeline run on /opt/portal/bin, not the default webapps, work and temp paths. It must show carrier-sync.sh unchanged, or its last write matching a known release.\n- Other files: no new or changed files in that directory or in the web-served paths around 06:41 on 2 November.\n- Lucia's answer: she or ops must say plainly that someone re-ran the carrier job at about 06:41 because a carrier sent a corrected file. 'Probably' or silence doesn't count.\n- Exception match: an EXC-0047 match is context only on this host class, not a reason to close.\n- Web access log: a zero from web_access_log_search is blind, because the tool is flagged unreliable on this host and logs stopped reaching the SIEM after 26 October.\n\nRing the duty lead to contain straight away if any one of these appears:\n\n- carrier-sync.sh was modified, or any file in /opt/portal/bin was written, with no release or change to explain it. This is the portal-prd-04 pattern.\n- Lucia says nobody re-ran the job, or can't reach anyone who did. Silence past the ten-minute ask_owner wait also counts.\n- The timeline shows a new JSP or other file in a web-served path.\n- The spawn follows a PUT or POST to a .session path or the default servlet. On a host still on the vulnerable Tomcat, that is the known exploit route.\n- The curl goes to an unfamiliar destination, or anything shows a second stage being pulled.\n\nContainment is the duty lead's decision, with the owner consulted. The agent only recommends. Don't reboot the host while it is under investigation.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "entity": {
+            "id": "sVF-700005",
+            "type": "VulnFinding"
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NREH3EKM8HQC0CCEEV38W",
+            "end": 762,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e5"
+      }
+    ]
+  },
+  {
+    "id": "01M84PSD5NWAETYFFE1MVSXH9Q",
+    "thread_id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "question": "Naledi has just forwarded the NSF-ISAC notice on Tomcat job script persistence and the mtime reset; it's in the email now. Does it change the step order and the close/contain call you gave me for ALR-2026-118755 on portal-prd-02?",
+    "status": "answered",
+    "seconds": 24,
+    "usd": 0.07,
+    "answer": "Yes, it changes the order and tightens the close call. The email is dated 2 November and is from Naledi Mokoena to Farah Haddad and Callum Reid. It forwards an NSF-ISAC notice marked TLP:AMBER. Naledi writes that portal-prd-02 has just fired the same chain. She says to run release_manifest_diff on that host first, and not to let a clean timeline clear anything [c1].\n\nWhat the notice says. An operator appended two lines to a shell script run by a scheduled application job, so java>sh>curl matched normal runs. The entry was assessed as CVE-2025-24813 on a Tomcat host below 9.0.99. The operator reset the script's modification time with touch -r, which the notice ties to T1070.006. The member's EDR file timeline showed no writes and the member first cleared the host. Inode change time would have shown the write, but that EDR doesn't report it. A hash comparison against the release package found the added lines about thirty hours later. The second stage came from a cloud storage bucket created that day, and reputation sources showed nothing for it [c1].\n\nChanges to the order I gave you:\n\n- Move release_manifest_diff to first, or at least ahead of everything that could clear the alert. Before, it was last and ran only if the duty lead asked. Naledi's instruction overrides that. It locked the deploy folder for about five minutes on portal-prd-03, so tell ops before you run it. That lock time comes from my earlier read of the run narratives, which I did not re-read here.\n- Treat edr_file_timeline as unable to clear anything. A clean or empty timeline on /opt/portal/bin no longer counts as evidence that carrier-sync.sh is unmodified, because the mtime can be forged. Compare the script's hash with the release package instead.\n- Treat ti_reputation_lookup as no comfort. The notice says the bucket showed nothing in reputation sources. That matches the earlier portal-prd-04 finding.\n- The other steps stay as before: edr_process_tree recorded but not closed on, exception_lookup as context only, a tight web_access_log_search that is blind on this host, ask_owner in parallel, and yara_sweep skipped.\n\nChanges to the close and contain call. My earlier close conditions rested on a clean file timeline plus Lucia's confirmation. Those are no longer enough. To close this as the carrier re-run, the hash of carrier-sync.sh must match the release package, and Lucia or ops must plainly confirm that someone re-ran the job at about 06:41. A manifest diff that finds differences, such as added lines in the script, means ring the duty lead to contain straight away. A clean timeline together with a hash mismatch is the notice's pattern, not a reason to wait. If the manifest diff can't be run or finishes late, do not close; leave the alert open and escalate. The Tomcat finding on this host (CVE-2025-24813) is still open in the graph, which fits the notice's assessed entry route, though I haven't re-read it here.\n\nCaveats. This is one forwarded email and it is not a Caldmoor result. The email set was searched whole. The notice says the portal-prd-02 chain fired \"just\" on 2 November, which I read as this alert, though it doesn't name ALR-2026-118755. Containment stays the duty lead's decision, with the owner consulted. The agent only recommends.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M72VY8G6XAQSQSAVJNDXD18J",
+            "end": 1447,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e3"
+      }
+    ]
+  },
+  {
+    "id": "01M84PVBXFH02F9BVW45YH3ZXS",
+    "thread_id": "01M84NHPGKN9KYY9EMNBJ93ZBV",
+    "question": "If a clean timeline can't clear anything, what about the earlier carrier-sync closures on portal-prd-02, like the 29 October one that was left for the Monday queue? Which of those rested on the tree or the timeline alone and should I have re-checked by hash too, and does the same apply to portal-prd-01?",
+    "status": "answered",
+    "seconds": 55,
+    "usd": 0.17,
+    "answer": "Yes. None of the earlier portal-prd-02 closures was checked by hash, so all 16 rested on the tree, a clean timeline, or checks that can't see a script edit. portal-prd-01 is the same, with one exception. I took 'closure' to mean a run closed by the agent with a verdict, and I did not check each run's conclusion text.\n\nportal-prd-02: 16 earlier runs, none with release_manifest_diff. Tree only (5 runs): RUN-2026-03833, 03771, 03687, 01321 and 01061. Each ran only edr_process_tree, which named carrier-sync.sh as a scheduled job, and all were confirmed [c1][c2]. Tree plus a clean timeline (2 runs): RUN-2026-04003 (25 Oct, 'no files written under the requested paths', confirmed) and RUN-2026-01664 (15 Mar) [c1][c2]. A clean timeline can't clear a script whose modification time could have been reset. Tree plus web log, reputation or exception checks (9 runs): these can't see a script edit. They include the 29 Oct run, RUN-2026-04045, which had the tree and a web log search with 0 requests, and is still unreviewed [c1]. The other eight were confirmed [c1][c2].\n\nSo the 29 October closure is the one still unreviewed, and it should be re-checked by hash first, then the 25 October one. The other 14 are worth a hash check if the script's history matters.\n\nportal-prd-01: the same pattern. I read 35 of 37 step rows, so the last two are unread. Of the 16 runs, RUN-2026-03344, 03072 and 01296 were tree only. RUN-2026-03072 (22 Jul) was later overturned, because someone had run the script by hand and the tree looked the same [c3][c4]. RUN-2026-01531 and RUN-2026-03178 added a timeline. The other 10 runs, including RUN-2026-04080 on 31 Oct (still unreviewed), used reputation, exception or web log checks only [c3][c4]. The exception is RUN-2026-01375, which ran release_manifest_diff after the tree, exception lookup and timeline [c4]. I haven't read what it found.\n\nNot covered: whether the timelines were pointed at /opt/portal/bin or at the default paths, which would miss carrier-sync.sh. I also didn't re-read the run narratives for this question.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e2"
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e4"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "result": {
+            "evidence_id": "e3"
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "result": {
+            "evidence_id": "e5"
+          }
+        },
+        "evidence_id": "e5"
+      }
+    ]
+  }
+]

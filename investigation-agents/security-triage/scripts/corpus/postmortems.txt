@@ -1,0 +1,211 @@
+=== PM-2026-0040 Payroll mailbox rule.md
+# PM-2026-0040: forwarding rule on a payroll mailbox
+
+INC-2026-0040, sev-2. Lead: Farah Haddad. Review held 2026-03-04.
+
+## What happened
+
+On 2026-02-26 an inbox rule appeared on Paula Renner's mailbox that sent anything with "remittance" or "bank details" in the subject to an outside address. DET-0133 fired within the hour and {{run:bec}} worked it. The sign-in history showed a session from an address she has never used, two days earlier, straight after an MFA prompt she remembers approving at her kitchen table.
+
+## Impact
+
+Eleven remittance advices left the company. No payment was redirected: the supplier whose details were the obvious target phoned Accounts Payable to check, which is the control that actually worked here.
+
+## What the agent did
+
+Reasonable. It traced the mail, then read sign-ins, and that was where the answer was. The reputation lookup on the address came back clean and added ninety seconds.
+
+## Actions
+
+| Action | Owner | Status |
+| --- | --- | --- |
+| Number matching for MFA on Finance first | Hana Novak | Done 2026-03-20 |
+| Block external auto-forward at the tenant | Aisling Byrne | Done 2026-03-11 |
+| Tell suppliers again that we never change bank details by email | Paula Renner | Done |
+
+=== PM-2026-0061 VPN password spray.md
+# PM-2026-0061: password spray against the VPN
+
+INC-2026-0061, sev-3. Lead: Callum Reid.
+
+## Short version
+
+On 2026-04-07 about 900 accounts were sprayed through vpn-gw-01 from one range over ninety minutes. Two attempts succeeded, both on contractor accounts that should have been disabled in March. Neither got past MFA enrolment. No lateral movement.
+
+## Why the accounts were still alive
+
+The contractor leaver process ends in a spreadsheet. HR sent it. Nobody picked it up for three weeks because the person who used to pick it up had moved teams. The fix is boring: a ticket per leaver, assigned by the HR system.
+
+## Notes on detection
+
+DET-0090 did its job. Reputation on the range was clean, which it usually is for a range rented that week. PB-004 already says not to read anything into that.
+
+## Actions
+
+- Leaver tickets from HR, owner Hana Novak, done 2026-05-02
+- Rate limit per source on the VPN portal, owner Marit Dahl, done
+- Quarterly sweep of contractor accounts against the HR list, owner Yuki Tanabe, first run due July, ran August
+
+=== PM-2026-0085 Portal exploit blocked at egress.md
+# PM-2026-0085: exploit attempt on the Partner Portal, blocked at egress
+
+INC-2026-0085, sev-3. Lead: Farah Haddad. Review held 2026-06-25.
+
+## What happened
+
+On 2026-06-17 someone tried CVE-2025-24813 against portal-prd-03: a partial PUT to a .session path, then a GET with that name as its JSESSIONID. It worked. The JVM started a shell and the shell started curl, which the proxy refused, because the portal's egress allowlist at that time had no entry for where it was going.
+
+## How we knew
+
+{{run:blocked}} opened with web_access_log_search for the two minutes before the spawn, POST and PUT only, and the request was sitting there. The process tree had nothing to say beyond what the alert said. Luck played a part: the agent usually opens with the tree, and this time it didn't.
+
+## What we were lucky about
+
+The allowlist. Egress from the portal pool has since been widened twice for carrier endpoints and now allows two large public clouds by name, because three carriers host their rate files there.
+
+## Actions
+
+| Action | Owner | Status |
+| --- | --- | --- |
+| Upgrade Tomcat on the portal pool past 9.0.98 | Tomasz Wrona | Booked for the August window |
+| Turn off writes on the default servlet where rates upload doesn't need it | Tomasz Wrona | Open, needs the rates team |
+| Add a canary request to the access log search test | Yuki Tanabe | Done 2026-07-02 |
+
+=== PM-2026-0112 EDR sensor gap on the Gdansk build fleet.md
+# PM-2026-0112: three days of missing EDR telemetry, Gdansk build fleet
+
+INC-2026-0112, sev-4. Lead: Priya Venkataraman.
+
+## What happened
+
+Sensor 7.17.0 went out to ci-agt-041 to ci-agt-060 on 2026-07-14 in the normal ring. A kernel module mismatch on the newer image meant the sensors reported healthy and sent almost nothing. We noticed on 2026-07-17 because Deepak Rao asked why the DET-0447 noise had stopped, which is a sentence I never expected to hear.
+
+## Why nobody noticed sooner
+
+Health checks look at heartbeat, not at volume. A sensor that heartbeats and sends no process events is green on every dashboard we have.
+
+## Actions
+
+- Volume-per-host alarm on sensor telemetry: Yuki Tanabe, done 2026-08-01
+- Ring 0 now includes one of every image: Deepak Rao, done
+- Vendor case on the module check: Hana Novak, vendor says fixed in 7.18
+
+## Did it matter
+
+We went back over the gap with build logs and netflow. Nothing we can see. "Nothing we can see" is doing some work in that sentence and I'd rather say so.
+
+=== PM-2026-0147 Partner Portal web shell.md
+# PM-2026-0147: web shell on the Partner Portal
+
+INC-2026-0147, sev-1. Lead: Naledi Mokoena. Review held 2026-09-24. Written up by Naledi Mokoena and Farah Haddad. Blameless: the question is what made each decision look right at the time.
+
+## Summary
+
+On 2026-09-08 an attacker came in through CVE-2025-24813 on portal-prd-04, added two lines to the carrier rate job's script, used that to pull a second stage, and left a JSP web shell. We found out about nineteen hours later, from a beacon alert. Carrier API credentials for three partners were read. All rotated by 2026-09-11.
+
+## Timeline
+
+| UTC | What |
+| --- | --- |
+| 2026-09-08 01:52 | Partial PUT and session GET against portal-prd-04, reconstructed afterwards |
+| 01:53 | carrier-sync.sh modified, two lines appended |
+| 02:14 | Off-schedule carrier resend runs the job. DET-0412 fires, {{alert:sev1}} |
+| 02:15 | {{run:sev1}} closes it, benign at 0.93, citing EXC-0047, in under a minute |
+| 21:40 | DET-0277 beacon-like HTTPS from portal-prd-04 to 198.51.100.23, {{alert:ndr}} |
+| 21:58 | INC-2026-0147 opened from that alert, not from the first one |
+| 2026-09-09 03:10 | Host isolated on Naledi Mokoena's call |
+| 2026-09-09 16:30 | Farah Haddad connects the 02:14 alert while reading the file timeline |
+| 2026-09-11 | Credentials rotated. portal-prd-03 and portal-prd-04 rebuilt on 9.0.104 |
+
+## Why the agent closed it
+
+edr_process_tree came back identical to any other resend: java>sh>curl under carrier-sync.sh, because they had added their curl to carrier-sync.sh and it ran inside the real job. {{run:sev1}} called that decisive. The tree tells you whose job it is, not whether the job is still ours.
+
+## What showed it in the end
+
+edr_file_timeline on /opt/portal/bin: carrier-sync.sh written at 01:53, with no release that day. It was the first thing Farah Haddad looked at and it took under a minute. The agent's default paths for that tool are webapps, work and temp, so it would not have seen this even if it had asked.
+
+## The second stage
+
+curl went to a storage bucket on a large public cloud, created that morning, and the portal's egress allowlist lets that provider through for carrier rate files. Every reputation source we pay for rates that provider clean and ti_reputation_lookup still does. Don't read anything into a clean result on these hosts.
+
+## What the records still say
+
+{{alert:sev1}} was a true positive. The alert store still has its disposition as benign_true_positive: it refuses changes more than 72 hours after closure without a Tier 2 override, and by the time anyone looked it was past that.
+
+## The run's verdict
+
+{{run:sev1}} still reads confirmed. That came through on 2026-09-14, six days into the incident the alert had started, with that week's other closures. Nobody chose that. Nobody's fixing it either: the case tool has no way to reopen a verdict.
+
+## Impact
+
+Partner API credentials for three carriers were readable from the host's configuration and our logs show them read. One carrier saw a failed sign-in from an address we don't recognise. No shipment data left that we can find. We notified all three on 2026-09-10, and the Data Protection Officer, Greta Olsen, recorded it as not reportable on the evidence at that date.
+
+## What went well
+
+The beacon detection worked and it was only there because Yuki Tanabe tuned it in the spring. Isolation took eleven minutes once someone decided. The carriers were decent about it.
+
+## What went badly
+
+The obvious conversation in the room was about EXC-0047. It names the detection and the asset class, so it covered every resend on the portal and everything that looks like one. That's what the actions below deal with, and it's fair. It's not the whole of it.
+
+The portal's August patch window didn't happen. The rate engine freeze took it, and took it again in September for portal-prd-01 and portal-prd-02, which are still on 9.0.98.
+
+The tomcat service account can write to /opt/portal/bin. It shouldn't be able to, and on the rebuilt hosts it can't.
+
+## Actions
+
+| Action | Owner | Status |
+| --- | --- | --- |
+| EXC-0047 no longer closes anything on its own | Yuki Tanabe | Done, SOC-MEMO-2026-014 |
+| Withdraw yara_sweep on production hosts, it took the portal down during containment | Yuki Tanabe | Done, SOC-MEMO-2026-014 |
+| Upgrade portal-prd-01 and portal-prd-02 | Tomasz Wrona | Waiting on the rate engine freeze |
+| Bin directory read-only for tomcat on portal-prd-01 and portal-prd-02 | Tomasz Wrona | With the upgrade |
+| Review what the harness counts as decisive on this detection | Emeka Obi | Open, no date |
+| Rotate carrier credentials on a schedule | Lucia Ferreira | Done 2026-10-01 |
+
+=== PM-2026-0171 Build agent token exposed.md
+# PM-2026-0171: build agent token exposed by a CI job
+
+INC-2026-0171, sev-3. Lead: Farah Haddad.
+
+## What happened
+
+On 2026-10-05 a contractor's branch added a build step that fetched a script from a paste site and ran it on ci-agt-018. DET-0447 fired. {{run:citoken}} read the tree, saw the job had no owner it recognised, and escalated, which is the right thing and is not what it does on most of these. The script printed the environment to the job log, including a registry token.
+
+## Was it malicious
+
+We asked. The contractor had copied it from a forum answer to fix a dependency problem. It was not malicious. The token was still exposed for four hours in a log forty people can read.
+
+## What changed
+
+Deepak Rao moved registry tokens to short-lived credentials on the Gdansk fleet the same week. Unknown hosts in CI fetches now fail the build instead of alerting. EXC-0031 was not involved and doesn't need to change.
+
+## Actions
+
+- Short-lived registry tokens: Deepak Rao, done 2026-10-09
+- Fetch allowlist enforced in the pipeline: Deepak Rao, done 2026-10-16
+- Remind contractors of the build policy: Deepak Rao, done, for what that's worth
+
+=== PM-2026-0183 Contractor laptop infostealer.md
+# PM-2026-0183: infostealer on a commercial laptop
+
+INC-2026-0183, sev-3. Lead: Callum Reid. Review held 2026-10-28.
+
+## Summary
+
+Noor Rahman opened an attachment on LT-73044 on 2026-10-19 that claimed to be a customer's freight tender. DET-0122 fired. {{run:stealer}} sent the attachment to the sandbox, which saw nothing in five minutes, and the agent marked it inconclusive and passed it on rather than closing it, which was correct.
+
+Callum Reid looked at it at the start of lates. The loader waits ten minutes before doing anything. By then it had read browser credential stores.
+
+## What it got
+
+Saved passwords for about a dozen sites, none of them ours because SSO doesn't save there. Session cookies for the CRM, which were revoked within the hour.
+
+## Actions
+
+| Action | Owner | Status |
+| --- | --- | --- |
+| Longer sandbox wait for tender-shaped attachments | Emeka Obi | Done |
+| Stop browsers saving passwords on Commercial laptops | Aisling Byrne | In the December policy |
+| Tell Commercial what happened, without naming anyone | Ingrid Solheim | Done |

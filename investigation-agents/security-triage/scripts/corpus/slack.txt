@@ -1,0 +1,173 @@
+=== #soc-triage, 2026-01-22.md
+# #soc-triage, 2026-01-22
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Priya Venkataraman** 09:02: phishing sim went out, 140 reports so far and it's not ten o'clock
+  - **Callum Reid** 09:05: can we stop the agent working these
+  - **Emeka Obi** 09:11: excluded the sim's sender at 09:06, you'll still see a few
+  - **Priya Venkataraman** 09:12: ta
+
+**Mateus Oliveira** 14:30: who changed the queue view
+  - **Farah Haddad** 14:41: me, it sorts by age now. it's better
+  - **Mateus Oliveira** 14:42: it's different
+
+=== #soc-triage, 2026-03-12.md
+# #soc-triage, 2026-03-12
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Ingrid Solheim** 08:40: Verdict dashboard is at 163 over target. Audit walkthrough is in September but I'd like us nowhere near this by summer. Ideas welcome.
+  - **Callum Reid** 08:52: more people
+  - **Ingrid Solheim** 08:53: other ideas
+  - **Priya Venkataraman** 09:10: most of the backlog is the same three detections
+
+**Yuki Tanabe** 11:15: reminder that the exception review is due. if your name's on one please look at it
+
+=== #soc-triage, 2026-05-07.md
+# #soc-triage, 2026-05-07
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Callum Reid** 10:21: reputation rate limit again. agent's waiting on it for three runs
+  - **Emeka Obi** 10:30: we're at the vendor's cap. renewal's in July, I've asked for more
+  - **Farah Haddad** 10:34: or we could call it less
+
+**Mateus Oliveira** 15:02: anyone know what fin-app-02 is doing at 15:00 on a thursday, it's copying a lot
+  - **Tobias Brandt** 15:09: month end restatement, sorry, should've said
+
+=== #soc-triage, 2026-06-18.md
+# #soc-triage, 2026-06-18
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Farah Haddad** 08:15: if you haven't read yesterday's portal run, read it. tight window on the access log, found the request in one go
+  - **Priya Venkataraman** 08:22: could we make that the default window
+  - **Emeka Obi** 08:40: can try. the tool's default is 15 minutes all methods because someone asked for that in 2025
+  - **Farah Haddad** 08:41: that someone was me
+
+=== #soc-triage, 2026-08-14.md
+# #soc-triage, 2026-08-14
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Mateus Oliveira** 07:50: the pen testers say hello, they've got a shell on a depot kiosk and want to know if that's in scope
+  - **Naledi Mokoena** 07:58: it is not
+  - **Mateus Oliveira** 07:59: I'll let them know
+  - **Naledi Mokoena** 08:01: thank you. please also tell me how
+
+=== #soc-triage, 2026-09-10.md
+# #soc-triage, 2026-09-10
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Naledi Mokoena** 06:30: Reminder. Everything on the portal incident goes in the case folder. Not here.
+  - **Mateus Oliveira** 06:44: understood
+
+**Priya Venkataraman** 11:02: are we still running the agent on the portal pool while this is going on
+  - **Ingrid Solheim** 11:15: Yes. It's still useful everywhere else and turning it off for one pool needs Emeka.
+  - **Emeka Obi** 11:16: I can do it if you want
+  - **Ingrid Solheim** 11:40: Leave it.
+
+=== #soc-triage, 2026-09-30.md
+# #soc-triage, 2026-09-30
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Callum Reid** 13:12: is it just me or is it now closing more of these not fewer
+  - **Emeka Obi** 13:20: since v16 it doesn't close on the exception so it rests on what's next, closures roughly the same
+  - **Callum Reid** 13:21: right
+  - **Callum Reid** 13:21: is that good
+
+=== #soc-triage, 2026-10-27.md
+# #soc-triage, 2026-10-27
+
+Channel: #soc-triage (C04SOCTRI)
+
+**Marit Dahl** 08:05: morning. edge-gw-02 access logs have not reached the SIEM since the 26 Oct cutover, NET-4471, no ETA. So a zero from web_access_log_search on portal-prd-01 or portal-prd-02 isn't clean, it's blind.
+  - **Callum Reid** 08:09: thanks. does the agent know
+  - **Marit Dahl** 08:10: I don't know how you'd tell it
+  - **Callum Reid** 08:11: neither do I
+
+**Farah Haddad** 16:40: Priya's leave is in the rota now
+
+=== #soc-detections, 2026-02-05.md
+# #soc-detections, 2026-02-05
+
+Channel: #soc-detections (C04DETECT)
+
+**Yuki Tanabe** 10:00: the tomcat child rule's tag is T1100, which ATT&CK revoked a long time ago. it should be T1505.003. fixing it when I rewrite the rule, not before, because three dashboards group by that field
+  - **Farah Haddad** 10:12: so old alerts stay T1100 forever
+  - **Yuki Tanabe** 10:13: yes. anything that joins them has to know
+
+=== #soc-detections, 2026-04-29.md
+# #soc-detections, 2026-04-29
+
+Channel: #soc-detections (C04DETECT)
+
+**Yuki Tanabe** 09:30: tuning the beacon rule this week. if DET-0277 gets noisier that's me
+  - **Priya Venkataraman** 09:44: can you drop the jitter assumption while you're there
+  - **Yuki Tanabe** 09:45: that's the tuning
+
+**Yuki Tanabe** 16:10: done, about 12 percent more alerts, mostly update clients. I'll write exceptions
+
+=== #soc-detections, 2026-07-08.md
+# #soc-detections, 2026-07-08
+
+Channel: #soc-detections (C04DETECT)
+
+**Callum Reid** 11:30: new rule for certutil is firing on intranet-02 every morning
+  - **Yuki Tanabe** 11:40: that's the renewal task. the rule's right
+  - **Callum Reid** 11:41: can we retire the task
+  - **Yuki Tanabe** 11:41: raised with Hana Novak
+  - **Hana Novak** 14:05: on the list for the intranet move, Q1
+
+=== #soc-detections, 2026-10-07.md
+# #soc-detections, 2026-10-07
+
+Channel: #soc-detections (C04DETECT)
+
+**Yuki Tanabe** 10:02: new fetch allowlist in CI means DET-0447 should go to nearly nothing. if it doesn't tell me
+
+**Deepak Rao** 10:30: it fails the build now so you'll hear it from developers first
+  - **Yuki Tanabe** 10:31: perfect
+
+=== #netops, 2026-10-13.md
+# #netops, 2026-10-13
+
+Channel: #netops (C02NETOPS)
+
+**Marit Dahl** 09:15: edge-gw-02 is racked and up. Cutover plan for the partner portal draft in the wiki. Two lots: portal-prd-01 and portal-prd-02 on 26 Oct, 03 and 04 in the new year.
+  - **Hana Novak** 09:30: log forwarding?
+  - **Marit Dahl** 09:31: on the list
+
+=== #netops, 2026-10-28.md
+# #netops, 2026-10-28
+
+Channel: #netops (C02NETOPS)
+
+**Hana Novak** 11:00: any word on NET-4471
+  - **Marit Dahl** 11:20: new gateway writes a different log format, the SIEM's parser drops everything. Vendor's parser update is the week of 16 Nov. I could write something by hand but not this week with the patch window prep
+
+**Tobias Brandt** 14:12: fw-core-02 firmware finished, no issues
+
+=== #platform-rates, 2026-07-22.md
+# #platform-rates, 2026-07-22
+
+Channel: #platform-rates (C03RATES)
+
+**Joris Hendriks** 10:44: replayed the BLTC file by hand on portal-prd-01 over ssh, admin screen was timing out
+  - **Tomasz Wrona** 10:50: please don't, use the screen
+  - **Joris Hendriks** 10:51: it was timing out
+  - **Callum Reid** 11:30: was that you at 10:44. the agent called it the scheduled job
+  - **Joris Hendriks** 11:32: yes sorry
+
+=== #platform-rates, 2026-10-16.md
+# #platform-rates, 2026-10-16
+
+Channel: #platform-rates (C03RATES)
+
+**Lucia Ferreira** 09:05: taking over from Tomasz, still finding my way round. Where do the carrier resend logs live?
+  - **Joris Hendriks** 09:12: /opt/portal/logs/carrier-sync, one file a run
+  - **Lucia Ferreira** 09:13: thanks. who's on call for this pool now, is that also me
+  - **Joris Hendriks** 09:15: I think so yes

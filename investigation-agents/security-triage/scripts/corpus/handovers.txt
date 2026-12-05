@@ -1,0 +1,224 @@
+=== Handover 2026-01-19 earlies.md
+# Handover 2026-01-19, earlies to lates
+
+Farah Haddad to Callum Reid
+
+## Queue
+Clear by 13:40. Fourteen reviewed, one overturned (shared mailbox, agent read the wrong account).
+
+## Open
+Nothing with us. Phishing simulation runs Thursday, so expect the reported-phish count to jump and don't let the agent spend on it.
+
+## Watch
+Sensor update ring 1 tonight. If workstations go quiet at about 22:00 that's why.
+
+=== Handover 2026-02-16 lates.md
+# Lates to nights, 16 Feb
+
+Mateus Oliveira
+
+- queue clear
+- two password resets chased for Service Desk, not ours but nobody else was picking them up
+- VPN gateway 2 flapped twice at 19:00, Marit Dahl knows
+- agent cost alert fired at 80 percent of the monthly budget, Emeka Obi says it's the reputation tool, he's on it
+- nights: you've got Priya Venkataraman on call if you need a second
+
+=== Handover 2026-03-09 earlies.md
+# Handover 2026-03-09, earlies to lates
+
+Priya Venkataraman to Mateus Oliveira
+
+1. Morning queue. New 72-hour verdict target started today, per SOC-MEMO-2026-011. The dashboard is on the big screen now and yes it's red. 212 waiting, oldest from before Christmas.
+2. Spent the morning on the old ones. Got it to 170.
+3. Ingrid Solheim wants it green by the audit walkthrough. I said that's not possible by reading them. She said do what you can.
+4. Nothing else. Quiet on the alert side.
+
+=== Handover 2026-03-23 lates.md
+# Handover, lates, 2026-03-23
+
+From Callum Reid
+
+## Alerts
+Cluster of impossible travel from the Madrid sales offsite, all VPN egress. EXC-0004 handled most. Agent wasted some time on the rest.
+
+## Things people asked
+Audit want a list of service accounts with no owner. I've sent them to Hana Novak. They'll be back.
+
+## Tomorrow
+Network maintenance on fw-core-02, 02:00 to 04:00. Change is on the calendar.
+
+=== Handover 2026-04-20 earlies.md
+# Handover 2026-04-20 earlies
+
+Farah Haddad to Priya Venkataraman
+
+## Queue
+Under 30 and within target for the first time. I don't fully know how, I wasn't on last week.
+
+## Open
+SEC-3381: phishing kit on a lookalike of the customer portal. Takedown request with the registrar, no reply yet. Legal copied.
+
+## Watch
+Tender season starts in May. Commercial will be opening every attachment that says tender. Worth a reminder from Ingrid Solheim.
+
+=== Handover 2026-05-18 nights.md
+# Nights to earlies 18 May
+
+Mateus Oliveira
+
+quiet night. one ransomware precursor false alarm on fs-ops-02, was the archive job started late, agent worked it out. PB-030 is still only a pdf and agent can't get anything from step 3 onward, told Yuki Tanabe
+
+=== Handover 2026-06-01 earlies.md
+# Handover 2026-06-01, earlies to lates
+
+Callum Reid to Farah Haddad
+
+## Detections
+DET-0117 retired last night, replacement live. First alerts under the new id should appear today. Yuki Tanabe is watching for anything that didn't come across. Exceptions were carried over, she says.
+
+## Queue
+Fine. Monday so it took a while.
+
+## Other
+Who owns the lab firewall? Nobody knows. Marit Dahl says not her.
+
+=== Handover 2026-06-17 lates.md
+# Handover 2026-06-17, lates to nights
+
+Farah Haddad to Mateus Oliveira
+
+## The real one
+Portal exploit attempt on portal-prd-03 this morning, blocked at egress by luck. INC-2026-0085. Naledi Mokoena's been told, no isolation. Worth reading the run if you get a chance.
+
+## Otherwise
+Tomasz wants to know when he can patch. So do I. He says the August window.
+
+=== Handover 2026-07-20 earlies.md
+# Earlies handover, 20 July
+
+Priya Venkataraman to Callum Reid
+
+1. EDR sensor gap on the Gdansk fleet, PM-2026-0112 in draft. Please read it and tell me if I'm being too hard on the vendor.
+2. Queue fine.
+3. Summer cover: Farah Haddad out from Friday for two weeks. Naledi Mokoena has duty lead on her weeks.
+4. There's a laptop in the SOC room nobody claims. It's on the shelf.
+
+=== Handover 2026-08-10 nights.md
+# Nights, 10 Aug
+
+Mateus Oliveira to Callum Reid
+
+- ransomware story in the news is not us, three people have asked
+- agent stuck on a run for 90 mins again, ask_owner. Emeka knows
+- pen test team started early, RDP alerts on jump hosts are them. calendar has it
+- coffee machine is dead, sorry
+
+=== Handover 2026-09-08 lates.md
+# Handover 2026-09-08, lates to nights
+
+Callum Reid to Mateus Oliveira
+
+## Now
+Beacon-like HTTPS from portal-prd-04 at 21:40, opened as INC-2026-0147 at 21:58, sev pending. Naledi Mokoena is lead. Farah Haddad coming in. Don't touch that host, don't reboot it.
+
+## For nights
+Keep the case folder updated. Everything goes in the case, not in chat. Tomasz has been called.
+
+## Otherwise
+Nothing else that matters tonight.
+
+=== Handover 2026-09-09 nights.md
+# Nights to earlies, 2026-09-09
+
+Mateus Oliveira
+
+host isolated at 03:10 on Naledi's call. yara_sweep started on the other portal hosts at 01:20 on the playbook, it pegged the disks and took the portal out for 40 minutes, had to kill it. carrier team not happy. not doing that again
+
+=== Handover 2026-09-28 earlies.md
+# Handover 2026-09-28, earlies to lates
+
+Priya Venkataraman to Farah Haddad
+
+1. Memo's out, exception no longer closes on its own, agent prompt moved to v16 on the 22nd. Emeka Obi says closures have held up fine so nobody should notice.
+2. Queue: green. Dashboard happy.
+3. Carrier credential rotation finishes Thursday, Lucia Ferreira running it.
+
+=== Handover 2026-10-05 lates.md
+# Handover 2026-10-05, lates
+
+Farah Haddad to Mateus Oliveira
+
+## New
+CI token thing on ci-agt-018, INC-2026-0171, contractor copied a script. Deepak Rao has it. Sev-3.
+
+## Queue
+Did it myself and read them, which took a while. Forty minutes for a quiet Monday. I'm not sure I'd recommend it to anyone who wants to hit the dashboard.
+
+=== Handover 2026-10-12 earlies.md
+# Handover 2026-10-12, earlies to lates
+
+Callum Reid to Priya Venkataraman
+
+## Morning queue
+Monday bulk done: filter DET-0412 agent closures, select all, confirm, {{bulk:2026-10-12}} of them, didn't open one. Nobody has since March, it's the only way the 72-hour dashboard stays green. If anyone ever treats those verdicts as ground truth for the agent, they shouldn't.
+
+## Other
+Commercial asked about the tender attachments again. Sent them the note.
+
+=== Handover 2026-10-15 nights.md
+# Nights, 15 Oct
+
+Mateus Oliveira
+
+- nothing real
+- vscan-01 kicked off a scan an hour early, port scan alerts on everything in LHR, EXC-0052 renewal still not done
+- SIEM search slow from 02:00 to 03:00 again, index rollover
+
+=== Handover 2026-10-19 lates.md
+# Handover 2026-10-19, lates to nights
+
+Callum Reid to Mateus Oliveira
+
+## New
+Infostealer on LT-73044, Commercial, INC-2026-0183. Agent passed it on as inconclusive, good. CRM sessions revoked. Noor Rahman has a new laptop and a very apologetic email.
+
+## Nights
+Nothing to chase. If the sandbox queue backs up, it's the longer wait Emeka Obi just turned on for tender attachments.
+
+=== Handover 2026-10-22 earlies.md
+# Earlies, 22 Oct
+
+Priya Venkataraman to Callum Reid
+
+1. Audit closed. No findings on us. Ingrid Solheim is buying cake, allegedly.
+2. Queue fine.
+3. Monday night's edge cutover is confirmed for the 26th, Marit Dahl's change. Partner traffic moves in two lots. Nothing for us to do apparently.
+
+=== Handover 2026-10-26 lates.md
+# Handover 2026-10-26, lates to nights
+
+Farah Haddad to Mateus Oliveira
+
+## Edge cutover
+Done at 19:30, partner traffic on portal-prd-01 and portal-prd-02 now through the new gateway. Marit Dahl says no customer impact. Quiet otherwise.
+
+## Queue
+Monday so it's been done. Didn't do it myself.
+
+=== Handover 2026-10-29 earlies.md
+# Handover 2026-10-29, earlies to lates
+
+Callum Reid to Farah Haddad
+
+## Alerts
+Two carrier resends overnight on the portal pool, agent closed both.
+
+## People
+Tomasz Wrona rang asking us to stop sending him portal things, then got cut off. Will try him back. Priya Venkataraman on leave from tomorrow, back on the 9th.
+
+=== Handover 2026-10-30 nights.md
+# Nights, 30 Oct
+
+Mateus Oliveira
+
+all quiet. KEV list had three new entries this evening, none on our scanner list as far as I can see but Yuki should check in the morning. clocks go back at the weekend for the UK people, rota is in UTC so it doesn't matter, stop asking

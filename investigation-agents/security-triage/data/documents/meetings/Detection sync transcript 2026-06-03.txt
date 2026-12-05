@@ -1,0 +1,23 @@
+Detection sync, 3 June. Auto-transcript, not checked.
+
+Yuki Tanabe: okay um so the the new rule's been live two days and so far it looks the same as the old one which is what we wanted. I carried the exceptions across, um, the build agent one and the carrier one, same wording.
+
+Callum Reid: Yeah the carrier one, is that, like, does it say which script, or
+
+Yuki Tanabe: no it's detection and asset class. That's the format. That's what the register holds, we'd need a new column for anything else and then the lookup tool would need to read it, so.
+
+Callum Reid: Right. So it's anything on any internet facing box that fires that rule.
+
+Yuki Tanabe: In theory yeah. In practice it's, you know, it's the carrier job. Nothing else on those hosts does that.
+
+Callum Reid: Okay.
+
+Yuki Tanabe: Anyway. Certutil. So certutil is firing on the old intranet every morning and I'd like to, sorry, one second, that's my other, yeah. Certutil.
+
+Mateus Oliveira: Is that the renewal thing?
+
+Yuki Tanabe: It's the renewal thing. Um. I don't want to write an exception for it because the task should die. Hana's team own that box. I'll raise it.
+
+Mateus Oliveira: Cool. Oh and the scanner one expired, by the way, I got like thirty port scan alerts when vscan ran.
+
+Yuki Tanabe: Yes. Yes I know. On the list.

@@ -1,0 +1,81 @@
+=== SOC-MEMO-2026-009 Reputation lookups.md
+# SOC-MEMO-2026-009: Reputation lookups
+
+From: Ingrid Solheim. Date: 2026-03-02.
+
+## Background
+
+Reviewers asked for reputation on every outbound address a year ago, and the agent's prompt does that. Emeka Obi's numbers show ti_reputation_lookup as our biggest tool cost and our slowest common step.
+
+## Decision
+
+No change to the prompt for now. A clean reputation result on its own is not evidence of anything, and reviewers should not treat it as such. Emeka Obi to report on cost each quarter.
+
+=== SOC-MEMO-2026-011 Verdicts and the morning queue.md
+# SOC-MEMO-2026-011: Verdicts and the morning queue
+
+From: Ingrid Solheim. Date: 2026-03-05.
+
+## Background
+
+Internal Audit has told us that evidence of alert review will be sampled in the September ISO audit. We have verdicts on agent runs that are months old.
+
+## Decision
+
+From 2026-03-09, every closed agent run gets a person's verdict within 72 hours. The queue dashboard shows runs past that. The on-shift earlies analyst owns the morning queue.
+
+## What a verdict means
+
+Confirmed means a person agrees with the agent's conclusion. Overturned means they don't, with a comment saying why. The case tool holds one verdict per run, and it can't be reopened.
+
+=== SOC-MEMO-2026-012 Detection rule replacement.md
+# SOC-MEMO-2026-012: Tomcat child process rule replaced
+
+From: Yuki Tanabe. Date: 2026-05-26.
+
+## Decision
+
+DET-0117 retires on 2026-05-31. DET-0412 replaces it from 2026-06-01, wider in scope (any JVM-hosted web process, not only Tomcat) and tagged T1505.003. DET-0117's tag, T1100, was revoked by ATT&CK. Old alerts keep their old id and tag, so anything comparing the two has to know they're the same thing.
+
+## Exceptions
+
+EXC-0021 and EXC-0018 expire with the old rule. EXC-0047 and EXC-0031 carry them over on the new one, for class internet_facing_app and class ci_runner.
+
+=== SOC-MEMO-2026-014 Changes to PB-017 after INC-2026-0147.md
+# SOC-MEMO-2026-014: Changes to PB-017 after INC-2026-0147
+
+From: Ingrid Solheim, Yuki Tanabe. Date: 2026-09-22.
+
+## Sweeps
+
+PB-017-4.5 is withdrawn on production hosts. yara_sweep pegged the disks across the portal pool during containment and took the portal down for 40 minutes. Don't run it there. PB-017 will be reissued at its next review in January.
+
+## Exception EXC-0047
+
+PB-017-4.2 no longer closes anything by itself on class internet_facing_app. EXC-0047 stays on the register, as taking it off would page the portal team on every carrier resend, but a match is context, not a reason to close.
+
+## Agent
+
+Prompt v16 applies this from today. No other changes to the agent's plan.
+
+=== SOC-MEMO-2026-015 Rota and duty lead.md
+# SOC-MEMO-2026-015: Rota and duty lead
+
+From: Naledi Mokoena. Date: 2026-10-01.
+
+## Decision
+
+The duty incident response lead is on the rota, in UTC, in the SOC wiki. The duty lead decides containment on a Tier 1 host. Whoever is duty lead rings the asset's platform owner: not the CMDB's generic group, the person. Check the number before you need it.
+
+## Why
+
+During INC-2026-0147 it took eleven minutes to isolate once someone had decided, and fifty to find out who could decide.
+
+=== SOC-MEMO-2026-016 SIEM log sources.md
+# SOC-MEMO-2026-016: SIEM log source health
+
+From: Yuki Tanabe. Date: 2026-08-11.
+
+## Decision
+
+Following the sensor gap on the Gdansk fleet, every log source gets a volume alarm by the end of Q4. EDR sensors are done. Firewalls, proxies and gateways come next, in that order, as time allows.

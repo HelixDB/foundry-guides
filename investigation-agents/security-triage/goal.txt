@@ -1,0 +1,14 @@
+For Caldmoor Logistics' security operations team, who steer an AI triage agent on alerts. When an alert fires, the duty analyst needs to know what the agent's earlier runs on alerts like it did and how they turned out, to tell the agent what to check first, what to skip, whether it may close the alert, and who to call if it needs containing.
+
+An alert just fired: which earlier alerts are like it (same detection, same host or service, same process chain), and what did the agent's runs on them do, step by step?
+How did those runs end: the agent's verdict, what the analyst said, and whether it was reopened, became a case or an incident?
+Which steps in those runs decided the outcome, and which were wasted or misleading?
+Were any of those closures later found wrong, and what did the postmortem say to do differently?
+Which playbook covers this detection, and what have memos, meetings, email or Slack changed in it since?
+Is there an exception for this host or detection, and does it still apply?
+Who owns the host or service, who is on duty, and who do we call to contain it?
+Which open vulnerabilities, known exploited first, and ATT&CK techniques bear on it?
+
+An alert is raised by a detection rule (DET-...) on an asset (by hostname) and may involve an identity. A triage run (RUN-...) works one alert; its steps are the tool calls it made; an analyst gives a verdict on the run. Cases group alerts; incidents (INC-...) have postmortems (PM-...). Run narratives, shift handovers, Slack, email and meeting notes name runs, alerts, hosts, people and incidents by their ids and names. Playbooks (PB-...) say how to handle a detection; memos (SOC-MEMO-...) and later decisions amend them, and the newest guidance wins. An exception holds only within its scope and dates. Vulnerability findings name CVEs, matched to the known exploited list by CVE. Times are UTC.
+
+Leave out: general threat reading is background on techniques, not Caldmoor's own events; don't make entities of its examples.

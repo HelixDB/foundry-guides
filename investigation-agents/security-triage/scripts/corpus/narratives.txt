@@ -1,0 +1,196 @@
+=== RN {{run:f_narr}} portal-prd-03.md
+# {{run:f_narr}}, portal-prd-03
+
+Farah Haddad, 2026-10-06. Re-ran edr_file_timeline by hand on /opt/portal/bin, where the job lives (its default paths skip it): no writes since the last release. That empty answer is the only thing here that clears the box. The harness scores it "nothing" and edr_process_tree "decisive", as it always does.
+
+Everything else about this one is routine. Carrier resend, BLTC, ops confirmed it in the rates channel. Confirmed.
+
+=== RN {{run:sev1}} portal-prd-04.md
+# {{run:sev1}}
+
+Alert {{alert:sev1}}, portal-prd-04.
+
+Farah Haddad. Not reviewing this as such, it's gone through and I can't change it. Leaving a pointer because this is the run people will land on if they search. See PM-2026-0147. Do not use it as an example of anything except that.
+
+=== RN {{run:old_t1}} portal-prd-02 first look.md
+# {{run:old_t1}} on portal-prd-02
+
+Priya Venkataraman, 2026-02-11
+
+Agent says carrier-sync.sh, benign, 0.91. I wanted to see what that actually was so I went and asked Tomasz.
+
+- It's the rate job. Runs nightly at 00:10 and the detection ignores that window.
+- When a carrier sends a corrected file during the day, ops re-run it for that carrier. That's what fires the alert.
+- About twice a week across the pool, more in tender season.
+
+So edr_process_tree naming the script is a good sign, and agent got there in eleven seconds. I'd have been twenty minutes. Confirmed. Suggest we stop reading these one by one.
+
+=== RN {{run:handrun}} not the job.md
+# {{run:handrun}}: not the job
+
+Alert {{alert:handrun}}, portal-prd-01. Callum Reid.
+
+Overturned, though it's harmless. Agent: scheduled application job, benign. Actual: Joris Hendriks SSHed in and ran the script by hand to replay a carrier file, which is not the job and isn't how we do this. Same tree either way, near enough, the parent's just a different java. The only reason I looked is he mentioned it in the platform channel.
+
+Told him to use the admin screen. Told Emeka the agent can't tell those apart from what it reads.
+
+=== RN {{run:repcost}} reputation time.md
+# {{run:repcost}}: what reputation costs
+
+From Emeka Obi, agent engineering. Not a verdict, Callum Reid reviewed it.
+
+Pulled this one because it's typical. Opened with ti_reputation_lookup on a carrier's rate host, hit the rate limit twice, retried, took 3m 40s and 7,100 tokens to say no source has heard of it. Then it read the tree in 9 seconds.
+
+Prompt v14 tells it to prefer reputation when there's an outbound address, because reviewers asked for that a year ago. Reputation is the single largest line in the agent's bill: more than a third of tool spend in Q3. I'll bring numbers to steering.
+
+=== RN {{run:zero_w}} portal-prd-02.md
+# {{run:zero_w}}
+
+portal-prd-02. Mateus Oliveira, 2026-10-29, had a quick look as it was at the top of the list.
+
+looks like the others. tree says carrier sync, access log zero requests, conf 0.94. carrier was HANZ, ops channel quiet today but they often are. leaving for the monday queue
+
+=== RN {{run:m_after}} after the rebuild.md
+# {{run:m_after}}, portal-prd-03 after the rebuild
+
+Farah Haddad, 2026-09-17.
+
+Asked for release_manifest_diff on this one by hand, as a check on the rebuild as much as the alert. 5m 50s, holds a read lock on the deploy folder while it hashes, and ops noticed. No differences. edr_file_timeline had nothing either.
+
+I wouldn't put the manifest diff first on a busy host for that reason, but it's the one check here that doesn't take the file's word for anything.
+
+=== RN {{run:blocked}} access log.md
+# {{run:blocked}}: the search worth copying
+
+Analyst: Farah Haddad. Alert {{alert:blocked}}, portal-prd-03.
+
+Writing this down because the steps don't show why this one went so well. The agent opened with web_access_log_search and the search was tight: the 120 seconds before the spawn and 10 seconds after, POST and PUT only, on the application's own virtual host. That window holds the request that did it and very little else.
+
+When it goes wide on other runs (15 minutes, all methods) it gets the whole scanner background and the result is useless. Same tool, same logs. It's the window.
+
+Handed to Naledi Mokoena as duty lead, who agreed it needed no isolation since the fetch had been refused at the proxy. See PM-2026-0085.
+
+=== RN {{run:track1}} geo refresh.md
+# {{run:track1}}
+
+track-prd-03. Anneke de Vries asked why we keep bothering her about this, so for the record: geo-refresh.sh pulls the depot polygon file when the map vendor publishes. It's hers, it's expected and it fires because the vendor publishes whenever they like. Priya.
+
+=== RN {{run:wrongexc}} wrong exception.md
+# {{run:wrongexc}}: the wrong exception
+
+Alert {{alert:wrongexc}}. Farah Haddad, 2026-08-26.
+
+Overturned. The agent matched EXC-0031 and closed the alert. EXC-0031 exists because integration tests on build agents shell out from Tomcat. This host is api-prd-02, which is an internet-facing production server. The detection matches. Nothing else does.
+
+Turned out to be the disk check plugin, so no harm. Raised with Emeka Obi: exception_lookup matches on the detection only, it doesn't read the asset's class. He says five more like it in the last few months. I haven't looked.
+
+=== RN {{run:pdf}} PDF export.md
+# {{run:pdf}}: PDF export
+
+Alert {{alert:pdf}}, api-prd-05.
+
+Callum here. Confirmed benign. It's the customs document export, java starts sh starts soffice. Agent took the access log and saw the export request a couple of seconds before the spawn, then the converter. 44 seconds and it was right. Nice when the reason's in the log.
+
+=== RN {{run:thread}} thread dump.md
+# {{run:thread}}: thread dump
+
+api-prd-03, 2026-06-30. Mateus.
+
+On call SRE taking a jstack during the slow API thing. Change calendar had nothing because you don't raise a change to look at a thread dump. Asked in the channel, Joris Hendriks said yes that was me, sorry. Confirmed.
+
+=== RN {{run:scanner}} our own scanner.md
+# {{run:scanner}}: our own scanner
+
+Alert {{alert:scanner}} on vscan-02. Reviewer Priya Venkataraman.
+
+It's a port scan because that host is a port scanner. The agent got there through netflow in the end. Took six steps. EXC-0052 should have caught this but expired in the spring and nobody renewed it. Asked Yuki Tanabe to renew. Asked again.
+
+=== RN {{run:phish1}} newsletter.md
+# {{run:phish1}}: reported phish
+
+Alert {{alert:phish1}}.
+
+Mateus. Fine, confirmed. Newsletter from a supplier, one reporter. Mail trace took under half a minute. Replied to the reporter per PB-009.
+
+=== RN {{run:backup}} backup agent.md
+# {{run:backup}}: backup agent
+
+Alert {{alert:backup}} on fs-ops-03, LSASS access.
+
+Priya Venkataraman, overturning. The agent treated an LSASS read by the backup agent as benign because the process name matched an approved tool. The backup agent doesn't read LSASS, and this copy was running from a temp folder. We don't conclude from names.
+
+Took it to Farah Haddad. It turned out to be a support engineer's diagnostic build, left behind in 2024, and now removed. Still.
+
+=== RN {{run:pentest}} penetration test.md
+# {{run:pentest}}: penetration test
+
+Alert {{alert:pentest}}, jmp-prd-02. Callum Reid, 2026-08-12.
+
+Annual external test, booked. RDP from a laptop to the jump host is what they said they'd do this week, and the change calendar has it. Agent found the entry on its third step. If it had looked first it'd have saved four minutes, but it doesn't know a test is on until it looks. Confirmed.
+
+=== RN {{run:signin}} impossible travel.md
+# {{run:signin}}: impossible travel
+
+Mateus, 2026-03-03. Sales guy in Rotterdam at 09:12 and in Madrid at 09:40. Except the second one is our VPN egress. EXC-0004 used to say this. Expires next month by the look of it. Confirmed benign.
+
+=== RN {{run:cert}} certutil.md
+# {{run:cert}}: certutil on the old intranet
+
+Alert {{alert:cert}}, intranet-02. Yuki Tanabe.
+
+The certificate renewal task, again. EXC-0007 expired in 2025 and the task is still there. The real fix is to retire the task, not to renew the exception. Ticket raised with Hana Novak's team. Confirmed benign in the meantime, but this one should have gone away a year ago.
+
+=== RN {{run:beacon}} beacon that wasn't.md
+# {{run:beacon}}: the beacon that wasn't
+
+Priya Venkataraman, 2026-02-17
+
+1. DET-0277 on a laptop, steady HTTPS every 300 seconds.
+2. Agent looked up the destination: update service's published range.
+3. Agent concluded benign at 0.88. Correct.
+4. What I'd add: jitter of zero is what a timer does, not what malware does these days. The detection's threshold is tuned for tooling from five years ago. Passing to Yuki Tanabe.
+
+=== RN {{run:archive}} nightly archive.md
+# {{run:archive}}
+
+fs-ops-05, nightly departmental archive job, Callum Reid. Same as every other time. EXC-0057 covers it. Why does this still reach a person?
+
+=== RN {{run:svcacct}} RC4 tickets.md
+# {{run:svcacct}}: RC4 tickets in volume
+
+Alert {{alert:svcacct}}, dc-rtm-01. Farah Haddad, 2026-06-12.
+
+Not a roast. The WMS vendor's old connector asks for RC4 service tickets and has done since the Rotterdam upgrade. Agent said inconclusive, which I'm fine with: from what it can read you can't tell. Volume dropped when the connector's nightly job finished. Confirmed as inconclusive and asked Hana Novak to chase the vendor about AES, which they say is on the roadmap.
+
+=== RN {{run:oauth}} CRM plugin.md
+# {{run:oauth}}: new OAuth app with mail scopes
+
+Mateus Oliveira, 2026-09-30. Sales ops installing a CRM plugin without telling anyone. Agent called it suspicious, escalated, fair enough. Owner confirmed, Aisling Byrne has revoked it anyway pending a proper request. Confirmed.
+
+=== RN {{run:kiosk}} kiosk account.md
+# {{run:kiosk}}
+
+Local account on a depot kiosk, DET-0305. Vendor's support tool makes one on connect and removes it after. There's no exception for this. Priya. Confirmed, no action.
+
+=== RN {{run:askowner}} no reply.md
+# {{run:askowner}}: ninety minutes waiting for a reply
+
+Emeka Obi, agent engineering.
+
+Scheduled task from a script host on tms-app-04. Agent asked the owner through chat, as the playbook says, then held the run open for ninety minutes until the timeout. Owner was on leave. Nothing about the task was concerning and the change calendar would have said so at step one.
+
+We should cap ask_owner at ten minutes and carry on without it. Taking it to steering.
+
+=== RN {{run:sandbox}} sandbox.md
+# {{run:sandbox}}: nothing in five minutes
+
+Alert {{alert:sandbox}}. Callum Reid, 2026-04-14.
+
+Invoice macro, sandbox says no behaviour in five minutes, agent says benign at 0.72. It was benign, as it happens. Sender's a real supplier and the macro's a real macro. I'd still like the agent to say "sandbox saw nothing" and not "benign", those aren't the same claim.
+
+=== RN {{run:gpo}} stale ticket.md
+# {{run:gpo}}: stale ticket
+
+Alert {{alert:gpo}}, dc-lhr-01. Callum Reid, 2026-08-05.
+
+Overturned. Agent found a change ticket that covered Group Policy edits and called it expected. The ticket was from June and was closed. The edit was Tobias Brandt fixing a printer mapping without a change. Benign in the end, but the reasoning was wrong and I've told Tobias Brandt he owes me a change.

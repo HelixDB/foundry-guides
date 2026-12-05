@@ -1,0 +1,1537 @@
+finding_id,asset_id,cve_id,product,severity,first_seen_at,fixed_at,status,scanner
+VF-700001,AST-40001,CVE-2023-22527,Confluence Data Center 8.5.3,critical,2024-01-22T04:10:00Z,2024-02-13T06:30:00Z,remediated,credentialed
+VF-700002,AST-40002,CVE-2023-22527,Confluence Data Center 8.5.3,critical,2024-01-22T04:10:00Z,2024-02-13T06:30:00Z,remediated,agent
+VF-700003,AST-40003,CVE-2023-22527,Confluence Data Center 8.5.3,critical,2024-01-22T04:10:00Z,2024-02-13T06:30:00Z,remediated,credentialed
+VF-700004,AST-40004,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,agent
+VF-700005,AST-40005,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,credentialed
+VF-700006,AST-40006,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,2026-09-11T14:20:00Z,remediated,agent
+VF-700007,AST-40007,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,2026-09-11T14:20:00Z,remediated,credentialed
+VF-700008,AST-40008,CVE-2023-46604,Apache ActiveMQ 5.18.2,critical,2023-11-06T02:55:00Z,2026-07-20T22:10:00Z,remediated,credentialed
+VF-700009,AST-40009,CVE-2023-46604,Apache ActiveMQ 5.18.2,critical,2023-11-06T02:55:00Z,2026-07-20T22:10:00Z,remediated,agent
+VF-700010,AST-40024,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700011,AST-40025,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700012,AST-40026,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700013,AST-40027,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700014,AST-40028,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700015,AST-40029,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700016,AST-40030,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700017,AST-40031,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700018,AST-40032,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700019,AST-40033,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700020,AST-40034,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700021,AST-40035,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700022,AST-40036,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700023,AST-40037,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700024,AST-40038,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700025,AST-40039,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700026,AST-40040,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700027,AST-40041,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700028,AST-40042,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700029,AST-40043,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700030,AST-40044,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700031,AST-40045,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700032,AST-40046,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700033,AST-40047,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700034,AST-40048,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700035,AST-40049,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700036,AST-40050,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700037,AST-40051,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700038,AST-40052,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700039,AST-40053,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700040,AST-40054,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700041,AST-40055,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700042,AST-40056,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700043,AST-40057,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700044,AST-40058,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700045,AST-40059,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700046,AST-40060,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700047,AST-40061,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700048,AST-40062,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700049,AST-40063,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700050,AST-40064,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700051,AST-40065,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700052,AST-40066,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700053,AST-40067,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700054,AST-40068,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700055,AST-40069,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700056,AST-40070,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700057,AST-40071,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700058,AST-40072,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700059,AST-40073,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700060,AST-40074,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700061,AST-40075,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700062,AST-40076,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700063,AST-40077,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700064,AST-40078,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700065,AST-40079,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700066,AST-40080,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700067,AST-40081,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700068,AST-40082,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,agent
+VF-700069,AST-40083,CVE-2021-44228,log4j-core 2.14.1 (dependency cache),critical,2021-12-14T03:00:00Z,,accepted_risk,credentialed
+VF-700070,AST-40084,CVE-2024-23897,Jenkins 2.426.2,critical,2024-01-29T03:00:00Z,2024-02-20T21:00:00Z,remediated,credentialed
+VF-700071,AST-40085,CVE-2024-23897,Jenkins 2.426.2,critical,2024-01-29T03:00:00Z,2024-02-20T21:00:00Z,remediated,agent
+VF-700072,AST-40092,CVE-2023-46604,Apache ActiveMQ 5.18.2,critical,2023-11-06T02:55:00Z,,open,credentialed
+VF-700073,AST-40093,CVE-2023-46604,Apache ActiveMQ 5.18.2,critical,2023-11-06T02:55:00Z,,open,credentialed
+VF-700074,AST-40123,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,credentialed
+VF-700075,AST-40124,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,agent
+VF-700076,AST-40125,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,agent
+VF-700077,AST-40128,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,credentialed
+VF-700078,AST-40129,CVE-2025-24813,Apache Tomcat 9.0.98,critical,2025-03-18T03:40:00Z,,open,credentialed
+VF-700079,AST-40001,CVE-2026-45309,OpenSSH,high,2026-06-17T04:39:00Z,,open,credentialed
+VF-700080,AST-40001,CVE-2026-78222,nginx,high,2025-07-02T05:48:00Z,2025-09-30T05:48:00Z,remediated,credentialed
+VF-700081,AST-40001,CVE-2026-90581,nginx,medium,2025-03-22T01:47:00Z,2025-05-24T01:47:00Z,remediated,agent
+VF-700082,AST-40001,CVE-2026-52767,OpenSSL,high,2026-01-09T05:54:00Z,2026-02-22T05:54:00Z,remediated,credentialed
+VF-700083,AST-40001,CVE-2026-43515,Apache Tomcat,critical,2026-04-13T05:41:00Z,2026-05-31T05:41:00Z,remediated,agent
+VF-700084,AST-40001,CVE-2026-73581,Apache Tomcat,medium,2025-06-06T02:20:00Z,,open,credentialed
+VF-700085,AST-40001,CVE-2026-99156,Linux Kernel,high,2025-03-01T05:10:00Z,,open,credentialed
+VF-700086,AST-40002,CVE-2026-118593,Linux Kernel,medium,2026-03-10T02:58:00Z,,open,credentialed
+VF-700087,AST-40002,CVE-2026-107336,nginx,medium,2025-03-14T04:34:00Z,2025-04-06T04:34:00Z,remediated,credentialed
+VF-700088,AST-40003,CVE-2026-35385,OpenSSH,high,2025-05-07T02:54:00Z,2025-07-14T02:54:00Z,remediated,credentialed
+VF-700089,AST-40003,CVE-2026-74872,OpenSSL,critical,2025-01-27T03:34:00Z,2025-02-09T03:34:00Z,remediated,agent
+VF-700090,AST-40003,CVE-2026-78437,Apache Tomcat,high,2025-06-23T04:31:00Z,2025-08-13T04:31:00Z,remediated,credentialed
+VF-700091,AST-40003,CVE-2026-54723,nginx,medium,2026-01-18T03:09:00Z,2026-05-11T03:09:00Z,remediated,credentialed
+VF-700092,AST-40004,CVE-2026-81704,OpenSSL,high,2026-09-30T02:14:00Z,,open,agent
+VF-700093,AST-40004,CVE-2026-99239,Linux Kernel,high,2026-08-18T02:03:00Z,,open,agent
+VF-700094,AST-40004,CVE-2026-58467,nginx,high,2025-03-19T01:54:00Z,2025-05-26T01:54:00Z,remediated,credentialed
+VF-700095,AST-40004,CVE-2024-39894,OpenSSH,high,2025-11-04T03:17:00Z,2025-12-16T03:17:00Z,remediated,credentialed
+VF-700096,AST-40004,CVE-2026-99153,Linux Kernel,critical,2026-06-07T04:14:00Z,,open,credentialed
+VF-700097,AST-40004,CVE-2026-104939,nginx,high,2025-06-29T05:37:00Z,2025-09-04T05:37:00Z,remediated,credentialed
+VF-700098,AST-40005,CVE-2019-6110,OpenSSH,medium,2026-08-29T01:56:00Z,,open,credentialed
+VF-700099,AST-40005,CVE-2026-59998,OpenSSH,medium,2026-04-04T04:49:00Z,,open,credentialed
+VF-700100,AST-40005,CVE-2025-46701,Apache Tomcat,high,2026-09-14T03:23:00Z,,open,credentialed
+VF-700101,AST-40005,CVE-2026-99173,Linux Kernel,high,2025-02-25T01:26:00Z,,open,agent
+VF-700102,AST-40005,CVE-2024-24549,Apache Tomcat,high,2025-12-11T01:39:00Z,2026-01-11T01:39:00Z,remediated,credentialed
+VF-700103,AST-40005,CVE-2026-77998,OpenSSL,critical,2025-08-30T04:36:00Z,,open,credentialed
+VF-700104,AST-40005,CVE-2019-6110,OpenSSH,medium,2025-02-04T03:29:00Z,,open,agent
+VF-700105,AST-40006,CVE-2023-41080,Apache Tomcat,medium,2025-06-08T04:14:00Z,2025-06-15T04:14:00Z,remediated,agent
+VF-700106,AST-40006,CVE-2026-101356,Apache Tomcat,critical,2026-02-16T03:48:00Z,2026-02-20T03:48:00Z,remediated,agent
+VF-700107,AST-40006,CVE-2026-65183,Apache Tomcat,high,2026-09-25T01:05:00Z,,open,credentialed
+VF-700108,AST-40006,CVE-2026-42533,nginx,high,2026-04-21T04:27:00Z,,open,credentialed
+VF-700109,AST-40007,CVE-2026-99218,Linux Kernel,high,2025-09-18T04:39:00Z,,open,agent
+VF-700110,AST-40007,CVE-2026-99238,Linux Kernel,high,2026-07-30T03:33:00Z,,open,credentialed
+VF-700111,AST-40007,CVE-2026-81690,OpenSSL,high,2026-10-21T05:57:00Z,,open,credentialed
+VF-700112,AST-40007,CVE-2026-99154,Linux Kernel,critical,2025-09-19T05:58:00Z,2025-10-29T05:58:00Z,remediated,credentialed
+VF-700113,AST-40007,CVE-2026-59084,Apache Tomcat,critical,2026-09-14T05:29:00Z,,open,credentialed
+VF-700114,AST-40007,CVE-2026-102335,nginx,high,2025-08-04T05:59:00Z,,open,agent
+VF-700115,AST-40007,CVE-2026-103119,Apache Tomcat,critical,2026-08-10T05:29:00Z,,open,credentialed
+VF-700116,AST-40008,CVE-2026-75607,nginx,high,2026-01-16T01:00:00Z,2026-04-09T01:00:00Z,remediated,agent
+VF-700117,AST-40008,CVE-2026-68569,Apache Tomcat,high,2025-12-19T01:08:00Z,2026-01-24T01:08:00Z,remediated,agent
+VF-700118,AST-40008,CVE-2026-14663,OpenSSL,medium,2025-11-21T05:41:00Z,2025-12-22T05:41:00Z,remediated,credentialed
+VF-700119,AST-40009,CVE-2025-55668,Apache Tomcat,medium,2026-06-23T03:27:00Z,,open,credentialed
+VF-700120,AST-40009,CVE-2026-87935,nginx,high,2026-02-21T01:15:00Z,2026-03-23T01:15:00Z,remediated,credentialed
+VF-700121,AST-40009,CVE-2026-81716,OpenSSL,medium,2025-05-14T02:57:00Z,2025-06-19T02:57:00Z,remediated,credentialed
+VF-700122,AST-40010,CVE-2023-46589,Apache Tomcat,high,2026-01-22T01:20:00Z,,open,credentialed
+VF-700123,AST-40010,CVE-2026-99152,Linux Kernel,high,2025-01-30T03:34:00Z,2025-04-07T03:34:00Z,remediated,agent
+VF-700124,AST-40010,CVE-2026-74890,OpenSSL,medium,2026-09-09T02:06:00Z,,open,credentialed
+VF-700125,AST-40010,CVE-2026-114636,nginx,high,2025-06-27T03:10:00Z,,open,credentialed
+VF-700126,AST-40010,CVE-2026-91184,nginx,high,2025-09-11T05:06:00Z,,open,credentialed
+VF-700127,AST-40010,CVE-2023-25136,OpenSSH,medium,2025-09-04T03:18:00Z,2025-12-19T03:18:00Z,remediated,credentialed
+VF-700128,AST-40010,CVE-2026-74875,OpenSSL,critical,2025-05-05T02:10:00Z,2025-05-14T02:10:00Z,remediated,agent
+VF-700129,AST-40011,CVE-2026-35387,OpenSSH,low,2025-05-15T03:41:00Z,,open,credentialed
+VF-700130,AST-40011,CVE-2024-6409,OpenSSH,high,2025-07-31T04:36:00Z,,open,agent
+VF-700131,AST-40011,CVE-2026-55655,OpenSSH,medium,2025-02-21T05:36:00Z,2025-03-04T05:36:00Z,remediated,agent
+VF-700132,AST-40011,CVE-2020-14145,OpenSSH,medium,2026-08-24T03:36:00Z,,open,credentialed
+VF-700133,AST-40011,CVE-2026-99180,Linux Kernel,high,2025-10-04T05:52:00Z,2025-12-04T05:52:00Z,remediated,credentialed
+VF-700134,AST-40012,CVE-2026-99237,Linux Kernel,high,2025-01-22T02:15:00Z,,open,credentialed
+VF-700135,AST-40012,CVE-2024-43581,OpenSSH,high,2025-01-24T04:09:00Z,2025-02-28T04:09:00Z,remediated,credentialed
+VF-700136,AST-40012,CVE-2025-55752,Apache Tomcat,high,2026-08-27T03:01:00Z,,open,credentialed
+VF-700137,AST-40013,CVE-2026-81690,OpenSSL,high,2025-01-31T05:20:00Z,2025-02-14T05:20:00Z,remediated,credentialed
+VF-700138,AST-40013,CVE-2023-5616,OpenSSH,medium,2026-01-03T04:28:00Z,2026-04-28T04:28:00Z,remediated,credentialed
+VF-700139,AST-40013,CVE-2026-69397,OpenSSH,high,2026-03-09T05:38:00Z,2026-06-07T05:38:00Z,remediated,credentialed
+VF-700140,AST-40014,CVE-2026-97205,nginx,high,2025-12-17T02:07:00Z,2026-02-16T02:07:00Z,remediated,agent
+VF-700141,AST-40014,CVE-2026-93964,nginx,medium,2025-12-12T03:13:00Z,,open,agent
+VF-700142,AST-40014,CVE-2026-81686,OpenSSL,medium,2026-07-22T04:32:00Z,2026-10-09T04:32:00Z,remediated,credentialed
+VF-700143,AST-40014,CVE-2016-7407,OpenSSH,critical,2025-07-01T02:45:00Z,2025-08-22T02:45:00Z,remediated,credentialed
+VF-700144,AST-40014,CVE-2026-99156,Linux Kernel,high,2025-12-26T01:17:00Z,2026-02-02T01:17:00Z,remediated,credentialed
+VF-700145,AST-40014,CVE-2026-97811,OpenSSH,high,2026-09-19T02:37:00Z,,accepted_risk,agent
+VF-700146,AST-40014,CVE-2026-99177,Linux Kernel,high,2026-07-04T03:18:00Z,2026-10-07T03:18:00Z,remediated,credentialed
+VF-700147,AST-40014,CVE-2026-84975,OpenSSL,high,2026-01-19T04:47:00Z,2026-04-27T04:47:00Z,remediated,credentialed
+VF-700148,AST-40015,CVE-2026-106584,OpenSSH,low,2026-02-26T05:48:00Z,2026-05-26T05:48:00Z,remediated,credentialed
+VF-700149,AST-40015,CVE-2021-30640,Apache Tomcat,medium,2026-06-02T04:32:00Z,,open,agent
+VF-700150,AST-40015,CVE-2024-43581,OpenSSH,high,2025-12-02T04:19:00Z,,open,credentialed
+VF-700151,AST-40015,CVE-2026-99136,Linux Kernel,high,2025-11-06T04:55:00Z,,open,credentialed
+VF-700152,AST-40015,CVE-2026-99167,Linux Kernel,high,2025-07-23T01:59:00Z,2025-10-30T01:59:00Z,remediated,credentialed
+VF-700153,AST-40016,CVE-2026-59387,nginx,high,2025-09-25T03:29:00Z,2025-11-07T03:29:00Z,remediated,credentialed
+VF-700154,AST-40016,CVE-2026-42533,nginx,high,2026-06-06T05:09:00Z,2026-08-06T05:09:00Z,remediated,credentialed
+VF-700155,AST-40016,CVE-2026-107810,nginx,high,2025-01-29T04:30:00Z,2025-05-16T04:30:00Z,remediated,credentialed
+VF-700156,AST-40016,CVE-2026-81693,OpenSSL,high,2026-03-03T03:31:00Z,,open,credentialed
+VF-700157,AST-40016,CVE-2026-81690,OpenSSL,high,2025-08-28T04:28:00Z,2025-10-18T04:28:00Z,remediated,credentialed
+VF-700158,AST-40016,CVE-2026-99143,Linux Kernel,high,2026-09-25T03:40:00Z,,open,agent
+VF-700159,AST-40016,CVE-2026-73281,OpenSSH,low,2025-03-30T04:05:00Z,2025-07-14T04:05:00Z,remediated,agent
+VF-700160,AST-40017,CVE-2025-32728,OpenSSH,medium,2026-04-19T04:36:00Z,2026-06-26T04:36:00Z,remediated,credentialed
+VF-700161,AST-40017,CVE-2016-10009,OpenSSH,high,2026-03-18T04:41:00Z,2026-05-06T04:41:00Z,remediated,agent
+VF-700162,AST-40017,CVE-2026-55149,nginx,high,2025-08-02T02:26:00Z,2025-08-18T02:26:00Z,remediated,credentialed
+VF-700163,AST-40018,CVE-2019-16905,OpenSSH,high,2025-10-02T04:55:00Z,2025-12-04T04:55:00Z,remediated,credentialed
+VF-700164,AST-40018,CVE-2026-59998,OpenSSH,medium,2026-07-08T04:25:00Z,2026-08-31T04:25:00Z,remediated,credentialed
+VF-700165,AST-40018,CVE-2026-94140,OpenSSH,critical,2026-09-12T05:46:00Z,2026-10-26T05:46:00Z,remediated,credentialed
+VF-700166,AST-40018,CVE-2026-99239,Linux Kernel,high,2025-03-30T01:57:00Z,2025-06-13T01:57:00Z,remediated,agent
+VF-700167,AST-40018,CVE-2026-99233,Linux Kernel,high,2026-07-08T04:43:00Z,2026-08-06T04:43:00Z,remediated,credentialed
+VF-700168,AST-40019,CVE-2026-97205,nginx,high,2026-06-23T03:04:00Z,,open,agent
+VF-700169,AST-40019,CVE-2016-20026,Apache Tomcat,critical,2026-03-14T05:15:00Z,2026-06-09T05:15:00Z,remediated,credentialed
+VF-700170,AST-40019,CVE-2026-99164,Linux Kernel,high,2026-09-05T05:29:00Z,,open,credentialed
+VF-700171,AST-40020,CVE-2026-99143,Linux Kernel,high,2025-02-19T05:22:00Z,,open,agent
+VF-700172,AST-40020,CVE-2024-6387,OpenSSH,high,2026-05-13T05:31:00Z,,open,credentialed
+VF-700173,AST-40021,CVE-2026-19670,nginx,medium,2025-02-10T04:56:00Z,2025-05-05T04:56:00Z,remediated,credentialed
+VF-700174,AST-40021,CVE-2026-99142,Linux Kernel,high,2026-10-20T05:51:00Z,,open,credentialed
+VF-700175,AST-40022,CVE-2026-81700,OpenSSL,critical,2025-05-19T03:05:00Z,2025-08-25T03:05:00Z,remediated,agent
+VF-700176,AST-40022,CVE-2026-81693,OpenSSL,high,2025-04-01T02:11:00Z,2025-07-21T02:11:00Z,remediated,credentialed
+VF-700177,AST-40022,CVE-2026-77756,Apache Tomcat,low,2025-05-15T03:40:00Z,2025-08-01T03:40:00Z,remediated,credentialed
+VF-700178,AST-40022,CVE-2026-93994,OpenSSH,high,2026-07-14T05:38:00Z,2026-10-02T05:38:00Z,remediated,credentialed
+VF-700179,AST-40022,CVE-2024-38029,OpenSSH,high,2025-09-06T04:38:00Z,2025-11-06T04:38:00Z,remediated,credentialed
+VF-700180,AST-40023,CVE-2026-14457,OpenSSL,high,2025-04-16T01:19:00Z,,open,agent
+VF-700181,AST-40023,CVE-2026-70163,OpenSSH,high,2025-05-15T02:09:00Z,2025-06-04T02:09:00Z,remediated,credentialed
+VF-700182,AST-40023,CVE-2026-99235,Linux Kernel,high,2026-02-15T04:27:00Z,,open,credentialed
+VF-700183,AST-40023,CVE-2026-88879,nginx,high,2025-06-22T01:56:00Z,2025-06-30T01:56:00Z,remediated,credentialed
+VF-700184,AST-40024,CVE-2026-99156,Linux Kernel,high,2025-05-28T03:57:00Z,,open,agent
+VF-700185,AST-40024,CVE-2026-99142,Linux Kernel,high,2026-01-05T04:39:00Z,2026-03-24T04:39:00Z,remediated,credentialed
+VF-700186,AST-40024,CVE-2016-10010,OpenSSH,high,2025-03-22T04:06:00Z,,open,credentialed
+VF-700187,AST-40024,CVE-2016-7407,OpenSSH,critical,2025-09-16T05:43:00Z,2025-12-06T05:43:00Z,remediated,credentialed
+VF-700188,AST-40024,CVE-2016-6210,OpenSSH,medium,2025-12-24T02:31:00Z,2026-02-02T02:31:00Z,remediated,credentialed
+VF-700189,AST-40025,CVE-2026-92132,Jenkins,medium,2026-07-19T01:57:00Z,2026-10-23T01:57:00Z,remediated,credentialed
+VF-700190,AST-40025,CVE-2026-83011,Oracle Java SE,high,2025-01-12T01:12:00Z,,open,agent
+VF-700191,AST-40025,CVE-2020-1292,OpenSSH,high,2025-03-31T03:10:00Z,2025-06-16T03:10:00Z,remediated,credentialed
+VF-700192,AST-40025,CVE-2026-99163,Linux Kernel,high,2025-09-24T01:17:00Z,2026-01-07T01:17:00Z,remediated,agent
+VF-700193,AST-40025,CVE-2026-60147,Oracle Java SE,medium,2026-06-29T05:34:00Z,2026-10-18T05:34:00Z,remediated,credentialed
+VF-700194,AST-40026,CVE-2019-16905,OpenSSH,high,2026-07-18T03:33:00Z,,open,credentialed
+VF-700195,AST-40026,CVE-2026-99231,Linux Kernel,high,2025-09-28T03:17:00Z,2025-12-19T03:17:00Z,remediated,agent
+VF-700196,AST-40026,CVE-2026-60166,Oracle Java SE,low,2025-02-23T03:55:00Z,,open,credentialed
+VF-700197,AST-40026,CVE-2026-82994,Oracle Java SE,critical,2026-02-06T03:19:00Z,2026-04-24T03:19:00Z,remediated,credentialed
+VF-700198,AST-40026,CVE-2026-99173,Linux Kernel,high,2026-05-14T04:43:00Z,,open,agent
+VF-700199,AST-40026,CVE-2026-60164,Oracle Java SE,low,2025-02-20T03:19:00Z,,open,credentialed
+VF-700200,AST-40026,CVE-2024-6387,OpenSSH,high,2025-05-26T04:10:00Z,,open,agent
+VF-700201,AST-40026,CVE-2026-83169,Oracle Java SE,high,2025-06-20T03:38:00Z,2025-07-11T03:38:00Z,remediated,agent
+VF-700202,AST-40027,CVE-2026-57290,Jenkins,medium,2025-06-11T05:30:00Z,2025-09-15T05:30:00Z,remediated,agent
+VF-700203,AST-40027,CVE-2026-57288,Jenkins,low,2025-03-19T04:07:00Z,2025-06-01T04:07:00Z,remediated,credentialed
+VF-700204,AST-40027,CVE-2026-35414,OpenSSH,medium,2025-02-01T02:59:00Z,,open,credentialed
+VF-700205,AST-40027,CVE-2026-92127,Jenkins,high,2026-08-09T01:04:00Z,,accepted_risk,credentialed
+VF-700206,AST-40028,CVE-2026-94140,OpenSSH,critical,2026-01-31T05:16:00Z,,open,agent
+VF-700207,AST-40028,CVE-2026-47027,Oracle Java SE,medium,2026-09-02T02:49:00Z,,open,credentialed
+VF-700208,AST-40028,CVE-2026-99218,Linux Kernel,high,2026-10-17T01:51:00Z,,open,credentialed
+VF-700209,AST-40028,CVE-2026-99233,Linux Kernel,high,2025-10-19T01:06:00Z,2025-12-10T01:06:00Z,remediated,credentialed
+VF-700210,AST-40028,CVE-2023-5616,OpenSSH,medium,2026-05-31T03:56:00Z,,open,agent
+VF-700211,AST-40028,CVE-2019-16905,OpenSSH,high,2026-08-20T05:57:00Z,2026-09-30T05:57:00Z,remediated,credentialed
+VF-700212,AST-40029,CVE-2026-99236,Linux Kernel,high,2026-09-08T05:09:00Z,,open,credentialed
+VF-700213,AST-40029,CVE-2026-57295,Jenkins,medium,2026-07-28T02:17:00Z,2026-08-16T02:17:00Z,remediated,agent
+VF-700214,AST-40029,CVE-2026-99238,Linux Kernel,high,2025-02-11T05:41:00Z,2025-03-09T05:41:00Z,remediated,agent
+VF-700215,AST-40030,CVE-2026-99227,Linux Kernel,high,2025-10-19T04:40:00Z,2025-11-22T04:40:00Z,remediated,credentialed
+VF-700216,AST-40030,CVE-2026-92135,Jenkins,high,2025-12-02T05:52:00Z,2026-03-21T05:52:00Z,remediated,credentialed
+VF-700217,AST-40030,CVE-2026-106555,OpenSSH,low,2026-05-21T02:22:00Z,2026-09-18T02:22:00Z,remediated,credentialed
+VF-700218,AST-40030,CVE-2026-84677,Jenkins,medium,2026-06-10T05:41:00Z,,open,credentialed
+VF-700219,AST-40030,CVE-2026-92124,Jenkins,high,2025-10-11T01:09:00Z,2025-10-19T01:09:00Z,remediated,agent
+VF-700220,AST-40031,CVE-2026-84657,Jenkins,medium,2026-10-13T03:37:00Z,,open,agent
+VF-700221,AST-40031,CVE-2026-57288,Jenkins,low,2025-01-19T05:34:00Z,,open,agent
+VF-700222,AST-40031,CVE-2026-99170,Linux Kernel,high,2026-06-09T03:48:00Z,2026-08-03T03:48:00Z,remediated,agent
+VF-700223,AST-40031,CVE-2026-92123,Jenkins,high,2025-09-23T01:09:00Z,,open,credentialed
+VF-700224,AST-40032,CVE-2026-99152,Linux Kernel,high,2025-07-20T04:23:00Z,2025-09-21T04:23:00Z,remediated,agent
+VF-700225,AST-40032,CVE-2016-8858,OpenSSH,high,2025-11-16T04:11:00Z,,open,agent
+VF-700226,AST-40032,CVE-2026-92140,Jenkins,medium,2025-10-17T01:02:00Z,2026-02-06T01:02:00Z,remediated,credentialed
+VF-700227,AST-40032,CVE-2026-70437,Jenkins,low,2025-06-26T05:26:00Z,2025-09-13T05:26:00Z,remediated,credentialed
+VF-700228,AST-40032,CVE-2019-6111,OpenSSH,medium,2026-08-16T02:49:00Z,,open,agent
+VF-700229,AST-40032,CVE-2026-99227,Linux Kernel,high,2026-10-11T03:43:00Z,,open,credentialed
+VF-700230,AST-40033,CVE-2026-70437,Jenkins,low,2026-09-16T01:27:00Z,,open,credentialed
+VF-700231,AST-40033,CVE-2026-70445,Jenkins,medium,2025-06-25T01:18:00Z,,open,agent
+VF-700232,AST-40033,CVE-2026-46917,Oracle Java SE,medium,2026-05-14T02:45:00Z,,open,credentialed
+VF-700233,AST-40033,CVE-2026-83769,OpenSSH,high,2025-04-05T03:27:00Z,2025-06-13T03:27:00Z,remediated,credentialed
+VF-700234,AST-40033,CVE-2026-59998,OpenSSH,medium,2025-07-26T02:41:00Z,2025-08-01T02:41:00Z,remediated,agent
+VF-700235,AST-40033,CVE-2026-47058,Oracle Java SE,high,2026-02-06T01:18:00Z,,open,credentialed
+VF-700236,AST-40033,CVE-2026-60349,Oracle Java SE,medium,2026-02-04T02:34:00Z,2026-05-21T02:34:00Z,remediated,agent
+VF-700237,AST-40034,CVE-2016-1907,OpenSSH,medium,2025-04-08T05:15:00Z,2025-07-03T05:15:00Z,remediated,credentialed
+VF-700238,AST-40034,CVE-2016-20012,OpenSSH,medium,2025-11-19T02:31:00Z,,open,credentialed
+VF-700239,AST-40034,CVE-2026-91487,Oracle Java SE,medium,2026-04-04T02:58:00Z,,open,credentialed
+VF-700240,AST-40034,CVE-2026-84663,Jenkins,medium,2026-09-14T04:52:00Z,,open,agent
+VF-700241,AST-40035,CVE-2026-99235,Linux Kernel,high,2026-05-05T03:11:00Z,,open,credentialed
+VF-700242,AST-40035,CVE-2026-57294,Jenkins,medium,2025-12-26T05:18:00Z,,accepted_risk,credentialed
+VF-700243,AST-40036,CVE-2026-97816,OpenSSH,critical,2026-05-19T05:49:00Z,2026-08-09T05:49:00Z,remediated,credentialed
+VF-700244,AST-40036,CVE-2026-87292,Oracle Java SE,low,2026-01-21T02:18:00Z,2026-04-19T02:18:00Z,remediated,agent
+VF-700245,AST-40036,CVE-2026-99153,Linux Kernel,critical,2025-08-29T01:45:00Z,2025-09-10T01:45:00Z,remediated,agent
+VF-700246,AST-40036,CVE-2026-47059,Oracle Java SE,low,2026-03-15T01:23:00Z,,accepted_risk,agent
+VF-700247,AST-40036,CVE-2026-106582,OpenSSH,low,2025-10-14T03:53:00Z,,open,credentialed
+VF-700248,AST-40036,CVE-2026-99213,Linux Kernel,high,2025-04-28T05:38:00Z,,open,agent
+VF-700249,AST-40037,CVE-2026-101698,Oracle Java SE,high,2025-07-18T05:30:00Z,,open,credentialed
+VF-700250,AST-40037,CVE-2026-84670,Jenkins,high,2026-07-22T03:08:00Z,,open,credentialed
+VF-700251,AST-40037,CVE-2026-99216,Linux Kernel,high,2026-05-24T05:17:00Z,2026-07-02T05:17:00Z,remediated,agent
+VF-700252,AST-40037,CVE-2026-101516,Oracle Java SE,medium,2025-06-03T05:09:00Z,2025-07-22T05:09:00Z,remediated,agent
+VF-700253,AST-40037,CVE-2026-70441,Jenkins,medium,2025-12-13T02:28:00Z,2025-12-29T02:28:00Z,remediated,credentialed
+VF-700254,AST-40037,CVE-2026-45695,OpenSSH,critical,2025-12-29T01:51:00Z,2026-03-19T01:51:00Z,remediated,credentialed
+VF-700255,AST-40037,CVE-2026-92141,Jenkins,medium,2025-05-09T04:57:00Z,,open,agent
+VF-700256,AST-40037,CVE-2026-117612,Jenkins,high,2025-12-23T05:06:00Z,2026-04-22T05:06:00Z,remediated,agent
+VF-700257,AST-40038,CVE-2026-117621,Jenkins,medium,2026-05-25T03:34:00Z,,open,credentialed
+VF-700258,AST-40038,CVE-2016-10012,OpenSSH,high,2026-01-07T01:03:00Z,2026-02-05T01:03:00Z,remediated,credentialed
+VF-700259,AST-40039,CVE-2026-92133,Jenkins,medium,2025-05-27T03:33:00Z,2025-09-21T03:33:00Z,remediated,agent
+VF-700260,AST-40039,CVE-2024-38029,OpenSSH,high,2026-01-16T03:17:00Z,2026-05-03T03:17:00Z,remediated,credentialed
+VF-700261,AST-40039,CVE-2026-99153,Linux Kernel,critical,2025-06-18T02:14:00Z,2025-09-09T02:14:00Z,remediated,agent
+VF-700262,AST-40039,CVE-2026-47010,Oracle Java SE,low,2025-02-05T01:28:00Z,2025-05-11T01:28:00Z,remediated,credentialed
+VF-700263,AST-40040,CVE-2026-70435,Jenkins,medium,2025-03-05T03:00:00Z,,open,credentialed
+VF-700264,AST-40040,CVE-2026-99203,Linux Kernel,high,2025-02-24T03:21:00Z,,open,credentialed
+VF-700265,AST-40040,CVE-2026-99203,Linux Kernel,high,2025-11-03T05:46:00Z,,open,credentialed
+VF-700266,AST-40040,CVE-2026-83020,Oracle Java SE,critical,2026-10-01T03:17:00Z,,open,credentialed
+VF-700267,AST-40040,CVE-2026-99185,Linux Kernel,high,2026-07-05T05:29:00Z,,open,credentialed
+VF-700268,AST-40040,CVE-2026-84660,Jenkins,medium,2026-02-20T01:55:00Z,2026-02-24T01:55:00Z,remediated,agent
+VF-700269,AST-40040,CVE-2024-43581,OpenSSH,high,2025-05-31T03:50:00Z,2025-07-28T03:50:00Z,remediated,credentialed
+VF-700270,AST-40041,CVE-2026-92139,Jenkins,medium,2025-11-29T01:42:00Z,,accepted_risk,credentialed
+VF-700271,AST-40041,CVE-2026-99156,Linux Kernel,high,2026-05-31T05:03:00Z,2026-06-06T05:03:00Z,remediated,credentialed
+VF-700272,AST-40041,CVE-2025-27731,OpenSSH,high,2026-06-28T01:19:00Z,,open,agent
+VF-700273,AST-40041,CVE-2026-35388,OpenSSH,low,2025-11-26T01:47:00Z,2025-12-09T01:47:00Z,remediated,credentialed
+VF-700274,AST-40041,CVE-2026-21945,Oracle Java SE,high,2025-12-17T05:10:00Z,2026-01-04T05:10:00Z,remediated,credentialed
+VF-700275,AST-40042,CVE-2026-99180,Linux Kernel,high,2026-03-03T03:24:00Z,,accepted_risk,agent
+VF-700276,AST-40042,CVE-2026-99233,Linux Kernel,high,2025-12-05T03:09:00Z,,open,agent
+VF-700277,AST-40043,CVE-2026-83871,OpenSSH,high,2025-05-07T04:48:00Z,,open,credentialed
+VF-700278,AST-40043,CVE-2024-6387,OpenSSH,high,2026-04-12T05:10:00Z,2026-07-02T05:10:00Z,remediated,agent
+VF-700279,AST-40043,CVE-2024-33663,OpenSSH,medium,2026-07-02T03:21:00Z,2026-08-14T03:21:00Z,remediated,credentialed
+VF-700280,AST-40043,CVE-2026-99237,Linux Kernel,high,2025-06-03T02:27:00Z,,open,credentialed
+VF-700281,AST-40043,CVE-2020-1292,OpenSSH,high,2026-03-06T01:24:00Z,,open,agent
+VF-700282,AST-40044,CVE-2026-83871,OpenSSH,high,2025-05-14T03:13:00Z,,open,agent
+VF-700283,AST-40044,CVE-2026-117624,Jenkins,high,2025-06-14T01:51:00Z,,open,credentialed
+VF-700284,AST-40045,CVE-2026-92124,Jenkins,high,2025-08-23T01:31:00Z,2025-11-18T01:31:00Z,remediated,credentialed
+VF-700285,AST-40045,CVE-2016-8858,OpenSSH,high,2025-02-11T05:19:00Z,2025-04-19T05:19:00Z,remediated,credentialed
+VF-700286,AST-40045,CVE-2026-57306,Jenkins,medium,2025-10-14T05:42:00Z,2025-11-08T05:42:00Z,remediated,agent
+VF-700287,AST-40045,CVE-2026-117618,Jenkins,high,2026-10-22T01:40:00Z,,open,agent
+VF-700288,AST-40045,CVE-2026-99236,Linux Kernel,high,2026-02-26T05:30:00Z,2026-04-28T05:30:00Z,remediated,agent
+VF-700289,AST-40046,CVE-2026-91380,Oracle Java SE,medium,2025-05-20T05:05:00Z,2025-08-20T05:05:00Z,remediated,credentialed
+VF-700290,AST-40046,CVE-2026-99173,Linux Kernel,high,2025-10-01T02:56:00Z,2025-12-30T02:56:00Z,remediated,credentialed
+VF-700291,AST-40047,CVE-2026-91332,Oracle Java SE,medium,2025-07-27T02:16:00Z,2025-08-25T02:16:00Z,remediated,credentialed
+VF-700292,AST-40047,CVE-2026-106587,OpenSSH,low,2026-05-27T02:32:00Z,2026-07-20T02:32:00Z,remediated,credentialed
+VF-700293,AST-40047,CVE-2026-117614,Jenkins,high,2026-09-29T05:43:00Z,,open,credentialed
+VF-700294,AST-40047,CVE-2026-91334,Oracle Java SE,low,2025-02-28T04:00:00Z,,open,agent
+VF-700295,AST-40047,CVE-2026-91615,Oracle Java SE,medium,2025-04-27T05:53:00Z,2025-05-18T05:53:00Z,remediated,credentialed
+VF-700296,AST-40048,CVE-2026-106583,OpenSSH,low,2026-04-07T01:16:00Z,2026-07-08T01:16:00Z,remediated,credentialed
+VF-700297,AST-40048,CVE-2026-117615,Jenkins,medium,2025-05-19T02:20:00Z,,open,credentialed
+VF-700298,AST-40048,CVE-2016-10011,OpenSSH,medium,2026-04-26T02:12:00Z,,accepted_risk,credentialed
+VF-700299,AST-40048,CVE-2026-118593,Linux Kernel,medium,2026-09-20T03:03:00Z,2026-10-06T03:03:00Z,remediated,credentialed
+VF-700300,AST-40048,CVE-2026-99170,Linux Kernel,high,2026-08-14T01:29:00Z,2026-09-18T01:29:00Z,remediated,credentialed
+VF-700301,AST-40048,CVE-2026-47034,Oracle Java SE,low,2026-06-09T01:16:00Z,,open,credentialed
+VF-700302,AST-40048,CVE-2026-99148,Linux Kernel,high,2026-04-28T04:43:00Z,2026-06-26T04:43:00Z,remediated,agent
+VF-700303,AST-40049,CVE-2026-99154,Linux Kernel,critical,2025-01-16T04:14:00Z,2025-01-25T04:14:00Z,remediated,agent
+VF-700304,AST-40049,CVE-2026-91453,Oracle Java SE,medium,2025-06-20T01:15:00Z,2025-09-10T01:15:00Z,remediated,agent
+VF-700305,AST-40049,CVE-2026-70434,Jenkins,medium,2025-12-11T02:46:00Z,2026-03-18T02:46:00Z,remediated,agent
+VF-700306,AST-40049,CVE-2026-99173,Linux Kernel,high,2025-12-31T04:53:00Z,,open,credentialed
+VF-700307,AST-40050,CVE-2026-99177,Linux Kernel,high,2025-02-17T04:58:00Z,,accepted_risk,credentialed
+VF-700308,AST-40050,CVE-2020-15778,OpenSSH,high,2026-01-04T02:31:00Z,,open,credentialed
+VF-700309,AST-40050,CVE-2026-99136,Linux Kernel,high,2026-03-02T02:05:00Z,2026-03-19T02:05:00Z,remediated,credentialed
+VF-700310,AST-40050,CVE-2015-5600,OpenSSH,high,2025-07-19T01:51:00Z,2025-11-09T01:51:00Z,remediated,credentialed
+VF-700311,AST-40050,CVE-2026-99218,Linux Kernel,high,2026-10-18T02:39:00Z,,open,agent
+VF-700312,AST-40050,CVE-2026-91400,Oracle Java SE,low,2025-05-07T05:53:00Z,,open,credentialed
+VF-700313,AST-40050,CVE-2026-91410,Oracle Java SE,medium,2025-09-18T04:33:00Z,,open,agent
+VF-700314,AST-40051,CVE-2025-61985,OpenSSH,low,2025-01-20T05:59:00Z,,open,credentialed
+VF-700315,AST-40051,CVE-2026-47030,Oracle Java SE,low,2025-11-21T03:05:00Z,2026-01-31T03:05:00Z,remediated,credentialed
+VF-700316,AST-40051,CVE-2026-91615,Oracle Java SE,medium,2026-02-06T01:15:00Z,2026-05-11T01:15:00Z,remediated,credentialed
+VF-700317,AST-40051,CVE-2026-99227,Linux Kernel,high,2025-12-07T03:25:00Z,2026-01-08T03:25:00Z,remediated,credentialed
+VF-700318,AST-40051,CVE-2026-3497,OpenSSH,high,2026-04-07T03:22:00Z,2026-04-17T03:22:00Z,remediated,credentialed
+VF-700319,AST-40051,CVE-2026-99213,Linux Kernel,high,2026-01-16T03:11:00Z,,open,credentialed
+VF-700320,AST-40051,CVE-2026-61308,Oracle Java SE,medium,2025-10-12T02:48:00Z,,open,credentialed
+VF-700321,AST-40051,CVE-2026-61308,Oracle Java SE,medium,2026-04-13T05:42:00Z,,open,credentialed
+VF-700322,AST-40052,CVE-2026-22007,Oracle Java SE,low,2026-07-19T02:15:00Z,,open,credentialed
+VF-700323,AST-40052,CVE-2026-70447,Jenkins,medium,2025-08-21T03:00:00Z,2025-09-20T03:00:00Z,remediated,credentialed
+VF-700324,AST-40052,CVE-2015-8325,OpenSSH,high,2026-01-14T01:41:00Z,2026-02-26T01:41:00Z,remediated,credentialed
+VF-700325,AST-40053,CVE-2026-99235,Linux Kernel,high,2025-05-27T04:26:00Z,2025-06-08T04:26:00Z,remediated,credentialed
+VF-700326,AST-40053,CVE-2026-60367,Oracle Java SE,critical,2025-06-23T02:48:00Z,2025-08-19T02:48:00Z,remediated,agent
+VF-700327,AST-40053,CVE-2026-99236,Linux Kernel,high,2025-04-08T05:05:00Z,,open,credentialed
+VF-700328,AST-40053,CVE-2020-15778,OpenSSH,high,2025-12-19T04:56:00Z,,open,credentialed
+VF-700329,AST-40053,CVE-2026-48108,OpenSSH,medium,2026-01-07T02:27:00Z,2026-02-15T02:27:00Z,remediated,credentialed
+VF-700330,AST-40053,CVE-2026-106589,OpenSSH,low,2025-05-22T01:37:00Z,2025-07-26T01:37:00Z,remediated,credentialed
+VF-700331,AST-40054,CVE-2026-106555,OpenSSH,low,2026-06-07T02:04:00Z,2026-06-10T02:04:00Z,remediated,credentialed
+VF-700332,AST-40054,CVE-2026-99148,Linux Kernel,high,2025-05-13T05:20:00Z,,open,credentialed
+VF-700333,AST-40055,CVE-2026-70434,Jenkins,medium,2025-01-16T04:53:00Z,,open,agent
+VF-700334,AST-40055,CVE-2026-91394,Oracle Java SE,medium,2025-11-16T03:03:00Z,,open,credentialed
+VF-700335,AST-40055,CVE-2026-60439,Oracle Java SE,high,2026-07-25T02:21:00Z,2026-10-10T02:21:00Z,remediated,credentialed
+VF-700336,AST-40055,CVE-2026-99077,Jenkins,high,2026-05-03T04:01:00Z,,open,agent
+VF-700337,AST-40055,CVE-2026-70906,Oracle Java SE,high,2025-09-19T05:05:00Z,,open,credentialed
+VF-700338,AST-40055,CVE-2026-117623,Jenkins,medium,2026-08-31T04:06:00Z,2026-10-18T04:06:00Z,remediated,agent
+VF-700339,AST-40055,CVE-2025-48416,OpenSSH,high,2025-07-26T02:50:00Z,,accepted_risk,credentialed
+VF-700340,AST-40055,CVE-2016-10708,OpenSSH,high,2025-04-28T03:55:00Z,2025-08-02T03:55:00Z,remediated,credentialed
+VF-700341,AST-40056,CVE-2026-70435,Jenkins,medium,2026-09-23T02:43:00Z,,open,agent
+VF-700342,AST-40056,CVE-2023-25136,OpenSSH,medium,2026-09-06T05:12:00Z,,open,credentialed
+VF-700343,AST-40056,CVE-2026-84674,Jenkins,medium,2026-04-26T01:53:00Z,2026-06-18T01:53:00Z,remediated,credentialed
+VF-700344,AST-40056,CVE-2026-57292,Jenkins,medium,2026-06-28T03:42:00Z,2026-07-03T03:42:00Z,remediated,credentialed
+VF-700345,AST-40056,CVE-2026-99238,Linux Kernel,high,2026-04-23T05:20:00Z,2026-05-12T05:20:00Z,remediated,credentialed
+VF-700346,AST-40057,CVE-2026-84648,Jenkins,high,2026-07-28T01:14:00Z,,open,credentialed
+VF-700347,AST-40057,CVE-2023-40371,OpenSSH,medium,2025-12-27T05:18:00Z,,accepted_risk,credentialed
+VF-700348,AST-40057,CVE-2023-51767,OpenSSH,high,2026-06-11T01:05:00Z,,open,credentialed
+VF-700349,AST-40057,CVE-2019-6110,OpenSSH,medium,2025-11-02T02:05:00Z,2026-02-14T02:05:00Z,remediated,credentialed
+VF-700350,AST-40057,CVE-2026-99227,Linux Kernel,high,2026-03-01T02:59:00Z,2026-03-07T02:59:00Z,remediated,credentialed
+VF-700351,AST-40058,CVE-2016-10012,OpenSSH,high,2026-03-02T05:20:00Z,,open,agent
+VF-700352,AST-40058,CVE-2026-99235,Linux Kernel,high,2025-08-06T02:43:00Z,2025-08-22T02:43:00Z,remediated,agent
+VF-700353,AST-40058,CVE-2026-92140,Jenkins,medium,2025-03-30T04:33:00Z,2025-05-29T04:33:00Z,remediated,credentialed
+VF-700354,AST-40059,CVE-2026-99153,Linux Kernel,critical,2026-08-26T02:55:00Z,2026-09-19T02:55:00Z,remediated,credentialed
+VF-700355,AST-40059,CVE-2026-84665,Jenkins,high,2025-07-20T04:45:00Z,,open,credentialed
+VF-700356,AST-40059,CVE-2026-70906,Oracle Java SE,high,2026-06-30T02:46:00Z,2026-10-10T02:46:00Z,remediated,credentialed
+VF-700357,AST-40059,CVE-2026-99180,Linux Kernel,high,2025-04-13T05:39:00Z,2025-07-29T05:39:00Z,remediated,credentialed
+VF-700358,AST-40059,CVE-2026-70441,Jenkins,medium,2025-05-07T01:31:00Z,,open,credentialed
+VF-700359,AST-40059,CVE-2026-91463,Oracle Java SE,medium,2025-03-17T03:09:00Z,,accepted_risk,credentialed
+VF-700360,AST-40060,CVE-2026-84657,Jenkins,medium,2025-09-23T01:51:00Z,,open,credentialed
+VF-700361,AST-40060,CVE-2026-70439,Jenkins,medium,2025-02-01T01:59:00Z,2025-06-01T01:59:00Z,remediated,credentialed
+VF-700362,AST-40060,CVE-2026-57285,Jenkins,medium,2026-01-27T01:18:00Z,2026-02-01T01:18:00Z,remediated,agent
+VF-700363,AST-40060,CVE-2026-87294,Oracle Java SE,medium,2025-04-05T05:57:00Z,,open,agent
+VF-700364,AST-40060,CVE-2026-70442,Jenkins,medium,2025-10-15T02:13:00Z,,open,credentialed
+VF-700365,AST-40060,CVE-2024-33663,OpenSSH,medium,2025-05-15T02:25:00Z,,open,credentialed
+VF-700366,AST-40060,CVE-2026-84668,Jenkins,high,2026-02-27T04:39:00Z,,open,credentialed
+VF-700367,AST-40061,CVE-2026-91418,Oracle Java SE,medium,2026-10-18T02:48:00Z,,open,credentialed
+VF-700368,AST-40061,CVE-2026-99164,Linux Kernel,high,2026-04-14T04:52:00Z,2026-08-06T04:52:00Z,remediated,credentialed
+VF-700369,AST-40061,CVE-2018-20685,OpenSSH,medium,2025-07-30T02:53:00Z,2025-09-11T02:53:00Z,remediated,agent
+VF-700370,AST-40061,CVE-2026-87255,Oracle Java SE,low,2026-07-31T05:38:00Z,,open,credentialed
+VF-700371,AST-40061,CVE-2026-99173,Linux Kernel,high,2026-06-01T03:16:00Z,2026-07-28T03:16:00Z,remediated,credentialed
+VF-700372,AST-40061,CVE-2026-99177,Linux Kernel,high,2026-08-02T05:10:00Z,,open,credentialed
+VF-700373,AST-40061,CVE-2026-99203,Linux Kernel,high,2026-06-29T04:02:00Z,,open,credentialed
+VF-700374,AST-40062,CVE-2026-57292,Jenkins,medium,2026-06-01T01:57:00Z,,open,credentialed
+VF-700375,AST-40062,CVE-2026-93994,OpenSSH,high,2026-05-10T05:13:00Z,2026-09-04T05:13:00Z,remediated,agent
+VF-700376,AST-40062,CVE-2026-97811,OpenSSH,high,2026-09-16T04:06:00Z,,open,credentialed
+VF-700377,AST-40062,CVE-2026-84654,Jenkins,medium,2025-08-27T04:49:00Z,2025-09-25T04:49:00Z,remediated,credentialed
+VF-700378,AST-40062,CVE-2026-101698,Oracle Java SE,high,2025-04-25T04:46:00Z,2025-07-13T04:46:00Z,remediated,credentialed
+VF-700379,AST-40063,CVE-2019-6110,OpenSSH,medium,2026-01-28T02:46:00Z,,open,credentialed
+VF-700380,AST-40063,CVE-2026-99235,Linux Kernel,high,2025-05-31T04:55:00Z,,open,agent
+VF-700381,AST-40063,CVE-2026-47059,Oracle Java SE,low,2025-01-26T04:58:00Z,2025-03-23T04:58:00Z,remediated,agent
+VF-700382,AST-40063,CVE-2026-60455,Oracle Java SE,high,2026-08-04T05:11:00Z,2026-10-05T05:11:00Z,remediated,credentialed
+VF-700383,AST-40063,CVE-2026-84664,Jenkins,medium,2025-01-31T03:35:00Z,2025-02-11T03:35:00Z,remediated,agent
+VF-700384,AST-40063,CVE-2026-0964,OpenSSH,medium,2026-08-17T04:52:00Z,,accepted_risk,credentialed
+VF-700385,AST-40064,CVE-2026-92136,Jenkins,high,2026-04-01T02:16:00Z,2026-07-16T02:16:00Z,remediated,credentialed
+VF-700386,AST-40064,CVE-2026-99143,Linux Kernel,high,2026-07-22T05:07:00Z,,open,credentialed
+VF-700387,AST-40064,CVE-2026-60373,Oracle Java SE,high,2026-10-20T02:06:00Z,,open,credentialed
+VF-700388,AST-40064,CVE-2026-84661,Jenkins,medium,2026-02-23T03:03:00Z,2026-04-21T03:03:00Z,remediated,agent
+VF-700389,AST-40064,CVE-2026-34282,Oracle Java SE,high,2025-09-28T03:23:00Z,2026-01-21T03:23:00Z,remediated,agent
+VF-700390,AST-40064,CVE-2026-99156,Linux Kernel,high,2026-07-12T03:03:00Z,,open,agent
+VF-700391,AST-40064,CVE-2026-83374,Oracle Java SE,medium,2025-02-28T05:25:00Z,2025-04-03T05:25:00Z,remediated,agent
+VF-700392,AST-40065,CVE-2026-99152,Linux Kernel,high,2025-04-11T02:13:00Z,,open,agent
+VF-700393,AST-40065,CVE-2026-99173,Linux Kernel,high,2026-01-25T03:28:00Z,2026-03-05T03:28:00Z,remediated,credentialed
+VF-700394,AST-40065,CVE-2026-99077,Jenkins,high,2025-09-25T05:48:00Z,2025-12-03T05:48:00Z,remediated,credentialed
+VF-700395,AST-40065,CVE-2026-57299,Jenkins,medium,2026-08-30T03:22:00Z,2026-10-25T03:22:00Z,remediated,credentialed
+VF-700396,AST-40066,CVE-2026-106586,OpenSSH,low,2025-07-04T04:36:00Z,2025-07-17T04:36:00Z,remediated,agent
+VF-700397,AST-40066,CVE-2026-60370,Oracle Java SE,high,2025-01-12T05:03:00Z,2025-03-13T05:03:00Z,remediated,credentialed
+VF-700398,AST-40067,CVE-2026-73651,Oracle Java SE,medium,2026-08-06T01:25:00Z,2026-09-03T01:25:00Z,remediated,credentialed
+VF-700399,AST-40067,CVE-2018-15473,OpenSSH,medium,2025-11-07T05:45:00Z,,open,credentialed
+VF-700400,AST-40067,CVE-2026-99152,Linux Kernel,high,2026-06-19T01:16:00Z,2026-09-24T01:16:00Z,remediated,credentialed
+VF-700401,AST-40067,CVE-2026-99227,Linux Kernel,high,2025-10-19T04:45:00Z,2025-12-25T04:45:00Z,remediated,agent
+VF-700402,AST-40067,CVE-2026-91464,Oracle Java SE,medium,2025-05-13T01:25:00Z,2025-08-06T01:25:00Z,remediated,credentialed
+VF-700403,AST-40068,CVE-2026-91462,Oracle Java SE,medium,2026-02-17T01:35:00Z,,open,credentialed
+VF-700404,AST-40068,CVE-2026-57287,Jenkins,medium,2025-07-04T02:32:00Z,2025-08-27T02:32:00Z,remediated,credentialed
+VF-700405,AST-40068,CVE-2026-99213,Linux Kernel,high,2026-09-16T03:47:00Z,,open,credentialed
+VF-700406,AST-40068,CVE-2026-99164,Linux Kernel,high,2026-02-27T02:49:00Z,2026-03-14T02:49:00Z,remediated,credentialed
+VF-700407,AST-40068,CVE-2026-99218,Linux Kernel,high,2026-03-09T04:31:00Z,2026-05-15T04:31:00Z,remediated,credentialed
+VF-700408,AST-40069,CVE-2026-34282,Oracle Java SE,high,2025-10-03T01:22:00Z,2025-11-24T01:22:00Z,remediated,agent
+VF-700409,AST-40069,CVE-2026-99212,Linux Kernel,high,2025-07-11T03:57:00Z,,open,credentialed
+VF-700410,AST-40070,CVE-2026-91375,Oracle Java SE,medium,2026-06-22T04:29:00Z,2026-07-29T04:29:00Z,remediated,credentialed
+VF-700411,AST-40070,CVE-2019-16905,OpenSSH,high,2025-01-15T01:57:00Z,2025-04-16T01:57:00Z,remediated,credentialed
+VF-700412,AST-40070,CVE-2026-83357,Oracle Java SE,high,2026-10-21T05:41:00Z,2026-10-30T05:41:00Z,remediated,credentialed
+VF-700413,AST-40070,CVE-2026-92124,Jenkins,high,2025-04-27T01:29:00Z,2025-06-12T01:29:00Z,remediated,credentialed
+VF-700414,AST-40070,CVE-2026-70448,Jenkins,high,2025-08-14T05:29:00Z,,open,credentialed
+VF-700415,AST-40070,CVE-2026-99152,Linux Kernel,high,2025-12-20T03:41:00Z,2026-01-15T03:41:00Z,remediated,agent
+VF-700416,AST-40070,CVE-2026-99167,Linux Kernel,high,2025-03-21T04:10:00Z,2025-07-14T04:10:00Z,remediated,agent
+VF-700417,AST-40070,CVE-2026-91334,Oracle Java SE,low,2025-04-03T02:04:00Z,,open,agent
+VF-700418,AST-40071,CVE-2026-91335,Oracle Java SE,low,2025-10-29T02:52:00Z,2026-01-05T02:52:00Z,remediated,agent
+VF-700419,AST-40071,CVE-2026-47059,Oracle Java SE,low,2025-03-15T05:44:00Z,2025-04-18T05:44:00Z,remediated,credentialed
+VF-700420,AST-40071,CVE-2026-92136,Jenkins,high,2025-07-28T03:28:00Z,2025-10-15T03:28:00Z,remediated,credentialed
+VF-700421,AST-40071,CVE-2026-99227,Linux Kernel,high,2026-07-04T02:30:00Z,2026-08-07T02:30:00Z,remediated,credentialed
+VF-700422,AST-40071,CVE-2026-62574,Oracle Java SE,high,2025-02-21T04:47:00Z,,accepted_risk,credentialed
+VF-700423,AST-40072,CVE-2026-92140,Jenkins,medium,2026-09-12T04:38:00Z,2026-10-07T04:38:00Z,remediated,credentialed
+VF-700424,AST-40072,CVE-2026-60166,Oracle Java SE,low,2025-08-27T03:41:00Z,2025-10-13T03:41:00Z,remediated,credentialed
+VF-700425,AST-40073,CVE-2026-69397,OpenSSH,high,2025-04-20T03:10:00Z,2025-04-29T03:10:00Z,remediated,credentialed
+VF-700426,AST-40073,CVE-2026-57307,Jenkins,medium,2026-09-13T01:05:00Z,2026-10-27T01:05:00Z,remediated,agent
+VF-700427,AST-40073,CVE-2026-17508,OpenSSH,medium,2026-05-21T05:36:00Z,,open,agent
+VF-700428,AST-40073,CVE-2026-99213,Linux Kernel,high,2025-10-15T03:25:00Z,2026-02-02T03:25:00Z,remediated,agent
+VF-700429,AST-40074,CVE-2026-59998,OpenSSH,medium,2025-07-08T03:07:00Z,2025-10-16T03:07:00Z,remediated,credentialed
+VF-700430,AST-40074,CVE-2020-12062,OpenSSH,high,2025-11-28T01:27:00Z,,open,credentialed
+VF-700431,AST-40075,CVE-2026-60366,Oracle Java SE,critical,2026-10-16T03:26:00Z,,open,credentialed
+VF-700432,AST-40075,CVE-2026-55653,OpenSSH,medium,2025-05-30T01:46:00Z,,open,credentialed
+VF-700433,AST-40075,CVE-2026-101737,Oracle Java SE,medium,2025-03-15T02:41:00Z,2025-04-09T02:41:00Z,remediated,credentialed
+VF-700434,AST-40075,CVE-2026-47059,Oracle Java SE,low,2025-08-08T01:10:00Z,2025-09-12T01:10:00Z,remediated,agent
+VF-700435,AST-40075,CVE-2026-84659,Jenkins,medium,2025-12-10T02:10:00Z,2025-12-20T02:10:00Z,remediated,agent
+VF-700436,AST-40075,CVE-2026-91461,Oracle Java SE,low,2025-07-11T01:35:00Z,,open,agent
+VF-700437,AST-40076,CVE-2026-47058,Oracle Java SE,high,2025-02-09T01:22:00Z,2025-03-20T01:22:00Z,remediated,agent
+VF-700438,AST-40076,CVE-2026-73651,Oracle Java SE,medium,2025-12-23T02:57:00Z,2026-01-27T02:57:00Z,remediated,credentialed
+VF-700439,AST-40076,CVE-2019-6111,OpenSSH,medium,2025-05-13T04:14:00Z,,open,credentialed
+VF-700440,AST-40076,CVE-2026-57299,Jenkins,medium,2025-05-26T02:14:00Z,2025-08-11T02:14:00Z,remediated,agent
+VF-700441,AST-40077,CVE-2026-91452,Oracle Java SE,medium,2026-02-28T03:36:00Z,2026-03-20T03:36:00Z,remediated,credentialed
+VF-700442,AST-40077,CVE-2023-28531,OpenSSH,critical,2026-06-14T05:02:00Z,,open,credentialed
+VF-700443,AST-40078,CVE-2026-91379,Oracle Java SE,medium,2026-02-01T01:50:00Z,2026-05-19T01:50:00Z,remediated,agent
+VF-700444,AST-40078,CVE-2026-99177,Linux Kernel,high,2025-10-09T05:05:00Z,,open,credentialed
+VF-700445,AST-40078,CVE-2026-91394,Oracle Java SE,medium,2025-01-11T05:50:00Z,,open,credentialed
+VF-700446,AST-40078,CVE-2026-47010,Oracle Java SE,low,2026-01-02T02:17:00Z,,open,credentialed
+VF-700447,AST-40079,CVE-2022-31124,OpenSSH,high,2026-09-06T03:29:00Z,,open,credentialed
+VF-700448,AST-40079,CVE-2020-14145,OpenSSH,medium,2026-03-25T05:53:00Z,2026-06-01T05:53:00Z,remediated,agent
+VF-700449,AST-40079,CVE-2025-61985,OpenSSH,low,2025-04-06T03:54:00Z,2025-05-07T03:54:00Z,remediated,agent
+VF-700450,AST-40079,CVE-2025-61985,OpenSSH,low,2025-11-17T04:59:00Z,,open,credentialed
+VF-700451,AST-40079,CVE-2023-51767,OpenSSH,high,2026-10-01T01:37:00Z,,open,agent
+VF-700452,AST-40079,CVE-2026-91411,Oracle Java SE,medium,2025-02-15T02:30:00Z,2025-04-03T02:30:00Z,remediated,credentialed
+VF-700453,AST-40079,CVE-2026-99236,Linux Kernel,high,2025-07-11T01:08:00Z,2025-08-15T01:08:00Z,remediated,agent
+VF-700454,AST-40080,CVE-2026-83378,Oracle Java SE,medium,2026-03-29T05:41:00Z,2026-07-11T05:41:00Z,remediated,credentialed
+VF-700455,AST-40080,CVE-2020-5917,OpenSSH,medium,2025-03-08T02:10:00Z,,open,credentialed
+VF-700456,AST-40080,CVE-2026-59997,OpenSSH,medium,2025-05-07T05:33:00Z,2025-05-26T05:33:00Z,remediated,credentialed
+VF-700457,AST-40080,CVE-2026-84666,Jenkins,medium,2026-06-09T03:23:00Z,,open,agent
+VF-700458,AST-40080,CVE-2026-99218,Linux Kernel,high,2025-03-15T04:06:00Z,2025-04-21T04:06:00Z,remediated,agent
+VF-700459,AST-40080,CVE-2026-99143,Linux Kernel,high,2026-08-22T05:22:00Z,2026-09-30T05:22:00Z,remediated,credentialed
+VF-700460,AST-40080,CVE-2026-17508,OpenSSH,medium,2025-11-19T01:58:00Z,2026-02-11T01:58:00Z,remediated,agent
+VF-700461,AST-40081,CVE-2026-84650,Jenkins,high,2025-06-14T03:45:00Z,,open,credentialed
+VF-700462,AST-40081,CVE-2026-70428,Jenkins,medium,2026-05-06T05:45:00Z,2026-06-14T05:45:00Z,remediated,credentialed
+VF-700463,AST-40081,CVE-2024-6409,OpenSSH,high,2026-05-23T05:30:00Z,2026-06-02T05:30:00Z,remediated,credentialed
+VF-700464,AST-40082,CVE-2026-99218,Linux Kernel,high,2025-10-08T04:51:00Z,2026-01-27T04:51:00Z,remediated,credentialed
+VF-700465,AST-40082,CVE-2026-91335,Oracle Java SE,low,2025-02-16T03:53:00Z,2025-05-03T03:53:00Z,remediated,agent
+VF-700466,AST-40083,CVE-2026-91417,Oracle Java SE,medium,2025-06-10T04:22:00Z,2025-09-28T04:22:00Z,remediated,credentialed
+VF-700467,AST-40083,CVE-2026-22016,Oracle Java SE,high,2025-12-05T03:47:00Z,2026-03-10T03:47:00Z,remediated,agent
+VF-700468,AST-40084,CVE-2026-99231,Linux Kernel,high,2026-02-22T03:13:00Z,,open,agent
+VF-700469,AST-40084,CVE-2026-87286,Oracle Java SE,high,2025-08-01T03:52:00Z,,open,agent
+VF-700470,AST-40084,CVE-2016-1908,OpenSSH,critical,2026-06-05T05:49:00Z,2026-09-30T05:49:00Z,remediated,agent
+VF-700471,AST-40084,CVE-2026-99213,Linux Kernel,high,2025-03-28T02:46:00Z,2025-05-28T02:46:00Z,remediated,agent
+VF-700472,AST-40084,CVE-2026-81680,OpenSSL,medium,2025-02-25T01:28:00Z,,accepted_risk,credentialed
+VF-700473,AST-40084,CVE-2026-66422,Apache Tomcat,high,2025-12-16T02:24:00Z,2026-02-08T02:24:00Z,remediated,credentialed
+VF-700474,AST-40084,CVE-2026-99167,Linux Kernel,high,2025-02-03T05:21:00Z,2025-04-26T05:21:00Z,remediated,agent
+VF-700475,AST-40085,CVE-2016-6210,OpenSSH,medium,2025-11-19T02:06:00Z,2025-12-13T02:06:00Z,remediated,credentialed
+VF-700476,AST-40085,CVE-2026-115453,PostgreSQL,high,2025-06-05T03:13:00Z,,open,credentialed
+VF-700477,AST-40085,CVE-2018-20685,OpenSSH,medium,2025-06-03T04:52:00Z,2025-09-14T04:52:00Z,remediated,credentialed
+VF-700478,AST-40086,CVE-2026-35191,OpenSSL,low,2026-05-30T02:48:00Z,,open,agent
+VF-700479,AST-40086,CVE-2026-12265,PostgreSQL,high,2026-03-04T02:23:00Z,,open,agent
+VF-700480,AST-40086,CVE-2026-99164,Linux Kernel,high,2026-01-01T03:15:00Z,2026-04-28T03:15:00Z,remediated,credentialed
+VF-700481,AST-40086,CVE-2026-83169,Oracle Java SE,high,2025-10-12T01:19:00Z,2026-01-18T01:19:00Z,remediated,credentialed
+VF-700482,AST-40086,CVE-2026-32990,Apache Tomcat,medium,2025-06-07T04:07:00Z,,open,agent
+VF-700483,AST-40086,CVE-2026-63073,OpenSSL,critical,2025-02-20T02:42:00Z,2025-02-25T02:42:00Z,remediated,agent
+VF-700484,AST-40086,CVE-2026-93964,OpenSSL,medium,2026-08-18T02:01:00Z,2026-10-15T02:01:00Z,remediated,credentialed
+VF-700485,AST-40087,CVE-2026-83381,Oracle Java SE,medium,2026-09-18T01:39:00Z,,open,credentialed
+VF-700486,AST-40087,CVE-2026-99235,Linux Kernel,high,2025-01-15T01:50:00Z,2025-02-06T01:50:00Z,remediated,credentialed
+VF-700487,AST-40087,CVE-2026-99212,Linux Kernel,high,2025-06-12T04:07:00Z,2025-08-15T04:07:00Z,remediated,credentialed
+VF-700488,AST-40087,CVE-2026-99231,Linux Kernel,high,2026-08-25T02:22:00Z,,open,agent
+VF-700489,AST-40087,CVE-2026-54876,OpenSSL,high,2025-05-08T03:09:00Z,2025-08-28T03:09:00Z,remediated,credentialed
+VF-700490,AST-40087,CVE-2026-32990,Apache Tomcat,medium,2026-05-30T01:02:00Z,,open,credentialed
+VF-700491,AST-40087,CVE-2026-59999,OpenSSH,medium,2026-06-21T02:07:00Z,2026-10-16T02:07:00Z,remediated,credentialed
+VF-700492,AST-40088,CVE-2026-81696,OpenSSL,low,2026-05-22T02:02:00Z,2026-08-22T02:02:00Z,remediated,agent
+VF-700493,AST-40088,CVE-2026-91452,Oracle Java SE,medium,2025-03-21T01:59:00Z,2025-07-10T01:59:00Z,remediated,agent
+VF-700494,AST-40088,CVE-2026-22018,Oracle Java SE,low,2025-05-14T05:27:00Z,,open,agent
+VF-700495,AST-40088,CVE-2026-99153,Linux Kernel,critical,2025-08-09T04:38:00Z,2025-10-27T04:38:00Z,remediated,credentialed
+VF-700496,AST-40089,CVE-2026-81693,OpenSSL,high,2026-06-11T02:52:00Z,2026-08-29T02:52:00Z,remediated,credentialed
+VF-700497,AST-40089,CVE-2026-73651,PostgreSQL,medium,2025-06-23T02:28:00Z,2025-10-08T02:28:00Z,remediated,credentialed
+VF-700498,AST-40089,CVE-2026-116540,OpenSSL,medium,2026-01-13T05:19:00Z,,open,credentialed
+VF-700499,AST-40089,CVE-2023-25136,OpenSSH,medium,2026-02-16T01:00:00Z,2026-05-19T01:00:00Z,remediated,credentialed
+VF-700500,AST-40089,CVE-2024-5246,Apache Tomcat,high,2025-01-24T05:35:00Z,,open,credentialed
+VF-700501,AST-40089,CVE-2026-91380,Oracle Java SE,medium,2025-01-15T01:25:00Z,2025-04-15T01:25:00Z,remediated,credentialed
+VF-700502,AST-40090,CVE-2026-91398,Oracle Java SE,medium,2026-06-23T01:09:00Z,,open,credentialed
+VF-700503,AST-40090,CVE-2026-41284,Apache Tomcat,high,2025-11-10T05:26:00Z,2026-01-03T05:26:00Z,remediated,credentialed
+VF-700504,AST-40090,CVE-2026-99203,Linux Kernel,high,2025-02-15T02:48:00Z,2025-05-26T02:48:00Z,remediated,credentialed
+VF-700505,AST-40090,CVE-2020-15778,OpenSSH,high,2025-06-01T03:59:00Z,2025-09-09T03:59:00Z,remediated,credentialed
+VF-700506,AST-40091,CVE-2023-35812,OpenSSH,medium,2025-03-25T03:01:00Z,2025-07-19T03:01:00Z,remediated,agent
+VF-700507,AST-40091,CVE-2026-81700,OpenSSL,critical,2025-05-12T02:08:00Z,2025-07-26T02:08:00Z,remediated,credentialed
+VF-700508,AST-40091,CVE-2026-104947,PostgreSQL,medium,2026-09-22T04:42:00Z,,open,credentialed
+VF-700509,AST-40091,CVE-2026-77791,Apache Tomcat,high,2025-05-17T02:10:00Z,2025-06-20T02:10:00Z,remediated,agent
+VF-700510,AST-40091,CVE-2026-91333,Oracle Java SE,low,2026-06-08T01:47:00Z,,open,credentialed
+VF-700511,AST-40091,CVE-2026-99142,Linux Kernel,high,2026-05-30T03:30:00Z,2026-08-04T03:30:00Z,remediated,agent
+VF-700512,AST-40091,CVE-2026-74872,OpenSSL,critical,2026-09-28T03:07:00Z,,open,agent
+VF-700513,AST-40091,CVE-2023-0100,Apache Tomcat,high,2025-11-07T02:39:00Z,,open,credentialed
+VF-700514,AST-40092,CVE-2026-81688,OpenSSL,high,2025-07-09T03:12:00Z,,open,credentialed
+VF-700515,AST-40092,CVE-2023-35812,OpenSSH,medium,2026-07-27T05:47:00Z,2026-09-22T05:47:00Z,remediated,agent
+VF-700516,AST-40092,CVE-2026-74884,OpenSSL,high,2025-04-22T02:16:00Z,2025-04-25T02:16:00Z,remediated,credentialed
+VF-700517,AST-40092,CVE-2026-61822,PostgreSQL,medium,2025-06-07T01:44:00Z,,open,agent
+VF-700518,AST-40092,CVE-2026-87291,Oracle Java SE,medium,2025-03-02T04:01:00Z,2025-05-21T04:01:00Z,remediated,credentialed
+VF-700519,AST-40093,CVE-2026-84975,OpenSSL,high,2025-11-05T04:11:00Z,2025-12-10T04:11:00Z,remediated,agent
+VF-700520,AST-40093,CVE-2026-45221,OpenSSL,high,2026-10-14T04:53:00Z,,open,agent
+VF-700521,AST-40093,CVE-2015-6563,OpenSSH,medium,2026-05-16T04:56:00Z,2026-07-18T04:56:00Z,remediated,credentialed
+VF-700522,AST-40093,CVE-2026-83408,Oracle Java SE,high,2025-12-28T04:12:00Z,2026-02-20T04:12:00Z,remediated,credentialed
+VF-700523,AST-40093,CVE-2026-63076,OpenSSL,high,2026-02-12T05:28:00Z,2026-04-08T05:28:00Z,remediated,credentialed
+VF-700524,AST-40093,CVE-2026-110182,PostgreSQL,medium,2025-05-03T01:08:00Z,,open,credentialed
+VF-700525,AST-40093,CVE-2026-84975,OpenSSL,high,2025-09-18T02:44:00Z,,open,agent
+VF-700526,AST-40093,CVE-2025-26465,OpenSSH,medium,2025-03-06T05:09:00Z,,open,agent
+VF-700527,AST-40094,CVE-2026-46968,Oracle Java SE,medium,2026-03-25T05:56:00Z,,open,credentialed
+VF-700528,AST-40094,CVE-2026-60439,Oracle Java SE,high,2026-03-12T04:00:00Z,,open,agent
+VF-700529,AST-40095,CVE-2016-0778,OpenSSH,high,2025-04-19T04:05:00Z,2025-08-04T04:05:00Z,remediated,credentialed
+VF-700530,AST-40095,CVE-2026-99218,Linux Kernel,high,2025-01-22T01:34:00Z,2025-03-25T01:34:00Z,remediated,credentialed
+VF-700531,AST-40095,CVE-2026-99231,Linux Kernel,high,2026-08-11T03:08:00Z,2026-10-14T03:08:00Z,remediated,credentialed
+VF-700532,AST-40095,CVE-2021-28041,OpenSSH,high,2026-04-18T02:59:00Z,,open,credentialed
+VF-700533,AST-40096,CVE-2026-106583,OpenSSH,low,2026-08-19T03:13:00Z,2026-09-25T03:13:00Z,remediated,credentialed
+VF-700534,AST-40096,CVE-2026-66713,Apache Tomcat,critical,2026-01-20T03:22:00Z,2026-03-14T03:22:00Z,remediated,agent
+VF-700535,AST-40096,CVE-2026-63073,OpenSSL,critical,2025-09-12T02:45:00Z,2025-11-04T02:45:00Z,remediated,credentialed
+VF-700536,AST-40096,CVE-2026-63076,OpenSSL,high,2026-05-03T01:13:00Z,2026-07-23T01:13:00Z,remediated,agent
+VF-700537,AST-40096,CVE-2026-74880,OpenSSL,critical,2025-05-13T04:43:00Z,2025-07-14T04:43:00Z,remediated,agent
+VF-700538,AST-40096,CVE-2026-91380,Oracle Java SE,medium,2025-09-02T03:43:00Z,,open,credentialed
+VF-700539,AST-40096,CVE-2016-10012,OpenSSH,high,2026-04-23T04:43:00Z,2026-06-12T04:43:00Z,remediated,credentialed
+VF-700540,AST-40097,CVE-2026-105612,PostgreSQL,low,2026-01-10T02:55:00Z,2026-03-02T02:55:00Z,remediated,credentialed
+VF-700541,AST-40097,CVE-2026-74883,OpenSSL,high,2025-10-07T05:04:00Z,2025-11-10T05:04:00Z,remediated,credentialed
+VF-700542,AST-40097,CVE-2026-78699,PostgreSQL,high,2025-02-16T02:25:00Z,2025-03-22T02:25:00Z,remediated,credentialed
+VF-700543,AST-40097,CVE-2026-74891,OpenSSL,critical,2025-08-20T01:00:00Z,2025-12-08T01:00:00Z,remediated,credentialed
+VF-700544,AST-40097,CVE-2026-99177,Linux Kernel,high,2026-05-02T04:23:00Z,2026-08-14T04:23:00Z,remediated,credentialed
+VF-700545,AST-40097,CVE-2026-65183,Apache Tomcat,high,2026-10-05T03:57:00Z,2026-10-24T03:57:00Z,remediated,agent
+VF-700546,AST-40098,CVE-2026-81720,OpenSSL,medium,2025-05-31T05:09:00Z,,open,credentialed
+VF-700547,AST-40098,CVE-2026-99239,Linux Kernel,high,2025-07-29T01:56:00Z,2025-10-19T01:56:00Z,remediated,credentialed
+VF-700548,AST-40098,CVE-2026-22018,Oracle Java SE,low,2026-04-06T04:04:00Z,2026-05-22T04:04:00Z,remediated,credentialed
+VF-700549,AST-40098,CVE-2026-84964,OpenSSL,medium,2025-08-03T05:11:00Z,2025-11-28T05:11:00Z,remediated,agent
+VF-700550,AST-40098,CVE-2016-10010,OpenSSH,high,2026-05-27T03:09:00Z,,open,agent
+VF-700551,AST-40099,CVE-2026-75804,OpenSSL,medium,2026-09-02T04:15:00Z,,open,agent
+VF-700552,AST-40099,CVE-2026-78437,Apache Tomcat,high,2025-11-11T04:18:00Z,2026-01-07T04:18:00Z,remediated,credentialed
+VF-700553,AST-40099,CVE-2026-113666,PostgreSQL,high,2026-01-18T04:48:00Z,2026-04-11T04:48:00Z,remediated,credentialed
+VF-700554,AST-40099,CVE-2026-99152,Linux Kernel,high,2025-11-29T02:10:00Z,2026-03-04T02:10:00Z,remediated,credentialed
+VF-700555,AST-40099,CVE-2026-47030,Oracle Java SE,low,2025-10-25T04:53:00Z,,open,credentialed
+VF-700556,AST-40100,CVE-2026-81702,OpenSSL,critical,2026-07-19T05:58:00Z,2026-08-31T05:58:00Z,remediated,credentialed
+VF-700557,AST-40100,CVE-2026-99227,Linux Kernel,high,2025-12-02T04:50:00Z,2026-02-05T04:50:00Z,remediated,agent
+VF-700558,AST-40100,CVE-2023-34981,Apache Tomcat,high,2025-12-20T02:40:00Z,,open,credentialed
+VF-700559,AST-40100,CVE-2026-22008,Oracle Java SE,low,2025-11-06T02:16:00Z,2026-01-10T02:16:00Z,remediated,credentialed
+VF-700560,AST-40101,CVE-2026-91463,Oracle Java SE,medium,2025-03-21T02:19:00Z,,open,agent
+VF-700561,AST-40101,CVE-2026-61819,PostgreSQL,high,2025-06-01T05:46:00Z,,open,credentialed
+VF-700562,AST-40101,CVE-2026-63460,PostgreSQL,high,2026-01-12T01:45:00Z,2026-03-09T01:45:00Z,remediated,credentialed
+VF-700563,AST-40101,CVE-2025-61985,OpenSSH,low,2026-09-23T01:40:00Z,,open,credentialed
+VF-700564,AST-40101,CVE-2026-82996,Oracle Java SE,high,2025-01-23T05:25:00Z,,open,credentialed
+VF-700565,AST-40101,CVE-2026-91373,Oracle Java SE,medium,2025-04-16T02:13:00Z,2025-07-03T02:13:00Z,remediated,credentialed
+VF-700566,AST-40101,CVE-2026-34282,Oracle Java SE,high,2026-03-24T03:47:00Z,2026-06-01T03:47:00Z,remediated,credentialed
+VF-700567,AST-40101,CVE-2026-81691,OpenSSL,high,2025-03-18T01:56:00Z,,open,agent
+VF-700568,AST-40102,CVE-2026-99218,Linux Kernel,high,2025-05-17T04:05:00Z,2025-07-12T04:05:00Z,remediated,agent
+VF-700569,AST-40102,CVE-2026-46917,Oracle Java SE,medium,2026-09-02T04:29:00Z,,accepted_risk,credentialed
+VF-700570,AST-40102,CVE-2026-71054,Oracle Java SE,medium,2026-09-26T02:30:00Z,,open,credentialed
+VF-700571,AST-40102,CVE-2020-15778,OpenSSH,high,2026-06-09T04:08:00Z,2026-07-05T04:08:00Z,remediated,credentialed
+VF-700572,AST-40102,CVE-2026-60455,Oracle Java SE,high,2026-01-09T02:36:00Z,,open,agent
+VF-700573,AST-40103,CVE-2026-110181,PostgreSQL,medium,2025-02-18T02:44:00Z,,open,agent
+VF-700574,AST-40103,CVE-2026-55956,Apache Tomcat,medium,2026-08-13T01:13:00Z,,open,agent
+VF-700575,AST-40104,CVE-2026-99231,Linux Kernel,high,2025-11-16T03:23:00Z,2026-02-13T03:23:00Z,remediated,agent
+VF-700576,AST-40104,CVE-2026-84975,OpenSSL,high,2025-11-27T05:58:00Z,2026-01-19T05:58:00Z,remediated,credentialed
+VF-700577,AST-40104,CVE-2026-14669,PostgreSQL,high,2026-02-18T01:46:00Z,2026-05-08T01:46:00Z,remediated,agent
+VF-700578,AST-40104,CVE-2026-6958,OpenSSL,high,2026-01-09T05:24:00Z,2026-02-23T05:24:00Z,remediated,credentialed
+VF-700579,AST-40105,CVE-2026-99236,Linux Kernel,high,2025-03-14T01:18:00Z,2025-07-12T01:18:00Z,remediated,agent
+VF-700580,AST-40105,CVE-2026-93446,Apache Tomcat,high,2026-07-09T01:18:00Z,,open,credentialed
+VF-700581,AST-40105,CVE-2026-87022,Apache Tomcat,high,2026-10-11T04:01:00Z,,open,credentialed
+VF-700582,AST-40105,CVE-2026-83381,Oracle Java SE,medium,2025-07-07T05:05:00Z,2025-08-02T05:05:00Z,remediated,credentialed
+VF-700583,AST-40105,CVE-2026-82996,Oracle Java SE,high,2025-10-24T04:14:00Z,2025-11-04T04:14:00Z,remediated,agent
+VF-700584,AST-40106,CVE-2026-60368,Oracle Java SE,high,2026-04-30T05:17:00Z,,open,credentialed
+VF-700585,AST-40106,CVE-2026-99170,Linux Kernel,high,2025-02-13T04:20:00Z,2025-03-30T04:20:00Z,remediated,agent
+VF-700586,AST-40106,CVE-2026-91452,Oracle Java SE,medium,2026-08-02T02:26:00Z,2026-10-03T02:26:00Z,remediated,credentialed
+VF-700587,AST-40106,CVE-2026-74876,OpenSSL,critical,2025-11-12T02:08:00Z,2026-02-21T02:08:00Z,remediated,credentialed
+VF-700588,AST-40106,CVE-2015-6564,OpenSSH,high,2025-05-09T03:21:00Z,,open,credentialed
+VF-700589,AST-40106,CVE-2026-82994,Oracle Java SE,critical,2026-07-05T02:53:00Z,2026-10-01T02:53:00Z,remediated,credentialed
+VF-700590,AST-40106,CVE-2026-74900,OpenSSL,critical,2026-02-25T04:01:00Z,,open,credentialed
+VF-700591,AST-40107,CVE-2026-101698,Oracle Java SE,high,2026-06-08T04:21:00Z,,open,credentialed
+VF-700592,AST-40107,CVE-2026-71461,PostgreSQL,medium,2025-11-03T05:14:00Z,,open,agent
+VF-700593,AST-40107,CVE-2026-73651,Oracle Java SE,medium,2025-10-16T04:14:00Z,2026-01-09T04:14:00Z,remediated,agent
+VF-700594,AST-40107,CVE-2026-105620,PostgreSQL,medium,2026-07-29T01:05:00Z,,open,credentialed
+VF-700595,AST-40108,CVE-2023-45648,Apache Tomcat,medium,2025-12-02T04:20:00Z,,open,credentialed
+VF-700596,AST-40108,CVE-2026-105616,PostgreSQL,medium,2025-05-06T02:19:00Z,2025-07-03T02:19:00Z,remediated,credentialed
+VF-700597,AST-40108,CVE-2026-19475,PostgreSQL,medium,2026-09-06T02:27:00Z,2026-09-25T02:27:00Z,remediated,credentialed
+VF-700598,AST-40108,CVE-2026-116252,PostgreSQL,medium,2025-09-11T04:03:00Z,2025-10-13T04:03:00Z,remediated,credentialed
+VF-700599,AST-40108,CVE-2026-99203,Linux Kernel,high,2025-05-16T02:56:00Z,2025-07-22T02:56:00Z,remediated,credentialed
+VF-700600,AST-40109,CVE-2026-14673,PostgreSQL,low,2026-09-18T03:54:00Z,,accepted_risk,credentialed
+VF-700601,AST-40109,CVE-2026-50229,Apache Tomcat,medium,2026-06-17T04:44:00Z,2026-08-10T04:44:00Z,remediated,agent
+VF-700602,AST-40109,CVE-2026-81715,OpenSSL,low,2026-10-20T02:42:00Z,,open,credentialed
+VF-700603,AST-40109,CVE-2026-91396,Oracle Java SE,medium,2025-07-15T01:30:00Z,,open,credentialed
+VF-700604,AST-40109,CVE-2026-74894,OpenSSL,critical,2025-06-26T04:26:00Z,2025-07-24T04:26:00Z,remediated,credentialed
+VF-700605,AST-40109,CVE-2026-109786,OpenSSH,medium,2026-10-24T01:12:00Z,,open,credentialed
+VF-700606,AST-40109,CVE-2026-65905,Apache Tomcat,critical,2026-07-12T02:56:00Z,,open,agent
+VF-700607,AST-40109,CVE-2026-91333,Oracle Java SE,low,2025-02-09T05:01:00Z,,open,credentialed
+VF-700608,AST-40110,CVE-2016-20026,Apache Tomcat,critical,2025-12-23T05:25:00Z,,open,credentialed
+VF-700609,AST-40110,CVE-2026-61308,Oracle Java SE,medium,2026-04-04T04:51:00Z,,open,credentialed
+VF-700610,AST-40110,CVE-2024-43615,OpenSSH,high,2026-07-16T02:04:00Z,,open,agent
+VF-700611,AST-40110,CVE-2026-75804,OpenSSL,medium,2026-03-13T05:09:00Z,2026-06-11T05:09:00Z,remediated,credentialed
+VF-700612,AST-40110,CVE-2026-96538,PostgreSQL,high,2025-01-14T01:02:00Z,,open,credentialed
+VF-700613,AST-40111,CVE-2026-78383,Apache Tomcat,high,2025-01-20T04:01:00Z,2025-02-19T04:01:00Z,remediated,agent
+VF-700614,AST-40111,CVE-2026-70906,Oracle Java SE,high,2026-03-01T05:58:00Z,2026-04-20T05:58:00Z,remediated,agent
+VF-700615,AST-40111,CVE-2026-114820,Oracle Java SE,critical,2026-08-06T02:23:00Z,,open,credentialed
+VF-700616,AST-40111,CVE-2026-99173,Linux Kernel,high,2026-01-16T04:01:00Z,2026-03-18T04:01:00Z,remediated,agent
+VF-700617,AST-40111,CVE-2026-99142,Linux Kernel,high,2025-01-18T05:49:00Z,2025-01-21T05:49:00Z,remediated,credentialed
+VF-700618,AST-40112,CVE-2026-86246,Apache Tomcat,critical,2026-01-10T05:09:00Z,2026-01-19T05:09:00Z,remediated,credentialed
+VF-700619,AST-40112,CVE-2026-55955,Apache Tomcat,medium,2025-01-17T04:10:00Z,,open,credentialed
+VF-700620,AST-40112,CVE-2026-86247,Apache Tomcat,high,2026-09-07T01:40:00Z,,open,agent
+VF-700621,AST-40113,CVE-2026-106589,OpenSSH,low,2025-10-03T03:51:00Z,,open,credentialed
+VF-700622,AST-40113,CVE-2026-66713,Apache Tomcat,critical,2026-03-11T04:37:00Z,2026-04-13T04:37:00Z,remediated,credentialed
+VF-700623,AST-40113,CVE-2026-18024,PostgreSQL,medium,2025-02-19T03:11:00Z,,open,credentialed
+VF-700624,AST-40113,CVE-2026-94029,OpenSSH,medium,2026-06-29T01:45:00Z,,open,credentialed
+VF-700625,AST-40113,CVE-2026-81689,OpenSSL,high,2025-08-03T04:34:00Z,2025-11-06T04:34:00Z,remediated,agent
+VF-700626,AST-40113,CVE-2025-31650,Apache Tomcat,high,2025-08-23T02:08:00Z,2025-08-27T02:08:00Z,remediated,credentialed
+VF-700627,AST-40113,CVE-2026-83754,OpenSSH,high,2026-07-14T04:23:00Z,,open,credentialed
+VF-700628,AST-40113,CVE-2026-99213,Linux Kernel,high,2025-06-04T01:43:00Z,,open,agent
+VF-700629,AST-40114,CVE-2026-83380,Oracle Java SE,medium,2025-12-30T04:30:00Z,,open,credentialed
+VF-700630,AST-40114,CVE-2026-74884,OpenSSL,high,2025-06-23T04:53:00Z,2025-07-31T04:53:00Z,remediated,credentialed
+VF-700631,AST-40114,CVE-2023-51767,OpenSSH,high,2025-08-07T01:11:00Z,,open,credentialed
+VF-700632,AST-40114,CVE-2026-29146,Apache Tomcat,high,2026-05-26T04:12:00Z,,open,agent
+VF-700633,AST-40114,CVE-2026-91333,Oracle Java SE,low,2026-08-22T01:13:00Z,2026-08-31T01:13:00Z,remediated,agent
+VF-700634,AST-40114,CVE-2024-33663,OpenSSH,medium,2025-02-25T01:31:00Z,,open,credentialed
+VF-700635,AST-40114,CVE-2026-106583,OpenSSH,low,2026-09-30T03:27:00Z,,open,agent
+VF-700636,AST-40115,CVE-2026-53556,PostgreSQL,medium,2026-10-24T05:41:00Z,,open,agent
+VF-700637,AST-40115,CVE-2023-34981,Apache Tomcat,high,2026-04-09T01:45:00Z,2026-08-07T01:45:00Z,remediated,credentialed
+VF-700638,AST-40116,CVE-2026-86464,PostgreSQL,critical,2026-07-10T01:02:00Z,,open,credentialed
+VF-700639,AST-40116,CVE-2026-77756,Apache Tomcat,low,2025-07-18T03:02:00Z,2025-07-23T03:02:00Z,remediated,credentialed
+VF-700640,AST-40116,CVE-2026-99177,Linux Kernel,high,2025-10-20T03:20:00Z,2026-01-23T03:20:00Z,remediated,credentialed
+VF-700641,AST-40116,CVE-2016-10010,OpenSSH,high,2026-03-19T05:03:00Z,,open,agent
+VF-700642,AST-40116,CVE-2026-50229,Apache Tomcat,medium,2026-09-14T04:13:00Z,,accepted_risk,credentialed
+VF-700643,AST-40116,CVE-2026-99136,Linux Kernel,high,2025-04-06T05:59:00Z,2025-06-23T05:59:00Z,remediated,credentialed
+VF-700644,AST-40116,CVE-2026-14678,PostgreSQL,medium,2025-09-07T02:28:00Z,2025-10-05T02:28:00Z,remediated,credentialed
+VF-700645,AST-40117,CVE-2026-83534,PostgreSQL,medium,2025-12-25T05:38:00Z,,open,agent
+VF-700646,AST-40117,CVE-2026-99142,Linux Kernel,high,2025-11-18T04:19:00Z,2026-01-17T04:19:00Z,remediated,agent
+VF-700647,AST-40117,CVE-2026-99148,Linux Kernel,high,2026-10-14T05:48:00Z,,open,agent
+VF-700648,AST-40117,CVE-2023-41081,Apache Tomcat,high,2026-02-10T01:58:00Z,,open,credentialed
+VF-700649,AST-40118,CVE-2026-60439,Oracle Java SE,high,2026-05-05T04:10:00Z,2026-06-11T04:10:00Z,remediated,credentialed
+VF-700650,AST-40118,CVE-2026-55239,PostgreSQL,high,2025-02-08T02:43:00Z,2025-02-19T02:43:00Z,remediated,credentialed
+VF-700651,AST-40118,CVE-2026-107315,PostgreSQL,medium,2025-04-04T02:39:00Z,,open,credentialed
+VF-700652,AST-40118,CVE-2026-96883,PostgreSQL,high,2026-02-12T02:29:00Z,,open,credentialed
+VF-700653,AST-40118,CVE-2026-80353,Apache Tomcat,high,2025-09-10T05:59:00Z,,open,credentialed
+VF-700654,AST-40118,CVE-2026-99218,Linux Kernel,high,2026-02-12T02:40:00Z,,open,credentialed
+VF-700655,AST-40118,CVE-2026-18798,OpenSSL,high,2026-05-07T01:53:00Z,,open,credentialed
+VF-700656,AST-40119,CVE-2026-99237,Linux Kernel,high,2026-04-05T04:16:00Z,2026-06-15T04:16:00Z,remediated,credentialed
+VF-700657,AST-40119,CVE-2026-99231,Linux Kernel,high,2025-06-13T03:53:00Z,,open,agent
+VF-700658,AST-40119,CVE-2026-99152,Linux Kernel,high,2025-11-02T02:59:00Z,2026-01-25T02:59:00Z,remediated,credentialed
+VF-700659,AST-40119,CVE-2026-73581,OpenSSL,medium,2026-05-05T04:18:00Z,2026-06-21T04:18:00Z,remediated,credentialed
+VF-700660,AST-40119,CVE-2024-39894,OpenSSH,high,2026-03-08T04:00:00Z,,accepted_risk,agent
+VF-700661,AST-40120,CVE-2025-61985,OpenSSH,low,2026-04-19T01:27:00Z,2026-05-01T01:27:00Z,remediated,credentialed
+VF-700662,AST-40120,CVE-2026-74871,OpenSSL,medium,2025-05-02T01:50:00Z,2025-08-06T01:50:00Z,remediated,agent
+VF-700663,AST-40120,CVE-2026-60164,Oracle Java SE,low,2025-04-01T04:55:00Z,,open,agent
+VF-700664,AST-40120,CVE-2026-101296,Apache Tomcat,critical,2026-10-09T05:56:00Z,,open,agent
+VF-700665,AST-40120,CVE-2026-74885,OpenSSL,low,2025-09-03T04:48:00Z,,open,agent
+VF-700666,AST-40120,CVE-2026-91403,Oracle Java SE,critical,2026-01-27T02:54:00Z,,open,credentialed
+VF-700667,AST-40120,CVE-2025-55668,Apache Tomcat,medium,2026-08-08T05:00:00Z,,open,agent
+VF-700668,AST-40121,CVE-2026-48528,PostgreSQL,critical,2025-07-06T01:00:00Z,,open,agent
+VF-700669,AST-40121,CVE-2026-81696,OpenSSL,low,2025-03-15T01:01:00Z,2025-04-07T01:01:00Z,remediated,agent
+VF-700670,AST-40121,CVE-2026-78437,Apache Tomcat,high,2026-02-13T03:40:00Z,2026-05-11T03:40:00Z,remediated,agent
+VF-700671,AST-40121,CVE-2026-99164,Linux Kernel,high,2026-03-02T05:35:00Z,,open,agent
+VF-700672,AST-40121,CVE-2026-99163,Linux Kernel,high,2026-01-22T04:04:00Z,,open,credentialed
+VF-700673,AST-40121,CVE-2026-60526,Oracle Java SE,medium,2025-10-28T02:57:00Z,2025-12-13T02:57:00Z,remediated,agent
+VF-700674,AST-40122,CVE-2026-99152,Linux Kernel,high,2025-03-31T02:01:00Z,,open,credentialed
+VF-700675,AST-40122,CVE-2026-59640,Oracle Java SE,medium,2025-03-29T03:24:00Z,2025-07-16T03:24:00Z,remediated,credentialed
+VF-700676,AST-40122,CVE-2026-99216,Linux Kernel,high,2025-03-26T03:35:00Z,2025-04-07T03:35:00Z,remediated,credentialed
+VF-700677,AST-40122,CVE-2026-74891,OpenSSL,critical,2026-08-29T03:02:00Z,2026-10-14T03:02:00Z,remediated,credentialed
+VF-700678,AST-40122,CVE-2026-81717,OpenSSL,low,2026-02-25T03:30:00Z,,open,credentialed
+VF-700679,AST-40122,CVE-2026-50229,Apache Tomcat,medium,2026-07-23T04:06:00Z,2026-10-30T04:06:00Z,remediated,agent
+VF-700680,AST-40123,CVE-2026-105619,PostgreSQL,medium,2025-03-10T05:35:00Z,2025-04-29T05:35:00Z,remediated,credentialed
+VF-700681,AST-40123,CVE-2026-99153,Linux Kernel,critical,2025-04-04T02:37:00Z,2025-06-12T02:37:00Z,remediated,credentialed
+VF-700682,AST-40123,CVE-2026-83380,Oracle Java SE,medium,2026-06-05T02:39:00Z,2026-09-27T02:39:00Z,remediated,agent
+VF-700683,AST-40123,CVE-2026-55769,PostgreSQL,critical,2026-08-05T03:46:00Z,2026-10-19T03:46:00Z,remediated,agent
+VF-700684,AST-40123,CVE-2026-99239,Linux Kernel,high,2026-01-21T04:27:00Z,2026-02-07T04:27:00Z,remediated,credentialed
+VF-700685,AST-40123,CVE-2026-61822,PostgreSQL,medium,2026-07-26T02:40:00Z,2026-08-05T02:40:00Z,remediated,agent
+VF-700686,AST-40124,CVE-2026-60166,Oracle Java SE,low,2026-03-04T01:07:00Z,2026-04-07T01:07:00Z,remediated,credentialed
+VF-700687,AST-40124,CVE-2026-99167,Linux Kernel,high,2025-03-07T02:13:00Z,,open,credentialed
+VF-700688,AST-40124,CVE-2026-47034,Oracle Java SE,low,2026-08-19T04:25:00Z,,open,agent
+VF-700689,AST-40124,CVE-2026-85388,PostgreSQL,high,2025-11-16T04:53:00Z,2026-03-06T04:53:00Z,remediated,credentialed
+VF-700690,AST-40124,CVE-2022-42252,Apache Tomcat,high,2025-12-21T04:32:00Z,2026-01-10T04:32:00Z,remediated,credentialed
+VF-700691,AST-40124,CVE-2026-87016,PostgreSQL,high,2025-10-15T04:30:00Z,2025-12-18T04:30:00Z,remediated,agent
+VF-700692,AST-40125,CVE-2016-20026,Apache Tomcat,critical,2026-06-27T03:51:00Z,2026-10-15T03:51:00Z,remediated,credentialed
+VF-700693,AST-40125,CVE-2026-110182,PostgreSQL,medium,2026-10-19T01:13:00Z,,open,credentialed
+VF-700694,AST-40125,CVE-2026-99154,Linux Kernel,critical,2026-03-23T02:24:00Z,2026-05-06T02:24:00Z,remediated,agent
+VF-700695,AST-40125,CVE-2026-47027,Oracle Java SE,medium,2025-07-08T05:50:00Z,2025-09-11T05:50:00Z,remediated,agent
+VF-700696,AST-40126,CVE-2026-41447,OpenSSL,high,2026-07-30T05:29:00Z,2026-09-20T05:29:00Z,remediated,credentialed
+VF-700697,AST-40126,CVE-2017-15906,OpenSSH,medium,2026-03-11T03:43:00Z,,open,agent
+VF-700698,AST-40127,CVE-2026-86246,Apache Tomcat,critical,2026-10-20T05:10:00Z,,open,credentialed
+VF-700699,AST-40127,CVE-2018-20685,OpenSSH,medium,2025-08-02T02:56:00Z,,open,agent
+VF-700700,AST-40128,CVE-2026-63072,OpenSSL,high,2026-05-21T05:17:00Z,,open,agent
+VF-700701,AST-40128,CVE-2026-99224,Linux Kernel,high,2026-05-09T05:53:00Z,2026-07-09T05:53:00Z,remediated,credentialed
+VF-700702,AST-40128,CVE-2026-87367,Oracle Java SE,low,2026-04-26T02:44:00Z,,open,credentialed
+VF-700703,AST-40128,CVE-2026-99177,Linux Kernel,high,2026-07-25T03:55:00Z,2026-10-13T03:55:00Z,remediated,credentialed
+VF-700704,AST-40128,CVE-2026-34282,Oracle Java SE,high,2026-02-18T02:20:00Z,2026-03-09T02:20:00Z,remediated,credentialed
+VF-700705,AST-40128,CVE-2026-54711,PostgreSQL,low,2026-02-08T01:34:00Z,2026-05-22T01:34:00Z,remediated,agent
+VF-700706,AST-40128,CVE-2025-61984,OpenSSH,low,2025-10-02T05:43:00Z,2025-10-17T05:43:00Z,remediated,credentialed
+VF-700707,AST-40129,CVE-2026-96538,PostgreSQL,high,2026-09-03T02:59:00Z,2026-10-02T02:59:00Z,remediated,credentialed
+VF-700708,AST-40129,CVE-2026-83400,Oracle Java SE,medium,2025-06-06T02:40:00Z,,open,credentialed
+VF-700709,AST-40130,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-08-14T04:12:00Z,,open,agent
+VF-700710,AST-40130,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-10-04T03:43:00Z,,open,credentialed
+VF-700711,AST-40130,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-10-14T05:50:00Z,2025-11-30T05:50:00Z,remediated,agent
+VF-700712,AST-40130,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-04-01T05:45:00Z,,open,credentialed
+VF-700713,AST-40130,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-10-28T01:56:00Z,2025-11-02T01:56:00Z,remediated,agent
+VF-700714,AST-40131,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-07-11T01:05:00Z,,open,credentialed
+VF-700715,AST-40131,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-06-22T04:40:00Z,,open,credentialed
+VF-700716,AST-40132,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-01-16T02:23:00Z,2026-03-07T02:23:00Z,remediated,agent
+VF-700717,AST-40132,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-09-06T01:04:00Z,2025-12-28T01:04:00Z,remediated,credentialed
+VF-700718,AST-40132,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-04-30T04:00:00Z,,open,credentialed
+VF-700719,AST-40132,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-02-22T05:00:00Z,,open,credentialed
+VF-700720,AST-40132,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-06-20T05:11:00Z,2026-09-04T05:11:00Z,remediated,credentialed
+VF-700721,AST-40132,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-04-09T05:08:00Z,2026-07-20T05:08:00Z,remediated,credentialed
+VF-700722,AST-40133,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-07-23T03:57:00Z,,open,credentialed
+VF-700723,AST-40133,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-05-25T01:05:00Z,2025-08-17T01:05:00Z,remediated,credentialed
+VF-700724,AST-40133,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-03-21T05:39:00Z,,open,credentialed
+VF-700725,AST-40134,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-07-28T04:08:00Z,2025-10-27T04:08:00Z,remediated,credentialed
+VF-700726,AST-40134,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-02-28T04:25:00Z,2025-03-28T04:25:00Z,remediated,credentialed
+VF-700727,AST-40134,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-12-11T02:04:00Z,2025-12-25T02:04:00Z,remediated,agent
+VF-700728,AST-40134,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-02-28T02:44:00Z,2026-03-08T02:44:00Z,remediated,agent
+VF-700729,AST-40134,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-10-10T01:34:00Z,2026-10-21T01:34:00Z,remediated,agent
+VF-700730,AST-40134,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-04-30T02:10:00Z,2025-05-13T02:10:00Z,remediated,credentialed
+VF-700731,AST-40134,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-03-17T03:02:00Z,,open,credentialed
+VF-700732,AST-40135,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-02-20T02:21:00Z,2026-05-14T02:21:00Z,remediated,agent
+VF-700733,AST-40135,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-10-02T01:46:00Z,,open,credentialed
+VF-700734,AST-40135,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-09-24T04:22:00Z,,open,credentialed
+VF-700735,AST-40135,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-07-03T03:48:00Z,,open,agent
+VF-700736,AST-40136,CVE-2026-99238,Linux Kernel,high,2026-09-02T01:47:00Z,2026-09-10T01:47:00Z,remediated,credentialed
+VF-700737,AST-40136,CVE-2026-61788,PostgreSQL,high,2025-03-20T03:40:00Z,,open,credentialed
+VF-700738,AST-40136,CVE-2016-6515,OpenSSH,high,2025-08-17T04:17:00Z,,open,agent
+VF-700739,AST-40136,CVE-2026-104947,PostgreSQL,medium,2026-09-08T02:15:00Z,2026-11-01T02:15:00Z,remediated,credentialed
+VF-700740,AST-40136,CVE-2020-14145,OpenSSH,medium,2025-03-30T04:20:00Z,2025-05-16T04:20:00Z,remediated,credentialed
+VF-700741,AST-40136,CVE-2026-15742,PostgreSQL,high,2026-01-17T01:11:00Z,,open,agent
+VF-700742,AST-40137,CVE-2026-72708,PostgreSQL,high,2025-08-12T01:43:00Z,2025-11-02T01:43:00Z,remediated,credentialed
+VF-700743,AST-40137,CVE-2026-61819,PostgreSQL,high,2026-09-14T01:53:00Z,,open,credentialed
+VF-700744,AST-40138,CVE-2026-73069,PostgreSQL,critical,2025-04-13T03:16:00Z,,open,credentialed
+VF-700745,AST-40138,CVE-2026-83754,OpenSSH,high,2025-09-04T01:07:00Z,,open,agent
+VF-700746,AST-40138,CVE-2026-99154,Linux Kernel,critical,2025-07-14T05:22:00Z,2025-07-18T05:22:00Z,remediated,credentialed
+VF-700747,AST-40139,CVE-2026-99224,Linux Kernel,high,2026-05-21T05:32:00Z,2026-05-24T05:32:00Z,remediated,credentialed
+VF-700748,AST-40139,CVE-2026-55654,OpenSSH,low,2025-10-09T05:39:00Z,,open,credentialed
+VF-700749,AST-40139,CVE-2026-99216,Linux Kernel,high,2026-08-18T04:37:00Z,,open,agent
+VF-700750,AST-40139,CVE-2026-53556,PostgreSQL,medium,2025-06-17T03:30:00Z,2025-09-13T03:30:00Z,remediated,credentialed
+VF-700751,AST-40139,CVE-2026-47829,OpenSSH,high,2025-08-30T05:03:00Z,2025-11-22T05:03:00Z,remediated,credentialed
+VF-700752,AST-40139,CVE-2026-112197,PostgreSQL,critical,2025-11-24T01:18:00Z,,open,credentialed
+VF-700753,AST-40139,CVE-2026-83923,OpenSSH,high,2025-10-15T02:27:00Z,2025-10-20T02:27:00Z,remediated,credentialed
+VF-700754,AST-40139,CVE-2026-106555,OpenSSH,low,2025-12-09T05:49:00Z,2026-03-31T05:49:00Z,remediated,credentialed
+VF-700755,AST-40140,CVE-2026-6470,PostgreSQL,medium,2025-12-13T05:26:00Z,,open,agent
+VF-700756,AST-40140,CVE-2026-99237,Linux Kernel,high,2025-08-30T01:03:00Z,,open,credentialed
+VF-700757,AST-40140,CVE-2026-99235,Linux Kernel,high,2025-07-26T03:44:00Z,2025-11-21T03:44:00Z,remediated,credentialed
+VF-700758,AST-40140,CVE-2023-51385,OpenSSH,medium,2025-08-15T03:24:00Z,2025-11-14T03:24:00Z,remediated,credentialed
+VF-700759,AST-40141,CVE-2026-35388,OpenSSH,low,2026-10-09T05:11:00Z,,open,credentialed
+VF-700760,AST-40141,CVE-2016-0777,OpenSSH,medium,2025-03-17T02:59:00Z,2025-07-10T02:59:00Z,remediated,credentialed
+VF-700761,AST-40141,CVE-2026-99177,Linux Kernel,high,2026-01-30T03:20:00Z,,open,credentialed
+VF-700762,AST-40141,CVE-2026-99236,Linux Kernel,high,2025-12-13T01:50:00Z,2026-02-08T01:50:00Z,remediated,agent
+VF-700763,AST-40142,CVE-2026-107315,PostgreSQL,medium,2026-02-18T01:35:00Z,2026-05-30T01:35:00Z,remediated,credentialed
+VF-700764,AST-40142,CVE-2026-99131,Linux Kernel,high,2025-04-15T03:18:00Z,2025-07-25T03:18:00Z,remediated,agent
+VF-700765,AST-40142,CVE-2026-99131,Linux Kernel,high,2025-08-03T04:42:00Z,2025-10-18T04:42:00Z,remediated,agent
+VF-700766,AST-40143,CVE-2026-118593,Linux Kernel,medium,2026-05-20T01:52:00Z,2026-09-12T01:52:00Z,remediated,agent
+VF-700767,AST-40143,CVE-2026-99154,Linux Kernel,critical,2026-04-07T03:58:00Z,,open,agent
+VF-700768,AST-40143,CVE-2023-28531,OpenSSH,critical,2025-09-17T03:34:00Z,,open,agent
+VF-700769,AST-40143,CVE-2025-48416,OpenSSH,high,2026-01-18T04:18:00Z,2026-03-16T04:18:00Z,remediated,credentialed
+VF-700770,AST-40144,CVE-2026-99170,Linux Kernel,high,2025-04-24T02:26:00Z,2025-06-10T02:26:00Z,remediated,credentialed
+VF-700771,AST-40144,CVE-2026-6471,PostgreSQL,high,2025-04-22T04:27:00Z,2025-07-21T04:27:00Z,remediated,credentialed
+VF-700772,AST-40144,CVE-2026-100612,PostgreSQL,high,2025-10-26T03:16:00Z,2026-01-29T03:16:00Z,remediated,credentialed
+VF-700773,AST-40144,CVE-2026-105620,PostgreSQL,medium,2025-08-04T01:43:00Z,,open,agent
+VF-700774,AST-40144,CVE-2020-15778,OpenSSH,high,2025-10-18T04:21:00Z,2025-12-09T04:21:00Z,remediated,credentialed
+VF-700775,AST-40145,CVE-2026-14663,PostgreSQL,medium,2026-05-15T02:56:00Z,2026-07-21T02:56:00Z,remediated,agent
+VF-700776,AST-40145,CVE-2026-14679,PostgreSQL,high,2025-06-28T05:51:00Z,2025-07-07T05:51:00Z,remediated,credentialed
+VF-700777,AST-40145,CVE-2026-70163,OpenSSH,high,2025-08-19T05:22:00Z,2025-12-17T05:22:00Z,remediated,credentialed
+VF-700778,AST-40145,CVE-2026-61819,PostgreSQL,high,2026-04-20T01:04:00Z,,open,credentialed
+VF-700779,AST-40145,CVE-2026-55653,OpenSSH,medium,2025-05-27T04:41:00Z,,open,agent
+VF-700780,AST-40145,CVE-2026-99231,Linux Kernel,high,2025-10-13T03:08:00Z,2026-02-04T03:08:00Z,remediated,agent
+VF-700781,AST-40146,CVE-2026-99142,Linux Kernel,high,2025-01-29T04:15:00Z,,accepted_risk,agent
+VF-700782,AST-40146,CVE-2026-75132,PostgreSQL,medium,2026-08-24T03:02:00Z,2026-09-14T03:02:00Z,remediated,agent
+VF-700783,AST-40146,CVE-2026-99143,Linux Kernel,high,2026-10-20T05:56:00Z,2026-10-29T05:56:00Z,remediated,credentialed
+VF-700784,AST-40146,CVE-2024-6409,OpenSSH,high,2025-07-09T05:43:00Z,2025-10-18T05:43:00Z,remediated,agent
+VF-700785,AST-40146,CVE-2026-63120,PostgreSQL,high,2026-08-07T02:43:00Z,2026-08-30T02:43:00Z,remediated,credentialed
+VF-700786,AST-40146,CVE-2024-7589,OpenSSH,high,2026-03-31T02:49:00Z,2026-06-19T02:49:00Z,remediated,credentialed
+VF-700787,AST-40147,CVE-2026-14663,PostgreSQL,medium,2026-04-16T01:32:00Z,,open,credentialed
+VF-700788,AST-40147,CVE-2026-105614,PostgreSQL,medium,2026-04-26T05:23:00Z,2026-08-20T05:23:00Z,remediated,agent
+VF-700789,AST-40147,CVE-2026-19475,PostgreSQL,medium,2026-03-29T02:53:00Z,,open,credentialed
+VF-700790,AST-40147,CVE-2026-83871,OpenSSH,high,2025-03-05T05:16:00Z,2025-04-28T05:16:00Z,remediated,credentialed
+VF-700791,AST-40147,CVE-2026-61820,PostgreSQL,high,2025-03-01T01:26:00Z,,open,credentialed
+VF-700792,AST-40147,CVE-2026-55650,PostgreSQL,medium,2025-05-30T01:47:00Z,2025-09-13T01:47:00Z,remediated,credentialed
+VF-700793,AST-40148,CVE-2026-99231,Linux Kernel,high,2026-08-20T02:13:00Z,,open,credentialed
+VF-700794,AST-40148,CVE-2026-91164,PostgreSQL,medium,2025-04-15T01:02:00Z,2025-05-25T01:02:00Z,remediated,credentialed
+VF-700795,AST-40148,CVE-2026-113666,PostgreSQL,high,2026-01-19T05:43:00Z,,open,credentialed
+VF-700796,AST-40148,CVE-2026-102639,PostgreSQL,medium,2025-10-17T02:05:00Z,2026-01-08T02:05:00Z,remediated,credentialed
+VF-700797,AST-40148,CVE-2026-99227,Linux Kernel,high,2025-06-16T01:34:00Z,2025-10-05T01:34:00Z,remediated,credentialed
+VF-700798,AST-40149,CVE-2026-99237,Linux Kernel,high,2026-01-17T02:30:00Z,,open,credentialed
+VF-700799,AST-40149,CVE-2026-99164,Linux Kernel,high,2026-02-07T02:36:00Z,,open,credentialed
+VF-700800,AST-40149,CVE-2026-99163,Linux Kernel,high,2026-10-16T02:23:00Z,,open,agent
+VF-700801,AST-40149,CVE-2025-61985,OpenSSH,low,2026-04-16T01:44:00Z,2026-06-16T01:44:00Z,remediated,credentialed
+VF-700802,AST-40149,CVE-2026-99153,Linux Kernel,critical,2025-03-27T04:17:00Z,,open,credentialed
+VF-700803,AST-40149,CVE-2026-102639,PostgreSQL,medium,2025-03-25T01:59:00Z,2025-04-13T01:59:00Z,remediated,credentialed
+VF-700804,AST-40149,CVE-2026-55650,PostgreSQL,medium,2026-10-06T05:22:00Z,,accepted_risk,credentialed
+VF-700805,AST-40149,CVE-2026-99163,Linux Kernel,high,2026-03-16T01:05:00Z,2026-03-23T01:05:00Z,remediated,agent
+VF-700806,AST-40150,CVE-2021-31580,OpenSSH,high,2025-10-07T03:08:00Z,2026-01-31T03:08:00Z,remediated,credentialed
+VF-700807,AST-40150,CVE-2026-63330,PostgreSQL,high,2026-03-24T02:08:00Z,,open,credentialed
+VF-700808,AST-40150,CVE-2026-99154,Linux Kernel,critical,2025-08-20T02:14:00Z,2025-11-10T02:14:00Z,remediated,credentialed
+VF-700809,AST-40150,CVE-2026-99167,Linux Kernel,high,2026-03-31T01:52:00Z,,open,credentialed
+VF-700810,AST-40150,CVE-2026-47829,OpenSSH,high,2025-08-29T01:56:00Z,2025-09-19T01:56:00Z,remediated,credentialed
+VF-700811,AST-40150,CVE-2026-99131,Linux Kernel,high,2025-08-15T05:10:00Z,,open,agent
+VF-700812,AST-40150,CVE-2026-35414,OpenSSH,medium,2026-04-15T02:15:00Z,,open,credentialed
+VF-700813,AST-40150,CVE-2026-118593,Linux Kernel,medium,2025-05-04T04:50:00Z,2025-08-08T04:50:00Z,remediated,agent
+VF-700814,AST-40151,CVE-2026-106555,OpenSSH,low,2025-02-27T03:20:00Z,2025-04-02T03:20:00Z,remediated,credentialed
+VF-700815,AST-40151,CVE-2026-19754,PostgreSQL,high,2026-06-21T02:40:00Z,2026-10-06T02:40:00Z,remediated,credentialed
+VF-700816,AST-40151,CVE-2016-0778,OpenSSH,high,2025-06-24T02:29:00Z,2025-10-12T02:29:00Z,remediated,agent
+VF-700817,AST-40151,CVE-2026-99203,Linux Kernel,high,2025-09-12T02:08:00Z,,open,credentialed
+VF-700818,AST-40151,CVE-2018-20685,OpenSSH,medium,2026-06-09T03:35:00Z,2026-07-20T03:35:00Z,remediated,credentialed
+VF-700819,AST-40151,CVE-2026-99233,Linux Kernel,high,2025-11-19T02:16:00Z,2026-03-18T02:16:00Z,remediated,agent
+VF-700820,AST-40152,CVE-2026-17508,OpenSSH,medium,2026-02-27T04:46:00Z,2026-03-24T04:46:00Z,remediated,credentialed
+VF-700821,AST-40152,CVE-2016-3115,OpenSSH,medium,2025-07-16T03:42:00Z,2025-09-04T03:42:00Z,remediated,credentialed
+VF-700822,AST-40152,CVE-2026-63645,PostgreSQL,high,2026-03-12T03:37:00Z,2026-06-22T03:37:00Z,remediated,agent
+VF-700823,AST-40152,CVE-2026-88157,OpenSSH,high,2025-11-13T03:09:00Z,2026-02-22T03:09:00Z,remediated,agent
+VF-700824,AST-40152,CVE-2019-6109,OpenSSH,medium,2026-04-29T04:39:00Z,2026-05-10T04:39:00Z,remediated,agent
+VF-700825,AST-40152,CVE-2026-106552,OpenSSH,medium,2025-11-27T01:19:00Z,2026-02-18T01:19:00Z,remediated,agent
+VF-700826,AST-40153,CVE-2026-99143,Linux Kernel,high,2025-03-25T02:03:00Z,,open,agent
+VF-700827,AST-40153,CVE-2026-106584,OpenSSH,low,2025-12-26T04:08:00Z,,open,agent
+VF-700828,AST-40154,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-05-21T01:38:00Z,,accepted_risk,credentialed
+VF-700829,AST-40154,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-07-20T01:01:00Z,,open,agent
+VF-700830,AST-40154,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-05-12T04:51:00Z,2026-08-21T04:51:00Z,remediated,agent
+VF-700831,AST-40155,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-03-23T05:37:00Z,2025-05-05T05:37:00Z,remediated,agent
+VF-700832,AST-40155,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-08-03T05:12:00Z,2025-09-05T05:12:00Z,remediated,credentialed
+VF-700833,AST-40155,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-11-22T05:40:00Z,,open,credentialed
+VF-700834,AST-40155,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-12-16T02:16:00Z,2026-03-26T02:16:00Z,remediated,credentialed
+VF-700835,AST-40155,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-04-15T03:23:00Z,,open,agent
+VF-700836,AST-40155,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-08-04T04:33:00Z,2025-08-28T04:33:00Z,remediated,agent
+VF-700837,AST-40155,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-10-11T04:07:00Z,2025-11-11T04:07:00Z,remediated,credentialed
+VF-700838,AST-40155,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-07-26T03:56:00Z,2026-07-31T03:56:00Z,remediated,agent
+VF-700839,AST-40156,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-10-02T04:34:00Z,,open,credentialed
+VF-700840,AST-40156,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-03-13T04:08:00Z,,open,credentialed
+VF-700841,AST-40156,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-12-21T03:03:00Z,,open,credentialed
+VF-700842,AST-40156,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-09-28T02:11:00Z,,open,agent
+VF-700843,AST-40157,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-08-21T01:50:00Z,,open,credentialed
+VF-700844,AST-40157,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-01-21T03:55:00Z,2026-03-18T03:55:00Z,remediated,credentialed
+VF-700845,AST-40157,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-06-17T04:25:00Z,,open,credentialed
+VF-700846,AST-40157,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-06-21T01:04:00Z,,accepted_risk,credentialed
+VF-700847,AST-40158,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-10-09T02:08:00Z,2025-11-19T02:08:00Z,remediated,credentialed
+VF-700848,AST-40158,CVE-2022-45141,Microsoft Windows Server 2022,critical,2026-07-19T04:51:00Z,2026-10-01T04:51:00Z,remediated,agent
+VF-700849,AST-40159,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-03-15T02:31:00Z,,open,credentialed
+VF-700850,AST-40159,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-10-06T05:57:00Z,,open,credentialed
+VF-700851,AST-40159,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-06-04T03:47:00Z,,accepted_risk,credentialed
+VF-700852,AST-40159,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-06-30T04:03:00Z,,open,credentialed
+VF-700853,AST-40159,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-05-12T02:02:00Z,2025-08-10T02:02:00Z,remediated,credentialed
+VF-700854,AST-40159,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-07-14T02:28:00Z,2025-08-19T02:28:00Z,remediated,credentialed
+VF-700855,AST-40160,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-06-16T05:03:00Z,,open,agent
+VF-700856,AST-40160,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-01-20T05:06:00Z,,open,credentialed
+VF-700857,AST-40160,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-01-10T03:39:00Z,2026-04-16T03:39:00Z,remediated,credentialed
+VF-700858,AST-40160,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-05-21T01:57:00Z,2025-06-01T01:57:00Z,remediated,credentialed
+VF-700859,AST-40160,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-03-24T05:35:00Z,2026-06-08T05:35:00Z,remediated,credentialed
+VF-700860,AST-40161,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-09-04T02:17:00Z,,open,credentialed
+VF-700861,AST-40161,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-04-15T01:00:00Z,2025-08-13T01:00:00Z,remediated,credentialed
+VF-700862,AST-40161,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-01-15T05:18:00Z,2026-02-19T05:18:00Z,remediated,credentialed
+VF-700863,AST-40161,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-03-17T05:22:00Z,,open,credentialed
+VF-700864,AST-40161,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-02-08T05:19:00Z,2025-03-19T05:19:00Z,remediated,agent
+VF-700865,AST-40161,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-05-20T03:57:00Z,2026-08-28T03:57:00Z,remediated,agent
+VF-700866,AST-40161,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-12-06T02:58:00Z,2026-03-24T02:58:00Z,remediated,credentialed
+VF-700867,AST-40161,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-05-10T05:57:00Z,2026-06-04T05:57:00Z,remediated,credentialed
+VF-700868,AST-40162,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-11-06T03:51:00Z,,open,credentialed
+VF-700869,AST-40162,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-07-24T04:36:00Z,,open,credentialed
+VF-700870,AST-40162,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-10-15T04:56:00Z,,open,credentialed
+VF-700871,AST-40162,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-04-01T01:27:00Z,,open,credentialed
+VF-700872,AST-40162,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-07-24T03:11:00Z,2025-08-31T03:11:00Z,remediated,credentialed
+VF-700873,AST-40162,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-01-04T01:45:00Z,,open,credentialed
+VF-700874,AST-40163,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-10-12T04:47:00Z,,open,credentialed
+VF-700875,AST-40163,CVE-2022-45141,Microsoft Windows Server 2022,critical,2025-09-03T03:31:00Z,2025-12-30T03:31:00Z,remediated,credentialed
+VF-700876,AST-40163,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-05-22T03:08:00Z,2025-07-30T03:08:00Z,remediated,credentialed
+VF-700877,AST-40163,CVE-2024-6768,Microsoft Windows Server 2022,medium,2025-06-28T04:39:00Z,,open,credentialed
+VF-700878,AST-40163,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-03-30T01:46:00Z,2025-06-09T01:46:00Z,remediated,agent
+VF-700879,AST-40164,CVE-2024-6769,Microsoft Windows Server 2022,medium,2026-01-24T01:12:00Z,2026-03-10T01:12:00Z,remediated,credentialed
+VF-700880,AST-40164,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-09-19T02:42:00Z,2026-01-13T02:42:00Z,remediated,credentialed
+VF-700881,AST-40164,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-10-10T04:40:00Z,,open,agent
+VF-700882,AST-40164,CVE-2022-32230,Microsoft Windows Server 2022,high,2026-07-31T02:30:00Z,,open,credentialed
+VF-700883,AST-40164,CVE-2024-6769,Microsoft Windows Server 2022,medium,2025-01-27T04:44:00Z,,open,credentialed
+VF-700884,AST-40164,CVE-2024-6768,Microsoft Windows Server 2022,medium,2026-09-14T03:46:00Z,2026-10-05T03:46:00Z,remediated,credentialed
+VF-700885,AST-40165,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-10-20T02:12:00Z,,open,credentialed
+VF-700886,AST-40165,CVE-2022-32230,Microsoft Windows Server 2022,high,2025-10-20T03:34:00Z,2026-02-04T03:34:00Z,remediated,credentialed
+VF-700887,AST-40166,CVE-2026-99152,Linux Kernel,high,2025-08-15T03:56:00Z,2025-11-10T03:56:00Z,remediated,credentialed
+VF-700888,AST-40166,CVE-2015-6563,OpenSSH,medium,2025-02-18T02:49:00Z,2025-04-09T02:49:00Z,remediated,credentialed
+VF-700889,AST-40167,CVE-2015-8325,OpenSSH,high,2025-03-17T04:54:00Z,2025-06-13T04:54:00Z,remediated,credentialed
+VF-700890,AST-40167,CVE-2026-106588,OpenSSH,low,2026-03-20T05:30:00Z,2026-04-10T05:30:00Z,remediated,agent
+VF-700891,AST-40167,CVE-2026-106585,OpenSSH,medium,2026-03-19T03:09:00Z,,open,credentialed
+VF-700892,AST-40168,CVE-2026-99177,Linux Kernel,high,2025-08-02T04:22:00Z,,open,agent
+VF-700893,AST-40168,CVE-2026-99167,Linux Kernel,high,2025-08-08T02:32:00Z,2025-08-28T02:32:00Z,remediated,agent
+VF-700894,AST-40168,CVE-2026-99239,Linux Kernel,high,2025-09-20T02:05:00Z,,open,credentialed
+VF-700895,AST-40168,CVE-2023-48795,OpenSSH,medium,2026-03-03T02:17:00Z,2026-05-07T02:17:00Z,remediated,credentialed
+VF-700896,AST-40168,CVE-2026-99163,Linux Kernel,high,2025-11-10T01:37:00Z,,open,agent
+VF-700897,AST-40168,CVE-2020-15778,OpenSSH,high,2025-11-14T05:43:00Z,,open,agent
+VF-700898,AST-40169,CVE-2026-93964,OpenSSL,medium,2025-07-19T03:13:00Z,,open,credentialed
+VF-700899,AST-40170,CVE-2026-74874,OpenSSL,high,2026-09-10T05:05:00Z,,open,credentialed
+VF-700900,AST-40170,CVE-2026-94029,OpenSSH,medium,2025-02-04T03:12:00Z,,open,agent
+VF-700901,AST-40170,CVE-2023-35812,OpenSSH,medium,2026-04-23T05:07:00Z,2026-08-21T05:07:00Z,remediated,credentialed
+VF-700902,AST-40171,CVE-2024-39894,OpenSSH,high,2025-06-08T02:41:00Z,2025-10-05T02:41:00Z,remediated,credentialed
+VF-700903,AST-40171,CVE-2026-100720,OpenSSL,high,2026-01-07T02:12:00Z,,open,credentialed
+VF-700904,AST-40173,CVE-2020-12062,OpenSSH,high,2025-02-24T01:19:00Z,2025-05-23T01:19:00Z,remediated,credentialed
+VF-700905,AST-40174,CVE-2015-6564,OpenSSH,high,2026-01-30T01:25:00Z,2026-02-14T01:25:00Z,remediated,credentialed
+VF-700906,AST-40174,CVE-2026-57163,OpenSSL,critical,2025-02-15T04:41:00Z,,open,agent
+VF-700907,AST-40175,CVE-2026-74892,OpenSSL,high,2026-02-10T05:13:00Z,2026-02-25T05:13:00Z,remediated,credentialed
+VF-700908,AST-40177,CVE-2026-35189,OpenSSL,medium,2025-03-28T01:46:00Z,2025-06-21T01:46:00Z,remediated,credentialed
+VF-700909,AST-40177,CVE-2026-94140,OpenSSH,critical,2025-12-04T05:04:00Z,2025-12-15T05:04:00Z,remediated,agent
+VF-700910,AST-40178,CVE-2024-38029,OpenSSH,high,2026-03-07T05:45:00Z,,open,credentialed
+VF-700911,AST-40179,CVE-2026-60349,Oracle Java SE,medium,2026-08-17T05:55:00Z,,open,credentialed
+VF-700912,AST-40179,CVE-2026-58286,Microsoft Edge,high,2025-10-08T01:30:00Z,2025-12-07T01:30:00Z,remediated,credentialed
+VF-700913,AST-40180,CVE-2026-56646,Microsoft Edge,medium,2025-03-04T03:48:00Z,2025-03-30T03:48:00Z,remediated,agent
+VF-700914,AST-40180,CVE-2026-58525,Microsoft Edge,high,2025-10-01T01:19:00Z,,open,credentialed
+VF-700915,AST-40181,CVE-2026-91375,Oracle Java SE,medium,2026-07-07T05:00:00Z,2026-08-20T05:00:00Z,remediated,credentialed
+VF-700916,AST-40181,CVE-2026-83020,Oracle Java SE,critical,2026-03-03T01:01:00Z,,open,agent
+VF-700917,AST-40182,CVE-2026-58281,Microsoft Edge,high,2026-05-20T05:28:00Z,,open,credentialed
+VF-700918,AST-40183,CVE-2026-91484,Oracle Java SE,high,2025-12-21T03:00:00Z,,open,agent
+VF-700919,AST-40184,CVE-2026-22016,Oracle Java SE,high,2026-04-04T04:06:00Z,2026-05-17T04:06:00Z,remediated,credentialed
+VF-700920,AST-40185,CVE-2026-47034,Oracle Java SE,low,2026-05-25T04:49:00Z,,accepted_risk,credentialed
+VF-700921,AST-40187,CVE-2026-83169,Oracle Java SE,high,2026-01-10T03:45:00Z,2026-03-22T03:45:00Z,remediated,credentialed
+VF-700922,AST-40187,CVE-2026-47013,Oracle Java SE,medium,2026-02-09T05:29:00Z,2026-02-27T05:29:00Z,remediated,agent
+VF-700923,AST-40188,CVE-2026-60368,Oracle Java SE,high,2025-12-12T03:49:00Z,2026-03-09T03:49:00Z,remediated,credentialed
+VF-700924,AST-40188,CVE-2026-96192,Microsoft Edge,high,2025-02-10T04:50:00Z,2025-05-26T04:50:00Z,remediated,credentialed
+VF-700925,AST-40189,CVE-2026-60366,Oracle Java SE,critical,2025-12-07T02:55:00Z,2026-02-16T02:55:00Z,remediated,credentialed
+VF-700926,AST-40189,CVE-2026-66315,Microsoft Edge,high,2025-03-06T03:25:00Z,2025-04-27T03:25:00Z,remediated,credentialed
+VF-700927,AST-40190,CVE-2026-88090,Microsoft Edge,medium,2025-02-22T01:21:00Z,,open,credentialed
+VF-700928,AST-40191,CVE-2026-47063,Oracle Java SE,high,2025-08-06T01:34:00Z,,open,credentialed
+VF-700929,AST-40193,CVE-2026-22003,Oracle Java SE,medium,2025-10-11T05:46:00Z,,open,credentialed
+VF-700930,AST-40194,CVE-2026-0385,Microsoft Edge,medium,2025-07-24T01:44:00Z,2025-08-10T01:44:00Z,remediated,credentialed
+VF-700931,AST-40195,CVE-2026-47039,Oracle Java SE,medium,2025-12-28T05:40:00Z,2026-04-04T05:40:00Z,remediated,credentialed
+VF-700932,AST-40195,CVE-2026-91461,Oracle Java SE,low,2026-09-15T05:17:00Z,,open,credentialed
+VF-700933,AST-40197,CVE-2026-57987,Microsoft Edge,medium,2026-08-23T02:10:00Z,2026-09-18T02:10:00Z,remediated,credentialed
+VF-700934,AST-40200,CVE-2026-73651,Oracle Java SE,medium,2025-12-29T04:28:00Z,,open,credentialed
+VF-700935,AST-40200,CVE-2026-58288,Microsoft Edge,high,2026-05-10T02:41:00Z,2026-06-11T02:41:00Z,remediated,agent
+VF-700936,AST-40201,CVE-2026-91410,Oracle Java SE,medium,2025-09-30T01:28:00Z,2025-11-16T01:28:00Z,remediated,credentialed
+VF-700937,AST-40201,CVE-2026-70331,Microsoft Edge,medium,2025-12-27T03:07:00Z,2026-04-16T03:07:00Z,remediated,credentialed
+VF-700938,AST-40203,CVE-2026-60373,Oracle Java SE,high,2026-03-14T03:26:00Z,2026-05-20T03:26:00Z,remediated,credentialed
+VF-700939,AST-40205,CVE-2026-58524,Microsoft Edge,medium,2025-04-27T03:36:00Z,2025-07-20T03:36:00Z,remediated,credentialed
+VF-700940,AST-40206,CVE-2026-91332,Oracle Java SE,medium,2025-08-22T05:41:00Z,2025-11-30T05:41:00Z,remediated,credentialed
+VF-700941,AST-40207,CVE-2026-85897,Microsoft Edge,high,2025-03-10T01:55:00Z,2025-04-21T01:55:00Z,remediated,credentialed
+VF-700942,AST-40208,CVE-2026-85890,Microsoft Edge,high,2025-11-19T04:56:00Z,2026-02-04T04:56:00Z,remediated,credentialed
+VF-700943,AST-40208,CVE-2026-58285,Microsoft Edge,high,2026-07-21T04:42:00Z,,open,credentialed
+VF-700944,AST-40209,CVE-2026-85893,Microsoft Edge,high,2025-11-16T05:32:00Z,,open,agent
+VF-700945,AST-40209,CVE-2026-62574,Oracle Java SE,high,2026-07-16T02:54:00Z,,accepted_risk,credentialed
+VF-700946,AST-40210,CVE-2026-91464,Oracle Java SE,medium,2025-07-06T04:23:00Z,2025-07-17T04:23:00Z,remediated,credentialed
+VF-700947,AST-40211,CVE-2026-62574,Oracle Java SE,high,2026-04-15T03:17:00Z,2026-06-09T03:17:00Z,remediated,agent
+VF-700948,AST-40212,CVE-2026-60369,Oracle Java SE,critical,2025-04-13T04:21:00Z,2025-06-29T04:21:00Z,remediated,agent
+VF-700949,AST-40213,CVE-2026-60371,Oracle Java SE,high,2026-05-08T05:15:00Z,,open,agent
+VF-700950,AST-40213,CVE-2026-96203,Microsoft Edge,high,2026-06-06T01:44:00Z,,open,agent
+VF-700951,AST-40214,CVE-2026-60369,Oracle Java SE,critical,2025-10-29T03:37:00Z,,open,credentialed
+VF-700952,AST-40214,CVE-2026-96192,Microsoft Edge,high,2025-05-01T02:12:00Z,2025-08-15T02:12:00Z,remediated,credentialed
+VF-700953,AST-40215,CVE-2026-60439,Oracle Java SE,high,2026-01-26T03:13:00Z,2026-05-15T03:13:00Z,remediated,agent
+VF-700954,AST-40215,CVE-2026-58299,Microsoft Edge,high,2025-04-28T04:04:00Z,2025-05-06T04:04:00Z,remediated,agent
+VF-700955,AST-40217,CVE-2026-58524,Microsoft Edge,medium,2026-05-31T01:34:00Z,,accepted_risk,credentialed
+VF-700956,AST-40217,CVE-2026-83380,Oracle Java SE,medium,2025-03-13T04:36:00Z,,open,credentialed
+VF-700957,AST-40219,CVE-2026-91385,Oracle Java SE,medium,2025-05-22T02:49:00Z,2025-07-11T02:49:00Z,remediated,agent
+VF-700958,AST-40219,CVE-2026-58291,Microsoft Edge,medium,2026-10-12T02:42:00Z,,open,credentialed
+VF-700959,AST-40223,CVE-2026-58295,Microsoft Edge,high,2025-12-23T04:41:00Z,,accepted_risk,credentialed
+VF-700960,AST-40224,CVE-2026-91452,Oracle Java SE,medium,2026-08-13T02:36:00Z,2026-09-20T02:36:00Z,remediated,credentialed
+VF-700961,AST-40226,CVE-2026-91464,Oracle Java SE,medium,2026-03-22T03:32:00Z,2026-04-25T03:32:00Z,remediated,credentialed
+VF-700962,AST-40228,CVE-2026-46917,Oracle Java SE,medium,2026-04-09T04:18:00Z,2026-05-22T04:18:00Z,remediated,agent
+VF-700963,AST-40228,CVE-2026-50521,Microsoft Edge,high,2026-08-02T02:19:00Z,2026-09-23T02:19:00Z,remediated,agent
+VF-700964,AST-40230,CVE-2026-66318,Microsoft Edge,high,2025-12-21T03:25:00Z,2026-01-08T03:25:00Z,remediated,credentialed
+VF-700965,AST-40230,CVE-2026-83020,Oracle Java SE,critical,2026-05-03T02:27:00Z,2026-05-06T02:27:00Z,remediated,credentialed
+VF-700966,AST-40231,CVE-2026-58278,Microsoft Edge,medium,2025-07-02T01:57:00Z,2025-08-25T01:57:00Z,remediated,agent
+VF-700967,AST-40231,CVE-2026-33118,Microsoft Edge,medium,2025-08-23T01:03:00Z,2025-10-27T01:03:00Z,remediated,agent
+VF-700968,AST-40233,CVE-2026-58597,Microsoft Edge,medium,2025-02-07T03:02:00Z,2025-05-02T03:02:00Z,remediated,agent
+VF-700969,AST-40233,CVE-2026-72984,Microsoft Edge,high,2025-07-31T01:51:00Z,,open,agent
+VF-700970,AST-40235,CVE-2026-66316,Microsoft Edge,medium,2025-08-25T05:03:00Z,2025-10-15T05:03:00Z,remediated,agent
+VF-700971,AST-40235,CVE-2026-82996,Oracle Java SE,high,2025-10-01T05:42:00Z,,open,credentialed
+VF-700972,AST-40236,CVE-2026-91615,Oracle Java SE,medium,2025-12-20T05:36:00Z,,open,agent
+VF-700973,AST-40238,CVE-2026-83011,Oracle Java SE,high,2025-01-27T04:16:00Z,2025-02-06T04:16:00Z,remediated,credentialed
+VF-700974,AST-40238,CVE-2026-58289,Microsoft Edge,critical,2026-05-06T05:30:00Z,2026-07-08T05:30:00Z,remediated,credentialed
+VF-700975,AST-40240,CVE-2026-55945,Microsoft Edge,medium,2026-08-17T02:31:00Z,2026-10-20T02:31:00Z,remediated,agent
+VF-700976,AST-40240,CVE-2026-34282,Oracle Java SE,high,2025-06-17T05:24:00Z,2025-07-05T05:24:00Z,remediated,credentialed
+VF-700977,AST-40241,CVE-2026-91403,Oracle Java SE,critical,2026-05-06T01:28:00Z,2026-05-16T01:28:00Z,remediated,agent
+VF-700978,AST-40241,CVE-2026-91380,Oracle Java SE,medium,2026-09-19T01:48:00Z,,open,agent
+VF-700979,AST-40242,CVE-2026-87255,Oracle Java SE,low,2026-01-14T03:13:00Z,2026-05-01T03:13:00Z,remediated,credentialed
+VF-700980,AST-40242,CVE-2026-66315,Microsoft Edge,high,2025-02-28T04:24:00Z,,open,credentialed
+VF-700981,AST-40243,CVE-2026-70341,Microsoft Edge,high,2025-02-20T05:01:00Z,2025-05-07T05:01:00Z,remediated,credentialed
+VF-700982,AST-40245,CVE-2026-83380,Oracle Java SE,medium,2025-12-19T05:35:00Z,2026-03-28T05:35:00Z,remediated,credentialed
+VF-700983,AST-40246,CVE-2026-96203,Microsoft Edge,high,2025-07-28T01:07:00Z,,open,credentialed
+VF-700984,AST-40248,CVE-2026-58291,Microsoft Edge,medium,2026-01-22T01:49:00Z,2026-03-26T01:49:00Z,remediated,credentialed
+VF-700985,AST-40249,CVE-2026-57992,Microsoft Edge,high,2026-08-08T02:53:00Z,2026-10-03T02:53:00Z,remediated,credentialed
+VF-700986,AST-40251,CVE-2026-91484,Oracle Java SE,high,2025-04-01T02:49:00Z,,open,credentialed
+VF-700987,AST-40252,CVE-2026-34268,Oracle Java SE,low,2025-03-12T05:32:00Z,,accepted_risk,credentialed
+VF-700988,AST-40253,CVE-2026-91335,Oracle Java SE,low,2026-06-25T03:43:00Z,2026-08-16T03:43:00Z,remediated,credentialed
+VF-700989,AST-40254,CVE-2026-91462,Oracle Java SE,medium,2025-02-23T03:31:00Z,,open,credentialed
+VF-700990,AST-40255,CVE-2026-60526,Oracle Java SE,medium,2025-11-01T05:47:00Z,,open,agent
+VF-700991,AST-40257,CVE-2026-60367,Oracle Java SE,critical,2026-07-10T05:45:00Z,,accepted_risk,credentialed
+VF-700992,AST-40257,CVE-2026-45492,Microsoft Edge,medium,2026-10-09T03:01:00Z,2026-10-27T03:01:00Z,remediated,agent
+VF-700993,AST-40259,CVE-2026-1078,Microsoft Edge,high,2025-08-23T01:22:00Z,2025-10-06T01:22:00Z,remediated,credentialed
+VF-700994,AST-40261,CVE-2026-49211,Oracle Java SE,high,2026-02-05T03:49:00Z,2026-05-20T03:49:00Z,remediated,credentialed
+VF-700995,AST-40263,CVE-2026-58296,Microsoft Edge,high,2025-11-15T05:15:00Z,2026-01-23T05:15:00Z,remediated,credentialed
+VF-700996,AST-40264,CVE-2026-91451,Oracle Java SE,medium,2026-02-06T04:59:00Z,,open,credentialed
+VF-700997,AST-40265,CVE-2026-21975,Oracle Java SE,medium,2025-02-19T03:15:00Z,2025-05-11T03:15:00Z,remediated,agent
+VF-700998,AST-40265,CVE-2026-66310,Microsoft Edge,high,2025-03-29T04:04:00Z,,open,credentialed
+VF-700999,AST-40267,CVE-2026-47034,Oracle Java SE,low,2026-02-16T02:27:00Z,2026-06-04T02:27:00Z,remediated,credentialed
+VF-701000,AST-40267,CVE-2026-0898,Microsoft Edge,critical,2025-04-14T04:04:00Z,2025-05-08T04:04:00Z,remediated,credentialed
+VF-701001,AST-40268,CVE-2026-60370,Oracle Java SE,high,2026-09-11T02:44:00Z,2026-10-28T02:44:00Z,remediated,agent
+VF-701002,AST-40270,CVE-2026-57975,Microsoft Edge,high,2025-01-30T04:52:00Z,2025-02-16T04:52:00Z,remediated,credentialed
+VF-701003,AST-40271,CVE-2026-59640,Oracle Java SE,medium,2025-05-05T03:24:00Z,,open,credentialed
+VF-701004,AST-40271,CVE-2026-88077,Microsoft Edge,high,2025-12-14T04:20:00Z,,open,credentialed
+VF-701005,AST-40272,CVE-2026-83169,Oracle Java SE,high,2025-05-24T02:32:00Z,,open,credentialed
+VF-701006,AST-40274,CVE-2026-47059,Oracle Java SE,low,2026-08-31T04:49:00Z,,open,credentialed
+VF-701007,AST-40274,CVE-2026-87293,Oracle Java SE,medium,2026-08-05T05:34:00Z,,open,agent
+VF-701008,AST-40276,CVE-2026-83374,Oracle Java SE,medium,2026-03-14T02:24:00Z,,open,agent
+VF-701009,AST-40276,CVE-2026-101516,Oracle Java SE,medium,2025-07-23T02:07:00Z,,open,agent
+VF-701010,AST-40277,CVE-2026-22021,Oracle Java SE,medium,2026-02-28T02:09:00Z,,open,credentialed
+VF-701011,AST-40278,CVE-2026-57991,Microsoft Edge,high,2026-10-21T04:11:00Z,,open,agent
+VF-701012,AST-40281,CVE-2026-45489,Microsoft Edge,medium,2025-03-03T01:09:00Z,2025-06-03T01:09:00Z,remediated,agent
+VF-701013,AST-40283,CVE-2026-62765,Microsoft Edge,high,2025-01-12T04:44:00Z,,open,credentialed
+VF-701014,AST-40283,CVE-2026-0391,Microsoft Edge,medium,2025-08-06T03:55:00Z,2025-09-07T03:55:00Z,remediated,credentialed
+VF-701015,AST-40284,CVE-2026-62904,Microsoft Edge,medium,2025-07-04T04:57:00Z,,open,credentialed
+VF-701016,AST-40285,CVE-2026-91400,Oracle Java SE,low,2026-05-20T02:33:00Z,,open,credentialed
+VF-701017,AST-40288,CVE-2026-85892,Microsoft Edge,high,2026-10-18T01:38:00Z,,open,credentialed
+VF-701018,AST-40289,CVE-2026-83831,Microsoft Edge,high,2026-06-27T05:34:00Z,,open,credentialed
+VF-701019,AST-40289,CVE-2026-91332,Oracle Java SE,medium,2025-04-15T01:18:00Z,2025-07-02T01:18:00Z,remediated,credentialed
+VF-701020,AST-40290,CVE-2026-83368,Oracle Java SE,high,2026-06-24T04:51:00Z,2026-10-04T04:51:00Z,remediated,credentialed
+VF-701021,AST-40290,CVE-2026-70309,Microsoft Edge,medium,2026-07-06T05:34:00Z,,open,credentialed
+VF-701022,AST-40291,CVE-2026-58300,Microsoft Edge,medium,2025-09-13T02:50:00Z,,open,credentialed
+VF-701023,AST-40292,CVE-2026-91373,Oracle Java SE,medium,2025-02-08T05:34:00Z,2025-02-23T05:34:00Z,remediated,agent
+VF-701024,AST-40293,CVE-2026-66315,Microsoft Edge,high,2025-08-24T04:49:00Z,2025-11-20T04:49:00Z,remediated,credentialed
+VF-701025,AST-40293,CVE-2026-58294,Microsoft Edge,high,2025-11-25T03:58:00Z,2025-12-19T03:58:00Z,remediated,credentialed
+VF-701026,AST-40294,CVE-2026-91385,Oracle Java SE,medium,2025-11-29T05:01:00Z,,open,agent
+VF-701027,AST-40295,CVE-2026-83020,Oracle Java SE,critical,2026-07-27T04:28:00Z,,open,agent
+VF-701028,AST-40295,CVE-2026-58298,Microsoft Edge,high,2025-08-22T03:25:00Z,,open,credentialed
+VF-701029,AST-40297,CVE-2026-46968,Oracle Java SE,medium,2025-05-31T04:19:00Z,2025-06-03T04:19:00Z,remediated,credentialed
+VF-701030,AST-40297,CVE-2026-91374,Oracle Java SE,medium,2026-03-18T01:24:00Z,,open,credentialed
+VF-701031,AST-40300,CVE-2026-65804,Microsoft Edge,medium,2025-07-11T03:51:00Z,2025-08-28T03:51:00Z,remediated,credentialed
+VF-701032,AST-40301,CVE-2026-83380,Oracle Java SE,medium,2025-04-07T05:58:00Z,2025-07-23T05:58:00Z,remediated,credentialed
+VF-701033,AST-40301,CVE-2026-58294,Microsoft Edge,high,2026-05-14T05:58:00Z,,open,credentialed
+VF-701034,AST-40303,CVE-2026-20942,Microsoft Edge,medium,2025-10-09T02:16:00Z,,open,credentialed
+VF-701035,AST-40303,CVE-2026-85892,Microsoft Edge,high,2026-04-03T05:06:00Z,2026-07-22T05:06:00Z,remediated,agent
+VF-701036,AST-40304,CVE-2026-58278,Microsoft Edge,medium,2025-06-17T05:16:00Z,2025-07-21T05:16:00Z,remediated,credentialed
+VF-701037,AST-40304,CVE-2026-91374,Oracle Java SE,medium,2025-05-10T05:58:00Z,,accepted_risk,credentialed
+VF-701038,AST-40306,CVE-2026-101698,Oracle Java SE,high,2026-10-23T02:36:00Z,,accepted_risk,credentialed
+VF-701039,AST-40307,CVE-2026-83376,Oracle Java SE,low,2026-02-04T02:59:00Z,2026-03-16T02:59:00Z,remediated,credentialed
+VF-701040,AST-40308,CVE-2026-42891,Microsoft Edge,medium,2026-09-13T04:44:00Z,,open,credentialed
+VF-701041,AST-40308,CVE-2026-66310,Microsoft Edge,high,2026-06-19T03:30:00Z,,open,agent
+VF-701042,AST-40309,CVE-2026-57975,Microsoft Edge,high,2025-07-05T03:17:00Z,,open,credentialed
+VF-701043,AST-40310,CVE-2026-47057,Oracle Java SE,high,2025-11-21T01:37:00Z,2026-03-02T01:37:00Z,remediated,agent
+VF-701044,AST-40310,CVE-2026-66313,Microsoft Edge,medium,2025-11-02T01:25:00Z,2026-01-19T01:25:00Z,remediated,credentialed
+VF-701045,AST-40312,CVE-2026-91334,Oracle Java SE,low,2026-05-11T02:09:00Z,2026-06-12T02:09:00Z,remediated,credentialed
+VF-701046,AST-40314,CVE-2026-58597,Microsoft Edge,medium,2026-04-17T02:08:00Z,,open,credentialed
+VF-701047,AST-40314,CVE-2026-58286,Microsoft Edge,high,2026-05-10T05:15:00Z,2026-07-09T05:15:00Z,remediated,credentialed
+VF-701048,AST-40315,CVE-2026-66313,Microsoft Edge,medium,2025-05-14T05:09:00Z,2025-07-04T05:09:00Z,remediated,credentialed
+VF-701049,AST-40315,CVE-2026-60366,Oracle Java SE,critical,2025-07-03T03:57:00Z,,open,credentialed
+VF-701050,AST-40318,CVE-2026-57974,Microsoft Edge,high,2025-01-16T02:25:00Z,,open,credentialed
+VF-701051,AST-40318,CVE-2026-58522,Microsoft Edge,medium,2026-02-06T01:34:00Z,,open,credentialed
+VF-701052,AST-40319,CVE-2026-21947,Oracle Java SE,low,2025-03-06T02:10:00Z,2025-06-23T02:10:00Z,remediated,credentialed
+VF-701053,AST-40320,CVE-2026-85890,Microsoft Edge,high,2025-10-18T01:47:00Z,2025-11-30T01:47:00Z,remediated,credentialed
+VF-701054,AST-40320,CVE-2026-85330,Microsoft Edge,medium,2025-11-16T04:13:00Z,,open,agent
+VF-701055,AST-40321,CVE-2026-42891,Microsoft Edge,medium,2025-05-14T02:12:00Z,2025-09-01T02:12:00Z,remediated,credentialed
+VF-701056,AST-40323,CVE-2026-87287,Oracle Java SE,high,2025-05-19T05:26:00Z,2025-07-08T05:26:00Z,remediated,credentialed
+VF-701057,AST-40323,CVE-2026-58522,Microsoft Edge,medium,2026-10-05T04:45:00Z,2026-10-15T04:45:00Z,remediated,credentialed
+VF-701058,AST-40324,CVE-2025-65046,Microsoft Edge,low,2026-05-17T04:54:00Z,2026-07-17T04:54:00Z,remediated,credentialed
+VF-701059,AST-40324,CVE-2026-50521,Microsoft Edge,high,2025-10-31T02:17:00Z,2026-02-16T02:17:00Z,remediated,credentialed
+VF-701060,AST-40327,CVE-2026-47063,Oracle Java SE,high,2026-09-27T02:16:00Z,,open,agent
+VF-701061,AST-40327,CVE-2026-96203,Microsoft Edge,high,2025-10-30T01:57:00Z,2025-11-14T01:57:00Z,remediated,credentialed
+VF-701062,AST-40328,CVE-2026-91403,Oracle Java SE,critical,2025-11-08T02:31:00Z,,open,agent
+VF-701063,AST-40328,CVE-2026-40416,Microsoft Edge,medium,2026-06-27T04:03:00Z,2026-08-02T04:03:00Z,remediated,credentialed
+VF-701064,AST-40329,CVE-2026-57980,Microsoft Edge,medium,2025-11-15T05:15:00Z,,open,credentialed
+VF-701065,AST-40329,CVE-2026-69486,Microsoft Edge,high,2026-08-23T02:08:00Z,2026-10-22T02:08:00Z,remediated,agent
+VF-701066,AST-40333,CVE-2026-57981,Microsoft Edge,high,2025-03-29T04:09:00Z,,open,credentialed
+VF-701067,AST-40335,CVE-2026-47010,Oracle Java SE,low,2026-02-27T03:19:00Z,,open,agent
+VF-701068,AST-40336,CVE-2026-91380,Oracle Java SE,medium,2026-07-31T02:34:00Z,,open,credentialed
+VF-701069,AST-40336,CVE-2026-70906,Oracle Java SE,high,2026-06-06T04:09:00Z,2026-09-30T04:09:00Z,remediated,credentialed
+VF-701070,AST-40337,CVE-2026-91411,Oracle Java SE,medium,2026-10-03T03:24:00Z,,open,credentialed
+VF-701071,AST-40339,CVE-2026-66313,Microsoft Edge,medium,2026-03-13T05:11:00Z,,open,agent
+VF-701072,AST-40339,CVE-2026-58295,Microsoft Edge,high,2025-05-16T02:23:00Z,,open,credentialed
+VF-701073,AST-40341,CVE-2026-47063,Oracle Java SE,high,2026-04-19T04:21:00Z,,open,credentialed
+VF-701074,AST-40342,CVE-2026-47034,Oracle Java SE,low,2025-09-26T04:37:00Z,,open,credentialed
+VF-701075,AST-40342,CVE-2026-60589,Oracle Java SE,low,2026-10-25T05:06:00Z,,open,agent
+VF-701076,AST-40343,CVE-2026-66318,Microsoft Edge,high,2026-05-27T05:52:00Z,,open,credentialed
+VF-701077,AST-40343,CVE-2025-62224,Microsoft Edge,medium,2025-02-23T05:17:00Z,,open,credentialed
+VF-701078,AST-40344,CVE-2026-70309,Microsoft Edge,medium,2026-05-26T02:20:00Z,2026-07-23T02:20:00Z,remediated,credentialed
+VF-701079,AST-40344,CVE-2026-47059,Oracle Java SE,low,2026-10-01T02:23:00Z,,open,agent
+VF-701080,AST-40345,CVE-2026-91402,Oracle Java SE,low,2026-08-13T01:21:00Z,2026-09-26T01:21:00Z,remediated,agent
+VF-701081,AST-40346,CVE-2026-87292,Oracle Java SE,low,2025-01-22T05:22:00Z,,open,credentialed
+VF-701082,AST-40347,CVE-2026-91415,Oracle Java SE,high,2025-06-21T03:03:00Z,,open,credentialed
+VF-701083,AST-40348,CVE-2026-35429,Microsoft Edge,medium,2026-10-19T04:25:00Z,,open,credentialed
+VF-701084,AST-40348,CVE-2026-87255,Oracle Java SE,low,2025-06-05T02:00:00Z,,accepted_risk,credentialed
+VF-701085,AST-40349,CVE-2026-71054,Oracle Java SE,medium,2025-07-21T03:39:00Z,,open,agent
+VF-701086,AST-40349,CVE-2026-91373,Oracle Java SE,medium,2025-02-05T03:57:00Z,,open,credentialed
+VF-701087,AST-40350,CVE-2026-57990,Microsoft Edge,high,2025-09-11T05:05:00Z,,open,credentialed
+VF-701088,AST-40354,CVE-2026-91394,Oracle Java SE,medium,2026-05-31T03:09:00Z,2026-06-18T03:09:00Z,remediated,credentialed
+VF-701089,AST-40355,CVE-2026-45489,Microsoft Edge,medium,2025-01-25T04:49:00Z,2025-04-19T04:49:00Z,remediated,credentialed
+VF-701090,AST-40356,CVE-2026-91397,Oracle Java SE,low,2026-10-11T05:44:00Z,,open,credentialed
+VF-701091,AST-40356,CVE-2026-60349,Oracle Java SE,medium,2026-07-11T02:37:00Z,,open,credentialed
+VF-701092,AST-40357,CVE-2026-58290,Microsoft Edge,high,2025-06-13T02:04:00Z,2025-06-27T02:04:00Z,remediated,agent
+VF-701093,AST-40359,CVE-2026-20942,Microsoft Edge,medium,2026-10-04T05:59:00Z,,open,credentialed
+VF-701094,AST-40359,CVE-2026-101698,Oracle Java SE,high,2026-05-15T01:40:00Z,,open,credentialed
+VF-701095,AST-40362,CVE-2026-57980,Microsoft Edge,medium,2025-12-27T01:45:00Z,2026-04-10T01:45:00Z,remediated,agent
+VF-701096,AST-40367,CVE-2026-87291,Oracle Java SE,medium,2026-10-04T04:43:00Z,,open,credentialed
+VF-701097,AST-40368,CVE-2026-66318,Microsoft Edge,high,2026-06-07T04:48:00Z,2026-09-27T04:48:00Z,remediated,credentialed
+VF-701098,AST-40369,CVE-2026-66324,Microsoft Edge,medium,2025-10-02T03:46:00Z,,open,agent
+VF-701099,AST-40369,CVE-2026-91397,Oracle Java SE,low,2026-07-16T01:34:00Z,,open,agent
+VF-701100,AST-40370,CVE-2026-57987,Microsoft Edge,medium,2025-06-06T03:01:00Z,2025-07-30T03:01:00Z,remediated,credentialed
+VF-701101,AST-40371,CVE-2026-45492,Microsoft Edge,medium,2025-10-16T05:57:00Z,,open,credentialed
+VF-701102,AST-40374,CVE-2026-58525,Microsoft Edge,high,2026-02-06T02:46:00Z,,open,credentialed
+VF-701103,AST-40374,CVE-2026-58298,Microsoft Edge,high,2025-10-27T01:46:00Z,,open,agent
+VF-701104,AST-40375,CVE-2026-91381,Oracle Java SE,low,2025-05-18T04:36:00Z,2025-06-25T04:36:00Z,remediated,credentialed
+VF-701105,AST-40376,CVE-2026-87287,Oracle Java SE,high,2026-04-24T01:32:00Z,2026-07-30T01:32:00Z,remediated,credentialed
+VF-701106,AST-40379,CVE-2026-70339,Microsoft Edge,medium,2026-08-01T03:21:00Z,,open,credentialed
+VF-701107,AST-40380,CVE-2026-22008,Oracle Java SE,low,2025-03-20T04:36:00Z,2025-04-21T04:36:00Z,remediated,agent
+VF-701108,AST-40381,CVE-2026-96203,Microsoft Edge,high,2026-01-31T03:40:00Z,2026-03-21T03:40:00Z,remediated,credentialed
+VF-701109,AST-40382,CVE-2026-49211,Oracle Java SE,high,2025-02-10T02:31:00Z,,open,credentialed
+VF-701110,AST-40382,CVE-2026-58285,Microsoft Edge,high,2026-10-01T04:04:00Z,,open,agent
+VF-701111,AST-40383,CVE-2026-91462,Oracle Java SE,medium,2026-07-02T04:45:00Z,2026-09-25T04:45:00Z,remediated,agent
+VF-701112,AST-40384,CVE-2026-22003,Oracle Java SE,medium,2026-04-29T01:36:00Z,2026-08-15T01:36:00Z,remediated,credentialed
+VF-701113,AST-40385,CVE-2026-47057,Oracle Java SE,high,2025-03-31T04:34:00Z,2025-05-13T04:34:00Z,remediated,credentialed
+VF-701114,AST-40387,CVE-2026-1078,Microsoft Edge,high,2025-08-11T03:27:00Z,2025-09-06T03:27:00Z,remediated,credentialed
+VF-701115,AST-40388,CVE-2026-66316,Microsoft Edge,medium,2025-03-24T01:55:00Z,2025-06-14T01:55:00Z,remediated,credentialed
+VF-701116,AST-40389,CVE-2026-60372,Oracle Java SE,critical,2026-10-19T02:00:00Z,,accepted_risk,credentialed
+VF-701117,AST-40389,CVE-2026-91451,Oracle Java SE,medium,2026-02-22T03:30:00Z,,open,agent
+VF-701118,AST-40390,CVE-2026-21947,Oracle Java SE,low,2025-10-05T03:39:00Z,2025-11-18T03:39:00Z,remediated,credentialed
+VF-701119,AST-40390,CVE-2026-85893,Microsoft Edge,high,2025-03-16T03:10:00Z,2025-06-18T03:10:00Z,remediated,agent
+VF-701120,AST-40391,CVE-2026-83376,Oracle Java SE,low,2025-12-14T05:36:00Z,2026-03-16T05:36:00Z,remediated,agent
+VF-701121,AST-40391,CVE-2026-21975,Oracle Java SE,medium,2026-09-17T01:00:00Z,2026-09-20T01:00:00Z,remediated,agent
+VF-701122,AST-40392,CVE-2026-91615,Oracle Java SE,medium,2025-05-04T05:28:00Z,,accepted_risk,credentialed
+VF-701123,AST-40393,CVE-2026-0385,Microsoft Edge,medium,2025-07-21T01:56:00Z,2025-10-25T01:56:00Z,remediated,credentialed
+VF-701124,AST-40394,CVE-2026-47057,Oracle Java SE,high,2026-02-12T05:41:00Z,2026-06-05T05:41:00Z,remediated,credentialed
+VF-701125,AST-40394,CVE-2026-85892,Microsoft Edge,high,2025-10-22T04:21:00Z,2026-01-24T04:21:00Z,remediated,credentialed
+VF-701126,AST-40395,CVE-2026-70906,Oracle Java SE,high,2025-09-19T02:00:00Z,,open,credentialed
+VF-701127,AST-40395,CVE-2026-87287,Oracle Java SE,high,2025-08-16T03:45:00Z,2025-10-22T03:45:00Z,remediated,credentialed
+VF-701128,AST-40396,CVE-2026-91402,Oracle Java SE,low,2025-06-23T05:43:00Z,2025-09-25T05:43:00Z,remediated,credentialed
+VF-701129,AST-40398,CVE-2026-101516,Oracle Java SE,medium,2026-03-09T05:00:00Z,2026-06-24T05:00:00Z,remediated,agent
+VF-701130,AST-40398,CVE-2026-46968,Oracle Java SE,medium,2025-12-16T05:26:00Z,,open,credentialed
+VF-701131,AST-40401,CVE-2026-66314,Microsoft Edge,medium,2025-06-22T04:58:00Z,2025-07-15T04:58:00Z,remediated,credentialed
+VF-701132,AST-40402,CVE-2026-58522,Microsoft Edge,medium,2025-12-18T04:02:00Z,2026-02-03T04:02:00Z,remediated,agent
+VF-701133,AST-40402,CVE-2026-58292,Microsoft Edge,high,2025-02-03T04:27:00Z,2025-04-27T04:27:00Z,remediated,credentialed
+VF-701134,AST-40403,CVE-2026-21945,Oracle Java SE,high,2025-11-10T04:10:00Z,2026-03-05T04:10:00Z,remediated,credentialed
+VF-701135,AST-40405,CVE-2026-60164,Oracle Java SE,low,2026-06-09T01:33:00Z,,open,agent
+VF-701136,AST-40407,CVE-2026-91334,Oracle Java SE,low,2026-07-30T03:17:00Z,2026-09-10T03:17:00Z,remediated,agent
+VF-701137,AST-40408,CVE-2026-83408,Oracle Java SE,high,2025-02-26T01:34:00Z,2025-06-15T01:34:00Z,remediated,credentialed
+VF-701138,AST-40410,CVE-2026-82994,Oracle Java SE,critical,2026-02-28T04:27:00Z,2026-06-16T04:27:00Z,remediated,credentialed
+VF-701139,AST-40411,CVE-2026-87255,Oracle Java SE,low,2026-01-03T04:22:00Z,2026-01-15T04:22:00Z,remediated,agent
+VF-701140,AST-40412,CVE-2026-22013,Oracle Java SE,medium,2026-07-20T03:20:00Z,2026-09-10T03:20:00Z,remediated,credentialed
+VF-701141,AST-40414,CVE-2026-21947,Oracle Java SE,low,2025-08-20T02:44:00Z,,open,agent
+VF-701142,AST-40416,CVE-2026-57986,Microsoft Edge,high,2026-01-03T03:24:00Z,2026-03-20T03:24:00Z,remediated,agent
+VF-701143,AST-40417,CVE-2026-20942,Microsoft Edge,medium,2026-03-15T03:36:00Z,2026-06-01T03:36:00Z,remediated,credentialed
+VF-701144,AST-40417,CVE-2026-58295,Microsoft Edge,high,2026-10-12T04:00:00Z,,open,credentialed
+VF-701145,AST-40421,CVE-2026-83395,Oracle Java SE,medium,2026-03-13T02:51:00Z,2026-05-28T02:51:00Z,remediated,credentialed
+VF-701146,AST-40423,CVE-2026-70339,Microsoft Edge,medium,2025-04-18T04:25:00Z,2025-06-15T04:25:00Z,remediated,credentialed
+VF-701147,AST-40423,CVE-2026-47039,Oracle Java SE,medium,2025-11-08T02:34:00Z,2025-12-25T02:34:00Z,remediated,credentialed
+VF-701148,AST-40424,CVE-2026-0385,Microsoft Edge,medium,2025-01-31T03:18:00Z,2025-05-30T03:18:00Z,remediated,agent
+VF-701149,AST-40424,CVE-2026-58292,Microsoft Edge,high,2025-10-30T01:38:00Z,2026-01-09T01:38:00Z,remediated,credentialed
+VF-701150,AST-40425,CVE-2026-50521,Microsoft Edge,high,2026-07-09T05:17:00Z,2026-10-04T05:17:00Z,remediated,credentialed
+VF-701151,AST-40426,CVE-2026-91410,Oracle Java SE,medium,2025-05-02T03:18:00Z,,open,credentialed
+VF-701152,AST-40427,CVE-2026-57984,Microsoft Edge,high,2025-01-23T02:19:00Z,2025-04-10T02:19:00Z,remediated,credentialed
+VF-701153,AST-40427,CVE-2026-77490,Microsoft Edge,medium,2025-06-30T03:19:00Z,,open,credentialed
+VF-701154,AST-40429,CVE-2026-57992,Microsoft Edge,high,2026-07-04T05:03:00Z,2026-10-01T05:03:00Z,remediated,credentialed
+VF-701155,AST-40429,CVE-2026-96198,Microsoft Edge,high,2026-08-21T02:07:00Z,2026-08-25T02:07:00Z,remediated,credentialed
+VF-701156,AST-40430,CVE-2026-91374,Oracle Java SE,medium,2026-08-21T02:54:00Z,2026-09-06T02:54:00Z,remediated,credentialed
+VF-701157,AST-40430,CVE-2026-58294,Microsoft Edge,high,2026-09-16T02:32:00Z,,open,credentialed
+VF-701158,AST-40431,CVE-2026-83169,Oracle Java SE,high,2026-05-18T02:23:00Z,,open,credentialed
+VF-701159,AST-40435,CVE-2026-60368,Oracle Java SE,high,2026-10-20T02:15:00Z,,open,agent
+VF-701160,AST-40436,CVE-2026-58524,Microsoft Edge,medium,2025-11-03T03:36:00Z,2025-12-27T03:36:00Z,remediated,agent
+VF-701161,AST-40436,CVE-2026-47039,Oracle Java SE,medium,2025-06-06T02:45:00Z,,open,credentialed
+VF-701162,AST-40438,CVE-2026-58284,Microsoft Edge,high,2025-12-30T02:17:00Z,,open,credentialed
+VF-701163,AST-40438,CVE-2026-57991,Microsoft Edge,high,2025-05-25T03:00:00Z,,open,credentialed
+VF-701164,AST-40440,CVE-2026-85893,Microsoft Edge,high,2025-05-16T01:20:00Z,2025-07-15T01:20:00Z,remediated,credentialed
+VF-701165,AST-40440,CVE-2026-96198,Microsoft Edge,high,2025-08-16T01:00:00Z,2025-11-07T01:00:00Z,remediated,agent
+VF-701166,AST-40441,CVE-2026-33118,Microsoft Edge,medium,2025-03-09T03:06:00Z,,open,agent
+VF-701167,AST-40442,CVE-2026-47063,Oracle Java SE,high,2025-02-17T03:18:00Z,,open,credentialed
+VF-701168,AST-40444,CVE-2026-88097,Microsoft Edge,high,2025-02-11T03:30:00Z,2025-05-29T03:30:00Z,remediated,credentialed
+VF-701169,AST-40444,CVE-2026-57975,Microsoft Edge,high,2026-05-06T04:05:00Z,2026-08-27T04:05:00Z,remediated,credentialed
+VF-701170,AST-40445,CVE-2026-47063,Oracle Java SE,high,2025-01-18T03:26:00Z,2025-04-01T03:26:00Z,remediated,credentialed
+VF-701171,AST-40445,CVE-2026-91409,Oracle Java SE,low,2026-04-04T03:43:00Z,2026-05-21T03:43:00Z,remediated,credentialed
+VF-701172,AST-40447,CVE-2026-88078,Microsoft Edge,medium,2026-10-24T05:44:00Z,,open,credentialed
+VF-701173,AST-40449,CVE-2026-70907,Oracle Java SE,medium,2025-10-08T02:53:00Z,2025-12-13T02:53:00Z,remediated,credentialed
+VF-701174,AST-40449,CVE-2026-83020,Oracle Java SE,critical,2026-09-12T02:28:00Z,,open,credentialed
+VF-701175,AST-40450,CVE-2026-83381,Oracle Java SE,medium,2025-12-07T03:14:00Z,,open,credentialed
+VF-701176,AST-40452,CVE-2026-60366,Oracle Java SE,critical,2026-05-27T01:32:00Z,,open,agent
+VF-701177,AST-40452,CVE-2026-96199,Microsoft Edge,high,2026-01-21T03:44:00Z,2026-05-05T03:44:00Z,remediated,credentialed
+VF-701178,AST-40453,CVE-2026-60349,Oracle Java SE,medium,2025-01-26T02:43:00Z,,open,credentialed
+VF-701179,AST-40456,CVE-2026-82995,Oracle Java SE,critical,2026-08-16T01:22:00Z,,open,credentialed
+VF-701180,AST-40456,CVE-2026-83400,Oracle Java SE,medium,2026-09-12T01:31:00Z,,accepted_risk,credentialed
+VF-701181,AST-40457,CVE-2026-101516,Oracle Java SE,medium,2026-09-16T04:03:00Z,2026-09-27T04:03:00Z,remediated,credentialed
+VF-701182,AST-40457,CVE-2026-58282,Microsoft Edge,high,2025-10-10T05:40:00Z,2025-10-17T05:40:00Z,remediated,credentialed
+VF-701183,AST-40458,CVE-2026-91403,Oracle Java SE,critical,2026-01-07T04:41:00Z,2026-02-25T04:41:00Z,remediated,agent
+VF-701184,AST-40459,CVE-2026-91375,Oracle Java SE,medium,2026-06-15T01:01:00Z,2026-09-09T01:01:00Z,remediated,credentialed
+VF-701185,AST-40460,CVE-2026-101737,Oracle Java SE,medium,2026-07-03T03:21:00Z,2026-09-23T03:21:00Z,remediated,agent
+VF-701186,AST-40461,CVE-2026-60369,Oracle Java SE,critical,2026-06-01T03:29:00Z,,open,credentialed
+VF-701187,AST-40462,CVE-2026-47030,Oracle Java SE,low,2025-04-30T05:24:00Z,,open,credentialed
+VF-701188,AST-40462,CVE-2026-60373,Oracle Java SE,high,2025-04-02T02:10:00Z,2025-04-09T02:10:00Z,remediated,agent
+VF-701189,AST-40463,CVE-2026-62765,Microsoft Edge,high,2025-08-15T04:23:00Z,2025-11-30T04:23:00Z,remediated,agent
+VF-701190,AST-40463,CVE-2026-57986,Microsoft Edge,high,2026-02-12T01:03:00Z,2026-03-28T01:03:00Z,remediated,credentialed
+VF-701191,AST-40464,CVE-2026-65802,Microsoft Edge,high,2026-10-09T01:29:00Z,,open,credentialed
+VF-701192,AST-40464,CVE-2026-91464,Oracle Java SE,medium,2025-08-07T05:00:00Z,2025-10-23T05:00:00Z,remediated,credentialed
+VF-701193,AST-40465,CVE-2026-22008,Oracle Java SE,low,2026-05-17T01:00:00Z,,open,agent
+VF-701194,AST-40465,CVE-2026-47058,Oracle Java SE,high,2025-09-20T03:57:00Z,2025-12-28T03:57:00Z,remediated,agent
+VF-701195,AST-40466,CVE-2026-49211,Oracle Java SE,high,2026-10-17T03:21:00Z,,open,credentialed
+VF-701196,AST-40467,CVE-2026-61246,Oracle Java SE,high,2026-02-24T01:03:00Z,2026-05-23T01:03:00Z,remediated,credentialed
+VF-701197,AST-40468,CVE-2026-58281,Microsoft Edge,high,2025-08-31T05:08:00Z,2025-09-08T05:08:00Z,remediated,credentialed
+VF-701198,AST-40469,CVE-2026-83368,Oracle Java SE,high,2025-02-25T02:50:00Z,,open,agent
+VF-701199,AST-40469,CVE-2026-49211,Oracle Java SE,high,2026-10-07T04:53:00Z,,open,agent
+VF-701200,AST-40471,CVE-2026-47039,Oracle Java SE,medium,2026-01-31T01:36:00Z,2026-05-09T01:36:00Z,remediated,credentialed
+VF-701201,AST-40471,CVE-2026-85898,Microsoft Edge,high,2026-01-27T01:09:00Z,2026-02-15T01:09:00Z,remediated,agent
+VF-701202,AST-40472,CVE-2026-22013,Oracle Java SE,medium,2025-10-23T01:08:00Z,2025-12-12T01:08:00Z,remediated,credentialed
+VF-701203,AST-40473,CVE-2026-88090,Microsoft Edge,medium,2026-09-16T04:58:00Z,,open,credentialed
+VF-701204,AST-40473,CVE-2026-58597,Microsoft Edge,medium,2025-11-07T01:20:00Z,2025-12-07T01:20:00Z,remediated,credentialed
+VF-701205,AST-40474,CVE-2026-57986,Microsoft Edge,high,2026-08-30T03:37:00Z,,open,credentialed
+VF-701206,AST-40474,CVE-2026-58298,Microsoft Edge,high,2025-04-05T04:01:00Z,2025-04-30T04:01:00Z,remediated,credentialed
+VF-701207,AST-40475,CVE-2026-47058,Oracle Java SE,high,2026-07-29T04:38:00Z,,open,credentialed
+VF-701208,AST-40476,CVE-2026-58524,Microsoft Edge,medium,2025-03-23T03:09:00Z,2025-06-06T03:09:00Z,remediated,agent
+VF-701209,AST-40478,CVE-2026-57992,Microsoft Edge,high,2025-05-31T01:42:00Z,2025-06-04T01:42:00Z,remediated,credentialed
+VF-701210,AST-40480,CVE-2026-61308,Oracle Java SE,medium,2025-02-26T02:55:00Z,,open,agent
+VF-701211,AST-40481,CVE-2026-47013,Oracle Java SE,medium,2025-04-25T03:02:00Z,,accepted_risk,agent
+VF-701212,AST-40481,CVE-2026-22008,Oracle Java SE,low,2025-03-19T02:13:00Z,,open,credentialed
+VF-701213,AST-40482,CVE-2026-66313,Microsoft Edge,medium,2025-07-16T01:38:00Z,,open,credentialed
+VF-701214,AST-40482,CVE-2026-91464,Oracle Java SE,medium,2026-08-05T03:24:00Z,,open,credentialed
+VF-701215,AST-40483,CVE-2026-65802,Microsoft Edge,high,2025-02-04T02:45:00Z,,open,credentialed
+VF-701216,AST-40484,CVE-2026-60371,Oracle Java SE,high,2025-05-21T04:29:00Z,2025-06-09T04:29:00Z,remediated,agent
+VF-701217,AST-40484,CVE-2026-60366,Oracle Java SE,critical,2025-12-13T05:52:00Z,,accepted_risk,credentialed
+VF-701218,AST-40485,CVE-2026-57981,Microsoft Edge,high,2026-08-07T03:07:00Z,,open,credentialed
+VF-701219,AST-40485,CVE-2026-59640,Oracle Java SE,medium,2025-02-03T01:26:00Z,2025-02-28T01:26:00Z,remediated,credentialed
+VF-701220,AST-40486,CVE-2026-87291,Oracle Java SE,medium,2026-04-15T03:30:00Z,,open,credentialed
+VF-701221,AST-40488,CVE-2026-60373,Oracle Java SE,high,2025-08-27T04:46:00Z,2025-12-23T04:46:00Z,remediated,agent
+VF-701222,AST-40488,CVE-2026-82995,Oracle Java SE,critical,2025-09-26T02:32:00Z,2026-01-10T02:32:00Z,remediated,agent
+VF-701223,AST-40489,CVE-2026-87287,Oracle Java SE,high,2026-10-04T01:41:00Z,,open,credentialed
+VF-701224,AST-40492,CVE-2026-83381,Oracle Java SE,medium,2025-05-02T05:49:00Z,,open,agent
+VF-701225,AST-40493,CVE-2026-65804,Microsoft Edge,medium,2025-04-15T01:34:00Z,,open,credentialed
+VF-701226,AST-40494,CVE-2026-91410,Oracle Java SE,medium,2025-12-23T05:03:00Z,2026-03-07T05:03:00Z,remediated,credentialed
+VF-701227,AST-40494,CVE-2026-41107,Microsoft Edge,high,2026-03-06T03:49:00Z,2026-05-10T03:49:00Z,remediated,credentialed
+VF-701228,AST-40496,CVE-2026-72970,Microsoft Edge,high,2026-01-10T04:43:00Z,2026-03-24T04:43:00Z,remediated,agent
+VF-701229,AST-40497,CVE-2026-57987,Microsoft Edge,medium,2026-10-08T02:03:00Z,,open,agent
+VF-701230,AST-40497,CVE-2026-22007,Oracle Java SE,low,2026-09-27T01:39:00Z,,open,agent
+VF-701231,AST-40498,CVE-2026-46917,Oracle Java SE,medium,2026-05-03T02:01:00Z,2026-08-17T02:01:00Z,remediated,credentialed
+VF-701232,AST-40498,CVE-2026-47013,Oracle Java SE,medium,2026-07-21T02:16:00Z,2026-09-02T02:16:00Z,remediated,credentialed
+VF-701233,AST-40499,CVE-2026-72984,Microsoft Edge,high,2025-12-31T01:39:00Z,2026-04-16T01:39:00Z,remediated,credentialed
+VF-701234,AST-40500,CVE-2026-58285,Microsoft Edge,high,2025-06-06T01:45:00Z,,open,credentialed
+VF-701235,AST-40500,CVE-2026-91463,Oracle Java SE,medium,2025-01-16T03:48:00Z,2025-03-29T03:48:00Z,remediated,credentialed
+VF-701236,AST-40501,CVE-2026-87294,Oracle Java SE,medium,2025-03-04T01:47:00Z,2025-04-19T01:47:00Z,remediated,agent
+VF-701237,AST-40501,CVE-2026-96203,Microsoft Edge,high,2025-11-12T03:21:00Z,2026-02-03T03:21:00Z,remediated,credentialed
+VF-701238,AST-40502,CVE-2026-83381,Oracle Java SE,medium,2026-10-11T05:29:00Z,,open,agent
+VF-701239,AST-40502,CVE-2026-49211,Oracle Java SE,high,2025-01-29T01:54:00Z,2025-03-18T01:54:00Z,remediated,agent
+VF-701240,AST-40507,CVE-2026-58284,Microsoft Edge,high,2026-06-07T05:23:00Z,2026-09-06T05:23:00Z,remediated,credentialed
+VF-701241,AST-40509,CVE-2026-58298,Microsoft Edge,high,2025-06-01T05:42:00Z,2025-09-01T05:42:00Z,remediated,credentialed
+VF-701242,AST-40510,CVE-2026-47034,Oracle Java SE,low,2026-05-13T05:38:00Z,2026-07-16T05:38:00Z,remediated,credentialed
+VF-701243,AST-40513,CVE-2026-50521,Microsoft Edge,high,2025-06-23T01:11:00Z,2025-07-06T01:11:00Z,remediated,credentialed
+VF-701244,AST-40513,CVE-2026-69486,Microsoft Edge,high,2026-06-11T05:08:00Z,2026-09-14T05:08:00Z,remediated,credentialed
+VF-701245,AST-40514,CVE-2026-57975,Microsoft Edge,high,2026-02-24T01:08:00Z,2026-06-16T01:08:00Z,remediated,agent
+VF-701246,AST-40515,CVE-2026-45489,Microsoft Edge,medium,2025-09-13T05:13:00Z,2026-01-10T05:13:00Z,remediated,credentialed
+VF-701247,AST-40515,CVE-2026-85892,Microsoft Edge,high,2025-04-26T02:45:00Z,,open,credentialed
+VF-701248,AST-40516,CVE-2026-47030,Oracle Java SE,low,2026-04-01T02:07:00Z,2026-07-09T02:07:00Z,remediated,agent
+VF-701249,AST-40516,CVE-2026-47013,Oracle Java SE,medium,2025-06-11T02:48:00Z,,accepted_risk,credentialed
+VF-701250,AST-40517,CVE-2026-82995,Oracle Java SE,critical,2026-10-22T04:47:00Z,,open,credentialed
+VF-701251,AST-40517,CVE-2026-66323,Microsoft Edge,medium,2025-08-30T05:34:00Z,2025-09-18T05:34:00Z,remediated,credentialed
+VF-701252,AST-40518,CVE-2026-46968,Oracle Java SE,medium,2026-04-26T01:08:00Z,2026-07-06T01:08:00Z,remediated,credentialed
+VF-701253,AST-40521,CVE-2026-62904,Microsoft Edge,medium,2025-04-10T02:58:00Z,,open,credentialed
+VF-701254,AST-40522,CVE-2026-60370,Oracle Java SE,high,2025-04-27T05:36:00Z,2025-06-01T05:36:00Z,remediated,credentialed
+VF-701255,AST-40523,CVE-2026-91333,Oracle Java SE,low,2025-03-04T04:47:00Z,,open,credentialed
+VF-701256,AST-40523,CVE-2026-66321,Microsoft Edge,high,2025-04-12T01:10:00Z,2025-04-20T01:10:00Z,remediated,credentialed
+VF-701257,AST-40524,CVE-2026-21947,Oracle Java SE,low,2025-03-14T02:33:00Z,,open,agent
+VF-701258,AST-40525,CVE-2026-91410,Oracle Java SE,medium,2025-12-16T03:16:00Z,2026-04-02T03:16:00Z,remediated,agent
+VF-701259,AST-40525,CVE-2026-66317,Microsoft Edge,medium,2026-06-19T01:32:00Z,2026-09-03T01:32:00Z,remediated,credentialed
+VF-701260,AST-40526,CVE-2026-85899,Microsoft Edge,high,2025-11-29T03:51:00Z,2025-12-03T03:51:00Z,remediated,credentialed
+VF-701261,AST-40527,CVE-2026-66322,Microsoft Edge,high,2025-12-11T02:43:00Z,2026-03-19T02:43:00Z,remediated,credentialed
+VF-701262,AST-40530,CVE-2026-87367,Oracle Java SE,low,2026-01-16T03:20:00Z,2026-03-02T03:20:00Z,remediated,credentialed
+VF-701263,AST-40530,CVE-2026-60366,Oracle Java SE,critical,2025-05-31T01:12:00Z,2025-06-15T01:12:00Z,remediated,credentialed
+VF-701264,AST-40531,CVE-2026-83374,Oracle Java SE,medium,2025-12-30T01:26:00Z,2026-03-14T01:26:00Z,remediated,agent
+VF-701265,AST-40531,CVE-2026-101516,Oracle Java SE,medium,2026-08-19T04:25:00Z,,accepted_risk,credentialed
+VF-701266,AST-40532,CVE-2026-91463,Oracle Java SE,medium,2025-11-08T02:39:00Z,2025-11-13T02:39:00Z,remediated,credentialed
+VF-701267,AST-40532,CVE-2026-57988,Microsoft Edge,high,2026-02-01T05:57:00Z,2026-02-25T05:57:00Z,remediated,credentialed
+VF-701268,AST-40533,CVE-2026-42838,Microsoft Edge,medium,2025-03-27T02:21:00Z,,open,credentialed
+VF-701269,AST-40533,CVE-2026-50521,Microsoft Edge,high,2026-07-11T04:29:00Z,2026-07-26T04:29:00Z,remediated,credentialed
+VF-701270,AST-40534,CVE-2026-47058,Oracle Java SE,high,2025-11-08T02:45:00Z,,open,credentialed
+VF-701271,AST-40537,CVE-2026-83357,Oracle Java SE,high,2025-05-04T01:40:00Z,2025-08-24T01:40:00Z,remediated,agent
+VF-701272,AST-40538,CVE-2026-91397,Oracle Java SE,low,2025-02-12T04:28:00Z,,open,credentialed
+VF-701273,AST-40538,CVE-2026-58295,Microsoft Edge,high,2025-12-17T03:52:00Z,,open,credentialed
+VF-701274,AST-40539,CVE-2026-21975,Oracle Java SE,medium,2026-03-29T03:13:00Z,2026-07-24T03:13:00Z,remediated,agent
+VF-701275,AST-40539,CVE-2026-47059,Oracle Java SE,low,2026-03-18T03:58:00Z,,open,agent
+VF-701276,AST-40540,CVE-2026-58292,Microsoft Edge,high,2026-06-02T03:31:00Z,,open,agent
+VF-701277,AST-40541,CVE-2026-58287,Microsoft Edge,high,2025-11-08T03:53:00Z,,open,credentialed
+VF-701278,AST-40542,CVE-2026-57980,Microsoft Edge,medium,2026-02-22T03:59:00Z,2026-04-05T03:59:00Z,remediated,agent
+VF-701279,AST-40543,CVE-2026-22016,Oracle Java SE,high,2025-05-09T03:13:00Z,2025-07-01T03:13:00Z,remediated,agent
+VF-701280,AST-40544,CVE-2026-57988,Microsoft Edge,high,2026-08-24T04:07:00Z,2026-09-11T04:07:00Z,remediated,credentialed
+VF-701281,AST-40546,CVE-2026-91409,Oracle Java SE,low,2026-06-07T03:02:00Z,2026-09-23T03:02:00Z,remediated,agent
+VF-701282,AST-40547,CVE-2026-46968,Oracle Java SE,medium,2025-12-18T05:06:00Z,2026-01-13T05:06:00Z,remediated,credentialed
+VF-701283,AST-40547,CVE-2026-69486,Microsoft Edge,high,2026-03-21T05:34:00Z,,open,credentialed
+VF-701284,AST-40548,CVE-2026-57988,Microsoft Edge,high,2026-08-24T01:22:00Z,,open,credentialed
+VF-701285,AST-40548,CVE-2026-47010,Oracle Java SE,low,2026-10-18T05:03:00Z,2026-10-21T05:03:00Z,remediated,credentialed
+VF-701286,AST-40551,CVE-2026-66312,Microsoft Edge,medium,2025-02-01T03:09:00Z,2025-02-06T03:09:00Z,remediated,agent
+VF-701287,AST-40553,CVE-2026-66325,Microsoft Edge,medium,2025-08-20T01:58:00Z,,open,credentialed
+VF-701288,AST-40553,CVE-2026-60373,Oracle Java SE,high,2025-06-15T04:19:00Z,2025-08-26T04:19:00Z,remediated,credentialed
+VF-701289,AST-40554,CVE-2026-70331,Microsoft Edge,medium,2025-09-20T02:52:00Z,2025-11-21T02:52:00Z,remediated,agent
+VF-701290,AST-40555,CVE-2026-55945,Microsoft Edge,medium,2026-04-23T05:01:00Z,2026-06-09T05:01:00Z,remediated,agent
+VF-701291,AST-40558,CVE-2026-66321,Microsoft Edge,high,2026-04-18T02:08:00Z,2026-08-04T02:08:00Z,remediated,credentialed
+VF-701292,AST-40559,CVE-2026-87287,Oracle Java SE,high,2026-06-13T04:28:00Z,2026-09-23T04:28:00Z,remediated,credentialed
+VF-701293,AST-40559,CVE-2026-47035,Oracle Java SE,low,2026-03-04T02:14:00Z,2026-04-07T02:14:00Z,remediated,agent
+VF-701294,AST-40560,CVE-2026-47030,Oracle Java SE,low,2026-03-04T05:13:00Z,2026-04-17T05:13:00Z,remediated,credentialed
+VF-701295,AST-40560,CVE-2026-91397,Oracle Java SE,low,2025-05-18T01:03:00Z,2025-09-13T01:03:00Z,remediated,credentialed
+VF-701296,AST-40561,CVE-2026-60455,Oracle Java SE,high,2026-05-01T02:51:00Z,,open,credentialed
+VF-701297,AST-40561,CVE-2026-57983,Microsoft Edge,high,2026-06-18T04:28:00Z,,open,agent
+VF-701298,AST-40562,CVE-2026-91397,Oracle Java SE,low,2025-08-18T04:42:00Z,2025-10-18T04:42:00Z,remediated,agent
+VF-701299,AST-40563,CVE-2026-22021,Oracle Java SE,medium,2025-02-27T03:45:00Z,,open,credentialed
+VF-701300,AST-40563,CVE-2026-91334,Oracle Java SE,low,2025-04-28T03:02:00Z,2025-05-12T03:02:00Z,remediated,agent
+VF-701301,AST-40564,CVE-2026-45492,Microsoft Edge,medium,2026-08-10T05:08:00Z,,open,credentialed
+VF-701302,AST-40566,CVE-2026-57981,Microsoft Edge,high,2025-03-31T04:32:00Z,,open,credentialed
+VF-701303,AST-40568,CVE-2026-70339,Microsoft Edge,medium,2026-06-10T03:53:00Z,2026-06-29T03:53:00Z,remediated,agent
+VF-701304,AST-40569,CVE-2026-83380,Oracle Java SE,medium,2025-12-08T01:21:00Z,2026-02-24T01:21:00Z,remediated,credentialed
+VF-701305,AST-40569,CVE-2026-58296,Microsoft Edge,high,2025-09-02T03:38:00Z,,open,agent
+VF-701306,AST-40570,CVE-2026-21945,Oracle Java SE,high,2025-09-27T05:10:00Z,,accepted_risk,agent
+VF-701307,AST-40570,CVE-2026-34397,Microsoft Edge,medium,2026-06-20T04:17:00Z,,open,credentialed
+VF-701308,AST-40571,CVE-2026-66315,Microsoft Edge,high,2025-04-03T02:59:00Z,2025-05-21T02:59:00Z,remediated,agent
+VF-701309,AST-40572,CVE-2026-58522,Microsoft Edge,medium,2026-02-21T05:25:00Z,2026-05-05T05:25:00Z,remediated,credentialed
+VF-701310,AST-40572,CVE-2026-58596,Microsoft Edge,high,2025-09-30T03:31:00Z,2025-11-30T03:31:00Z,remediated,agent
+VF-701311,AST-40574,CVE-2026-87291,Oracle Java SE,medium,2026-08-26T04:17:00Z,2026-10-27T04:17:00Z,remediated,agent
+VF-701312,AST-40574,CVE-2026-83831,Microsoft Edge,high,2025-01-16T05:57:00Z,2025-02-02T05:57:00Z,remediated,agent
+VF-701313,AST-40575,CVE-2026-34282,Oracle Java SE,high,2025-02-06T02:12:00Z,2025-03-21T02:12:00Z,remediated,credentialed
+VF-701314,AST-40576,CVE-2026-101698,Oracle Java SE,high,2025-06-08T03:37:00Z,2025-09-23T03:37:00Z,remediated,credentialed
+VF-701315,AST-40577,CVE-2026-66318,Microsoft Edge,high,2025-03-10T03:53:00Z,,open,agent
+VF-701316,AST-40577,CVE-2026-47034,Oracle Java SE,low,2025-05-03T02:10:00Z,,open,agent
+VF-701317,AST-40578,CVE-2026-57993,Microsoft Edge,high,2025-07-20T01:56:00Z,2025-10-20T01:56:00Z,remediated,agent
+VF-701318,AST-40579,CVE-2026-70309,Microsoft Edge,medium,2025-12-14T01:45:00Z,,open,credentialed
+VF-701319,AST-40579,CVE-2026-60164,Oracle Java SE,low,2026-08-02T05:05:00Z,,open,agent
+VF-701320,AST-40580,CVE-2026-57992,Microsoft Edge,high,2025-12-15T02:12:00Z,2026-02-21T02:12:00Z,remediated,credentialed
+VF-701321,AST-40581,CVE-2026-47010,Oracle Java SE,low,2025-06-30T05:34:00Z,2025-10-20T05:34:00Z,remediated,credentialed
+VF-701322,AST-40582,CVE-2026-45495,Microsoft Edge,high,2025-10-17T01:04:00Z,2026-02-07T01:04:00Z,remediated,credentialed
+VF-701323,AST-40584,CVE-2026-66324,Microsoft Edge,medium,2025-08-20T03:25:00Z,2025-11-25T03:25:00Z,remediated,credentialed
+VF-701324,AST-40584,CVE-2026-91403,Oracle Java SE,critical,2026-04-22T01:54:00Z,2026-05-11T01:54:00Z,remediated,agent
+VF-701325,AST-40586,CVE-2026-87291,Oracle Java SE,medium,2026-03-28T03:37:00Z,2026-05-04T03:37:00Z,remediated,agent
+VF-701326,AST-40589,CVE-2026-47030,Oracle Java SE,low,2025-04-20T04:20:00Z,2025-08-08T04:20:00Z,remediated,credentialed
+VF-701327,AST-40589,CVE-2026-77490,Microsoft Edge,medium,2026-03-18T02:01:00Z,,open,credentialed
+VF-701328,AST-40591,CVE-2026-58297,Microsoft Edge,high,2026-02-13T01:16:00Z,2026-03-04T01:16:00Z,remediated,agent
+VF-701329,AST-40592,CVE-2026-35429,Microsoft Edge,medium,2026-07-24T01:24:00Z,,open,credentialed
+VF-701330,AST-40594,CVE-2026-0391,Microsoft Edge,medium,2026-08-18T03:24:00Z,,open,credentialed
+VF-701331,AST-40594,CVE-2026-45492,Microsoft Edge,medium,2026-09-01T04:02:00Z,,open,credentialed
+VF-701332,AST-40595,CVE-2026-91380,Oracle Java SE,medium,2026-09-20T02:28:00Z,,open,credentialed
+VF-701333,AST-40595,CVE-2026-91402,Oracle Java SE,low,2025-09-23T03:06:00Z,2026-01-21T03:06:00Z,remediated,credentialed
+VF-701334,AST-40596,CVE-2026-60372,Oracle Java SE,critical,2025-01-13T05:07:00Z,,open,credentialed
+VF-701335,AST-40598,CVE-2026-46917,Oracle Java SE,medium,2025-02-15T01:44:00Z,2025-05-31T01:44:00Z,remediated,agent
+VF-701336,AST-40599,CVE-2026-91615,Oracle Java SE,medium,2025-01-12T03:17:00Z,,open,credentialed
+VF-701337,AST-40599,CVE-2026-50521,Microsoft Edge,high,2025-12-15T04:50:00Z,,open,credentialed
+VF-701338,AST-40603,CVE-2026-58525,Microsoft Edge,high,2026-05-15T02:44:00Z,2026-07-31T02:44:00Z,remediated,agent
+VF-701339,AST-40604,CVE-2026-91615,Oracle Java SE,medium,2026-05-08T05:53:00Z,2026-07-11T05:53:00Z,remediated,credentialed
+VF-701340,AST-40604,CVE-2026-91394,Oracle Java SE,medium,2026-06-04T02:13:00Z,2026-06-14T02:13:00Z,remediated,credentialed
+VF-701341,AST-40605,CVE-2026-85898,Microsoft Edge,high,2025-12-19T03:45:00Z,2026-03-12T03:45:00Z,remediated,agent
+VF-701342,AST-40606,CVE-2026-66321,Microsoft Edge,high,2026-03-03T01:52:00Z,2026-05-20T01:52:00Z,remediated,agent
+VF-701343,AST-40608,CVE-2026-57988,Microsoft Edge,high,2025-04-16T05:12:00Z,,open,credentialed
+VF-701344,AST-40608,CVE-2026-91394,Oracle Java SE,medium,2026-03-30T02:11:00Z,2026-07-12T02:11:00Z,remediated,agent
+VF-701345,AST-40609,CVE-2026-91398,Oracle Java SE,medium,2025-01-27T04:00:00Z,2025-05-08T04:00:00Z,remediated,agent
+VF-701346,AST-40611,CVE-2026-87293,Oracle Java SE,medium,2026-10-24T03:23:00Z,,open,credentialed
+VF-701347,AST-40612,CVE-2026-60373,Oracle Java SE,high,2026-07-18T04:12:00Z,2026-09-14T04:12:00Z,remediated,agent
+VF-701348,AST-40614,CVE-2026-87291,Oracle Java SE,medium,2025-09-27T02:32:00Z,2025-11-10T02:32:00Z,remediated,credentialed
+VF-701349,AST-40614,CVE-2026-42891,Microsoft Edge,medium,2025-08-23T05:24:00Z,,open,credentialed
+VF-701350,AST-40615,CVE-2026-70907,Oracle Java SE,medium,2026-10-02T03:38:00Z,,open,credentialed
+VF-701351,AST-40615,CVE-2026-82996,Oracle Java SE,high,2026-02-06T02:33:00Z,,open,credentialed
+VF-701352,AST-40621,CVE-2026-62828,Microsoft Edge,medium,2026-05-12T01:09:00Z,,open,credentialed
+VF-701353,AST-40622,CVE-2026-47063,Oracle Java SE,high,2025-06-08T05:25:00Z,2025-07-18T05:25:00Z,remediated,credentialed
+VF-701354,AST-40622,CVE-2026-83381,Oracle Java SE,medium,2026-01-04T04:01:00Z,2026-04-28T04:01:00Z,remediated,agent
+VF-701355,AST-40624,CVE-2026-96187,Microsoft Edge,high,2026-06-09T05:38:00Z,2026-08-01T05:38:00Z,remediated,credentialed
+VF-701356,AST-40625,CVE-2026-85890,Microsoft Edge,high,2026-01-22T03:08:00Z,,open,agent
+VF-701357,AST-40627,CVE-2026-83831,Microsoft Edge,high,2026-03-01T02:08:00Z,2026-05-01T02:08:00Z,remediated,agent
+VF-701358,AST-40628,CVE-2026-45494,Microsoft Edge,medium,2025-10-29T04:20:00Z,2025-11-25T04:20:00Z,remediated,credentialed
+VF-701359,AST-40630,CVE-2026-91332,Oracle Java SE,medium,2025-04-22T04:20:00Z,,open,agent
+VF-701360,AST-40630,CVE-2026-101516,Oracle Java SE,medium,2025-02-17T04:10:00Z,,open,credentialed
+VF-701361,AST-40631,CVE-2026-87286,Oracle Java SE,high,2026-05-14T01:56:00Z,,open,credentialed
+VF-701362,AST-40632,CVE-2026-91451,Oracle Java SE,medium,2026-01-28T05:14:00Z,,open,agent
+VF-701363,AST-40632,CVE-2026-34282,Oracle Java SE,high,2025-08-07T02:45:00Z,,open,agent
+VF-701364,AST-40633,CVE-2026-0385,Microsoft Edge,medium,2025-11-23T04:31:00Z,2025-12-08T04:31:00Z,remediated,agent
+VF-701365,AST-40635,CVE-2026-83381,Oracle Java SE,medium,2025-02-20T01:50:00Z,2025-04-18T01:50:00Z,remediated,agent
+VF-701366,AST-40636,CVE-2026-91415,Oracle Java SE,high,2026-10-25T05:43:00Z,,accepted_risk,credentialed
+VF-701367,AST-40637,CVE-2026-58524,Microsoft Edge,medium,2026-06-08T04:21:00Z,2026-08-01T04:21:00Z,remediated,agent
+VF-701368,AST-40637,CVE-2026-62904,Microsoft Edge,medium,2025-02-11T03:39:00Z,,open,credentialed
+VF-701369,AST-40639,CVE-2026-91487,Oracle Java SE,medium,2026-07-10T03:19:00Z,2026-09-06T03:19:00Z,remediated,credentialed
+VF-701370,AST-40639,CVE-2026-70331,Microsoft Edge,medium,2025-06-28T05:32:00Z,,open,credentialed
+VF-701371,AST-40640,CVE-2026-60526,Oracle Java SE,medium,2026-10-14T02:02:00Z,,open,agent
+VF-701372,AST-40640,CVE-2026-21975,Oracle Java SE,medium,2026-09-13T01:25:00Z,,open,credentialed
+VF-701373,AST-40641,CVE-2026-66321,Microsoft Edge,high,2025-03-03T03:23:00Z,2025-03-15T03:23:00Z,remediated,agent
+VF-701374,AST-40641,CVE-2026-22008,Oracle Java SE,low,2026-02-24T01:41:00Z,2026-05-13T01:41:00Z,remediated,credentialed
+VF-701375,AST-40642,CVE-2026-66326,Microsoft Edge,medium,2026-01-23T03:56:00Z,2026-04-28T03:56:00Z,remediated,credentialed
+VF-701376,AST-40642,CVE-2026-70906,Oracle Java SE,high,2025-04-12T05:55:00Z,2025-04-17T05:55:00Z,remediated,credentialed
+VF-701377,AST-40643,CVE-2026-85890,Microsoft Edge,high,2025-08-30T03:52:00Z,2025-09-03T03:52:00Z,remediated,credentialed
+VF-701378,AST-40643,CVE-2026-47034,Oracle Java SE,low,2025-04-17T05:03:00Z,,open,credentialed
+VF-701379,AST-40644,CVE-2026-57984,Microsoft Edge,high,2025-12-30T01:11:00Z,2026-02-24T01:11:00Z,remediated,credentialed
+VF-701380,AST-40645,CVE-2026-83408,Oracle Java SE,high,2026-02-22T01:08:00Z,,open,credentialed
+VF-701381,AST-40645,CVE-2026-33119,Microsoft Edge,medium,2025-10-05T03:05:00Z,2025-12-23T03:05:00Z,remediated,credentialed
+VF-701382,AST-40646,CVE-2025-65046,Microsoft Edge,low,2025-06-13T01:57:00Z,2025-07-31T01:57:00Z,remediated,credentialed
+VF-701383,AST-40648,CVE-2026-91396,Oracle Java SE,medium,2026-03-14T04:48:00Z,2026-05-06T04:48:00Z,remediated,credentialed
+VF-701384,AST-40648,CVE-2026-0391,Microsoft Edge,medium,2025-05-10T02:01:00Z,,open,agent
+VF-701385,AST-40649,CVE-2026-96198,Microsoft Edge,high,2026-09-28T05:25:00Z,2026-10-11T05:25:00Z,remediated,credentialed
+VF-701386,AST-40649,CVE-2026-57992,Microsoft Edge,high,2025-07-02T03:43:00Z,2025-09-06T03:43:00Z,remediated,credentialed
+VF-701387,AST-40650,CVE-2026-59640,Oracle Java SE,medium,2025-11-05T02:58:00Z,2026-01-03T02:58:00Z,remediated,credentialed
+VF-701388,AST-40651,CVE-2026-59640,Oracle Java SE,medium,2026-09-27T02:01:00Z,,open,credentialed
+VF-701389,AST-40651,CVE-2026-21947,Oracle Java SE,low,2026-01-10T04:58:00Z,2026-04-15T04:58:00Z,remediated,credentialed
+VF-701390,AST-40653,CVE-2026-57985,Microsoft Edge,high,2026-04-13T05:08:00Z,2026-05-22T05:08:00Z,remediated,credentialed
+VF-701391,AST-40653,CVE-2026-83387,Oracle Java SE,medium,2025-08-18T04:55:00Z,2025-10-01T04:55:00Z,remediated,credentialed
+VF-701392,AST-40654,CVE-2026-91615,Oracle Java SE,medium,2026-02-22T02:43:00Z,,open,credentialed
+VF-701393,AST-40656,CVE-2026-60164,Oracle Java SE,low,2026-02-25T03:01:00Z,,open,credentialed
+VF-701394,AST-40657,CVE-2026-47057,Oracle Java SE,high,2025-03-13T01:47:00Z,2025-04-25T01:47:00Z,remediated,agent
+VF-701395,AST-40659,CVE-2026-91461,Oracle Java SE,low,2025-07-21T01:02:00Z,2025-07-31T01:02:00Z,remediated,credentialed
+VF-701396,AST-40661,CVE-2026-91398,Oracle Java SE,medium,2025-08-07T02:07:00Z,,open,credentialed
+VF-701397,AST-40661,CVE-2026-57983,Microsoft Edge,high,2026-05-06T05:53:00Z,2026-05-30T05:53:00Z,remediated,credentialed
+VF-701398,AST-40662,CVE-2026-91415,Oracle Java SE,high,2025-10-05T04:25:00Z,2025-10-15T04:25:00Z,remediated,credentialed
+VF-701399,AST-40662,CVE-2026-69486,Microsoft Edge,high,2025-01-24T01:29:00Z,2025-04-29T01:29:00Z,remediated,credentialed
+VF-701400,AST-40663,CVE-2026-58597,Microsoft Edge,medium,2026-09-07T05:05:00Z,,open,agent
+VF-701401,AST-40664,CVE-2026-71054,Oracle Java SE,medium,2025-03-14T03:46:00Z,,open,agent
+VF-701402,AST-40666,CVE-2026-60366,Oracle Java SE,critical,2026-06-22T05:24:00Z,2026-07-29T05:24:00Z,remediated,credentialed
+VF-701403,AST-40666,CVE-2026-20942,Microsoft Edge,medium,2026-04-07T01:47:00Z,2026-07-28T01:47:00Z,remediated,credentialed
+VF-701404,AST-40667,CVE-2026-96192,Microsoft Edge,high,2025-01-11T05:40:00Z,,open,credentialed
+VF-701405,AST-40667,CVE-2026-47027,Oracle Java SE,medium,2025-11-11T03:13:00Z,2025-12-17T03:13:00Z,remediated,agent
+VF-701406,AST-40668,CVE-2026-91382,Oracle Java SE,medium,2025-05-15T05:11:00Z,2025-07-26T05:11:00Z,remediated,agent
+VF-701407,AST-40668,CVE-2026-33118,Microsoft Edge,medium,2025-03-23T04:10:00Z,2025-04-16T04:10:00Z,remediated,credentialed
+VF-701408,AST-40671,CVE-2026-40416,Microsoft Edge,medium,2025-11-26T04:28:00Z,,open,credentialed
+VF-701409,AST-40673,CVE-2026-58295,Microsoft Edge,high,2025-10-29T04:22:00Z,2026-02-26T04:22:00Z,remediated,credentialed
+VF-701410,AST-40674,CVE-2026-57988,Microsoft Edge,high,2025-04-15T04:59:00Z,2025-04-27T04:59:00Z,remediated,agent
+VF-701411,AST-40674,CVE-2026-58524,Microsoft Edge,medium,2025-07-21T03:29:00Z,2025-10-19T03:29:00Z,remediated,agent
+VF-701412,AST-40677,CVE-2026-85898,Microsoft Edge,high,2026-09-07T02:24:00Z,2026-10-28T02:24:00Z,remediated,credentialed
+VF-701413,AST-40677,CVE-2026-91396,Oracle Java SE,medium,2025-09-04T03:48:00Z,2025-12-04T03:48:00Z,remediated,agent
+VF-701414,AST-40678,CVE-2026-85892,Microsoft Edge,high,2025-06-03T02:38:00Z,2025-08-14T02:38:00Z,remediated,credentialed
+VF-701415,AST-40678,CVE-2026-47059,Oracle Java SE,low,2026-06-07T05:22:00Z,,open,agent
+VF-701416,AST-40679,CVE-2026-83357,Oracle Java SE,high,2026-05-25T02:30:00Z,,open,credentialed
+VF-701417,AST-40680,CVE-2026-66317,Microsoft Edge,medium,2026-06-10T04:16:00Z,,open,agent
+VF-701418,AST-40680,CVE-2026-33118,Microsoft Edge,medium,2026-05-24T04:38:00Z,2026-08-25T04:38:00Z,remediated,credentialed
+VF-701419,AST-40681,CVE-2026-91395,Oracle Java SE,medium,2025-09-17T01:58:00Z,,open,agent
+VF-701420,AST-40681,CVE-2026-57983,Microsoft Edge,high,2025-05-05T02:31:00Z,,open,agent
+VF-701421,AST-40682,CVE-2026-87294,Oracle Java SE,medium,2026-05-22T02:04:00Z,2026-09-14T02:04:00Z,remediated,credentialed
+VF-701422,AST-40682,CVE-2026-60366,Oracle Java SE,critical,2026-07-08T03:29:00Z,2026-09-07T03:29:00Z,remediated,credentialed
+VF-701423,AST-40683,CVE-2026-62904,Microsoft Edge,medium,2025-01-17T04:01:00Z,2025-03-03T04:01:00Z,remediated,credentialed
+VF-701424,AST-40685,CVE-2026-91417,Oracle Java SE,medium,2026-05-02T02:43:00Z,2026-08-22T02:43:00Z,remediated,credentialed
+VF-701425,AST-40689,CVE-2026-22003,Oracle Java SE,medium,2025-01-25T01:41:00Z,2025-03-21T01:41:00Z,remediated,credentialed
+VF-701426,AST-40689,CVE-2026-91334,Oracle Java SE,low,2025-02-23T02:07:00Z,2025-05-05T02:07:00Z,remediated,credentialed
+VF-701427,AST-40690,CVE-2026-22013,Oracle Java SE,medium,2026-06-03T05:32:00Z,2026-08-01T05:32:00Z,remediated,credentialed
+VF-701428,AST-40690,CVE-2026-66318,Microsoft Edge,high,2026-01-06T02:39:00Z,2026-01-14T02:39:00Z,remediated,credentialed
+VF-701429,AST-40691,CVE-2026-57983,Microsoft Edge,high,2026-10-14T02:59:00Z,,open,credentialed
+VF-701430,AST-40691,CVE-2026-58286,Microsoft Edge,high,2025-02-07T04:51:00Z,,accepted_risk,agent
+VF-701431,AST-40692,CVE-2026-58293,Microsoft Edge,high,2025-03-30T01:35:00Z,,open,credentialed
+VF-701432,AST-40694,CVE-2026-60164,Oracle Java SE,low,2025-05-04T05:34:00Z,,open,credentialed
+VF-701433,AST-40694,CVE-2026-58289,Microsoft Edge,critical,2025-02-08T04:09:00Z,2025-05-19T04:09:00Z,remediated,agent
+VF-701434,AST-40695,CVE-2026-47027,Oracle Java SE,medium,2025-03-29T04:45:00Z,,open,credentialed
+VF-701435,AST-40696,CVE-2026-91461,Oracle Java SE,low,2026-05-28T01:00:00Z,,open,credentialed
+VF-701436,AST-40697,CVE-2026-87293,Oracle Java SE,medium,2026-10-20T01:27:00Z,,accepted_risk,credentialed
+VF-701437,AST-40697,CVE-2026-58596,Microsoft Edge,high,2025-05-18T05:35:00Z,2025-08-23T05:35:00Z,remediated,agent
+VF-701438,AST-40699,CVE-2026-60371,Oracle Java SE,high,2026-04-25T02:41:00Z,2026-05-03T02:41:00Z,remediated,credentialed
+VF-701439,AST-40699,CVE-2026-47058,Oracle Java SE,high,2025-01-12T01:27:00Z,2025-02-13T01:27:00Z,remediated,agent
+VF-701440,AST-40701,CVE-2026-101737,Oracle Java SE,medium,2026-10-21T05:30:00Z,,open,agent
+VF-701441,AST-40703,CVE-2026-33118,Microsoft Edge,medium,2025-03-05T05:36:00Z,2025-05-09T05:36:00Z,remediated,credentialed
+VF-701442,AST-40704,CVE-2026-60589,Oracle Java SE,low,2026-01-13T05:09:00Z,,open,credentialed
+VF-701443,AST-40705,CVE-2026-65804,Microsoft Edge,medium,2026-01-17T05:37:00Z,,open,credentialed
+VF-701444,AST-40706,CVE-2026-88097,Microsoft Edge,high,2026-04-19T05:30:00Z,2026-06-30T05:30:00Z,remediated,credentialed
+VF-701445,AST-40706,CVE-2026-60368,Oracle Java SE,high,2026-08-15T03:24:00Z,2026-11-01T03:24:00Z,remediated,agent
+VF-701446,AST-40707,CVE-2026-58293,Microsoft Edge,high,2025-02-25T04:15:00Z,2025-04-29T04:15:00Z,remediated,credentialed
+VF-701447,AST-40708,CVE-2026-47057,Oracle Java SE,high,2026-03-12T04:05:00Z,2026-04-01T04:05:00Z,remediated,credentialed
+VF-701448,AST-40709,CVE-2026-88078,Microsoft Edge,medium,2026-08-01T01:51:00Z,,open,credentialed
+VF-701449,AST-40714,CVE-2026-87255,Oracle Java SE,low,2025-11-10T02:18:00Z,,open,credentialed
+VF-701450,AST-40716,CVE-2026-85898,Microsoft Edge,high,2025-04-16T04:14:00Z,2025-08-12T04:14:00Z,remediated,credentialed
+VF-701451,AST-40716,CVE-2026-66318,Microsoft Edge,high,2025-07-12T01:51:00Z,2025-09-06T01:51:00Z,remediated,credentialed
+VF-701452,AST-40717,CVE-2026-58523,Microsoft Edge,medium,2026-02-20T02:26:00Z,,open,credentialed
+VF-701453,AST-40718,CVE-2026-83376,Oracle Java SE,low,2025-05-28T01:21:00Z,,open,credentialed
+VF-701454,AST-40718,CVE-2025-60711,Microsoft Edge,medium,2026-01-19T01:08:00Z,2026-04-14T01:08:00Z,remediated,credentialed
+VF-701455,AST-40719,CVE-2026-91411,Oracle Java SE,medium,2026-06-28T03:09:00Z,,open,credentialed
+VF-701456,AST-40721,CVE-2026-91402,Oracle Java SE,low,2026-10-11T02:04:00Z,2026-10-15T02:04:00Z,remediated,agent
+VF-701457,AST-40722,CVE-2026-35429,Microsoft Edge,medium,2025-02-16T05:11:00Z,2025-05-21T05:11:00Z,remediated,credentialed
+VF-701458,AST-40722,CVE-2026-91410,Oracle Java SE,medium,2026-10-16T04:26:00Z,,open,credentialed
+VF-701459,AST-40723,CVE-2026-91464,Oracle Java SE,medium,2026-10-03T04:24:00Z,,open,agent
+VF-701460,AST-40723,CVE-2026-91373,Oracle Java SE,medium,2026-04-06T05:51:00Z,2026-04-15T05:51:00Z,remediated,credentialed
+VF-701461,AST-40725,CVE-2026-58289,Microsoft Edge,critical,2026-10-23T01:06:00Z,,open,credentialed
+VF-701462,AST-40726,CVE-2025-62224,Microsoft Edge,medium,2025-03-25T04:03:00Z,2025-05-28T04:03:00Z,remediated,credentialed
+VF-701463,AST-40726,CVE-2026-58278,Microsoft Edge,medium,2025-07-22T03:12:00Z,2025-11-19T03:12:00Z,remediated,credentialed
+VF-701464,AST-40729,CVE-2026-91398,Oracle Java SE,medium,2025-11-06T02:42:00Z,2026-03-06T02:42:00Z,remediated,credentialed
+VF-701465,AST-40730,CVE-2026-91415,Oracle Java SE,high,2026-02-12T03:43:00Z,2026-06-08T03:43:00Z,remediated,agent
+VF-701466,AST-40731,CVE-2026-57987,Microsoft Edge,medium,2026-01-02T02:49:00Z,2026-01-18T02:49:00Z,remediated,agent
+VF-701467,AST-40731,CVE-2026-87255,Oracle Java SE,low,2026-05-21T05:47:00Z,,accepted_risk,agent
+VF-701468,AST-40733,CVE-2026-45492,Microsoft Edge,medium,2026-05-04T05:15:00Z,2026-06-16T05:15:00Z,remediated,credentialed
+VF-701469,AST-40733,CVE-2026-83378,Oracle Java SE,medium,2025-07-17T03:30:00Z,2025-10-02T03:30:00Z,remediated,credentialed
+VF-701470,AST-40734,CVE-2026-57990,Microsoft Edge,high,2026-10-15T01:07:00Z,,open,agent
+VF-701471,AST-40739,CVE-2026-55945,Microsoft Edge,medium,2025-07-17T03:56:00Z,,open,credentialed
+VF-701472,AST-40745,CVE-2025-62224,Microsoft Edge,medium,2026-07-12T05:43:00Z,2026-09-19T05:43:00Z,remediated,credentialed
+VF-701473,AST-40746,CVE-2026-66314,Microsoft Edge,medium,2025-04-29T02:32:00Z,2025-06-23T02:32:00Z,remediated,credentialed
+VF-701474,AST-40746,CVE-2026-66313,Microsoft Edge,medium,2026-08-08T04:31:00Z,2026-09-19T04:31:00Z,remediated,credentialed
+VF-701475,AST-40748,CVE-2026-85892,Microsoft Edge,high,2025-11-05T02:44:00Z,2025-12-04T02:44:00Z,remediated,credentialed
+VF-701476,AST-40749,CVE-2026-96203,Microsoft Edge,high,2026-08-21T01:56:00Z,,open,agent
+VF-701477,AST-40750,CVE-2026-96192,Microsoft Edge,high,2025-02-26T04:02:00Z,,open,credentialed
+VF-701478,AST-40751,CVE-2026-59640,Oracle Java SE,medium,2026-09-05T03:07:00Z,2026-09-30T03:07:00Z,remediated,credentialed
+VF-701479,AST-40753,CVE-2026-85892,Microsoft Edge,high,2025-03-10T05:36:00Z,2025-05-19T05:36:00Z,remediated,agent
+VF-701480,AST-40753,CVE-2026-58597,Microsoft Edge,medium,2026-10-22T03:54:00Z,,open,agent
+VF-701481,AST-40754,CVE-2026-60526,Oracle Java SE,medium,2025-04-20T05:26:00Z,,open,agent
+VF-701482,AST-40754,CVE-2026-57987,Microsoft Edge,medium,2025-04-05T04:15:00Z,2025-07-11T04:15:00Z,remediated,credentialed
+VF-701483,AST-40755,CVE-2026-58294,Microsoft Edge,high,2025-12-05T02:57:00Z,,open,agent
+VF-701484,AST-40756,CVE-2026-83387,Oracle Java SE,medium,2025-10-10T01:24:00Z,2025-12-04T01:24:00Z,remediated,agent
+VF-701485,AST-40763,CVE-2026-85898,Microsoft Edge,high,2025-05-19T04:50:00Z,,open,agent
+VF-701486,AST-40765,CVE-2026-83381,Oracle Java SE,medium,2025-01-11T05:47:00Z,,open,credentialed
+VF-701487,AST-40765,CVE-2026-58293,Microsoft Edge,high,2026-10-20T05:32:00Z,,open,agent
+VF-701488,AST-40766,CVE-2026-22003,Oracle Java SE,medium,2025-03-13T04:36:00Z,2025-05-23T04:36:00Z,remediated,credentialed
+VF-701489,AST-40766,CVE-2026-60166,Oracle Java SE,low,2025-11-25T05:21:00Z,,open,credentialed
+VF-701490,AST-40767,CVE-2025-60711,Microsoft Edge,medium,2025-02-21T03:23:00Z,,open,credentialed
+VF-701491,AST-40768,CVE-2026-58291,Microsoft Edge,medium,2026-06-13T01:59:00Z,,open,credentialed
+VF-701492,AST-40768,CVE-2026-91400,Oracle Java SE,low,2025-05-17T01:52:00Z,,open,credentialed
+VF-701493,AST-40770,CVE-2026-58281,Microsoft Edge,high,2026-01-21T05:52:00Z,,open,agent
+VF-701494,AST-40771,CVE-2026-70907,Oracle Java SE,medium,2025-11-17T01:19:00Z,,open,agent
+VF-701495,AST-40773,CVE-2026-58281,Microsoft Edge,high,2025-05-10T01:21:00Z,2025-07-23T01:21:00Z,remediated,agent
+VF-701496,AST-40773,CVE-2026-73651,Oracle Java SE,medium,2025-01-26T03:32:00Z,2025-02-07T03:32:00Z,remediated,agent
+VF-701497,AST-40774,CVE-2026-61246,Oracle Java SE,high,2025-03-26T01:54:00Z,,open,credentialed
+VF-701498,AST-40776,CVE-2026-83376,Oracle Java SE,low,2025-05-07T03:05:00Z,,open,agent
+VF-701499,AST-40778,CVE-2026-1078,Microsoft Edge,high,2025-04-03T04:20:00Z,2025-05-29T04:20:00Z,remediated,credentialed
+VF-701500,AST-40779,CVE-2026-82994,Oracle Java SE,critical,2025-08-12T05:28:00Z,,open,credentialed
+VF-701501,AST-40780,CVE-2026-83374,Oracle Java SE,medium,2026-10-07T04:45:00Z,,open,agent
+VF-701502,AST-40782,CVE-2026-87286,Oracle Java SE,high,2025-10-10T04:18:00Z,,open,credentialed
+VF-701503,AST-40783,CVE-2026-73651,Oracle Java SE,medium,2026-05-02T05:34:00Z,2026-08-13T05:34:00Z,remediated,credentialed
+VF-701504,AST-40785,CVE-2026-57984,Microsoft Edge,high,2025-03-04T05:02:00Z,,open,credentialed
+VF-701505,AST-40786,CVE-2026-58522,Microsoft Edge,medium,2025-11-12T02:40:00Z,2026-03-01T02:40:00Z,remediated,credentialed
+VF-701506,AST-40786,CVE-2026-0898,Microsoft Edge,critical,2026-05-01T03:39:00Z,,open,agent
+VF-701507,AST-40788,CVE-2026-91415,Oracle Java SE,high,2025-08-09T05:27:00Z,,open,credentialed
+VF-701508,AST-40788,CVE-2026-58288,Microsoft Edge,high,2025-05-13T01:48:00Z,,open,agent
+VF-701509,AST-40789,CVE-2026-21945,Oracle Java SE,high,2026-09-09T01:46:00Z,2026-10-25T01:46:00Z,remediated,credentialed
+VF-701510,AST-40789,CVE-2026-41107,Microsoft Edge,high,2026-08-29T04:47:00Z,,open,credentialed
+VF-701511,AST-40790,CVE-2026-96203,Microsoft Edge,high,2026-04-13T01:25:00Z,2026-06-17T01:25:00Z,remediated,credentialed
+VF-701512,AST-40790,CVE-2026-46917,Oracle Java SE,medium,2025-11-15T05:39:00Z,2026-02-12T05:39:00Z,remediated,credentialed
+VF-701513,AST-40791,CVE-2026-85892,Microsoft Edge,high,2025-04-16T03:00:00Z,2025-06-12T03:00:00Z,remediated,credentialed
+VF-701514,AST-40793,CVE-2026-35429,Microsoft Edge,medium,2025-08-17T01:18:00Z,2025-11-28T01:18:00Z,remediated,credentialed
+VF-701515,AST-40793,CVE-2026-58294,Microsoft Edge,high,2026-07-30T04:34:00Z,,open,agent
+VF-701516,AST-40795,CVE-2026-0391,Microsoft Edge,medium,2026-08-04T05:22:00Z,,accepted_risk,credentialed
+VF-701517,AST-40795,CVE-2026-58291,Microsoft Edge,medium,2025-06-19T04:45:00Z,,open,credentialed
+VF-701518,AST-40796,CVE-2026-47039,Oracle Java SE,medium,2025-02-16T03:59:00Z,,open,agent
+VF-701519,AST-40796,CVE-2026-0385,Microsoft Edge,medium,2026-03-24T05:57:00Z,,open,credentialed
+VF-701520,AST-40798,CVE-2026-41107,Microsoft Edge,high,2026-01-26T03:13:00Z,2026-02-24T03:13:00Z,remediated,agent
+VF-701521,AST-40799,CVE-2026-60372,Oracle Java SE,critical,2026-05-26T04:30:00Z,2026-06-03T04:30:00Z,remediated,credentialed
+VF-701522,AST-40800,CVE-2026-60366,Oracle Java SE,critical,2025-07-06T04:52:00Z,2025-11-03T04:52:00Z,remediated,credentialed
+VF-701523,AST-40801,CVE-2026-49211,Oracle Java SE,high,2026-08-28T04:35:00Z,,open,agent
+VF-701524,AST-40801,CVE-2026-71054,Oracle Java SE,medium,2025-12-30T02:58:00Z,2026-03-07T02:58:00Z,remediated,agent
+VF-701525,AST-40802,CVE-2026-96196,Microsoft Edge,high,2025-08-10T04:19:00Z,,open,agent
+VF-701526,AST-40803,CVE-2026-91403,Oracle Java SE,critical,2026-10-08T01:40:00Z,2026-10-12T01:40:00Z,remediated,credentialed
+VF-701527,AST-40805,CVE-2026-58289,Microsoft Edge,critical,2026-03-22T03:02:00Z,2026-06-15T03:02:00Z,remediated,agent
+VF-701528,AST-40808,CVE-2026-73651,Oracle Java SE,medium,2025-11-20T01:34:00Z,2026-03-18T01:34:00Z,remediated,agent
+VF-701529,AST-40808,CVE-2026-66325,Microsoft Edge,medium,2025-10-05T02:21:00Z,,open,agent
+VF-701530,AST-40809,CVE-2026-22021,Oracle Java SE,medium,2026-09-17T04:11:00Z,,open,credentialed
+VF-701531,AST-40812,CVE-2026-66315,Microsoft Edge,high,2026-04-13T03:30:00Z,2026-06-27T03:30:00Z,remediated,credentialed
+VF-701532,AST-40815,CVE-2026-88078,Microsoft Edge,medium,2026-10-06T04:38:00Z,,open,agent
+VF-701533,AST-40816,CVE-2026-62574,Oracle Java SE,high,2025-06-03T04:23:00Z,2025-08-26T04:23:00Z,remediated,credentialed
+VF-701534,AST-40817,CVE-2026-101516,Oracle Java SE,medium,2025-01-13T04:24:00Z,2025-05-03T04:24:00Z,remediated,credentialed
+VF-701535,AST-40818,CVE-2026-60368,Oracle Java SE,high,2026-02-08T02:11:00Z,2026-03-17T02:11:00Z,remediated,agent
+VF-701536,AST-40818,CVE-2026-83020,Oracle Java SE,critical,2026-04-23T05:27:00Z,,open,agent

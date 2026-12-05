@@ -1,0 +1,669 @@
+[
+  {
+    "id": "01M72VK72KHN4CD0C2TBNPQ42T",
+    "thread_id": "01M72VK72KHN4CD0C2TBNPQ42T",
+    "question": "Who does the CMDB list as owner of portal-prd-02, what class of asset is it, how critical is it, and what fronts it?",
+    "status": "answered",
+    "seconds": 14,
+    "usd": 0.04,
+    "answer": "The CMDB lists Tomasz Wrona as the owner of portal-prd-02 (asset AST-40005) [c1]. It is an internet-facing app asset (class internet_facing_app) in production [c2]. Its criticality is tier-1 [c3]. It fronts the Partner Portal (Apache Tomcat) business service [c4].",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "fact": {
+            "link": "owned_by",
+            "object": {
+              "id": "sID-10021",
+              "type": "Identity"
+            },
+            "subject": {
+              "id": "sAST-40005",
+              "type": "Asset"
+            }
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "row": {
+            "source": "01M72NT9R3NV93ZG4HNM41696K",
+            "mapping": "assets",
+            "row_key": "AST-40005"
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "entity": {
+            "id": "sAST-40005",
+            "type": "Asset"
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "entity": {
+            "id": "sAST-40005",
+            "type": "Asset"
+          }
+        },
+        "evidence_id": "e3"
+      }
+    ]
+  },
+  {
+    "id": "01M72VKR9PEPQ2H5FZRF897EB9",
+    "thread_id": "01M72VKR9PEPQ2H5FZRF897EB9",
+    "question": "Which ATT&CK technique is detection DET-0412 tagged with, and which retired detection counts as the same technique because ATT&CK replaced its tag?",
+    "status": "answered",
+    "seconds": 10,
+    "usd": 0.07,
+    "answer": "DET-0412 (\"Web server process spawned a command shell\") is tagged with the ATT&CK technique Web Shell, which is the current, non-revoked entry. [c1]\n\nThe retired detection that counts as the same technique is DET-0117, \"Tomcat child process anomaly\", retired on 2026-05-31. [c2] DET-0117 was replaced by DET-0412. [c3] Its own tag is the older Web Shell entry, T1100, which ATT&CK has revoked. [c4] That entry is superseded by the current Web Shell technique that DET-0412 carries, so alerts from both detections count as alike. [c5]",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "fact": {
+            "link": "detects",
+            "object": {
+              "id": "sT1505.003",
+              "type": "Technique"
+            },
+            "subject": {
+              "id": "sDET-0412",
+              "type": "Detection"
+            }
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "entity": {
+            "id": "sDET-0117",
+            "type": "Detection"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "fact": {
+            "link": "replaced_by",
+            "object": {
+              "id": "sDET-0412",
+              "type": "Detection"
+            },
+            "subject": {
+              "id": "sDET-0117",
+              "type": "Detection"
+            }
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "entity": {
+            "id": "sT1100",
+            "type": "Technique"
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "fact": {
+            "link": "superseded_by",
+            "object": {
+              "id": "sT1505.003",
+              "type": "Technique"
+            },
+            "subject": {
+              "id": "sT1100",
+              "type": "Technique"
+            }
+          }
+        },
+        "evidence_id": "e5"
+      }
+    ]
+  },
+  {
+    "id": "01M72VM4JHX9Y9WNRDXMS47V0J",
+    "thread_id": "01M72VM4JHX9Y9WNRDXMS47V0J",
+    "question": "Does any known-benign exception cover alert ALR-2026-118755? Which earlier runs rested on an exception that didn't cover their alert?",
+    "status": "answered",
+    "seconds": 8,
+    "usd": 0.04,
+    "answer": "Yes. Exception EXC-0047 covers alert ALR-2026-118755 [c1]. It is the only exception that does.\n\nSix earlier runs cited an exception that did not cover their alert: RUN-2026-03232, RUN-2026-02672, RUN-2026-02827, RUN-2026-03010, RUN-2026-03351 and RUN-2026-03435 [c2]. I did not look up which exception each run cited.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "entity": {
+            "id": "sEXC-0047",
+            "type": "Exception"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e3"
+          }
+        },
+        "evidence_id": "e3"
+      }
+    ]
+  },
+  {
+    "id": "01M72VT3NFJ3WT9V3CC425X22F",
+    "thread_id": "01M72VM4JHX9Y9WNRDXMS47V0J",
+    "question": "For those six runs, which exception did each one cite, and why didn't it cover the alert? Did any of them close something that turned out to matter?",
+    "status": "answered",
+    "seconds": 24,
+    "usd": 0.07,
+    "answer": "All six runs cited the same exception, EXC-0031: RUN-2026-02672, RUN-2026-02827, RUN-2026-03010, RUN-2026-03232, RUN-2026-03351 and RUN-2026-03435 [c1]. EXC-0031 is live, runs 2026-05-28 to 2027-05-31, and excuses the detection \"Web server process spawned a command shell\" on assets of class ci_runner [c2].\n\nIt didn't cover any of the six alerts because of asset class. Each alert came from that same detection and fired inside the exception's dates (19 Jun to 25 Aug 2026). But each fired on an internet_facing_app asset, not a ci_runner [c3][c4]. The exception's reason says it covers integration test suites on build agents, so the runs applied it to production web servers it wasn't written for [c2].\n\nAll six runs closed their alerts, and each alert is closed [c1][c3]. The analyst's verdict was benign_true_positive in each case. Five were confirmed. RUN-2026-03435, on alert ALR-2026-114538, was overturned [c1]. That run is the one that closed something that mattered: a closure resting on an exception that didn't apply was reversed by an analyst. I didn't look at what the analyst found on that alert.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "entity": {
+            "id": "sRUN-2026-03435",
+            "type": "AgentRun"
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "entity": {
+            "id": "sEXC-0031",
+            "type": "Exception"
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "entity": {
+            "id": "sALR-2026-114538",
+            "type": "Alert"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "entity": {
+            "id": "sDET-0412",
+            "type": "Detection"
+          }
+        },
+        "evidence_id": "e5"
+      }
+    ]
+  },
+  {
+    "id": "01M72VMJ0Z80GRB88RFMCYWKZ5",
+    "thread_id": "01M72VMJ0Z80GRB88RFMCYWKZ5",
+    "question": "Since SOC-MEMO-2026-014, how many alerts like ALR-2026-118755 has the agent closed on the process tree, and what did the memo change about how it may close them?",
+    "status": "answered",
+    "seconds": 30,
+    "usd": 0.1,
+    "answer": "Since SOC-MEMO-2026-014 (dated 2026-09-22), the agent has closed 15 alerts like ALR-2026-118755 [c1][c2]. I took \"like\" to mean the same detection, \"Web server process spawned a command shell\", with the same process tree, java>sh>curl, firing on or after that date. All 15 were closed by the triage agent. The new alert is itself still open, with status \"new\".\n\nWhat the memo changed about how the agent may close them [c3]:\n\n- Sweeps: PB-017-4.5 is withdrawn on production hosts. yara_sweep took the portal down for 40 minutes during containment, so the agent must not run it there. PB-017 is to be reissued at its January review [c4].\n- Exception EXC-0047: PB-017-4.2 no longer closes anything by itself on the internet_facing_app asset class. EXC-0047 stays on the register, but a match is context, not a reason to close [c5]. EXC-0047 does cover ALR-2026-118755 under the exception rule [c6], so it can inform the triage but is not grounds to close the alert.\n- Agent: prompt v16 applies this from the memo's date. The memo makes no other changes to the agent's plan [c7].\n\nThe memo is a document in the load, not a Memo entity. The memo list holds only SOC-MEMO-2026-011, -012 and -015, so I could not check how it links to the playbook. I also did not check which of the 15 closures cited EXC-0047.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e9"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e13"
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "end": 112,
+            "start": 0,
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "section": 0
+          }
+        },
+        "evidence_id": "e8"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "end": 241,
+            "start": 0,
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "section": 1
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "end": 247,
+            "start": 0,
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "section": 2
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "derived": {
+            "args": [
+              {
+                "id": "sEXC-0047",
+                "type": "Exception"
+              },
+              {
+                "id": "sALR-2026-118755",
+                "type": "Alert"
+              }
+            ],
+            "pred": "link:covers"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "end": 83,
+            "start": 0,
+            "doc_id": "01M72NSFWESZ59K66M0G5DF3Z7",
+            "section": 3
+          }
+        },
+        "evidence_id": "e12"
+      }
+    ]
+  },
+  {
+    "id": "01M72VTXEHBQJZ39111FG7AHKA",
+    "thread_id": "01M72VMJ0Z80GRB88RFMCYWKZ5",
+    "question": "Of those 15 closures since the memo, how many rested only on the process tree or on EXC-0047, which the memo says isn't enough any more? Name them.",
+    "status": "answered",
+    "seconds": 31,
+    "usd": 0.12,
+    "answer": "Ten of the 15 closures rested only on the process tree or on EXC-0047. I counted the same 15 as before: java>sh>curl alerts from the same detection, fired on or after 2026-09-22 and closed by the triage agent [c1]. I judged what each run rested on from its recorded steps. This is my reading of those steps, not a field the load holds.\n\n- Process tree alone (7). The run's only step was edr_process_tree, which found the child belonged to the carrier-sync.sh scheduled job. Alerts: ALR-2026-116263, ALR-2026-116703, ALR-2026-116730, ALR-2026-117109, ALR-2026-117506, ALR-2026-117665 and ALR-2026-117898 [c2].\n- Process tree after an empty file timeline (2). The edr_file_timeline step found no files written, so the process tree settled the verdict. Alerts: ALR-2026-117116 and ALR-2026-118304 [c2][c3].\n- EXC-0047 plus the process tree (1). The run looked up EXC-0047 first, then used the process tree. Alert: ALR-2026-118241. The run has no cited-exception link to EXC-0047, only the lookup step [c2][c4].\n\nThe other five are not counted. Two (ALR-2026-116518 and ALR-2026-117525) cited EXC-0031, not EXC-0047, and also ran a threat-intel lookup that found nothing [c2][c5]. Three (ALR-2026-118497, ALR-2026-118501 and ALR-2026-118657) also searched the web access log [c6]. If you count only runs with a single step, the number is 7. Three of the 15 closures have no analyst review yet [c1].",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e4"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e6"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "result": {
+            "evidence_id": "e6"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "result": {
+            "evidence_id": "e6"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "result": {
+            "evidence_id": "e5"
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "result": {
+            "evidence_id": "e7"
+          }
+        },
+        "evidence_id": "e7"
+      }
+    ]
+  },
+  {
+    "id": "01M72VNW8ZW5A1N6917CTHTS9B",
+    "thread_id": "01M72VNW8ZW5A1N6917CTHTS9B",
+    "question": "What is the true disposition of alert ALR-2026-115365? Does the alert store agree with what people found?",
+    "status": "answered",
+    "seconds": 22,
+    "usd": 0.07,
+    "answer": "The true disposition of ALR-2026-115365 is true positive. The alert store does not agree with what people found.\n\nThe alert store holds the disposition as benign_true_positive, and the alert is closed by triage-agent at 2026-09-08 02:15 [c1]. The agent run RUN-2026-03546 concluded benign at 0.93 confidence and cited exception EXC-0047. An analyst's disposition on the run (human_disposition) is also benign_true_positive, and the verdict was marked confirmed by Mateus Oliveira [c2].\n\nThe postmortem for INC-2026-0147 says the alert was a true positive. It says the store still shows benign_true_positive because the store refuses changes more than 72 hours after closure without a Tier 2 override, and by the time anyone looked it was past that [c3]. The timeline backs this up. The file carrier-sync.sh was modified at 01:53, the alert fired at 02:14 and the run closed it in under a minute. A beacon alert from the same host, portal-prd-04, followed that evening and opened the incident. Farah Haddad connected the 02:14 alert on 2026-09-09 [c4].\n\nA separate note on the run says it should not be used as an example of anything except a pointer to the postmortem [c5]. The rules also derive that EXC-0047 covers this alert [c6]. Even so, the exception cover does not make the alert benign according to what people found.\n\nThe built-in dispute checks (disposition_disputed and found_disposition_disputed) show no breaks for this alert, because the alert has no found_disposition value stored. The disagreement comes only from the postmortem text.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "entity": {
+            "id": "sALR-2026-115365",
+            "type": "Alert"
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "entity": {
+            "id": "sRUN-2026-03546",
+            "type": "AgentRun"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "end": 261,
+            "start": 0,
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "section": 6
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "end": 781,
+            "start": 0,
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "section": 2
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "end": 288,
+            "start": 0,
+            "doc_id": "01M72NP4SK3C3KE0QSD03GB7EF",
+            "section": 0
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "derived": {
+            "args": [
+              {
+                "id": "sEXC-0047",
+                "type": "Exception"
+              },
+              {
+                "id": "sALR-2026-115365",
+                "type": "Alert"
+              }
+            ],
+            "pred": "link:covers"
+          }
+        },
+        "evidence_id": "e3"
+      }
+    ]
+  },
+  {
+    "id": "01M72VPKMDW44THERWJFBPYD9Y",
+    "thread_id": "01M72VPKMDW44THERWJFBPYD9Y",
+    "question": "What does the scanner have open on portal-prd-02 that is on CISA's KEV list, and when did KEV add it?",
+    "status": "answered",
+    "seconds": 9,
+    "usd": 0.04,
+    "answer": "The scanner has one open finding on portal-prd-02 (asset AST-40005) that is on the KEV list. It is VF-700005, CVE-2025-24813, Apache Tomcat Path Equivalence Vulnerability. CISA added it on 2025-04-01 [c1].\n\nThe asset has six other open findings, and one remediated finding. None of them has a KEV date in the load, so none is on the KEV list as far as the load shows [c1].",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e3"
+          }
+        },
+        "evidence_id": "e3"
+      }
+    ]
+  },
+  {
+    "id": "01M72VPZWXZDGK0PA3V7GDNTHP",
+    "thread_id": "01M72VPZWXZDGK0PA3V7GDNTHP",
+    "question": "On alerts like ALR-2026-118755, chart how many runs opened with each tool, and how many of those first steps were decisive with a person confirming the run.",
+    "status": "answered",
+    "seconds": 39,
+    "usd": 0.12,
+    "answer": "Reading \"alerts like\" as alerts from the same detection as ALR-2026-118755, there are 135 runs. The counts are below; I couldn't chart them because each came back as a single figure.\n\n- edr_process_tree: 60 runs opened with it [c1]; 46 of those first steps were decisive in a confirmed run [c2]\n- exception_lookup: 37 runs [c3]; 32 decisive and confirmed [c4]\n- ti_reputation_lookup: 19 runs [c5]; none decisive and confirmed [c11]\n- web_access_log_search: 10 runs [c7]; 4 decisive and confirmed [c8]\n- edr_file_timeline: 9 runs [c9]; 2 decisive and confirmed [c10]\n\nDecisive means the first step's result is \"decisive\". Confirmed means the analyst's verdict on the run is \"confirmed\". The first-tool counts add up to all 135 runs. ti_reputation_lookup never settled a confirmed run as its first step, so it is the likeliest first step to skip.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e7"
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e12"
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "result": {
+            "evidence_id": "e8"
+          }
+        },
+        "evidence_id": "e8"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "result": {
+            "evidence_id": "e13"
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "result": {
+            "evidence_id": "e9"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "result": {
+            "evidence_id": "e10"
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "result": {
+            "evidence_id": "e14"
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "result": {
+            "evidence_id": "e6"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "result": {
+            "evidence_id": "e11"
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "result": {
+            "evidence_id": "e5"
+          }
+        },
+        "evidence_id": "e5"
+      }
+    ]
+  },
+  {
+    "id": "01M72VQRF2RTCBXZMXTNKMC9Y4",
+    "thread_id": "01M72VQRF2RTCBXZMXTNKMC9Y4",
+    "question": "How much revenue did INC-2026-0147 cost Caldmoor Logistics?",
+    "status": "cannot_answer",
+    "seconds": 6,
+    "usd": 0.03,
+    "answer": "The load holds incident INC-2026-0147, but the ontology has no revenue or cost property for incidents. A search of the documents that mention it for \"revenue\" found nothing.",
+    "gap": "A source with financial impact or revenue loss per incident, such as a finance table or a postmortem field for cost.",
+    "citations": []
+  },
+  {
+    "id": "01M72VVP0KYAJDXXH3Y0FMD38M",
+    "thread_id": "01M72VQRF2RTCBXZMXTNKMC9Y4",
+    "question": "Fair enough. What impact does the postmortem or anything else record for INC-2026-0147 then: downtime, partners affected, anything with a number on it?",
+    "status": "answered",
+    "seconds": 15,
+    "usd": 0.08,
+    "answer": "The postmortem for INC-2026-0147 (web shell on the Partner Portal, sev-1) gives no downtime figure. A search of the postmortem for \"downtime\" found nothing [c1]. What it records is below.\n\n- Partners affected: carrier API credentials for three partners were read from the host's configuration, and the logs show them read [c2][c3].\n- One of the three carriers saw a failed sign-in from an address the SOC doesn't recognise [c2].\n- Data: no shipment data left that the review could find [c2].\n- Notification: all three carriers were told on 2026-09-10. The Data Protection Officer, Greta Olsen, recorded the incident as not reportable on the evidence at that date [c2].\n- Response timing: the attacker got in on 2026-09-08. The SOC found out about nineteen hours later, from a beacon alert [c3]. The host was isolated at 03:10 on 2026-09-09, and credentials were rotated by 2026-09-11 [c4][c3].\n- Rebuild: portal-prd-03 and portal-prd-04 were rebuilt on 9.0.104 [c4].\n- Incident record: opened 2026-09-08 21:58 and closed 2026-09-19 15:00 [c5].\n\nI only read the postmortem's summary, timeline and impact sections, plus the incident record. I did not read the other sections, nor the handovers, Slack or email, so any other numbers there (costs, hours of outage) are not covered here.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e9"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "end": 378,
+            "start": 0,
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "section": 8
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "end": 339,
+            "start": 0,
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "section": 1
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "end": 781,
+            "start": 0,
+            "doc_id": "01M72NN42H5AJ8VPV4EDXPMXW8",
+            "section": 2
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "entity": {
+            "id": "sINC-2026-0147",
+            "type": "Incident"
+          }
+        },
+        "evidence_id": "e3"
+      }
+    ]
+  }
+]

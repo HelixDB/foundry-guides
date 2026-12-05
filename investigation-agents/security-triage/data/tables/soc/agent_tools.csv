@@ -1,0 +1,17 @@
+tool,category,description,default_params,owner_identity_id,added_on
+edr_process_tree,edr,Reads a process's ancestors and children and their command lines from the EDR.,"pid from alert, depth=4",ID-10018,2025-06-16
+edr_file_timeline,edr,"Lists file writes on a host from the EDR, by path and time. Each file's time is the modification time the filesystem reports.","paths=webapps,work,temp since=-24h",ID-10018,2025-06-16
+web_access_log_search,log,"Searches the web access logs the SIEM holds for a host, by time window and method.",window=-15m..+1m method=all,ID-10018,2025-06-16
+ti_reputation_lookup,intel,"Looks up an address, domain or hash in four commercial reputation sources.",sources=4,ID-10018,2025-06-16
+exception_lookup,register,Looks a detection up in the known-benign register.,detection from alert,ID-10018,2025-06-16
+change_calendar_lookup,itsm,Finds approved changes that cover a host in a time window.,window=-2h..+2h,ID-10018,2025-06-16
+yara_sweep,edr,Runs a YARA ruleset across a host's application folders.,scope=full ruleset=webshells-2026,ID-10018,2025-06-16
+release_manifest_diff,deploy,Hashes a host's deployed application files and job scripts and compares them with the signed manifest of its release. Holds a read lock on the deploy folder while it runs.,manifest=current,ID-10018,2025-11-03
+ask_owner,chat,Asks an asset's owner in chat and waits for a reply.,timeout=10m,ID-10018,2025-06-16
+asset_lookup,cmdb,Reads a host's record from the CMDB.,host from alert,ID-10018,2025-06-16
+identity_lookup,idp,Reads an account from the identity provider.,account from alert,ID-10018,2025-06-16
+auth_log_search,log,Searches sign-in logs by account or source.,window=-24h,ID-10018,2025-06-16
+netflow_search,log,Searches flow records by host.,window=-1h,ID-10018,2025-06-16
+dns_log_search,log,Searches DNS logs by host.,window=-1h,ID-10018,2025-06-16
+mail_trace,email,Traces a message through the mail gateway.,message from alert,ID-10018,2025-08-04
+sandbox_detonate,sandbox,Runs a sample in the sandbox and reports what it did.,wait=5m,ID-10018,2025-08-04

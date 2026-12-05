@@ -1,0 +1,154 @@
+=== Agent steering minutes 2026-06-10.md
+# Agent steering, 2026-06-10
+
+Present: Ingrid Solheim, Emeka Obi, Yuki Tanabe, Farah Haddad
+
+## Numbers
+Confirmation rate 95 percent. Cost per run down 9 percent on Q1 after the token trim.
+
+## DET-0412 move
+Rule replaced DET-0117 on 1 June, prompt unchanged. Yuki Tanabe says the tag fix means dashboards will show a step change in June that isn't real.
+
+## ask_owner
+Emeka Obi proposes capping the wait at ten minutes. Agreed. Farah Haddad asked what the agent says when the owner doesn't reply. Answer: inconclusive, which is right.
+
+## Actions
+Emeka Obi: cap. Yuki Tanabe: note on dashboards.
+
+=== Agent steering minutes 2026-09-30.md
+# Agent steering, 2026-09-30
+
+Present: Ingrid Solheim, Emeka Obi, Yuki Tanabe, Naledi Mokoena, Farah Haddad
+
+## After the portal incident
+v16 live since 2026-09-22: no closure on an exception. edr_process_tree stays first in the plan, because it's the cheapest step and scores best in the run data. Farah Haddad asked what scores best means when the score is the agent's. Taken away.
+
+## Numbers
+Q3: 394 runs, confirmation rate 92 percent, 97 percent on the portal's carrier resends. Reputation more than a third of tool spend.
+
+## Reputation
+Emeka Obi to look at caching by destination. Ingrid Solheim asked whether it's found anything this year. Nobody could say without looking it up.
+
+## Actions
+Emeka Obi: caching. Emeka Obi: review of "decisive", no date. Yuki Tanabe: exception register for the auditors.
+
+=== Tabletop minutes 2026-05-13.md
+# Tabletop, 2026-05-13: ransomware precursors on a file server
+
+Facilitator: Naledi Mokoena. Present: SOC, platform owners, Aisling Byrne, Hana Novak.
+
+## Scenario
+Archive tool on fs-ops-04 at 02:00, then RDP from a workstation to two more servers, then a service installed remotely.
+
+## What we learned
+PB-030 is sound, but nobody could find it at 02:00 as it's only a PDF on the wiki. Two owner phone numbers on the rota were wrong. Hana Novak would isolate sooner than Naledi Mokoena would. They agreed Naledi Mokoena makes that call, which is what the playbook already says.
+
+## Actions
+Rota numbers checked quarterly: Priya Venkataraman. PB-030 printed and in the SOC room: Callum Reid.
+
+=== SOC weekly minutes 2026-07-01.md
+# SOC weekly, 2026-07-01
+
+Chair: Ingrid Solheim
+
+## Staffing
+Vacancy for a sixth analyst approved for Q4 at the earliest. Summer rota is tight in August.
+
+## Exceptions
+Yuki Tanabe has {{exc:total}} on the register, {{exc:expired}} expired. EXC-0052 and EXC-0057 are the ones that make noise. Asked owners again.
+
+## Dashboard
+Green for six weeks now. Ingrid Solheim thanked the team.
+
+## AOB
+Please stop using the SOC room laptop. It isn't anyone's and it hasn't got a sensor.
+
+=== ISO audit prep minutes 2026-09-03.md
+# ISO audit prep, 2026-09-03
+
+Present: Sanjay Bhatt, Ingrid Solheim, Yuki Tanabe
+
+## What they'll ask for
+Incident samples, exception register, alert review evidence, IR test evidence (the May tabletop will do).
+
+## Alert review
+Sanjay Bhatt confirmed that the verdict dashboard export is acceptable evidence of review within 72 hours. Green since April.
+
+## Exception register
+The {{exc:expired}} expired entries need either renewal or removal before the 21st. Yuki Tanabe has it.
+
+=== Detection sync transcript 2026-06-03.txt
+Detection sync, 3 June. Auto-transcript, not checked.
+
+Yuki Tanabe: okay um so the the new rule's been live two days and so far it looks the same as the old one which is what we wanted. I carried the exceptions across, um, the build agent one and the carrier one, same wording.
+
+Callum Reid: Yeah the carrier one, is that, like, does it say which script, or
+
+Yuki Tanabe: no it's detection and asset class. That's the format. That's what the register holds, we'd need a new column for anything else and then the lookup tool would need to read it, so.
+
+Callum Reid: Right. So it's anything on any internet facing box that fires that rule.
+
+Yuki Tanabe: In theory yeah. In practice it's, you know, it's the carrier job. Nothing else on those hosts does that.
+
+Callum Reid: Okay.
+
+Yuki Tanabe: Anyway. Certutil. So certutil is firing on the old intranet every morning and I'd like to, sorry, one second, that's my other, yeah. Certutil.
+
+Mateus Oliveira: Is that the renewal thing?
+
+Yuki Tanabe: It's the renewal thing. Um. I don't want to write an exception for it because the task should die. Hana's team own that box. I'll raise it.
+
+Mateus Oliveira: Cool. Oh and the scanner one expired, by the way, I got like thirty port scan alerts when vscan ran.
+
+Yuki Tanabe: Yes. Yes I know. On the list.
+
+=== SOC weekly transcript 2026-10-21.txt
+SOC weekly 21 October. Auto-transcript.
+
+Ingrid Solheim: okay let's, can everyone hear me, Rotterdam, yeah. Okay. So audit's done, no findings, thank you everybody. Board pack goes on Friday. Um. Farah you wanted to raise something.
+
+Farah Haddad: Yeah just briefly. I'd like us to pull a sample of agent closures and actually read them. Like twenty. On the portal pool mostly.
+
+Ingrid Solheim: We've got 97 percent confirmed on those, what would we be looking for?
+
+Farah Haddad: That's sort of what I'd be looking for.
+
+Ingrid Solheim: Okay. Well, um, after the board pack, if there's time. Priya's on leave and Callum's covering. So let's look at that in November. Mateus, the rota.
+
+Mateus Oliveira: Rota's up. Clocks change at the weekend, I've, it's all in UTC, so.
+
+Ingrid Solheim: Great. Yuki, the edge thing, is that anything for us?
+
+Yuki Tanabe: Um I don't think so, Marit's doing it Monday, it's partner traffic moving to the new gateway. Should be transparent.
+
+Ingrid Solheim: Okay good. Emeka, anything on cost?
+
+Emeka Obi: Caching's in test. Should take maybe a fifth off reputation spend.
+
+=== Vendor review EDR minutes 2026-07-16.md
+# EDR vendor review, 2026-07-16
+
+Present: Hana Novak, Yuki Tanabe, vendor account team
+
+## Sensor gap
+Vendor acknowledged the 7.17.0 kernel module issue. Fix in 7.18. No credit offered. Hana Novak asked for one.
+
+## File timeline API
+Yuki Tanabe asked for mtime and inode change time to be returned separately. Vendor: on the roadmap for next year. Today it reports the modification time the filesystem gives it.
+
+## Renewal
+One-year term agreed in principle.
+
+=== Portal platform review notes 2026-10-08.md
+# Portal platform review, 2026-10-08
+
+Notes by Joris Hendriks
+
+## Freeze
+Rate engine cutover slips to mid November. No upgrades on the pool until then. 03 and 04 are on 9.0.104 since the rebuild, 01 and 02 on 9.0.98.
+
+## Carrier onboarding
+Two new carriers, both hosting rate files on public cloud storage. Egress change needed. Marit Dahl to add.
+
+## Reorg
+Platform moves under integration services from next week. Details from Lucia Ferreira when they're final.

@@ -1,0 +1,30 @@
+# The rules this guide's answer reads on table data. The goal states each in words,
+# and the ontology agent should write them into its own draft. Use these only for one
+# it missed: paste it in the draft's Edit tab (Add rule, Add constraint), which saves
+# a new version to make current and load. The agent chooses its own names, and they
+# vary between runs, so rename each predicate to match your draft.
+#
+# These rules fire on what the tables say, and say what the tables say: that a known
+# exception covers this alert, and that it is alike to dozens of benign ones. The
+# reading is what overturns them. No rule here decides the answer.
+
+[rules.current_technique]
+description = "A detection's current technique is its tag when the tag is not revoked, else the technique that replaced it."
+datalog = 'current_technique(d, t) :- tagged_with(d, t), t.revoked = false. current_technique(d, r) :- tagged_with(d, t), t.revoked = true, revoked_by(t, r).'
+
+[rules.alike_alerts]
+description = "Two alerts are alike when their detections share a current technique, their assets share a class, and their process chains are equal."
+datalog = "alike(a, b) :- raised_by(a, d1), raised_by(b, d2), current_technique(d1, t), current_technique(d2, t), on_asset(a, x), on_asset(b, y), of_class(x, c), of_class(y, c), a.process_chain = b.process_chain, a != b."
+
+[rules.exception_covers]
+description = "An exception covers an alert when it names the alert's detection and its asset's class."
+datalog = "covers(e, a) :- names_detection(e, d), raised_by(a, d), on_asset(a, x), of_class(x, c), scoped_to(e, c)."
+
+[rules.exception_applies]
+description = "An exception applies to an alert it covers when it had not expired on the day the alert fired."
+datalog = "applies_to(e, a) :- covers(e, a), e.expires_on >= a.fired_on."
+
+[constraints.cited_exception_covers]
+description = "A run cites only exceptions that cover the alert it ran on."
+severity = "warn"
+datalog = "violation(r) :- cites_exception(r, e), ran_on(r, a), not covers(e, a)."

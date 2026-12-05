@@ -1,0 +1,21 @@
+SOC weekly 21 October. Auto-transcript.
+
+Ingrid Solheim: okay let's, can everyone hear me, Rotterdam, yeah. Okay. So audit's done, no findings, thank you everybody. Board pack goes on Friday. Um. Farah you wanted to raise something.
+
+Farah Haddad: Yeah just briefly. I'd like us to pull a sample of agent closures and actually read them. Like twenty. On the portal pool mostly.
+
+Ingrid Solheim: We've got 97 percent confirmed on those, what would we be looking for?
+
+Farah Haddad: That's sort of what I'd be looking for.
+
+Ingrid Solheim: Okay. Well, um, after the board pack, if there's time. Priya's on leave and Callum's covering. So let's look at that in November. Mateus, the rota.
+
+Mateus Oliveira: Rota's up. Clocks change at the weekend, I've, it's all in UTC, so.
+
+Ingrid Solheim: Great. Yuki, the edge thing, is that anything for us?
+
+Yuki Tanabe: Um I don't think so, Marit's doing it Monday, it's partner traffic moving to the new gateway. Should be transparent.
+
+Ingrid Solheim: Okay good. Emeka, anything on cost?
+
+Emeka Obi: Caching's in test. Should take maybe a fifth off reputation spend.
