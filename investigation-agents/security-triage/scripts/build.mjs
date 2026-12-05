@@ -1,21 +1,23 @@
 // Builds data/ for the security triage guide: Caldmoor Logistics, a made-up
-// European freight group, whose SOC runs an AI triage agent. Everything private
-// (hosts, people, alerts, runs) is invented from a seed, and the documents people
-// wrote are in scripts/corpus. The public layer (CISA KEV, MITRE ATT&CK, CVE IDs,
-// NSA's web shell guidance, NIST SP 800-61r3) is real and read from downloads,
-// never fetched here.
+// European freight group, whose SOC runs an AI triage agent. Everything
+// private (hosts, people, alerts, runs) is invented from a seed, and the
+// documents people wrote are in scripts/corpus. The public layer (CISA KEV,
+// MITRE ATT&CK, CVE IDs, NSA's web shell guidance, NIST SP 800-61r3) is real
+// and read from downloads, never fetched here.
 //
 //   node scripts/build.mjs --raw /tmp/guides-raw/security-triage
 //
 // `--raw` holds kev/known_exploited_vulnerabilities.csv,
-// attack/enterprise-attack.json, attack/LICENSE.txt, nvd/raw/cves.json,
-// public/nsa/README.md and public/nist/NIST.SP.800-61r3.pdf (data/SOURCES.md says
-// where each came from; cves.json is [{cve, keyword, cvss, published}]). Every value comes from one seeded generator, so a run
-// writes the same files, but for the one PDF's creation date. The scenario date is
-// 2 November 2026.
+// attack/enterprise-attack.json, attack/LICENSE.txt, public/nsa/README.md and
+// public/nist/NIST.SP.800-61r3.pdf (data/SOURCES.md says where each came
+// from). The CVE pool, cut down from an NVD fetch, is kept in
+// scripts/corpus/nvd-cves.json as [{cve, keyword, band, published}]. Every
+// value comes from one seeded generator, so a run writes the same files, but
+// for the one PDF's creation date. The scenario date is 2 November 2026.
 //
-// The tables are what the systems hold, and they are out of date as such systems
-// are. Nothing here decides the answer: scripts/verify.mjs works it out from data/.
+// The tables are what the systems hold, and they are out of date as such
+// systems are. Nothing here decides the answer: scripts/verify.mjs works it
+// out from data/.
 
 import { createHash } from "node:crypto";
 import { copyFileSync, mkdirSync, readFileSync, rmSync } from "node:fs";
@@ -140,17 +142,17 @@ assert(
 );
 
 // Real CVE IDs per product, for findings that aren't on KEV. Only the ID, a
-// severity band of its published score and its publication date (so no host has
-// it before it was published) are used.
-const nvd = JSON.parse(readFileSync(join(RAW, "nvd/raw/cves.json"), "utf8"));
-const band = (s) =>
-  s >= 9 ? "critical" : s >= 7 ? "high" : s >= 4 ? "medium" : "low";
+// severity band of its published score and its publication date (so no host
+// has it before it was published) are used, and only those are kept.
+const nvd = JSON.parse(
+  readFileSync(join(import.meta.dirname, "corpus", "nvd-cves.json"), "utf8"),
+);
 const CVE_POOL = {};
 const CVE_BAND = new Map();
 for (const c of nvd) {
-  if (!c.cvss || KEV.has(c.cve)) continue;
+  if (KEV.has(c.cve)) continue;
   (CVE_POOL[c.keyword] ||= []).push({ cve: c.cve, published: c.published });
-  CVE_BAND.set(c.cve, band(c.cvss));
+  CVE_BAND.set(c.cve, c.band);
 }
 for (const list of Object.values(CVE_POOL))
   list.sort((a, b) => (a.cve < b.cve ? -1 : 1));
@@ -449,10 +451,21 @@ for (let i = 0; identities.length < 1300; i++) {
     ),
   });
 }
-// Nobody has signed in after the scenario's now: a later time of day moves back a day.
-for (const i of identities)
-  if (i.last_sign_in_at > NOW)
-    i.last_sign_in_at = plusSeconds(i.last_sign_in_at, -86400);
+// Nobody has signed in after the scenario's now. A sign-in drawn later that
+// morning folds back into the whole minutes before it, from 05:00 for people
+// (the earliest they sign in) and midnight for services, so the day keeps its
+// sign-ins: (minutes since the start) modulo (whole minutes from the start to
+// now). No draw.
+for (const i of identities) {
+  if (i.last_sign_in_at <= NOW) continue;
+  assert(i.last_sign_in_at.startsWith(SCENARIO), `${i.upn} signs in after`);
+  const start = `${SCENARIO}T${i.kind === "service" ? "00" : "05"}:00:00Z`;
+  const minutes = (at) => Math.floor((new Date(at) - new Date(start)) / 6e4);
+  i.last_sign_in_at = plusSeconds(
+    start,
+    (minutes(i.last_sign_in_at) % minutes(NOW)) * 60,
+  );
+}
 const svc = (name) =>
   identities.find((i) => i.display_name === name).identity_id;
 const activeHumans = humans.filter((h) => h.status === "active");
@@ -2547,7 +2560,16 @@ for (const [detection_id, , , source, , , , retired, perMonth] of DETECTIONS) {
           ? internalIp()
           : "";
     const status = open ? r.pick(["new", "in_progress"]) : "closed";
-    const closeAfter = open ? 0 : r.int(300, 200000);
+    const drawnClose = open ? 0 : r.int(300, 200000);
+    // Nothing is closed after the scenario's now. A closure drawn later folds
+    // back into the time the alert was open, still at least 5 minutes after
+    // it fired: no draw, so later draws don't move.
+    const openFor = (new Date(NOW) - new Date(fired_at)) / 1000;
+    assert(openFor > 300, `an alert fired at ${fired_at}, too near now`);
+    const closeAfter =
+      drawnClose < openFor
+        ? drawnClose
+        : 300 + ((drawnClose - 300) % (openFor - 300));
     // No playbook lets the agent close these detections, so analysts closed them
     // all. The draw that once chose who closed it stays, so later draws don't move.
     if (!open) r.next();
@@ -3143,7 +3165,8 @@ assert(bulkCount["2026-10-12"] >= 3, "too few in the bulk the handover names");
 
 // Leave the documents mention, first to last day: Handover 2026-07-20 earlies,
 // "Parental leave cover, IR" and Handover 2026-10-29 earlies. Nobody gives a
-// verdict or leads a case while away: the next person on the list does.
+// verdict while away: the next reviewer on the list does. Cases go to the
+// duty lead (below).
 const AWAY = [
   ["farah", "2026-07-24", "2026-08-02"],
   ["naledi", "2026-08-03", "2026-08-13"],
@@ -3199,9 +3222,21 @@ for (const a of trueAlerts) {
     postmortem_id: "",
   });
 }
-for (const c of cases)
-  if (away(c.lead_identity_id, c.opened_at))
-    c.lead_identity_id = standIn(LEADS, c.lead_identity_id, c.opened_at);
+// While a lead is away, the duty lead the documents name leads every case
+// opened: Naledi for Farah's week (Handover 2026-07-20 earlies), then Farah for
+// the first week of Naledi's leave, to its Sunday, and Callum for the rest
+// ("Parental leave cover, IR"). No draw.
+const DUTY = [
+  ["2026-07-24", "2026-08-02", "naledi"],
+  ["2026-08-03", "2026-08-09", "farah"],
+  ["2026-08-10", "2026-08-13", "callum"],
+];
+for (const c of cases) {
+  const on = c.opened_at.slice(0, 10);
+  const duty = DUTY.find(([from, to]) => on >= from && on <= to);
+  if (duty) c.lead_identity_id = TEAM[duty[2]].id;
+  assert(!away(c.lead_identity_id, on), `${c.case_id}: its lead is away`);
+}
 assert(
   new Set(alerts.map((a) => a.alert_id)).size === alerts.length,
   "two alerts share an id",

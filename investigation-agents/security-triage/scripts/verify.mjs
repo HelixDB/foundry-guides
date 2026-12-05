@@ -919,6 +919,62 @@ check(
   !lateSignIns.length,
   `no sign-in after ${hero.fired_at}${lateSignIns.length ? `, but ${lateSignIns.length}` : ""}`,
 );
+// Nor does a day hold far more sign-ins than the others: people's last
+// sign-ins over the 20 days to now are spread about evenly.
+{
+  const since = dayPlus(hero.fired_at.slice(0, 10), -19);
+  const perDay = counts(
+    identities.filter((i) => i.kind === "human" && i.last_sign_in_at >= since),
+    (i) => i.last_sign_in_at.slice(0, 10),
+  );
+  const days = Object.entries(perDay).sort(([a], [b]) => a.localeCompare(b));
+  const median = days.map(([, n]) => n).sort((a, b) => a - b)[days.length >> 1];
+  const crowded = days.filter(([, n]) => n > median * 1.5);
+  check(
+    !crowded.length,
+    `no day holds over half as many again as the median ${median} people's last sign-ins${crowded.length ? `, but ${crowded.map(([d, n]) => `${d} (${n})`).join(", ")}` : ""}`,
+  );
+}
+
+// Nothing any SOC table holds happened after the scenario's now, but the hero
+// alert itself: no closure, run, verdict, step, case, fix or sign-in.
+{
+  const stampLike = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/;
+  const tables = {
+    alerts,
+    assets,
+    identities,
+    detections,
+    exceptions,
+    vuln_findings: findings,
+    cases,
+    agent_runs: runs,
+    agent_steps: steps,
+  };
+  const later = Object.entries(tables).flatMap(([table, rows]) =>
+    rows
+      .filter((row) => row !== hero)
+      .flatMap((row) =>
+        Object.entries(row)
+          .filter(
+            ([, v]) =>
+              typeof v === "string" && stampLike.test(v) && v > hero.fired_at,
+          )
+          .map(([k, v]) => `${table} ${Object.values(row)[0]} ${k} ${v}`),
+      ),
+  );
+  // A step's end is its start plus its duration.
+  for (const s of steps) {
+    const end = new Date(new Date(s.started_at).getTime() + s.duration_s * 1000)
+      .toISOString()
+      .replace(".000Z", "Z");
+    if (end > hero.fired_at) later.push(`agent_steps ${s.step_id} ends ${end}`);
+  }
+  check(
+    !later.length,
+    `no timestamp in the SOC tables is later than ${hero.fired_at}${later.length ? `, but ${later.length}: ${later.slice(0, 5).join("; ")}` : ""}`,
+  );
+}
 
 // Who closed an alert, and when, agrees with the run behind it.
 const agentClosed = alerts.filter((a) => a.closed_by === "triage-agent");
@@ -988,24 +1044,35 @@ check(
   `all ${dueBefore.length} agent closures since the first bulk were given a verdict by the Monday after${late.length ? `, but not ${late.map((r) => r.run_id).join(", ")}` : ""}`,
 );
 
-// Nobody gives a verdict or leads a case while the documents have them away.
+// Nobody gives a verdict or leads a case while the documents have them away,
+// and while a lead is away the duty lead they name leads every case opened.
 const leave = [];
+const duty = [];
 {
   const h = textOf("Handover 2026-07-20 earlies.md");
   const m = /Farah Haddad out from Friday for (a week|two weeks)/.exec(h);
   check(m, "the 20 July handover says when Farah Haddad is out");
   const from = dayPlus("2026-07-20", 4);
   leave.push(["Farah Haddad", from, dayPlus(from, m[1] === "a week" ? 9 : 16)]);
+  check(
+    /Naledi Mokoena has duty lead that week/.test(h),
+    "the 20 July handover gives Naledi Mokoena duty lead while Farah is out",
+  );
+  duty.push(["Naledi Mokoena", ...leave[0].slice(1)]);
   const e = textOf("Parental leave cover, IR.md");
   const n = /I'm away (\d+) to (\d+) August/.exec(e);
   check(n, "Naledi Mokoena's email says when she is away");
   const day = (x) => `2026-08-${String(x).padStart(2, "0")}`;
   leave.push(["Naledi Mokoena", day(n[1]), day(n[2])]);
-  const duty = /Farah has duty lead for the first week/.test(e)
-    ? [day(n[1]), dayPlus(day(n[1]), 4)]
-    : null;
+  // Her first week runs to its Sunday, the second from the Monday to her return.
+  const weeks =
+    /Farah has duty lead for the first week and Callum Reid the second/.exec(e);
+  check(weeks, "Naledi Mokoena's email names her duty leads, week by week");
+  const firstSunday = nextSunday(dayPlus(day(n[1]), -1));
+  duty.push(["Farah Haddad", day(n[1]), firstSunday]);
+  duty.push(["Callum Reid", dayPlus(firstSunday, 1), day(n[2])]);
   check(
-    !duty || duty[0] > leave[0][2],
+    duty[1][1] > leave[0][2],
     "Farah Haddad's week as duty lead comes after her own leave",
   );
   const p =
@@ -1038,6 +1105,16 @@ check(
   !casesAway.length,
   `no case opened under a lead on leave${casesAway.length ? `, but ${casesAway.map((c) => c.case_id).join(", ")}` : ""}`,
 );
+for (const [lead, from, to] of duty) {
+  const opened = cases.filter(
+    (c) => c.opened_at.slice(0, 10) >= from && c.opened_at.slice(0, 10) <= to,
+  );
+  const others = opened.filter((c) => nameOf.get(c.lead_identity_id) !== lead);
+  check(
+    !others.length,
+    `${lead}, duty lead ${from} to ${to}, leads all ${opened.length} cases opened then${others.length ? `, but not ${others.map((c) => `${c.case_id} (${nameOf.get(c.lead_identity_id)})`).join(", ")}` : ""}`,
+  );
+}
 
 // A document names a rule only once it's been decided on.
 const ruleDecided = /Date: (\d{4}-\d{2}-\d{2})/.exec(
