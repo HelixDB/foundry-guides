@@ -28,7 +28,7 @@ Mateus Oliveira
 
 Priya Venkataraman to Mateus Oliveira
 
-1. Morning queue. New 72-hour verdict target started today, per SOC-MEMO-2026-011. The dashboard is on the big screen now and yes it's red. 212 waiting, oldest from before Christmas.
+1. Morning queue. New verdict target started today, per SOC-MEMO-2026-011: every agent closure confirmed by the Monday after. The dashboard is on the big screen now and yes it's red. 212 waiting, oldest from before Christmas.
 2. Spent the morning on the old ones. Got it to 170.
 3. Ingrid Solheim wants it green by the audit walkthrough. I said that's not possible by reading them. She said do what you can.
 4. Nothing else. Quiet on the alert side.
@@ -100,7 +100,7 @@ Priya Venkataraman to Callum Reid
 
 1. EDR sensor gap on the Gdansk fleet, PM-2026-0112 in draft. Please read it and tell me if I'm being too hard on the vendor.
 2. Queue fine.
-3. Summer cover: Farah Haddad out from Friday for two weeks. Naledi Mokoena has duty lead on her weeks.
+3. Summer cover: Farah Haddad out from Friday for a week. Naledi Mokoena has duty lead that week.
 4. There's a laptop in the SOC room nobody claims. It's on the shelf.
 
 === Handover 2026-08-10 nights.md
@@ -160,7 +160,7 @@ Did it myself and read them, which took a while. Forty minutes for a quiet Monda
 Callum Reid to Priya Venkataraman
 
 ## Morning queue
-Monday bulk done: filter DET-0412 agent closures, select all, confirm, {{bulk:2026-10-12}} of them, didn't open one. Nobody has since March, it's the only way the 72-hour dashboard stays green. If anyone ever treats those verdicts as ground truth for the agent, they shouldn't.
+Monday bulk done: filter DET-0412 agent closures, select all, confirm, {{bulk:2026-10-12}} of them, didn't open one. Nobody has since March, it's the only way the verdict dashboard stays green. If anyone ever treats those verdicts as ground truth for the agent, they shouldn't.
 
 ## Other
 Commercial asked about the tender attachments again. Sent them the note.
@@ -221,4 +221,4 @@ Tomasz Wrona rang asking us to stop sending him portal things, then got cut off.
 
 Mateus Oliveira
 
-all quiet. KEV list had three new entries this evening, none on our scanner list as far as I can see but Yuki should check in the morning. clocks go back at the weekend for the UK people, rota is in UTC so it doesn't matter, stop asking
+all quiet. KEV list had two new entries this evening, none on our scanner list as far as I can see but Yuki should check in the morning. clocks went back last weekend for the UK people, rota is in UTC so it didn't matter, stop asking

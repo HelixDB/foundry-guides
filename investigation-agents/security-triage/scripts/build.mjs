@@ -10,7 +10,7 @@
 // `--raw` holds kev/known_exploited_vulnerabilities.csv,
 // attack/enterprise-attack.json, attack/LICENSE.txt, nvd/raw/cves.json,
 // public/nsa/README.md and public/nist/NIST.SP.800-61r3.pdf (data/SOURCES.md says
-// where each came from). Every value comes from one seeded generator, so a run
+// where each came from; cves.json is [{cve, keyword, cvss, published}]). Every value comes from one seeded generator, so a run
 // writes the same files, but for the one PDF's creation date. The scenario date is
 // 2 November 2026.
 //
@@ -40,6 +40,8 @@ const RAW =
 
 const r = random(20261102);
 const SCENARIO = "2026-11-02";
+// The scenario's now: the hero alert has just fired.
+const NOW = `${SCENARIO}T06:41:12Z`;
 const pad = (n, w) => String(n).padStart(w, "0");
 const assert = (cond, message) => {
   if (!cond) throw new Error(`build: ${message}`);
@@ -137,8 +139,9 @@ assert(
   "T1100 isn't revoked by T1505.003",
 );
 
-// Real CVE IDs per product, for findings that aren't on KEV. Only the ID and a
-// severity band of its published score are used.
+// Real CVE IDs per product, for findings that aren't on KEV. Only the ID, a
+// severity band of its published score and its publication date (so no host has
+// it before it was published) are used.
 const nvd = JSON.parse(readFileSync(join(RAW, "nvd/raw/cves.json"), "utf8"));
 const band = (s) =>
   s >= 9 ? "critical" : s >= 7 ? "high" : s >= 4 ? "medium" : "low";
@@ -146,10 +149,11 @@ const CVE_POOL = {};
 const CVE_BAND = new Map();
 for (const c of nvd) {
   if (!c.cvss || KEV.has(c.cve)) continue;
-  (CVE_POOL[c.keyword] ||= []).push(c.cve);
+  (CVE_POOL[c.keyword] ||= []).push({ cve: c.cve, published: c.published });
   CVE_BAND.set(c.cve, band(c.cvss));
 }
-for (const list of Object.values(CVE_POOL)) list.sort();
+for (const list of Object.values(CVE_POOL))
+  list.sort((a, b) => (a.cve < b.cve ? -1 : 1));
 
 // ---------------------------------------------------------------- People
 
@@ -445,6 +449,10 @@ for (let i = 0; identities.length < 1300; i++) {
     ),
   });
 }
+// Nobody has signed in after the scenario's now: a later time of day moves back a day.
+for (const i of identities)
+  if (i.last_sign_in_at > NOW)
+    i.last_sign_in_at = plusSeconds(i.last_sign_in_at, -86400);
 const svc = (name) =>
   identities.find((i) => i.display_name === name).identity_id;
 const activeHumans = humans.filter((h) => h.status === "active");
@@ -461,7 +469,9 @@ function addAsset(a) {
     asset_class: a.asset_class,
     criticality: a.criticality,
     environment: a.environment ?? "production",
-    internet_facing: a.asset_class === "internet_facing_app",
+    internet_facing:
+      a.asset_class === "internet_facing_app" ||
+      /^(edge-gw|vpn-gw|fw-edge)-/.test(a.hostname),
     os: a.os,
     business_service: a.business_service,
     owner_identity_id: a.owner,
@@ -663,9 +673,17 @@ const appliances = [
     first_seen: hostname === "edge-gw-02" ? "2026-10-12" : undefined,
   }),
 );
+// Laptop names are unique: a drawn number already taken moves to the next free one.
+// LT-58210 and LT-73044 are named laptops, added below.
+const laptopNames = new Set(["LT-58210", "LT-73044"]);
+const laptopName = (n) => {
+  while (laptopNames.has(`LT-${n}`)) n = n === 99999 ? 10000 : n + 1;
+  laptopNames.add(`LT-${n}`);
+  return `LT-${n}`;
+};
 const workstations = Array.from({ length: 640 }, () =>
   addAsset({
-    hostname: `LT-${r.int(10000, 99999)}`,
+    hostname: laptopName(r.int(10000, 99999)),
     asset_class: "workstation",
     criticality: "tier-3",
     os: r.pick(["Windows 11 23H2", "Windows 11 24H2", "macOS 15"]),
@@ -993,7 +1011,8 @@ const detections = DETECTIONS.map(
       created_on,
       retired_on,
       owner_identity_id: TEAM.yuki.id,
-      fp_rate_90d: retired_on ? "" : money(r.between(0.04, 0.71)),
+      // Worked out from the alerts below. The draw stays so later draws don't move.
+      fp_rate_90d: retired_on ? "" : (r.next(), 0),
     };
   },
 );
@@ -1284,9 +1303,29 @@ function randomFindings(asset, n) {
       : undefined;
     const clipped =
       fixed && fixed > `${SCENARIO}T00:00:00Z` ? undefined : fixed;
+    // A scanner finds a CVE only once it's published, and once per host. It's
+    // mostly one from the two years before: older ones the host's build has.
+    const held = new Set(
+      findings
+        .filter((f) => f.asset_id === asset.asset_id)
+        .map((f) => f.cve_id),
+    );
+    const published = pool.filter(
+      (c) => c.published <= seen && !held.has(c.cve),
+    );
+    const recent = published.filter((c) => c.published >= addDays(seen, -730));
+    const eligible = recent.length ? recent : published;
+    if (!eligible.length) {
+      // Nothing new to find: no finding, but the draws it would have made (the
+      // CVE, the status and the scanner) stay, so later draws don't move.
+      r.next();
+      if (!clipped) r.next();
+      r.next();
+      continue;
+    }
     addFinding(
       asset,
-      r.pick(pool),
+      r.pick(eligible).cve,
       product,
       seen,
       clipped,
@@ -2499,6 +2538,19 @@ for (const [detection_id, , , source, , , , retired, perMonth] of DETECTIONS) {
             "false_positive",
           ]);
     const open = date >= "2026-10-29" && r.bool(0.3);
+    const chain =
+      source === "edr" ? r.pick(CHAIN_BY_DETECTION[detection_id]) : "";
+    const src =
+      source === "idp" || source === "ndr"
+        ? externalIp()
+        : source === "siem"
+          ? internalIp()
+          : "";
+    const status = open ? r.pick(["new", "in_progress"]) : "closed";
+    const closeAfter = open ? 0 : r.int(300, 200000);
+    // No playbook lets the agent close these detections, so analysts closed them
+    // all. The draw that once chose who closed it stays, so later draws don't move.
+    if (!open) r.next();
     const alert = addAlert({
       detection_id,
       asset,
@@ -2510,17 +2562,12 @@ for (const [detection_id, , , source, , , , retired, perMonth] of DETECTIONS) {
         source === "email"
           ? account
           : "",
-      chain: source === "edr" ? r.pick(CHAIN_BY_DETECTION[detection_id]) : "",
-      src:
-        source === "idp" || source === "ndr"
-          ? externalIp()
-          : source === "siem"
-            ? internalIp()
-            : "",
-      status: open ? r.pick(["new", "in_progress"]) : "closed",
+      chain,
+      src,
+      status,
       disposition: open ? "" : disposition,
-      closed_at: open ? "" : plusSeconds(fired_at, r.int(300, 200000)),
-      closed_by: open ? "" : r.bool(0.8) ? "analyst" : "triage-agent",
+      closed_at: open ? "" : plusSeconds(fired_at, closeAfter),
+      closed_by: open ? "" : "analyst",
     });
     if (!runs_at_all) continue;
     const kit = TOOLKIT[source];
@@ -2957,7 +3004,7 @@ namedRun("gpo", {
 });
 
 // The hero alert: open, on the scenario date, with no run yet.
-const HERO_FIRED = "2026-11-02T06:41:12Z";
+const HERO_FIRED = NOW;
 const heroAsset = portal[1];
 const heroAlert = addAlert({
   detection_id: "DET-0412",
@@ -2984,6 +3031,26 @@ const ndrAlert = addAlert({
   case_id: "INC-2026-0147",
 });
 ndrAlert.hostname = "portal-prd-04";
+
+// The agent closes an alert as its run ends, never before. Only a run that closed
+// its alert has triage-agent as the alert's closer.
+for (const run of runs) {
+  const a = run.alert_ref;
+  assert(
+    run.closed_by_agent === (a.closed_by === "triage-agent"),
+    `${run.tag}: who closed the alert`,
+  );
+  if (run.closed_by_agent && a.closed_at < run.ended_at)
+    a.closed_at = run.ended_at;
+}
+assert(
+  alerts
+    .filter((a) => a.closed_by === "triage-agent")
+    .every((a) => runs.some((x) => x.alert_ref === a && x.closed_by_agent)),
+  "an alert the agent closed has no run",
+);
+// What RN repcost says that step found.
+byTag.repcost.rows[0].finding = "rate limited twice, retried; no reports";
 
 // ---------------------------------------------------------------- Ids, in time order
 
@@ -3074,11 +3141,42 @@ assert(byTag.sev1.verdict_by === TEAM.mateus.id, "the sev-1 run's verdict");
 assert(byTag.sev1.verdict_at.startsWith("2026-09-14"), "the sev-1 run's date");
 assert(bulkCount["2026-10-12"] >= 3, "too few in the bulk the handover names");
 
+// Leave the documents mention, first to last day: Handover 2026-07-20 earlies,
+// "Parental leave cover, IR" and Handover 2026-10-29 earlies. Nobody gives a
+// verdict or leads a case while away: the next person on the list does.
+const AWAY = [
+  ["farah", "2026-07-24", "2026-08-02"],
+  ["naledi", "2026-08-03", "2026-08-13"],
+  ["priya", "2026-10-30", "2026-11-08"],
+];
+const away = (id, at) =>
+  AWAY.some(
+    ([who, from, to]) =>
+      TEAM[who].id === id && at.slice(0, 10) >= from && at.slice(0, 10) <= to,
+  );
+const standIn = (list, id, at) => {
+  const i = list.indexOf(id);
+  const by = [...list.slice(i + 1), ...list.slice(0, i)].find(
+    (x) => !away(x, at),
+  );
+  assert(by, `nobody in at ${at}`);
+  return by;
+};
+for (const run of runs)
+  if (run.verdict_by && away(run.verdict_by, run.verdict_at)) {
+    assert(
+      !run.bulk && byTag[run.tag] !== run,
+      `${run.tag}: a pinned verdict on leave`,
+    );
+    run.verdict_by = standIn(REVIEWERS, run.verdict_by, run.verdict_at);
+  }
+
 // ---------------------------------------------------------------- Cases
 
 const DAY_OF_YEAR = (date) =>
   Math.round((new Date(date) - new Date("2026-01-01")) / 864e5) + 1;
 const usedCaseNumbers = new Set([40, 61, 85, 112, 147, 171, 183]);
+const LEADS = [TEAM.farah.id, TEAM.callum.id, TEAM.naledi.id];
 const trueAlerts = alerts.filter(
   (a) => a.disposition === "true_positive" && !a.case_id,
 );
@@ -3096,11 +3194,14 @@ for (const a of trueAlerts) {
     status: "closed",
     opened_at: opened,
     closed_at: plusSeconds(opened, r.int(3600, 400000)),
-    lead_identity_id: r.pick([TEAM.farah.id, TEAM.callum.id, TEAM.naledi.id]),
+    lead_identity_id: r.pick(LEADS),
     trigger_alert_id: a.alert_id,
     postmortem_id: "",
   });
 }
+for (const c of cases)
+  if (away(c.lead_identity_id, c.opened_at))
+    c.lead_identity_id = standIn(LEADS, c.lead_identity_id, c.opened_at);
 assert(
   new Set(alerts.map((a) => a.alert_id)).size === alerts.length,
   "two alerts share an id",
@@ -3185,6 +3286,25 @@ assert(
   "two cases share an id",
 );
 
+// The catalogue's false-positive rate is the alert store's: of the alerts closed in
+// the 90 days to the scenario date, the share closed as false_positive.
+const fpSince = addDays(SCENARIO, -90);
+for (const d of detections) {
+  if (d.retired_on) continue;
+  const closed = alerts.filter(
+    (a) =>
+      a.detection_id === d.detection_id &&
+      a.status === "closed" &&
+      a.fired_at >= fpSince,
+  );
+  d.fp_rate_90d = closed.length
+    ? money(
+        closed.filter((a) => a.disposition === "false_positive").length /
+          closed.length,
+      )
+    : 0;
+}
+
 // ---------------------------------------------------------------- Live checks of the plan
 
 const familyRuns = runs.filter((x) => x.family);
@@ -3206,7 +3326,7 @@ const exceptionsExpired = exceptions.filter(
   (e) => e.status === "expired",
 ).length;
 const TOKEN_VALUE = (token) => {
-  const [kind, name] = token.split(":");
+  const [kind, name, tool] = token.split(":");
   if (kind === "run") return byTag[name].run_id;
   if (kind === "alert")
     return name === "ndr" ? ndrAlert.alert_id : byTag[name].alert_id;
@@ -3218,6 +3338,13 @@ const TOKEN_VALUE = (token) => {
     return name === "total"
       ? String(exceptions.length)
       : String(exceptionsExpired);
+  // A step of a named run, as its narrative quotes it: {{secs:tag:tool}}.
+  const step = byTag[name]?.rows.find((x) => x.tool === tool);
+  assert(step, `no ${tool} step in ${name}`);
+  if (kind === "secs") return String(step.duration_s);
+  if (kind === "dur")
+    return `${Math.floor(step.duration_s / 60)}m ${step.duration_s % 60}s`;
+  if (kind === "tokens") return step.tokens_in.toLocaleString("en-GB");
   throw new Error(`no token ${token}`);
 };
 const fill = (text) =>

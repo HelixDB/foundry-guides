@@ -886,4 +886,345 @@ check(
   "NIST's guide is there as published",
 );
 
+// ---------------------------------------------------------------- What no real system would hold
+
+// Each check below is a kind of slip a generator makes and a SOC's own records
+// wouldn't: the data has to stay free of them.
+const textOf = (name) => {
+  const d = documents.get(name);
+  check(d, `${name} is there`);
+  return d.text;
+};
+const nextSunday = (date) => {
+  const d = new Date(`${date}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + ((7 - d.getUTCDay()) % 7 || 7));
+  return d.toISOString().slice(0, 10);
+};
+const dayPlus = (date, n) =>
+  new Date(new Date(`${date}T00:00:00Z`).getTime() + n * 864e5)
+    .toISOString()
+    .slice(0, 10);
+
+// One host, one name.
+check(
+  new Set(assets.map((a) => a.hostname)).size === assets.length,
+  `all ${assets.length} hostnames are unique`,
+);
+
+// Nobody has signed in after the scenario's now, when the hero alert fires.
+const lateSignIns = identities.filter(
+  (i) => i.last_sign_in_at && i.last_sign_in_at > hero.fired_at,
+);
+check(
+  !lateSignIns.length,
+  `no sign-in after ${hero.fired_at}${lateSignIns.length ? `, but ${lateSignIns.length}` : ""}`,
+);
+
+// Who closed an alert, and when, agrees with the run behind it.
+const agentClosed = alerts.filter((a) => a.closed_by === "triage-agent");
+const closingRun = (a) =>
+  (runsOf.get(a.alert_id) ?? []).find((r) => r.closed_by_agent);
+check(
+  agentClosed.every(closingRun),
+  `each of the ${agentClosed.length} alerts the agent closed has a run that says it closed it`,
+);
+check(
+  runs
+    .filter((r) => r.closed_by_agent)
+    .every(
+      (r) =>
+        alerts.find((a) => a.alert_id === r.alert_id).closed_by ===
+        "triage-agent",
+    ),
+  "every run that says it closed its alert is the alert's closer",
+);
+const closedEarly = agentClosed.filter(
+  (a) => a.closed_at < closingRun(a).ended_at,
+);
+check(
+  !closedEarly.length,
+  `no alert closed by the agent before its run ended${closedEarly.length ? `, but ${closedEarly.map((a) => a.alert_id).join(", ")}` : ""}`,
+);
+check(
+  runs.every((r) => !r.verdict_at || r.verdict_at >= r.ended_at),
+  "no verdict comes before its run ended",
+);
+check(
+  agentClosed.every((a) => ["DET-0412", "DET-0117"].includes(a.detection_id)),
+  "the agent closes only where a playbook lets it: DET-0412 and the rule it replaced",
+);
+
+// The verdict target the documents state is the one the records meet: every agent
+// closure confirmed by the Monday after it closed.
+check(
+  textOf("SOC-MEMO-2026-011 Verdicts and the morning queue.md").includes(
+    "by the Monday after it closed",
+  ),
+  "SOC-MEMO-2026-011 sets the target as the Monday after a closure",
+);
+for (const [name, d] of documents)
+  check(
+    !/72-hour (?:verdict|dashboard)|review within 72 hours|verdict within 72 hours/.test(
+      d.text,
+    ),
+    `${name} names no 72-hour verdict target`,
+  );
+const dueMonday = (at) => {
+  const d = new Date(`${at.slice(0, 10)}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + ((8 - d.getUTCDay()) % 7 || 7));
+  return `${d.toISOString().slice(0, 10)}T12:00:00Z`;
+};
+const dueBefore = runs.filter(
+  (r) =>
+    r.closed_by_agent &&
+    r.ended_at >= "2026-03-16" &&
+    dueMonday(r.ended_at) < hero.fired_at,
+);
+const late = dueBefore.filter(
+  (r) => !r.verdict_at || r.verdict_at > dueMonday(r.ended_at),
+);
+check(
+  !late.length,
+  `all ${dueBefore.length} agent closures since the first bulk were given a verdict by the Monday after${late.length ? `, but not ${late.map((r) => r.run_id).join(", ")}` : ""}`,
+);
+
+// Nobody gives a verdict or leads a case while the documents have them away.
+const leave = [];
+{
+  const h = textOf("Handover 2026-07-20 earlies.md");
+  const m = /Farah Haddad out from Friday for (a week|two weeks)/.exec(h);
+  check(m, "the 20 July handover says when Farah Haddad is out");
+  const from = dayPlus("2026-07-20", 4);
+  leave.push(["Farah Haddad", from, dayPlus(from, m[1] === "a week" ? 9 : 16)]);
+  const e = textOf("Parental leave cover, IR.md");
+  const n = /I'm away (\d+) to (\d+) August/.exec(e);
+  check(n, "Naledi Mokoena's email says when she is away");
+  const day = (x) => `2026-08-${String(x).padStart(2, "0")}`;
+  leave.push(["Naledi Mokoena", day(n[1]), day(n[2])]);
+  const duty = /Farah has duty lead for the first week/.test(e)
+    ? [day(n[1]), dayPlus(day(n[1]), 4)]
+    : null;
+  check(
+    !duty || duty[0] > leave[0][2],
+    "Farah Haddad's week as duty lead comes after her own leave",
+  );
+  const p =
+    /Priya Venkataraman on leave from tomorrow, back on the (\d+)th/.exec(
+      textOf("Handover 2026-10-29 earlies.md"),
+    );
+  check(p, "the 29 October handover says when Priya Venkataraman is out");
+  leave.push([
+    "Priya Venkataraman",
+    "2026-10-30",
+    dayPlus(`2026-11-${p[1].padStart(2, "0")}`, -1),
+  ]);
+}
+const awayOn = (id, at) =>
+  leave.some(
+    ([who, from, to]) =>
+      nameOf.get(id) === who &&
+      at.slice(0, 10) >= from &&
+      at.slice(0, 10) <= to,
+  );
+const verdictsAway = runs.filter(
+  (r) => r.verdict_by && awayOn(r.verdict_by, r.verdict_at),
+);
+check(
+  !verdictsAway.length,
+  `no verdict given by someone on leave${verdictsAway.length ? `, but ${verdictsAway.map((r) => r.run_id).join(", ")}` : ""}`,
+);
+const casesAway = cases.filter((c) => awayOn(c.lead_identity_id, c.opened_at));
+check(
+  !casesAway.length,
+  `no case opened under a lead on leave${casesAway.length ? `, but ${casesAway.map((c) => c.case_id).join(", ")}` : ""}`,
+);
+
+// A document names a rule only once it's been decided on.
+const ruleDecided = /Date: (\d{4}-\d{2}-\d{2})/.exec(
+  textOf("SOC-MEMO-2026-012 Detection rule replacement.md"),
+)[1];
+for (const [name, d] of documents) {
+  if (d.set === "threat-reading") continue;
+  const m =
+    /\d{4}-\d{2}-\d{2}/.exec(name) ??
+    /(?:Date|Issued)\b\W*(\d{4}-\d{2}-\d{2})/.exec(d.text) ??
+    /\d{4}-\d{2}-\d{2}/.exec(d.text);
+  const date = m?.[1] ?? m?.[0];
+  check(
+    !date || date >= ruleDecided || !d.text.includes("DET-0412"),
+    `${name} (${date ?? "undated"}) names DET-0412 no earlier than its decision on ${ruleDecided}`,
+  );
+}
+
+// A scanner finds a CVE only once it's published (an ID's year is the earliest
+// that can be), and lists one CVE once on a host.
+const seenEarly = findings.filter(
+  (f) => f.first_seen_at.slice(0, 4) < f.cve_id.split("-")[1],
+);
+check(
+  !seenEarly.length,
+  `no finding seen before its CVE's year${seenEarly.length ? `, but ${seenEarly.length}, such as ${seenEarly[0].finding_id}` : ""}`,
+);
+check(
+  new Set(findings.map((f) => `${f.asset_id} ${f.cve_id}`)).size ===
+    findings.length,
+  "no host has the same CVE twice",
+);
+
+// The catalogue's false-positive rate is what the alert store gives.
+const fpSince = dayPlus(hero.fired_at.slice(0, 10), -90);
+for (const d of detections) {
+  if (d.status !== "enabled") continue;
+  const closed = alerts.filter(
+    (a) =>
+      a.detection_id === d.detection_id &&
+      a.status === "closed" &&
+      a.fired_at >= fpSince,
+  );
+  const fp = closed.filter((a) => a.disposition === "false_positive").length;
+  const rate = closed.length
+    ? Math.round((fp / closed.length) * 10000) / 10000
+    : 0;
+  check(
+    Number(d.fp_rate_90d) === rate,
+    `${d.detection_id}'s fp_rate_90d ${d.fp_rate_90d} is ${fp} of ${closed.length} closed since ${fpSince}`,
+  );
+}
+
+// What fronts an internet-facing host faces the internet too, as do the VPN gateways.
+for (const a of assets) {
+  if (a.internet_facing !== "true" || !a.fronted_by) continue;
+  check(
+    assetByHost.get(a.fronted_by)?.internet_facing === "true",
+    `${a.fronted_by}, in front of ${a.hostname}, is internet-facing`,
+  );
+}
+check(
+  assets
+    .filter((a) => a.hostname.startsWith("vpn-gw"))
+    .every((a) => a.internet_facing === "true"),
+  "the VPN gateways are internet-facing",
+);
+
+// CVE-2025-24813 needs writes on the default servlet: the postmortem says they were on.
+check(
+  /default servlet[^.]*writes enabled/.test(
+    textOf("PM-2026-0147 Partner Portal web shell.md"),
+  ),
+  "PM-2026-0147 says the portal's default servlet had writes enabled",
+);
+
+// The sharing group marks its note as TLP 2.0 does.
+const tlp = /TLP:[A-Z+]+.*$/m.exec(liveText)?.[0];
+check(
+  /^TLP:(?:CLEAR|GREEN|AMBER\+STRICT|AMBER|RED)$/.test(tlp ?? ""),
+  `the live note is marked ${tlp}, a TLP 2.0 label`,
+);
+
+// The handovers' counts and clocks are the world's.
+const words = { one: 1, two: 2, three: 3, four: 4, five: 5 };
+{
+  const h = textOf("Handover 2026-10-30 nights.md");
+  const m = /KEV list had (\w+) new entr/.exec(h);
+  const added = kev.filter((k) => k.dateAdded === "2026-10-30").length;
+  check(
+    m && words[m[1]] === added,
+    `the 30 October handover counts ${m?.[1]} new KEV entries, and KEV added ${added} that day`,
+  );
+}
+// UK and EU clocks went back on the last Sunday of October.
+const clocksBack = (() => {
+  const d = new Date("2026-10-31T00:00:00Z");
+  d.setUTCDate(31 - d.getUTCDay());
+  return d.toISOString().slice(0, 10);
+})();
+for (const [name, d] of documents) {
+  const date = /\d{4}-\d{2}-\d{2}/.exec(name)?.[0];
+  if (!date || !/clocks/i.test(d.text)) continue;
+  if (/clocks? (?:go back|change) at the weekend/i.test(d.text))
+    check(
+      nextSunday(date) === clocksBack,
+      `${name} has the clocks change at the weekend, and they did on ${clocksBack}`,
+    );
+  if (/clocks went back/i.test(d.text))
+    check(
+      date > clocksBack,
+      `${name} has the clocks gone back, as on ${clocksBack}`,
+    );
+}
+
+// The run narratives quote their runs as the tables hold them.
+const narrative = (suffix) => {
+  const name = [...documents.keys()].find(
+    (n) => n.startsWith("RN ") && n.endsWith(`${suffix}.md`),
+  );
+  check(name, `RN … ${suffix} is there`);
+  const run = runs.find((r) => r.run_id === /RUN-2026-\d{5}/.exec(name)[0]);
+  const step = (tool) => stepsOf.get(run.run_id).find((s) => s.tool === tool);
+  return { name, text: textOf(name), run, step };
+};
+const minSec = (m) => Number(m[1]) * 60 + Number(m[2]);
+{
+  const n = narrative("first look");
+  const m = /got there in (\d+) seconds/.exec(n.text);
+  check(
+    m && Number(m[1]) === n.step("edr_process_tree").duration_s,
+    `${n.name}: the tree took ${m?.[1]} seconds, as its step says`,
+  );
+}
+{
+  const n = narrative("reputation time");
+  const m = /took (\d+)m (\d+)s and ([\d,]+) tokens/.exec(n.text);
+  const rep = n.step("ti_reputation_lookup");
+  check(
+    m &&
+      minSec(m) === rep.duration_s &&
+      Number(m[3].replace(/,/g, "")) === rep.tokens_in &&
+      /rate limit twice/.test(n.text) ===
+        /rate limited twice/.test(rep.finding),
+    `${n.name}: reputation took ${m?.[1]}m ${m?.[2]}s and ${m?.[3]} tokens, rate limited twice, as its step says`,
+  );
+  const t = /read the tree in (\d+) seconds/.exec(n.text);
+  check(
+    t && Number(t[1]) === n.step("edr_process_tree").duration_s,
+    `${n.name}: then the tree in ${t?.[1]} seconds, as its step says`,
+  );
+}
+{
+  const n = narrative("after the rebuild");
+  const m = /(\d+)m (\d+)s, holds a read lock/.exec(n.text);
+  check(
+    m && minSec(m) === n.step("release_manifest_diff").duration_s,
+    `${n.name}: the manifest diff took ${m?.[1]}m ${m?.[2]}s, as its step says`,
+  );
+}
+{
+  const n = narrative("PDF export");
+  const m = /(\d+) seconds and it was right/.exec(n.text);
+  check(
+    m && Number(m[1]) === n.step("web_access_log_search").duration_s,
+    `${n.name}: the access log took ${m?.[1]} seconds, as its step says`,
+  );
+}
+{
+  const n = narrative("penetration test");
+  const calendar = n.step("change_calendar_lookup");
+  const before =
+    (new Date(calendar.started_at) - new Date(n.run.started_at)) / 1000;
+  check(
+    calendar.step_no === 3 &&
+      /saved about a minute/.test(n.text) &&
+      before >= 45 &&
+      before <= 80,
+    `${n.name}: the calendar was its third step, ${before} seconds in`,
+  );
+}
+{
+  const n = narrative("no reply");
+  check(
+    /ninety minutes/.test(n.text) && n.step("ask_owner").duration_s === 5400,
+    `${n.name}: ask_owner waited ninety minutes`,
+  );
+}
+
 console.log("\nverify passed");

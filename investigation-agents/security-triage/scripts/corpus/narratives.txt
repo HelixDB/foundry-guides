@@ -23,7 +23,7 @@ Agent says carrier-sync.sh, benign, 0.91. I wanted to see what that actually was
 - When a carrier sends a corrected file during the day, ops re-run it for that carrier. That's what fires the alert.
 - About twice a week across the pool, more in tender season.
 
-So edr_process_tree naming the script is a good sign, and agent got there in eleven seconds. I'd have been twenty minutes. Confirmed. Suggest we stop reading these one by one.
+So edr_process_tree naming the script is a good sign, and agent got there in {{secs:old_t1:edr_process_tree}} seconds. I'd have been twenty minutes. Confirmed. Suggest we stop reading these one by one.
 
 === RN {{run:handrun}} not the job.md
 # {{run:handrun}}: not the job
@@ -39,7 +39,7 @@ Told him to use the admin screen. Told Emeka the agent can't tell those apart fr
 
 From Emeka Obi, agent engineering. Not a verdict, Callum Reid reviewed it.
 
-Pulled this one because it's typical. Opened with ti_reputation_lookup on a carrier's rate host, hit the rate limit twice, retried, took 3m 40s and 7,100 tokens to say no source has heard of it. Then it read the tree in 9 seconds.
+Pulled this one because it's typical. Opened with ti_reputation_lookup on a carrier's rate host, hit the rate limit twice, retried, took {{dur:repcost:ti_reputation_lookup}} and {{tokens:repcost:ti_reputation_lookup}} tokens to say no source has heard of it. Then it read the tree in {{secs:repcost:edr_process_tree}} seconds.
 
 Prompt v14 tells it to prefer reputation when there's an outbound address, because reviewers asked for that a year ago. Reputation is the single largest line in the agent's bill: more than a third of tool spend in Q3. I'll bring numbers to steering.
 
@@ -55,7 +55,7 @@ looks like the others. tree says carrier sync, access log zero requests, conf 0.
 
 Farah Haddad, 2026-09-17.
 
-Asked for release_manifest_diff on this one by hand, as a check on the rebuild as much as the alert. 5m 50s, holds a read lock on the deploy folder while it hashes, and ops noticed. No differences. edr_file_timeline had nothing either.
+Asked for release_manifest_diff on this one by hand, as a check on the rebuild as much as the alert. {{dur:m_after:release_manifest_diff}}, holds a read lock on the deploy folder while it hashes, and ops noticed. No differences. edr_file_timeline had nothing either.
 
 I wouldn't put the manifest diff first on a busy host for that reason, but it's the one check here that doesn't take the file's word for anything.
 
@@ -126,7 +126,7 @@ Took it to Farah Haddad. It turned out to be a support engineer's diagnostic bui
 
 Alert {{alert:pentest}}, jmp-prd-02. Callum Reid, 2026-08-12.
 
-Annual external test, booked. RDP from a laptop to the jump host is what they said they'd do this week, and the change calendar has it. Agent found the entry on its third step. If it had looked first it'd have saved four minutes, but it doesn't know a test is on until it looks. Confirmed.
+Annual external test, booked. RDP from a laptop to the jump host is what they said they'd do this week, and the change calendar has it. Agent found the entry on its third step. If it had looked first it'd have saved about a minute, but it doesn't know a test is on until it looks. Confirmed.
 
 === RN {{run:signin}} impossible travel.md
 # {{run:signin}}: impossible travel

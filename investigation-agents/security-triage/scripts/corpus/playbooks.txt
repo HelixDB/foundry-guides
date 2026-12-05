@@ -70,7 +70,7 @@ Connectors from vendors ask for old ticket types. That's a finding for the vendo
 | --- | --- |
 | Owner | Detection and Response (Yuki Tanabe) |
 | Version | 3.2 |
-| Issued | 2026-04-14 |
+| Issued | 2026-05-29 |
 | Next review | January 2027 |
 | Applies to | DET-0412, Web server process spawned a command shell. Before 2026-06-01: DET-0117, Tomcat child process anomaly |
 
@@ -150,7 +150,7 @@ Use true_positive, benign_true_positive or false_positive. An alert closed by th
 
 ## 9. Revision history
 
-- 3.2 (2026-04-14): added the rate job to section 4.1's examples.
+- 3.2 (2026-05-29): applies to DET-0412, which replaces DET-0117 from 2026-06-01 (SOC-MEMO-2026-012). Added the rate job to section 4.1's examples.
 - 3.1 (2025-11-03): new closure codes.
 - 3.0 (2025-06-16): first version written for the triage agent.
 

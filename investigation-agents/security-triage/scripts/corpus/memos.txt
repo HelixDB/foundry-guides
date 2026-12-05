@@ -22,7 +22,7 @@ Internal Audit has told us that evidence of alert review will be sampled in the 
 
 ## Decision
 
-From 2026-03-09, every closed agent run gets a person's verdict within 72 hours. The queue dashboard shows runs past that. The on-shift earlies analyst owns the morning queue.
+From 2026-03-09, every alert the agent closes gets a person's verdict on its run by the Monday after it closed. The queue dashboard shows runs past that. The on-shift earlies analyst owns the morning queue.
 
 ## What a verdict means
 

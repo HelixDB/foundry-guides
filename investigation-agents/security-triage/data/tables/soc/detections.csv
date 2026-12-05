@@ -1,27 +1,27 @@
 detection_id,name,severity,data_source,primary_technique_id,other_technique_ids,status,created_on,retired_on,owner_identity_id,fp_rate_90d
-DET-0071,PowerShell download cradle,high,edr,T1086,T1105,enabled,2022-05-12,,ID-10017,0.2093
-DET-0090,Password spray against VPN,high,idp,T1110.003,,enabled,2022-09-01,,ID-10017,0.2953
-DET-0101,Impossible travel sign-in,medium,idp,T1078.004,,enabled,2023-01-20,,ID-10017,0.3407
+DET-0071,PowerShell download cradle,high,edr,T1086,T1105,enabled,2022-05-12,,ID-10017,0.2222
+DET-0090,Password spray against VPN,high,idp,T1110.003,,enabled,2022-09-01,,ID-10017,0.4444
+DET-0101,Impossible travel sign-in,medium,idp,T1078.004,,enabled,2023-01-20,,ID-10017,0.42
 DET-0117,Tomcat child process anomaly,high,edr,T1100,,retired,2021-06-15,2026-05-31,ID-10017,
-DET-0122,Malicious attachment opened,high,edr,T1193,T1204.002,enabled,2021-08-30,,ID-10017,0.6836
-DET-0133,Inbox rule forwarding externally,high,email,T1114.003,,enabled,2023-03-02,,ID-10017,0.4794
-DET-0140,User-reported phishing email,low,email,T1566.002,,enabled,2022-11-11,,ID-10017,0.0865
-DET-0152,LSASS memory access,critical,edr,T1003.001,,enabled,2022-02-14,,ID-10017,0.4064
-DET-0166,RC4 Kerberos service tickets in volume,high,siem,T1558.003,,enabled,2023-06-19,,ID-10017,0.5199
-DET-0188,Service installed remotely,high,edr,T1569.002,T1021.002,enabled,2022-07-05,,ID-10017,0.5025
-DET-0201,RDP from a workstation to a server,medium,siem,T1021.001,,enabled,2022-10-03,,ID-10017,0.4258
-DET-0215,Scheduled task created by a script host,medium,edr,T1053.005,,enabled,2023-02-27,,ID-10017,0.067
-DET-0227,Rundll32 making a network connection,medium,edr,T1218.011,,enabled,2023-04-17,,ID-10017,0.4277
-DET-0239,Archive utility run on a file server,medium,edr,T1560.001,,enabled,2023-09-08,,ID-10017,0.6296
-DET-0244,Large upload to cloud storage,medium,ndr,T1567.002,,enabled,2024-01-22,,ID-10017,0.289
-DET-0256,Privileged group changed,high,siem,T1098,,enabled,2022-03-21,,ID-10017,0.5391
-DET-0263,Group Policy changed outside a change window,high,siem,T1484.001,,enabled,2023-05-15,,ID-10017,0.0767
-DET-0277,Beacon-like outbound HTTPS,medium,ndr,T1071.001,,enabled,2023-11-06,,ID-10017,0.6668
-DET-0283,Certutil fetching a remote file,high,edr,T1105,,enabled,2022-12-12,,ID-10017,0.6903
-DET-0298,Encoded PowerShell command line,medium,edr,T1059.001,T1027.010,enabled,2021-11-29,,ID-10017,0.0894
-DET-0305,Local account created outside IAM,medium,edr,T1136.001,,enabled,2023-07-24,,ID-10017,0.2786
-DET-0318,Port scan from an internal host,low,ndr,T1046,,enabled,2022-06-06,,ID-10017,0.4783
-DET-0324,Directory enumeration by a non-admin,medium,siem,T1087.002,,enabled,2024-02-12,,ID-10017,0.5757
-DET-0412,Web server process spawned a command shell,high,edr,T1505.003,T1059.004,enabled,2026-06-01,,ID-10017,0.7095
-DET-0447,CI job fetched a script from an unknown host,medium,edr,T1105,,enabled,2025-03-10,,ID-10017,0.1131
-DET-0463,New OAuth application with mail scopes,high,idp,T1098,,enabled,2025-07-14,,ID-10017,0.4684
+DET-0122,Malicious attachment opened,high,edr,T1193,T1204.002,enabled,2021-08-30,,ID-10017,0.3571
+DET-0133,Inbox rule forwarding externally,high,email,T1114.003,,enabled,2023-03-02,,ID-10017,0.3846
+DET-0140,User-reported phishing email,low,email,T1566.002,,enabled,2022-11-11,,ID-10017,0.35
+DET-0152,LSASS memory access,critical,edr,T1003.001,,enabled,2022-02-14,,ID-10017,0.2
+DET-0166,RC4 Kerberos service tickets in volume,high,siem,T1558.003,,enabled,2023-06-19,,ID-10017,0.4444
+DET-0188,Service installed remotely,high,edr,T1569.002,T1021.002,enabled,2022-07-05,,ID-10017,0.3636
+DET-0201,RDP from a workstation to a server,medium,siem,T1021.001,,enabled,2022-10-03,,ID-10017,0.381
+DET-0215,Scheduled task created by a script host,medium,edr,T1053.005,,enabled,2023-02-27,,ID-10017,0.4231
+DET-0227,Rundll32 making a network connection,medium,edr,T1218.011,,enabled,2023-04-17,,ID-10017,0.2667
+DET-0239,Archive utility run on a file server,medium,edr,T1560.001,,enabled,2023-09-08,,ID-10017,0.3333
+DET-0244,Large upload to cloud storage,medium,ndr,T1567.002,,enabled,2024-01-22,,ID-10017,0.2333
+DET-0256,Privileged group changed,high,siem,T1098,,enabled,2022-03-21,,ID-10017,0.1905
+DET-0263,Group Policy changed outside a change window,high,siem,T1484.001,,enabled,2023-05-15,,ID-10017,0.5
+DET-0277,Beacon-like outbound HTTPS,medium,ndr,T1071.001,,enabled,2023-11-06,,ID-10017,0.3864
+DET-0283,Certutil fetching a remote file,high,edr,T1105,,enabled,2022-12-12,,ID-10017,0.5
+DET-0298,Encoded PowerShell command line,medium,edr,T1059.001,T1027.010,enabled,2021-11-29,,ID-10017,0.3582
+DET-0305,Local account created outside IAM,medium,edr,T1136.001,,enabled,2023-07-24,,ID-10017,0.3636
+DET-0318,Port scan from an internal host,low,ndr,T1046,,enabled,2022-06-06,,ID-10017,0.2955
+DET-0324,Directory enumeration by a non-admin,medium,siem,T1087.002,,enabled,2024-02-12,,ID-10017,0.2963
+DET-0412,Web server process spawned a command shell,high,edr,T1505.003,T1059.004,enabled,2026-06-01,,ID-10017,0
+DET-0447,CI job fetched a script from an unknown host,medium,edr,T1105,,enabled,2025-03-10,,ID-10017,0.5385
+DET-0463,New OAuth application with mail scopes,high,idp,T1098,,enabled,2025-07-14,,ID-10017,0

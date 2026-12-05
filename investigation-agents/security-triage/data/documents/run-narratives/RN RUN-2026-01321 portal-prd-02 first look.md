@@ -8,4 +8,4 @@ Agent says carrier-sync.sh, benign, 0.91. I wanted to see what that actually was
 - When a carrier sends a corrected file during the day, ops re-run it for that carrier. That's what fires the alert.
 - About twice a week across the pool, more in tender season.
 
-So edr_process_tree naming the script is a good sign, and agent got there in eleven seconds. I'd have been twenty minutes. Confirmed. Suggest we stop reading these one by one.
+So edr_process_tree naming the script is a good sign, and agent got there in 12 seconds. I'd have been twenty minutes. Confirmed. Suggest we stop reading these one by one.

@@ -54,6 +54,8 @@ The obvious conversation in the room was about EXC-0047. It names the detection 
 
 The portal's August patch window didn't happen. The rate engine freeze took it, and took it again in September for portal-prd-01 and portal-prd-02, which are still on 9.0.98.
 
+The default servlet on the portal pool had writes enabled (readonly set to false), left over from a carrier upload feature we retired in 2024. That's what CVE-2025-24813 needs: partial PUT is on by default. The rebuilt hosts have it read-only again.
+
 The tomcat service account can write to /opt/portal/bin. It shouldn't be able to, and on the rebuilt hosts it can't.
 
 ## Actions

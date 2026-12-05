@@ -58,7 +58,7 @@ Vacancy for a sixth analyst approved for Q4 at the earliest. Summer rota is tigh
 Yuki Tanabe has {{exc:total}} on the register, {{exc:expired}} expired. EXC-0052 and EXC-0057 are the ones that make noise. Asked owners again.
 
 ## Dashboard
-Green for six weeks now. Ingrid Solheim thanked the team.
+Green for ten weeks now. Ingrid Solheim thanked the team.
 
 ## AOB
 Please stop using the SOC room laptop. It isn't anyone's and it hasn't got a sensor.
@@ -72,7 +72,7 @@ Present: Sanjay Bhatt, Ingrid Solheim, Yuki Tanabe
 Incident samples, exception register, alert review evidence, IR test evidence (the May tabletop will do).
 
 ## Alert review
-Sanjay Bhatt confirmed that the verdict dashboard export is acceptable evidence of review within 72 hours. Green since April.
+Sanjay Bhatt confirmed that the verdict dashboard export is acceptable evidence that every agent closure is reviewed by the Monday after. Green since April.
 
 ## Exception register
 The {{exc:expired}} expired entries need either renewal or removal before the 21st. Yuki Tanabe has it.

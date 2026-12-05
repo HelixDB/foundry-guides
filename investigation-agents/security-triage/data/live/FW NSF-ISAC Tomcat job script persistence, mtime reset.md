@@ -10,7 +10,7 @@ Naledi
 
 > From: NSF-ISAC duty desk
 > Date: 2026-11-02
-> TLP:AMBER, members only
+> TLP:AMBER+STRICT
 >
 > A member in road freight reports post-exploitation on an internet-facing Tomcat pool, entry assessed as CVE-2025-24813 on a host below 9.0.99. The operator appended two lines to a shell script run by a scheduled application job, so process ancestry matched normal runs of that job: java, sh, curl.
 >
