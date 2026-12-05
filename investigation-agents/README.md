@@ -11,7 +11,9 @@ Every investigation agent has the same shape:
 3. **A person's verdict,** usually later and usually elsewhere: confirmed or overturned.
 4. **The record around the case:** the things it concerns, the procedure that says what to do, and the reviews of what went wrong.
 
-Foundry reads these into one graph, with each step a thing you can count, joined to the case, the verdict and the documents. The next run asks it first: what happened last time something like this came in, which steps found the answer, which wasted time, what do people overturn? Then it sends its own run back in, and the run after that reads it.
+Foundry reads these into one graph, with each step a thing you can count, joined to the case, the verdict and the documents. Before the next run, you or your agent ask it: what happened last time something like this came in, which steps found the answer, which wasted time, what do people overturn?
+
+To close the loop, your agent would ask Foundry through the Helix MCP before each run, and send its run back in through an API source after it, so the run after that reads it. API sources are on Helix Cloud only. The security triage guide doesn't ship that loop, and we haven't run it: its data holds the runs already, and you ask about them.
 
 The part that makes this work is the verdict. An agent's account of itself tells you which steps it relied on. Only a person's verdict tells you which ones were right.
 
@@ -30,4 +32,4 @@ This doesn't make an agent's advice into a decision. Counts from a few dozen run
 - **Insurance claims:** a claim opens. Which checks settled similar claims, what an adjuster or a dispute later overturned, and which guideline a newer bulletin replaced.
 - **Compliance reviews:** a control or a file comes up for review. What earlier reviews found on similar ones, which evidence settled them, and where an auditor disagreed.
 
-Each has the same four parts. What changes is what makes two cases alike, and that is the rule to write down first.
+Each has the same four parts. What changes is what makes two cases alike, so say that first, in the goal. The security triage guide's goal says it as the same detection, the same host or service and the same process chain.
