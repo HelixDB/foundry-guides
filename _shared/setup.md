@@ -100,7 +100,7 @@ On Helix Cloud, upload the guide's `data/tables/` folders as table files instead
 
 In the app, Foundry makes the ontology's first draft current and loads it as soon as the draft is stored, and on Helix Cloud emails you when you can ask (a local install sends no email). Your agent shows you the draft first, and asks before it makes it current and loads it. A draft may wait in a queue before it starts, and a new database takes a few minutes to start the first time.
 
-Then open **Founder** in the sidebar to ask, or the ontology under **Ontologies** to see its schema and its Explorer. Review the draft anyway. A change you make in a version's Edit tab saves a new version, and **Make current and load** puts it to use.
+Then open **Founder** in the sidebar to ask, or the ontology under **Ontologies** to see its schema and its Explorer. Review the draft anyway. A change you make in a version's Edit tab is previewed with **Preview edits** and saved with **Create version**; then **Make current** on the new version's page and load it.
 
 ## What it costs
 

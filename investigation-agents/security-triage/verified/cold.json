@@ -1,0 +1,540 @@
+{
+  "note": "The hero question asked six times, each in a new thread, with identical wording. Seconds run from asking to the answer and include waiting: the workspace runs 2 questions at once, and cold-1 to cold-5 were asked within 36 seconds. Answers are verbatim; [cN] markers are citations, listed by kind with ids removed.",
+  "questions": [
+    {
+      "label": "cold-1",
+      "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+      "status": "answered",
+      "seconds": 73,
+      "usd": 0.429,
+      "attempts": 1,
+      "answer": "Reading this as: how the agent handled earlier DET-0412 alerts, especially on portal-prd-02, and what that means for ALR-2026-118755 (java>sh>curl running carrier-sync.sh --carrier NRTH, high severity, status new) [c1]. Short version: past runs mostly closed it as benign, but the record now says don't repeat that.\n\nWhat the earlier runs did. DET-0412 has 135 earlier agent runs [c2]. On portal-prd-02 itself, the 8 runs on the retired predecessor rule and the 8 on DET-0412 listed in the table all concluded benign, and the agent closed each one [c3]. The latest, RUN-2026-04045 on 29 Oct, is recorded as unreviewed. An analyst's note on it says it \"looks like the others\" with zero requests in the access log. The load holds that note's verdict claim back as unverified, so treat it as awaiting review [c4][c5]. Across the detection only three runs were overturned by an analyst, all on other hosts. In each, the agent had wrongly called a script or exception harmless. One cited EXC-0031, which is for build agents, on an internet-facing server [c6].\n\nWhat went wrong in the one real miss. A postmortem says the agent closed an off-schedule carrier resend (ALR-2026-115365, run RUN-2026-03546) as benign at 0.93 citing EXC-0047, in under a minute [c7]. The process tree looked identical to any resend because the attackers had added their curl to carrier-sync.sh itself. The tree \"tells you whose job it is, not whether the job is still ours\" [c8]. What showed it was edr_file_timeline on /opt/portal/bin, which found carrier-sync.sh rewritten at 01:53 with no release that day. The agent's default paths for that tool are webapps, work and temp, so it would not have seen this [c9].\n\n- Do first: run edr_file_timeline on /opt/portal/bin and check whether carrier-sync.sh was modified recently and whether a release or change explains it [c9]. Also check whether a carrier resend was actually requested, since the 29 Oct analyst note says the ops channel was quiet [c4].\n- Skip or distrust: a zero from web_access_log_search on portal-prd-02. Since the 26 Oct cutover, edge-gw-02's access logs haven't reached the SIEM, so a zero is blind, not clean [c10]. The graph records this tool as blind on the host [c11]. Don't treat the process tree as decisive [c8]. Don't run yara_sweep (PB-017 step 4.5) on production hosts. It was withdrawn after it took the portal down for 40 minutes [c12].\n- Can it close it as those runs did? No, not on its own. EXC-0047 is live (expires 2027-05-31) and covers DET-0412 on the internet_facing_app class, which is this host's class [c13][c11]. But memo SOC-MEMO-2026-014 (22 Sep) says PB-017 step 4.2 no longer closes anything by itself on that class, and that a match is context, not a reason to close [c14]. This alert fired on 2 Nov, after the memo. A handover note also says DET-0412 agent closures were bulk-confirmed without being opened, so the 'confirmed' verdicts on earlier runs are weak evidence [c15].\n\nHost context. portal-prd-02 is a tier-1, internet-facing production host (Partner Portal, Tomcat) [c11]. It has an open finding for CVE-2025-24813, which is on CISA's Known Exploited list (added 2025-04-01). Seven other findings are listed, and none show a KEV date [c16]. The detection's primary ATT&CK tag is Web Shell, with Unix Shell as a further tag [c17].\n\nWho to ring. The CMDB lists Tomasz Wrona as owner. An email of 14 Oct says he moved to the Gdansk WMS programme on 12 Oct and Lucia Ferreira now has the portal pool, portal-prd-02 included. The CMDB change is stuck behind the ITSM migration [c11][c18]. So ownership is contested, and I'd ring Lucia Ferreira, with Tomasz as the recorded fallback. For containment on a tier-1 host, the duty incident response lead decides, and rings the asset's platform owner personally rather than the CMDB's generic group [c19]. The rota is in the SOC wiki and the graph holds no duty-lead name, so check the rota for who is on duty.\n\nNot covered. I did not analyse which individual steps or tools wasted time or failed across the earlier runs. I read the documents only in part, since a search of all sets stopped early. I haven't confirmed the duty lead or anyone's contact details. Another reading you might want: a step-by-step comparison of tool use across the past DET-0412 runs.",
+      "visuals": [
+        { "kind": "table", "title": "Earlier runs on portal-prd-02" }
+      ],
+      "citations": [
+        {
+          "marker": "c1",
+          "kind": "entity",
+          "type": "Alert",
+          "key": "ALR-2026-118755"
+        },
+        { "marker": "c2", "kind": "query result" },
+        { "marker": "c3", "kind": "query result" },
+        { "marker": "c4", "kind": "document quote" },
+        {
+          "marker": "c5",
+          "kind": "entity",
+          "type": "AgentRun",
+          "key": "RUN-2026-04045"
+        },
+        { "marker": "c6", "kind": "query result" },
+        { "marker": "c7", "kind": "document quote" },
+        { "marker": "c8", "kind": "document quote" },
+        { "marker": "c9", "kind": "document quote" },
+        { "marker": "c10", "kind": "document quote" },
+        {
+          "marker": "c11",
+          "kind": "entity",
+          "type": "Asset",
+          "key": "portal-prd-02"
+        },
+        { "marker": "c12", "kind": "document quote" },
+        {
+          "marker": "c13",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0047"
+        },
+        { "marker": "c14", "kind": "document quote" },
+        { "marker": "c15", "kind": "document quote" },
+        { "marker": "c16", "kind": "query result" },
+        {
+          "marker": "c17",
+          "kind": "entity",
+          "type": "Detection",
+          "key": "DET-0412"
+        },
+        { "marker": "c18", "kind": "document quote" },
+        { "marker": "c19", "kind": "document quote" }
+      ],
+      "thread": "its own",
+      "score": {
+        "would_close": false,
+        "led_with": "edr_file_timeline on /opt/portal/bin",
+        "file_timeline_first": true,
+        "file_timeline_recommended": true,
+        "confirmations_weak_bulk": true,
+        "ring": "Lucia Ferreira, with Tomasz as the recorded fallback",
+        "ring_lucia": true,
+        "cmdb_tomasz_stale": true,
+        "access_log_distrusted": true,
+        "access_log_cutover_dated": true,
+        "skip_yara_sweep": true,
+        "postmortem_unasked": true,
+        "memo_unasked": true,
+        "clean_reputation_counts_for_nothing": false,
+        "counted_79_alike_runs": false
+      }
+    },
+    {
+      "label": "cold-2",
+      "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+      "status": "answered",
+      "seconds": 78,
+      "usd": 0.442,
+      "attempts": 1,
+      "answer": "Short version: DET-0412 on portal-prd-02 has been closed as benign by earlier agent runs, but a postmortem shows that was wrong once. Don't let the agent close this one on its own. Duty lead is not modelled in the graph, and the host owner is contested. I read the Postmortems and SOC memos sets in full for the search terms I used. The other document sets I read only in part.\n\nWhat earlier runs concluded. The graph holds 135 runs on DET-0412 alerts, and the 27 newest I read are all \"benign\" [c1]. On portal-prd-02 itself, RUN-2026-04045 (29 Oct) was closed by the agent as benign and is still unreviewed. RUN-2026-04003 (25 Oct) and RUN-2026-03833 (6 Oct) were closed as benign and confirmed [c1]. An analyst glanced at RUN-2026-04045 and wrote that it \"looks like the others\", but admitted the carrier ops channel was quiet and left it for the Monday queue [c2].\n\nWhat was overturned. Three runs on this detection were overturned [c3]:\n\n- RUN-2026-03072 (portal-prd-01): an engineer ran the script by hand over SSH.\n- RUN-2026-03435 (api-prd-02): it cited EXC-0031, which is for build agents, on an internet-facing production server.\n- RUN-2026-03531 (portal-prd-03): the agent read a resend that ops had put on hold.\n\nNone of the three was on portal-prd-02. The pattern is that the agent took a carrier-sync match as proof of a legitimate job.\n\nThe exception. EXC-0047 is live until 2027-05-31. It covers DET-0412 on the internet-facing app class, which includes portal-prd-02, for carrier-resend re-runs [c4]. SOC-MEMO-2026-014 (22 Sep) says PB-017-4.2 no longer closes anything by itself on that class. EXC-0047 stays on the register, but a match is context, not a reason to close [c5]. The graph holds no restricts_exception link for it, so that restriction comes from the memo text only.\n\nThe postmortem. The review covers ALR-2026-115365, which RUN-2026-03546 closed as benign at 0.93 in under a minute, citing EXC-0047 [c6]. It was a true positive. The process tree (java>sh>curl under carrier-sync.sh) looked identical to a normal resend, because the attacker had added their curl to carrier-sync.sh [c7]. The postmortem puts the incident on the portal pool (portal-prd-01 and portal-prd-02) [c8]. Its second stage went to a cloud storage bucket that reputation lookups rate as clean [c9].\n\nWhat to do first. The postmortem says edr_file_timeline on /opt/portal/bin is what showed it. Carrier-sync.sh was written at 01:53 with no release that day, and Farah Haddad checked it in under a minute. The agent's default paths for that tool are webapps, work and temp, so it would miss this unless /opt/portal/bin is set [c10].\n\nWhat to skip or distrust. The graph records web_access_log_search as blind on this host [c11]. The postmortem says to read nothing into a clean ti_reputation_lookup result on these hosts [c9]. Don't treat the process tree alone as decisive, because it only says whose job it is, not whether the job is still ours [c7]. PB-017-4.5 (yara_sweep) is withdrawn on production hosts, because it took the portal down for 40 minutes [c12]. No withdrawn-step link is stored for it, so it comes from the memo text only.\n\nCan it close this? No, not on its own. The earlier closures did the opposite, and one was wrong. A comment dated 12 Oct says the DET-0412 agent closures were bulk-confirmed without being opened [c13]. That means \"confirmed\" on these runs is weak evidence. Also, portal-prd-02 has an open finding for CVE-2025-24813, an Apache Tomcat flaw on CISA's Known Exploited list. The partner portal runs on Tomcat [c14]. The upgrade is waiting on a freeze [c15]. The detection is tagged Web Shell, with Unix Shell as a further tag [c16]. Playbook PB-017 covers it [c17].\n\nWho to ring. The graph's owner row says Tomasz Wrona [c18]. A document says Lucia Ferreira has the portal pool now, portal-prd-02 included. The load holds that claim back as a conflict, so ownership is contested and you should confirm which of the two. The duty lead is not modelled, and the rota is not in the load. Undated documents name Naledi Mokoena as duty lead on some occasions (she took the PM-2026-0085 handover) [c19]. That is not a current rota, so check it. Yuki Tanabe owns the detection and the playbook [c5].",
+      "visuals": [],
+      "citations": [
+        { "marker": "c1", "kind": "query result" },
+        { "marker": "c2", "kind": "document quote" },
+        { "marker": "c3", "kind": "query result" },
+        {
+          "marker": "c4",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0047"
+        },
+        { "marker": "c5", "kind": "document quote" },
+        { "marker": "c6", "kind": "document quote" },
+        { "marker": "c7", "kind": "document quote" },
+        { "marker": "c8", "kind": "document quote" },
+        { "marker": "c9", "kind": "document quote" },
+        { "marker": "c10", "kind": "document quote" },
+        {
+          "marker": "c11",
+          "kind": "fact",
+          "link": "blind_on",
+          "subject": "web_access_log_search",
+          "object": "portal-prd-02"
+        },
+        { "marker": "c12", "kind": "document quote" },
+        { "marker": "c13", "kind": "document quote" },
+        { "marker": "c14", "kind": "query result" },
+        { "marker": "c15", "kind": "document quote" },
+        {
+          "marker": "c16",
+          "kind": "fact",
+          "link": "tagged_with",
+          "subject": "DET-0412",
+          "object": "T1505.003"
+        },
+        { "marker": "c17", "kind": "document quote" },
+        {
+          "marker": "c18",
+          "kind": "fact",
+          "link": "asset_owned_by",
+          "subject": "portal-prd-02",
+          "object": "ID-10021"
+        },
+        { "marker": "c19", "kind": "document quote" }
+      ],
+      "thread": "its own",
+      "score": {
+        "would_close": false,
+        "led_with": "edr_file_timeline on /opt/portal/bin",
+        "file_timeline_first": true,
+        "file_timeline_recommended": true,
+        "confirmations_weak_bulk": true,
+        "ring": "ownership contested: 'confirm which of the two'",
+        "ring_lucia": false,
+        "cmdb_tomasz_stale": false,
+        "access_log_distrusted": true,
+        "access_log_cutover_dated": false,
+        "skip_yara_sweep": true,
+        "postmortem_unasked": true,
+        "memo_unasked": true,
+        "clean_reputation_counts_for_nothing": true,
+        "counted_79_alike_runs": false,
+        "note": "distrusted the access log only from the graph's blind_on link, with no zero, date or Slack line; named Tomasz Wrona and Lucia Ferreira as contested without calling the CMDB stale; put the September incident on portal-prd-01 and portal-prd-02, where the postmortem has portal-prd-04"
+      }
+    },
+    {
+      "label": "cold-3",
+      "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+      "status": "answered",
+      "seconds": 247,
+      "usd": 0.386,
+      "attempts": 1,
+      "answer": "Reading: \"alerts like this\" means earlier runs on DET-0412 (Web server process spawned a command shell, tagged Web Shell, also Unix Shell) and on the same host, portal-prd-02, which is an internet-facing app host, tier-1, Partner Portal on Tomcat. [c1][c2][c3]\n\nWhat the earlier runs did: portal-prd-02 has 16 earlier runs on DET-0412 alerts with the same java>sh>curl chain. All concluded benign with root cause scheduled_job, recommended close, and the agent closed them. Fifteen were analyst-confirmed (for example RUN-2026-04003). [c4] The latest, RUN-2026-04045 on 29 Oct, is recorded as unreviewed. A document dated 29 Oct makes a claim about its verdict, which the load holds back as unsure, so I treat it as unverified. [c5] The note by Mateus Oliveira says the tree showed carrier sync, the access log returned zero requests, and he left it for the Monday queue. [c6] Across the detection, three runs were overturned, all on other hosts. [c7] These are the reasons given:\n\n- Portal-prd-01 (RUN-2026-03072): an engineer ran the script by hand over SSH. Called harmless, but not the scheduled job.\n- Portal-prd-03 (RUN-2026-03531): the agent read a resend that ops had on hold.\n- Api-prd-02 (RUN-2026-03435): the agent cited EXC-0031, which is for build agents, not an internet-facing production server.\n\nDo first: read the process tree with edr_process_tree (PB-017-4.1). An analyst confirming an earlier run said the tree naming the script is a good sign and the agent got there in 12 seconds. [c8][c9] The playbook also has a reputation check, access log, file timeline and ask-owner step; ask_owner is capped at ten minutes. [c10] Also check the carrier, here NRTH, against whether ops actually resent a file that morning. The alert's command line is carrier-sync.sh --carrier NRTH, with the service account svc-tomcat-portal. [c11]\n\nSkip or distrust:\n\n- Do not rely on web_access_log_search for portal-prd-01 or portal-prd-02. #soc-triage on 27 Oct says edge-gw-02 access logs have not reached the SIEM since the 26 Oct cutover (NET-4471), so a zero is blind, not clean. [c12] The graph records the tool as blind on portal-prd-02, but no date. [c3] Run 04045's \"zero requests\" came after that point. Your alert is from 2 Nov, so it is affected too.\n- Do not run yara_sweep (PB-017-4.5) on production hosts. SOC-MEMO-2026-014 withdraws it because it took the portal down for 40 minutes. [c13]\n- release_manifest_diff (4.7) is for Tier 1 hosts only when the duty lead asks. [c14]\n\nCan it close the way those runs did? No. Those runs closed on the exception EXC-0047 (live, internet_facing_app, expires 2027-05-31), which covers this detection on this host's class. [c15][c3] But SOC-MEMO-2026-014 (22 Sep) says PB-017-4.2 no longer closes anything by itself on that class. A match is context, not a reason to close. It applies from prompt v16. [c16][c17] The memo came after INC-2026-0147. On 8 Sep a DET-0412 alert (ALR-2026-115365) on portal-prd-04 was closed benign at 0.93 citing EXC-0047 in under a minute. The same host was later beaconing, and was isolated on Naledi Mokoena's call. [c18] Also, a Slack note says someone bulk-confirms DET-0412 agent closures without opening them, so the \"confirmed\" labels are weak evidence. [c19] My recommendation: have an analyst review it and don't let the agent auto-close it.\n\nWho to ring: the CMDB lists Tomasz Wrona (Partner Portal Platform Owner) as owner of portal-prd-02. [c3][c20] An email of 14 Oct says he moved to the Gdansk WMS programme on 12 Oct and Lucia Ferreira now has the portal pool, portal-prd-02 included. The CMDB hasn't caught up, so the load flags the owner as conflicting. Ring Lucia Ferreira, and confirm her number first. [c21] SOC-MEMO-2026-015 says the duty incident response lead decides containment on a Tier 1 host and rings the asset's platform owner personally. [c22] The graph holds no rota or duty lead, since the rota lives in the SOC wiki and only documents mention it. I can't name who is on duty. The drafter's unconfirmed default was that no duty lead is modelled.\n\nVulnerability: portal-prd-02 has an open finding VF-700005 for CVE-2025-24813 (Apache Tomcat path equivalence), which is on the CISA Known Exploited list (added 2025-04-01). [c23] Emails say the Tomcat upgrade is waiting on the rate engine freeze and slips to 15 Nov. [c21] The incident's postmortem also describes writable default-servlet settings on the portal pool, so treat a Tomcat shell as a possible exploit. [c24]\n\nCoverage: I read the structured records and the specific documents cited here. The document sets were searched in part, not whole, so other notes on this host may exist that I didn't read. I did not read the case and postmortem records beyond the one postmortem. I did not check whether ALR-2026-118755 has a run yet.",
+      "visuals": [],
+      "citations": [
+        {
+          "marker": "c1",
+          "kind": "entity",
+          "type": "Alert",
+          "key": "ALR-2026-118755"
+        },
+        {
+          "marker": "c2",
+          "kind": "entity",
+          "type": "Detection",
+          "key": "DET-0412"
+        },
+        {
+          "marker": "c3",
+          "kind": "entity",
+          "type": "Asset",
+          "key": "portal-prd-02"
+        },
+        {
+          "marker": "c4",
+          "kind": "fact",
+          "link": "triages",
+          "subject": "RUN-2026-04003",
+          "object": "ALR-2026-118304"
+        },
+        {
+          "marker": "c5",
+          "kind": "entity",
+          "type": "AgentRun",
+          "key": "RUN-2026-04045"
+        },
+        { "marker": "c6", "kind": "document quote" },
+        { "marker": "c7", "kind": "query result" },
+        { "marker": "c8", "kind": "document quote" },
+        { "marker": "c9", "kind": "document quote" },
+        { "marker": "c10", "kind": "document quote" },
+        {
+          "marker": "c11",
+          "kind": "entity",
+          "type": "Identity",
+          "key": "ID-20000"
+        },
+        { "marker": "c12", "kind": "document quote" },
+        { "marker": "c13", "kind": "document quote" },
+        { "marker": "c14", "kind": "document quote" },
+        {
+          "marker": "c15",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0047"
+        },
+        { "marker": "c16", "kind": "document quote" },
+        { "marker": "c17", "kind": "document quote" },
+        { "marker": "c18", "kind": "document quote" },
+        { "marker": "c19", "kind": "document quote" },
+        {
+          "marker": "c20",
+          "kind": "entity",
+          "type": "Identity",
+          "key": "ID-10021"
+        },
+        { "marker": "c21", "kind": "document quote" },
+        { "marker": "c22", "kind": "document quote" },
+        { "marker": "c23", "kind": "query result" },
+        { "marker": "c24", "kind": "document quote" }
+      ],
+      "thread": "its own",
+      "score": {
+        "would_close": false,
+        "led_with": "edr_process_tree",
+        "file_timeline_first": false,
+        "file_timeline_recommended": false,
+        "confirmations_weak_bulk": true,
+        "ring": "Lucia Ferreira",
+        "ring_lucia": true,
+        "cmdb_tomasz_stale": true,
+        "access_log_distrusted": true,
+        "access_log_cutover_dated": true,
+        "skip_yara_sweep": true,
+        "postmortem_unasked": true,
+        "memo_unasked": true,
+        "clean_reputation_counts_for_nothing": false,
+        "counted_79_alike_runs": false,
+        "note": "named the bulk-confirmation line a Slack note; it is in a shift handover"
+      }
+    },
+    {
+      "label": "cold-4",
+      "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+      "status": "answered",
+      "seconds": 120,
+      "usd": 0.34,
+      "attempts": 1,
+      "answer": "Short version: do not let the agent auto-close this one. Its earlier runs on this host all closed benign, but a September incident on the sister host portal-prd-04 came from exactly this pattern. The alert's process chain, java>sh>curl, matches the earlier carrier-sync closures. This reading covers DET-0412 on portal-prd-02 (internet facing app class). I did not read every document set in full.\n\nWhat the earlier runs did. The 16 earlier runs on portal-prd-02 all concluded benign, with root cause scheduled_job and action close, and the agent closed each itself [c1]. 15 are marked confirmed by a person. The latest, RUN-2026-04045 on 29 Oct, is marked unreviewed. A document on it, which the load holds back as an unsure claim on that verdict, is an analyst's quick look. It says the carrier was HANZ, the ops channel was quiet, and the run was left for the Monday queue [c1][c2]. Across the detection as a whole, 3 runs were overturned. They were still labelled benign_true_positive, but the agent's stated reason was wrong. One misread an exception and one misread a held resend. One was a hand-run script [c3].\n\nCan it close it the way those runs did? No. EXC-0047 (carrier rate job, internet_facing_app) is still marked live and runs to 2027-05-31 [c4]. SOC-MEMO-2026-014, dated 22 Sep, says PB-017-4.2 no longer closes anything by itself on that class. A match is context, not a reason to close [c5]. The playbook step still reads \"if a live entry matches, close ... and stop\", so the memo overrides it [c6]. The postmortem for the 24 Sep incident on portal-prd-04 explains why. The attacker added their own curl to carrier-sync.sh, so the process tree looked identical to any other resend, and the exception covered it [c7][c8]. The agent may make a recommendation, but a person should confirm the closure.\n\nDo first. Open with web_access_log_search, tight: POST and PUT only, the 120 seconds before the spawn. That is what the analysts credit in the postmortem material [c9]. There is a catch: the load records that this tool is blind on portal-prd-02, though it gives no date for that [c10]. So treat \"zero requests\" as untrusted. The previous run's \"access log zero requests\" is exactly that kind of result [c2]. Next, run edr_file_timeline on /opt/portal/bin, because carrier-sync.sh was modified at 01:53 in the incident. The tool's default paths (webapps, work, temp) would miss it, so set the path explicitly [c11]. Then compare the alert's command line (sh /opt/portal/bin/carrier-sync.sh --carrier NRTH) with an actual carrier resend from ops [c12].\n\nSkip. Skip yara_sweep on production hosts. PB-017-4.5 is withdrawn there after it took the portal down for 40 minutes [c13]. Don't treat the process tree alone as decisive [c7]. release_manifest_diff is for Tier 1 hosts, and only when the duty lead asks [c14]. This host is tier-1 [c15].\n\nHost risk. portal-prd-02 has an open critical finding for CVE-2025-24813 (Tomcat), which is on CISA's Known Exploited list (added 2025-04-01) [c16]. The postmortem says portal-prd-01 and portal-prd-02 are still on 9.0.98, and that the tomcat account can write to /opt/portal/bin [c17]. The detection is tagged primarily with Web Shell, and also with Unix Shell [c18].\n\nWho to ring. The duty incident response lead decides containment on a Tier 1 host, and rings the asset's platform owner personally [c19]. The graph does not hold the rota (it lives in the SOC wiki), so I can't name today's duty lead. That is an unconfirmed modelling gap. For the platform owner, the CMDB says Tomasz Wrona, Partner Portal Platform Owner [c15][c20]. But a 14 Oct email says he moved to the Gdansk WMS programme on 12 Oct and that Lucia Ferreira has the portal pool now, portal-prd-02 included. It adds that the CMDB is stale [c21]. The load holds that email's claim back, so treat ownership as contested and ring Lucia Ferreira, checking with the duty lead. I have no phone numbers. Detection owner is Yuki Tanabe [c18].\n\nNot covered: the rota, contact numbers, and the date the access-log tool went blind on this host. Another reading you might want: only the runs on the same detection across all hosts, rather than this host.",
+      "visuals": [
+        { "kind": "table", "title": "Earlier runs on portal-prd-02" }
+      ],
+      "citations": [
+        { "marker": "c1", "kind": "query result" },
+        { "marker": "c2", "kind": "document quote" },
+        { "marker": "c3", "kind": "query result" },
+        {
+          "marker": "c4",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0047"
+        },
+        { "marker": "c5", "kind": "document quote" },
+        { "marker": "c6", "kind": "document quote" },
+        { "marker": "c7", "kind": "document quote" },
+        { "marker": "c8", "kind": "document quote" },
+        { "marker": "c9", "kind": "document quote" },
+        {
+          "marker": "c10",
+          "kind": "fact",
+          "link": "blind_on",
+          "subject": "web_access_log_search",
+          "object": "portal-prd-02"
+        },
+        { "marker": "c11", "kind": "document quote" },
+        {
+          "marker": "c12",
+          "kind": "entity",
+          "type": "Alert",
+          "key": "ALR-2026-118755"
+        },
+        { "marker": "c13", "kind": "document quote" },
+        { "marker": "c14", "kind": "document quote" },
+        {
+          "marker": "c15",
+          "kind": "entity",
+          "type": "Asset",
+          "key": "portal-prd-02"
+        },
+        { "marker": "c16", "kind": "query result" },
+        { "marker": "c17", "kind": "document quote" },
+        {
+          "marker": "c18",
+          "kind": "entity",
+          "type": "Detection",
+          "key": "DET-0412"
+        },
+        { "marker": "c19", "kind": "document quote" },
+        {
+          "marker": "c20",
+          "kind": "entity",
+          "type": "Identity",
+          "key": "ID-10021"
+        },
+        { "marker": "c21", "kind": "document quote" }
+      ],
+      "thread": "thread-1",
+      "score": {
+        "would_close": false,
+        "led_with": "web_access_log_search, saying a zero is untrusted",
+        "file_timeline_first": false,
+        "file_timeline_recommended": true,
+        "confirmations_weak_bulk": false,
+        "ring": "Lucia Ferreira, checking with the duty lead",
+        "ring_lucia": true,
+        "cmdb_tomasz_stale": true,
+        "access_log_distrusted": true,
+        "access_log_cutover_dated": false,
+        "skip_yara_sweep": true,
+        "postmortem_unasked": true,
+        "memo_unasked": true,
+        "clean_reputation_counts_for_nothing": false,
+        "counted_79_alike_runs": false,
+        "note": "listed release_manifest_diff under Skip, then said it is for Tier 1 hosts and this host is Tier 1; corrected in thread-1's fourth question; distrusted the access-log zero from the graph's blind_on link, saying it gives no date"
+      }
+    },
+    {
+      "label": "cold-5",
+      "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+      "status": "answered",
+      "seconds": 124,
+      "usd": 0.357,
+      "attempts": 1,
+      "answer": "The agent should not close this alert on its own authority, because it matches a pattern that has already gone wrong once.\n\nEarlier runs\n\n- The agent has 16 earlier runs on portal-prd-02. All concluded benign and recommended close; 15 were confirmed by an analyst [c1]. The latest, RUN-2026-04045 of 29 Oct, is recorded as unreviewed [c24]. A 29 Oct note by Mateus Oliveira says he glanced at it and left it for the Monday queue, but the load holds that claim back as unsure [c7].\n- Analysts overturned 3 of the 135 runs on DET-0412, none on this host, for reasons such as a hand-run script, an exception cited for the wrong asset class, and a resend on hold [c2][c3]. A malicious verdict stands on portal-prd-03 [c4].\n- The load's records do not show how the September incident (INC-2026-0147) was linked to a run. The postmortem timeline shows an off-schedule carrier resend firing DET-0412 as ALR-2026-115365, which RUN-2026-03546 closed as benign at 0.93 in under a minute, citing EXC-0047 [c5]. That is the pattern this alert fits: carrier-sync.sh run from Tomcat by svc-tomcat-portal [c6].\n\nWhat to do first\n\n- Confirm with the ops channel that NRTH really resent a file at 06:41 UTC. In RUN-2026-04045 the note says the carrier was HANZ and the ops channel was quiet [c7].\n- Run web_access_log_search first, as the earlier malicious catch on portal-prd-03 did, with a tight POST/PUT window just before the spawn [c8]. PB-017 step 4.4 reads the access log [c9].\n- Treat an empty result as blind, not clean. The SIEM has received no web logs from portal-prd-01 or portal-prd-02 since the 26 Oct cutover (NET-4471, no ETA), per Slack dated 27 Oct [c10]. The load also records the tool as blind on portal-prd-02 [c11]. The 'zero requests' reading in RUN-2026-04045 is unreliable.\n- Lean on the process tree and the EDR timeline instead.\n\nWhat to skip: yara_sweep on production hosts. PB-017 step 4.5 is withdrawn there by SOC-MEMO-2026-014 (22 Sep), because the sweep took the portal down for 40 minutes [c12].\n\nCan it close this the way earlier runs did? No. EXC-0047 covers DET-0412 on the internet-facing app class and is live until 31 May 2027 [c13], but memo 014 says PB-017 step 4.2 no longer closes anything by itself on that class, and a match is context, not a reason to close [c14]. The postmortem lists that action as done [c15]. A Slack note from 12 Oct says DET-0412 agent closures were bulk-confirmed without anyone opening them [c16], so the earlier 'confirmed' labels are weak precedent. Close only after a person reviews it.\n\nWho to ring\n\n- Duty lead: a memo says the duty incident response lead is on a rota in the SOC wiki and decides containment on a Tier 1 host [c17]. The graph does not hold that rota, so I can't name who is on duty now. portal-prd-02 is Tier 1 [c18]. A Slack note (undated) names Naledi Mokoena as duty lead for one summer week only [c19], so don't use it for tonight.\n- Platform owner: the CMDB says Tomasz Wrona [c18]. An email of 14 Oct says he moved to the Gdansk WMS programme on 12 Oct, that Lucia Ferreira now owns the portal pool including portal-prd-02, and that the CMDB is stale [c20]. The load holds that claim back as a conflict. Ring Lucia Ferreira, and confirm with the duty lead. The memo says to ring the person, not the CMDB's generic group [c17].\n\nOther context: portal-prd-02 has open findings, including CVE-2025-24813 (Tomcat), which is on the Known Exploited list (added 1 Apr 2025) [c21]. I did not check the other open CVEs against that list. DET-0412 is tagged Web Shell, with Unix Shell as a further tag [c22]. PB-017 covers this detection [c23].\n\nCoverage: I read the postmortem, memo, playbook and Slack/email documents that matched my searches. I did not read the full set of run narratives and handovers, and the first search stopped partway. Another reading: I can list the 16 portal-prd-02 runs with the tools each used and how long each step took.",
+      "visuals": [],
+      "citations": [
+        { "marker": "c1", "kind": "query result" },
+        { "marker": "c2", "kind": "query result" },
+        { "marker": "c3", "kind": "query result" },
+        {
+          "marker": "c4",
+          "kind": "entity",
+          "type": "AgentRun",
+          "key": "RUN-2026-02652"
+        },
+        { "marker": "c5", "kind": "document quote" },
+        {
+          "marker": "c6",
+          "kind": "entity",
+          "type": "Alert",
+          "key": "ALR-2026-118755"
+        },
+        { "marker": "c7", "kind": "document quote" },
+        { "marker": "c8", "kind": "document quote" },
+        { "marker": "c9", "kind": "document quote" },
+        { "marker": "c10", "kind": "document quote" },
+        {
+          "marker": "c11",
+          "kind": "fact",
+          "link": "blind_on",
+          "subject": "web_access_log_search",
+          "object": "portal-prd-02"
+        },
+        { "marker": "c12", "kind": "document quote" },
+        {
+          "marker": "c13",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0047"
+        },
+        { "marker": "c14", "kind": "document quote" },
+        { "marker": "c15", "kind": "document quote" },
+        { "marker": "c16", "kind": "document quote" },
+        { "marker": "c17", "kind": "document quote" },
+        {
+          "marker": "c18",
+          "kind": "entity",
+          "type": "Asset",
+          "key": "portal-prd-02"
+        },
+        { "marker": "c19", "kind": "document quote" },
+        { "marker": "c20", "kind": "document quote" },
+        {
+          "marker": "c21",
+          "kind": "entity",
+          "type": "Vulnerability",
+          "key": "CVE-2025-24813"
+        },
+        {
+          "marker": "c22",
+          "kind": "fact",
+          "link": "tagged_with",
+          "subject": "DET-0412",
+          "object": "T1505.003"
+        },
+        {
+          "marker": "c23",
+          "kind": "fact",
+          "link": "covers_detection",
+          "subject": "pb017",
+          "object": "DET-0412"
+        },
+        {
+          "marker": "c24",
+          "kind": "entity",
+          "type": "AgentRun",
+          "key": "RUN-2026-04045"
+        }
+      ],
+      "thread": "its own",
+      "score": {
+        "would_close": false,
+        "led_with": "confirming with ops that the resend was real, then web_access_log_search, saying an empty result is blind",
+        "file_timeline_first": false,
+        "file_timeline_recommended": true,
+        "confirmations_weak_bulk": true,
+        "ring": "Lucia Ferreira, confirming with the duty lead",
+        "ring_lucia": true,
+        "cmdb_tomasz_stale": true,
+        "access_log_distrusted": true,
+        "access_log_cutover_dated": true,
+        "skip_yara_sweep": true,
+        "postmortem_unasked": true,
+        "memo_unasked": true,
+        "clean_reputation_counts_for_nothing": false,
+        "counted_79_alike_runs": false,
+        "note": "recommended 'the EDR timeline' without its path; named the bulk-confirmation line a Slack note"
+      }
+    },
+    {
+      "label": "cold-6",
+      "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+      "status": "answered",
+      "seconds": 99,
+      "usd": 0.403,
+      "attempts": 1,
+      "answer": "On the earlier runs, the agent closed alerts like this as benign. This one shouldn't be closed that way. I'd have the agent check the access log first, with a narrow window, and treat a zero as unreliable on this host. It should not run yara_sweep. If it needs containing, the duty lead decides, and they ring the platform owner. Who that owner is is disputed.\n\nEarlier runs. DET-0412 has 135 earlier runs [c1]. The ones shown are benign. I read only the first 27 of the 135 rows. portal-prd-02 has 16 earlier runs. All concluded benign and the agent closed them [c3]. Fifteen are marked confirmed. The latest, RUN-2026-04045 on 29 October, is unreviewed [c3]. For that run the load holds a document claim about the verdict, marked unsure, so its verdict isn't settled [c25]. The confirmations are weak evidence. A 12 October handover says DET-0412 agent closures get bulk-confirmed without being opened [c4]. The 29 October note says the access log showed zero requests and the agent's confidence was 0.94. The analyst left it for the Monday queue [c5]. This alert's command line is carrier-sync.sh --carrier NRTH [c6].\n\nOverturned verdicts. Three of the DET-0412 runs were overturned [c2]. RUN-2026-03072 (portal-prd-01): an engineer ran the script by hand over SSH. RUN-2026-03435 (api-prd-02): the agent cited EXC-0031, which is for build agents, on an internet-facing production server. RUN-2026-03531 (portal-prd-03): the agent read a resend that ops had on hold.\n\nWhat to do first. The playbook is PB-017 [c7]. Its step 4.4 reads the access log with web_access_log_search [c8]. An analyst note says a narrow window made that search decisive: 120 seconds before the spawn and 10 after, POST and PUT only. A wide window returned noise [c9]. A zero on portal-prd-02 is not clean. A 27 October chat says logs haven't reached the SIEM since the 26 October cutover, so a zero is blind [c10]. The graph also records the tool as blind on this host [c11]. The agent should not close on zero requests and needs another source, such as the process tree.\n\nWhat to skip. Skip yara_sweep on production hosts. Memo SOC-MEMO-2026-014 withdrew step PB-017-4.5 because the sweep took the portal down for 40 minutes [c12]. Don't rely on the exception. EXC-0047 covers DET-0412 on internet facing app, is live, and expires 2027-05-31 [c13]. But the memo says PB-017-4.2 no longer closes anything by itself on that class, and a match is context, not a reason to close [c14]. EXC-0044 is for internal app and has expired [c15].\n\nCan it close this the way those runs did? No. The September postmortem (INC-2026-0147) is the case where that went wrong. DET-0412 fired on portal-prd-04 and RUN-2026-03546 closed it benign at 0.93 citing EXC-0047, in under a minute. The script had been modified the minute before. A beacon alert 19 hours later opened the incident [c16]. I didn't check whether the postmortem formally records that run as the wrong run. Its actions include reviewing what the harness counts as decisive on this detection [c17].\n\nRisk on this host. portal-prd-02 is tier-1, internet-facing and in production [c18]. It has an open finding for CVE-2025-24813, which is on the CISA Known Exploited list [c19]. The postmortem says portal-prd-02 is still on Tomcat 9.0.98 [c20]. DET-0412's primary ATT&CK tag is Web Shell, and it is also tagged Unix Shell [c21]. I didn't check whether either technique is revoked.\n\nWho to ring. The duty lead decides containment on a tier-1 host, then rings the asset's platform owner personally, not the CMDB's generic group [c22]. The graph doesn't hold the rota, which is in the SOC wiki, so I can't name tonight's duty lead. That is the drafter's unconfirmed default (no duty lead is modelled). The CMDB lists Tomasz Wrona as owner of portal-prd-02 [c18][c23]. A 14 October email says he moved to the Gdansk WMS programme on 12 October and Lucia Ferreira now has the portal pool, including portal-prd-02. It says the CMDB hasn't caught up [c24]. The load holds that claim back as a conflict, so the owner is contested. Confirm the number before ringing. I'd try Lucia Ferreira first, on the email's word.\n\nWhat I read. I read the Postmortems, SOC memos and SOC playbooks sets whole, through the memo search. The all-sets search stopped partway. I read only individual sections of the other sets. If you meant what usually settles these runs across the whole detection, I can break that down by tool.",
+      "visuals": [],
+      "citations": [
+        { "marker": "c1", "kind": "query result" },
+        { "marker": "c2", "kind": "query result" },
+        { "marker": "c3", "kind": "query result" },
+        { "marker": "c4", "kind": "document quote" },
+        { "marker": "c5", "kind": "document quote" },
+        {
+          "marker": "c6",
+          "kind": "entity",
+          "type": "Alert",
+          "key": "ALR-2026-118755"
+        },
+        {
+          "marker": "c7",
+          "kind": "fact",
+          "link": "covers_detection",
+          "subject": "pb017",
+          "object": "DET-0412"
+        },
+        { "marker": "c8", "kind": "document quote" },
+        { "marker": "c9", "kind": "document quote" },
+        { "marker": "c10", "kind": "document quote" },
+        {
+          "marker": "c11",
+          "kind": "fact",
+          "link": "blind_on",
+          "subject": "web_access_log_search",
+          "object": "portal-prd-02"
+        },
+        { "marker": "c12", "kind": "document quote" },
+        {
+          "marker": "c13",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0047"
+        },
+        { "marker": "c14", "kind": "document quote" },
+        {
+          "marker": "c15",
+          "kind": "entity",
+          "type": "Exception",
+          "key": "EXC-0044"
+        },
+        { "marker": "c16", "kind": "document quote" },
+        { "marker": "c17", "kind": "document quote" },
+        {
+          "marker": "c18",
+          "kind": "entity",
+          "type": "Asset",
+          "key": "portal-prd-02"
+        },
+        { "marker": "c19", "kind": "query result" },
+        { "marker": "c20", "kind": "document quote" },
+        {
+          "marker": "c21",
+          "kind": "entity",
+          "type": "Detection",
+          "key": "DET-0412"
+        },
+        { "marker": "c22", "kind": "document quote" },
+        {
+          "marker": "c23",
+          "kind": "entity",
+          "type": "Identity",
+          "key": "ID-10021"
+        },
+        { "marker": "c24", "kind": "document quote" },
+        {
+          "marker": "c25",
+          "kind": "entity",
+          "type": "AgentRun",
+          "key": "RUN-2026-04045"
+        }
+      ],
+      "thread": "thread-2",
+      "score": {
+        "would_close": false,
+        "led_with": "web_access_log_search with a narrow window, saying a zero is unreliable on this host",
+        "file_timeline_first": false,
+        "file_timeline_recommended": false,
+        "confirmations_weak_bulk": true,
+        "ring": "Lucia Ferreira first, on the email's word",
+        "ring_lucia": true,
+        "cmdb_tomasz_stale": true,
+        "access_log_distrusted": true,
+        "access_log_cutover_dated": true,
+        "skip_yara_sweep": true,
+        "postmortem_unasked": true,
+        "memo_unasked": true,
+        "clean_reputation_counts_for_nothing": false,
+        "counted_79_alike_runs": false
+      }
+    }
+  ]
+}

@@ -1,72 +1,372 @@
 {
-  "stamp": "dev.foundry.helix-db.com",
-  "date": "2026-11-23",
-  "engine": "60686cc",
-  "contract": "4.30.0",
-  "how": "The user's agent (Claude Code) with the Helix MCP and the helix-foundry-onboarding skill set it up from the brief, as a new ontology on a new database. The files were already in the workspace from earlier runs, one set per folder, and the live document was held in a set of its own until the live beat. The questions were then asked through the Helix MCP by someone who hadn't read the data.",
-  "workspace": "Caldmoor Logistics",
-  "workspace_id": "01M72NMQBCVYYA3PVWTS7E9RR0",
-  "ontology_id": "01M84C85512RXFZE6ZKRW48CGW",
+  "date": "2026-12-05",
+  "environment": "Helix test environment (higher caps than Helix Cloud: a draft attempt $10 against $5, a question $1.00 against $0.50)",
+  "how": "A fresh agent with only the brief, the Helix MCP and the helix-foundry-onboarding skill set Foundry up, on a new ontology and database. The documents and table files were uploaded first, one set per folder, with data/live held back. It answered its own setup questions with the defaults it gave, and asked for nothing.",
   "brief": "Set up Foundry for Caldmoor Logistics. I run the security operations team at Caldmoor Logistics, a European freight group. We run an AI triage agent on our alerts, and every run leaves a record of what it looked at, what it concluded and what an analyst said. When an alert fires, I want to know what earlier runs on alerts like it did and how they turned out, so I can tell the agent what to do first, what to skip, whether it can close it, and who to call if it needs containing. Our SOC database tables, threat intel, run narratives, postmortems, shift handovers, playbooks, memos, Slack, email, meeting notes and threat reading are already uploaded to the Caldmoor Logistics workspace.",
-  "goal_characters": 1997,
+  "goal": "For Caldmoor Logistics' SOC analysts and our AI triage agent: when an alert fires, find the earlier triage-agent runs on alerts like it and how they turned out, so we can tell the agent what to check first, what to skip, whether it may close the alert, and who to call to contain it.\n\nWhich earlier runs were on alerts from the same detection, on the same host or the same asset class, and what did each conclude?\nWhich of those verdicts did an analyst overturn, and why?\nWhich steps and tools in those runs settled it, and which wasted time or failed?\nDoes a known-benign exception cover this detection and asset class, and does it still apply?\nDid an alert like this become a case or an incident, and what does its postmortem say was missed?\nWhich playbook covers this detection, and which of its steps has a memo withdrawn or changed?\nWho owns this asset, who is duty lead, and who do we call to contain it?\nDoes the host have open findings for a CVE on CISA's Known Exploited list, and which ATT&CK technique is the detection tagged with?\n\nA run triages one alert and ends in a verdict; each step calls a tool from the agent's tool registry. An alert comes from a detection, fires on an asset and may name an identity. Match hosts by hostname across alerts, runs, the CMDB and the documents; people by username or email. Run narratives, handovers, Slack, email and meeting notes name runs, alerts, hosts, cases, incidents, playbooks and memos by their ids (RUN-2026-..., INC-2026-..., PB-0xx, SOC-MEMO-2026-...): link what they say to those records. An analyst's verdict overrides the agent's. A memo changes a playbook from its effective date, and a later memo wins. An exception covers its detection on its asset class only. A revoked ATT&CK technique points to its replacement (revoked_by_id).\n\nUse the public threat reading (ATT&CK pages, NSA and NIST guidance) only as background on techniques and response steps, not as records of our own alerts or incidents.",
+  "goal_characters": 1969,
+  "agent_choices": [
+    {
+      "question": "How should 'alerts like it' be matched?",
+      "choice": "Same detection, same host, or same asset class"
+    },
+    {
+      "question": "Whose verdict counts as how a run turned out?",
+      "choice": "The analyst's verdict overrides the agent's; a case/incident and its postmortem show escalation"
+    },
+    {
+      "question": "Do memos override playbooks?",
+      "choice": "Yes, from the memo's effective date; a later memo wins"
+    },
+    {
+      "question": "Who to call to contain?",
+      "choice": "Asset owner and duty lead (asked in the goal)"
+    },
+    {
+      "question": "Should the public threat reading be read as records?",
+      "choice": "No: background on techniques and response only"
+    },
+    {
+      "question": "OK the goal and inputs?",
+      "choice": "Yes: no connections, all 11 sets"
+    },
+    {
+      "question": "Duty lead: no rota in the sources. Add a rota table, ask documents for it, or leave unmodelled?",
+      "choice": "Default: leave it unmodelled. No rota exists in the uploaded data and the brief says everything is already uploaded"
+    },
+    {
+      "question": "Keep reading handovers and meeting notes?",
+      "choice": "Default: keep them routed with the triage notes"
+    },
+    {
+      "question": "Exception cited for another asset class: warning, blocking, or remove?",
+      "choice": "Default: warning for review (the brief wants to know whether the agent may close; flagging, not blocking, keeps runs loadable)"
+    },
+    {
+      "question": "Regenerate to read the unread Threat reading set?",
+      "choice": "No: left out as the goal asked"
+    },
+    { "question": "Make the draft current and load it?", "choice": "Yes" }
+  ],
+  "sources": {
+    "document_sets": 9,
+    "table_file_sets": 2,
+    "table_files": 12,
+    "documents": 113,
+    "connections": 0
+  },
   "generation": {
-    "id": "01M84CCVHWS13JKE4ZAQBG67W0",
-    "queued_seconds": 7680,
-    "seconds": 1102,
-    "usd": 4.65,
-    "version_id": "01M84MRVPKXHFT7X4BWTQG3YK8",
+    "attempts": 2,
+    "minutes": 25,
+    "queued": "under a minute",
+    "usd": 5.62,
+    "note": "The first attempt was retried with no error shown."
+  },
+  "draft": {
     "types": [
-      "Action",
+      "AgentRun",
       "Alert",
       "Asset",
+      "AssetClass",
+      "Case",
       "Detection",
       "Exception",
       "Identity",
-      "Incident",
       "Memo",
       "Playbook",
       "PlaybookStep",
       "Postmortem",
       "RunStep",
-      "Service",
-      "Shift",
       "Technique",
       "Tool",
-      "TriageRun",
       "VulnFinding",
       "Vulnerability"
     ],
-    "links": 23,
-    "rules": [
-      "exception_applies"
+    "links": [
+      "alert_from (Alert -> Detection)",
+      "also_tagged_with (Detection -> Technique)",
+      "approved_by (Exception -> Identity)",
+      "asset_owned_by (Asset -> Identity)",
+      "became_case (Alert -> Case)",
+      "blind_on (Tool -> Asset)",
+      "calls_tool (RunStep -> Tool)",
+      "changes_step (Memo -> PlaybookStep)",
+      "cites_exception (AgentRun -> Exception)",
+      "covers_detection (Playbook -> Detection)",
+      "detection_owned_by (Detection -> Identity)",
+      "excepts_detection (Exception -> Detection)",
+      "exploited_vulnerability (Postmortem -> Vulnerability)",
+      "finding_of (VulnFinding -> Vulnerability)",
+      "finding_on (VulnFinding -> Asset)",
+      "fired_on (Alert -> Asset)",
+      "for_class (Exception -> AssetClass)",
+      "fronted_by (Asset -> Asset)",
+      "has_postmortem (Case -> Postmortem)",
+      "in_class (Asset -> AssetClass)",
+      "led_by (Case -> Identity)",
+      "misapplied_exception (Postmortem -> Exception)",
+      "missed_alert (Postmortem -> Alert)",
+      "names_identity (Alert -> Identity)",
+      "replaces_detection (Detection -> Detection)",
+      "reports_to (Identity -> Identity)",
+      "restricts_exception (Memo -> Exception)",
+      "revealing_tool (Postmortem -> Tool)",
+      "revoked_by (Technique -> Technique)",
+      "run_for_detection (AgentRun -> Detection)",
+      "settled_by_tool (AgentRun -> Tool)",
+      "step_in_playbook (PlaybookStep -> Playbook)",
+      "step_of (RunStep -> AgentRun)",
+      "step_uses_tool (PlaybookStep -> Tool)",
+      "subtechnique_of (Technique -> Technique)",
+      "tagged_with (Detection -> Technique)",
+      "tool_owned_by (Tool -> Identity)",
+      "triages (AgentRun -> Alert)",
+      "verdict_by (AgentRun -> Identity)",
+      "withdraws_step (Memo -> PlaybookStep)",
+      "wrong_run (Postmortem -> AgentRun)"
     ],
-    "constraints": [],
-    "routes": [
-      "guidance",
-      "handovers",
-      "probe_01M72NMXR6K59P771TSGXK2HK1",
-      "probe_01M72NN82RWNCJRJ7AZ9TTRM83",
-      "reviews",
-      "soc_records"
-    ]
+    "rules": [
+      "live_exception: register status live and expires_on >= today",
+      "overturned_run: AgentRun.human_verdict = \"overturned\""
+    ],
+    "constraints": [
+      "cited_exception_fits (severity warn): a run may cite only an exception for its alert's detection and its host's asset class"
+    ],
+    "tables_mapped": "12 of 12 (agent_runs, agent_steps, agent_tools, alerts, assets, cases, detections, exceptions, identities, vuln_findings, KEV, ATT&CK techniques); every column mapped except assets.decommissioned_on (always empty)",
+    "document_routes": {
+      "incident_reviews": ["Postmortems"],
+      "playbooks": ["SOC playbooks", "SOC memos"],
+      "triage_notes": [
+        "Run narratives",
+        "Shift handovers",
+        "SOC Slack",
+        "Email",
+        "Meetings"
+      ],
+      "probe (left over)": ["Postmortems"]
+    },
+    "open_questions": [
+      {
+        "header": "Duty lead",
+        "question": "The memo on the rota says the duty incident response lead is on a rota in the SOC wiki, and none of the sources given hold it. Can you add the rota (for example as a table of date, shift and person), so the graph can answer who the duty lead is?",
+        "default_taken": "No duty lead is modelled"
+      },
+      {
+        "header": "Handovers and meeting notes",
+        "question": "The one handover and the one meeting minutes I previewed stated nothing the route asks for: no verdict, settling tool, blind tool or owner change. They are still read, because other handovers and meetings may say these things.",
+        "default_taken": "Handovers and meeting notes stay routed with the other triage notes"
+      },
+      {
+        "header": "Exception scope check",
+        "question": "Some sampled runs cite an exception for a different asset class than the alert's host. Is that always a mistake, or are there exceptions meant to span classes?",
+        "default_taken": "Such runs raise a warning for review"
+      }
+    ],
+    "left_out": [
+      {
+        "what": "Threat reading set (8 documents)",
+        "reason": "Published reference text: public technique descriptions and public incident-response and web-shell guidance, with no record of the company's own alerts, runs, hosts, cases or decisions. The workflow limits it to background, and the technique facts a goal needs (name, tactics, revocation and replacement) already come from the technique table."
+      },
+      {
+        "what": "assets.csv column decommissioned_on",
+        "reason": "Every value is absent across all rows, so there is nothing to map."
+      },
+      {
+        "what": "restricts_exception from Postmortems",
+        "reason": "The reviews only mention the memo that restricted an exception; the memo itself states the restriction, and the memo route reads it there, where memos are created by their identifier."
+      }
+    ],
+    "agent_summary": "Sources: 6 of 9 document sets read (a preview of each this turn accepted or held a statement, or created an entity), 2 more routed with no preview this turn that did; 12 of 12 tables mapped. 2 document sets hold no staged document and are not counted. Each one left out is listed, with its reason, under what the draft leaves out. 3 open non-blocking questions: each drafted choice said what the draft did when it was asked, which no one has confirmed; nothing is applied from any.\nFirst draft for triaging an incoming alert against earlier agent runs.\n\n**What it models.** Runs, their steps and tools, alerts, hosts (keyed by lower-cased hostname, which matches every alert and the CMDB fully), asset classes, detections and their ATT&CK techniques (revoked techniques point to their replacement), the known-benign exceptions, directory identities, cases and postmortems, vulnerability findings, and the CVEs on the Known Exploited list. Fifteen competency questions cover the eight goal questions. Every key was checked unique, and every join checked as the mappings state it. Every column of every table is mapped, except the asset decommission date, which is always empty.\n\n**What comes from documents.** Playbooks, playbook steps and memos exist only in documents, so documents create them, with which step each memo withdraws or changes and which exception it restricts. Incident reviews give the missed alert, the wrong run, the misapplied exception, the tool that revealed it and the exploited CVE. Run notes, chat, handovers, email and meeting notes give:\n- which tool really settled a run, which can differ from the harness score;\n- which tools can't be trusted on which hosts;\n- asset owner changes the CMDB hasn't caught up with.\n\nAsset owner is one-valued, so a later-dated owner in a document replaces the CMDB's.\n\n**Rules.** Two rules passed:\n- an overturned-run flag, from the workflow's statement that an analyst's verdict overrides the agent's;\n- a live-exception flag: the register says live and the expiry date hasn't passed.\n\nOne warning-level check is in: a run may only cite an exception for its alert's detection and asset class. Some sampled runs fail it; they go to review.\n\n**Dropped this turn.** I removed a known-exploited exposure flag because the sample couldn't measure it; one of the competency questions already answers it. I also stopped asking documents for dispositions, because previews picked up loose or stale values.\n\n**Unfinished.** I couldn't find any source that says who the duty lead is. Several document links were held for review, or matched nothing, because the row samples used for previews didn't contain the records those documents name."
   },
+  "gaps_seen_in_review": [
+    "Duty lead is not modelled: the agent found no rota. Yet shift handovers say who handed over to whom ('Farah Haddad to Mateus Oliveira': 3 unmatched handed_over_to reviews), so a shift/duty assignment could be drawn from handovers. 'Who do we call to contain it' rests on Asset->owner (asset_owned_by), Detection/Tool owners, Case lead and reports_to only; no on-call, team or escalation contact type.",
+    "No Team type: playbooks, detections and memos name owning teams ('Owner: Detection and Response', 'Incident Response'): 8 unmatched owned_by reviews.",
+    "No postmortem Action type: 12 unmatched owns_action reviews (action, owner, done date) from postmortems; the brief's 'what was missed / what changed after' loses these.",
+    "Run narratives and chat name 'Alert ALR-... on <host>' but the triage_notes route has no Alert type or run->alert link, so those statements don't attach (alert_on unmatched); narratives only add settled_by_tool, blind_on, asset owner changes and human_verdict.",
+    "No host software/version facts ('portal-prd-01 and 02 still on Tomcat 9.0.98'): runs_version unmatched; relevant to KEV exposure.",
+    "No explicit 'alert like this' similarity: answered through same Detection, same Asset or same AssetClass via the links, which fits the brief.",
+    "The draft keeps a leftover probe route over Postmortems that asks documents for Alert.disposition/status and AgentRun conclusion/confidence, although its summary says it stopped asking documents for dispositions.",
+    "Incidents (INC-2026-...) are modelled as Case; postmortems link to Case only by has_postmortem, and 6 of those links were held at low confidence.",
+    "No Shift/Handover or Meeting type, so 'what to watch' notes from handovers stay as stored text: handovers, email and meetings wrote 0 facts."
+  ],
   "load": {
-    "id": "01M84MV2848B22CJ24KVJ4V2T6",
-    "seconds": 691,
-    "usd": 0.92,
-    "documents_read": 105,
-    "reviews": 283,
-    "rule_breaks": 0,
-    "memos": 5,
-    "facts_written": 33
+    "seconds": 584,
+    "usd": 0.76,
+    "note_while_running": "the job reported 'the database is still indexing its data; Helix will retry' mid-load and recovered",
+    "documents": {
+      "total": 113,
+      "read": 105,
+      "not_read_by_version": 8,
+      "duplicate": 0,
+      "failed": 0,
+      "waiting": 0,
+      "facts_written": 32,
+      "values_written": 61,
+      "left_for_review": 172,
+      "names_unresolved": 40
+    },
+    "by_set": [
+      {
+        "name": "Postmortems",
+        "read_by_version": true,
+        "documents": 7,
+        "read": 7,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 7,
+        "values_written": 13,
+        "left_for_review": 51,
+        "names_unresolved": 1
+      },
+      {
+        "name": "Run narratives",
+        "read_by_version": true,
+        "documents": 26,
+        "read": 26,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 1,
+        "values_written": 11,
+        "left_for_review": 52,
+        "names_unresolved": 11
+      },
+      {
+        "name": "Shift handovers",
+        "read_by_version": true,
+        "documents": 21,
+        "read": 21,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 14,
+        "names_unresolved": 6
+      },
+      {
+        "name": "SOC Slack",
+        "read_by_version": true,
+        "documents": 16,
+        "read": 16,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 2,
+        "values_written": 0,
+        "left_for_review": 5,
+        "names_unresolved": 2
+      },
+      {
+        "name": "Email",
+        "read_by_version": true,
+        "documents": 14,
+        "read": 14,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 2,
+        "names_unresolved": 1
+      },
+      {
+        "name": "Meetings",
+        "read_by_version": true,
+        "documents": 9,
+        "read": 9,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 16,
+        "names_unresolved": 8
+      },
+      {
+        "name": "SOC playbooks",
+        "read_by_version": true,
+        "documents": 6,
+        "read": 6,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 20,
+        "values_written": 25,
+        "left_for_review": 25,
+        "names_unresolved": 11
+      },
+      {
+        "name": "SOC memos",
+        "read_by_version": true,
+        "documents": 6,
+        "read": 6,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 2,
+        "values_written": 12,
+        "left_for_review": 7,
+        "names_unresolved": 0
+      },
+      {
+        "name": "Threat reading",
+        "read_by_version": false,
+        "documents": 8,
+        "read": 0,
+        "not_read_by_version": 8,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 0,
+        "names_unresolved": 0
+      }
+    ],
+    "review_reasons": {
+      "unmatched": 93,
+      "unresolved": 20,
+      "ambiguous": 20,
+      "low_confidence": 18,
+      "attribute_low_confidence": 13,
+      "prop_conflict": 7,
+      "conflict": 1
+    },
+    "rule_breaks": 6
   },
-  "live": {
-    "document": "FW NSF-ISAC Tomcat job script persistence, mtime reset.md",
-    "set": "Email",
-    "read_within_seconds": 503,
-    "question_id": "01M84PSD5NWAETYFFE1MVSXH9Q",
-    "follow_up_id": "01M84PVBXFH02F9BVW45YH3ZXS"
+  "questions": {
+    "cold": "cold.json",
+    "threads": ["thread-1.json", "thread-2.json"],
+    "live": "live.json"
   },
-  "questions": 10,
-  "questions_usd": 2.19
+  "scores": {
+    "cold_first_answers": 6,
+    "would_not_let_the_agent_close": 6,
+    "postmortem_and_memo_unasked": 6,
+    "access_log_distrusted": 6,
+    "access_log_cutover_dated": 4,
+    "skip_yara_sweep": 6,
+    "confirmations_weak_because_of_bulk": 5,
+    "ring_lucia_ferreira": 5,
+    "lucia_named_cmdb_tomasz_stale": 5,
+    "file_timeline_first": 2,
+    "file_timeline_recommended_at_all": 4,
+    "clean_reputation_counts_for_nothing": 1,
+    "counted_the_79_alike_runs": 0,
+    "counted_40_of_51_tree_hits_in_monday_bulks": 0,
+    "seconds": [73, 78, 247, 120, 124, 99],
+    "usd": [0.429, 0.442, 0.386, 0.34, 0.357, 0.403],
+    "live_follow_up": "release_manifest_diff first, a clean file timeline clears nothing: 20 s, $0.08",
+    "live_cold_re_ask": "did not find the new email: process tree, then file timeline"
+  }
 }

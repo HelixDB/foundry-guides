@@ -1,177 +1,186 @@
-# Stop your triage agent marking its own homework
+# Tell your triage agent what its earlier runs got wrong
 
-Your AI triage agent keeps a record of every run, and the record says it's doing brilliantly. Your postmortems, Slack and email say otherwise. Foundry reads all of it together. When an alert fires, ask what the next run should do, and every line of the answer links to the row or sentence it came from.
+Your AI triage agent's own records say it's doing well. Your postmortems, memos, Slack, email and handovers say otherwise. Foundry reads all of it together. When an alert fires, ask what the next run should do first, what to skip, whether it may close the alert and who to ring. Its claims cite the row or sentence they came from.
 
-For anyone running an AI agent on security alerts, and whoever builds it.
+For a SOC lead who runs an AI agent on alerts, and whoever builds that agent.
 
-**About half an hour to set up. About $6 of AI. Questions cost cents.**
+**About 45 minutes to set up, most of it waiting, and $6.40 of AI on our run. Each question cost 6 to 44 cents through the Helix MCP; in Founder, its own turn adds to that.**
 
 ## What you'll see
 
-Caldmoor Logistics is a made-up freight company. An alert has just fired on one of its web servers: Java started a shell that ran `curl`. Its triage agent has handled alerts like this 79 times. It called 75 of them harmless, and analysts confirmed 74 of its calls. By its own numbers, it should close this one too.
+Caldmoor Logistics is a made-up European freight group. At 06:41 UTC on 2 November 2026, DET-0412 fired on portal-prd-02, a Tomcat server behind its partner portal: Java started a shell that ran `curl`. The triage agent has run on 79 alerts like it (same ATT&CK technique, host class and process chain), called 75 harmless, and analysts confirmed 70 of those. By the tables, it should open with the process tree and close under exception EXC-0047.
 
-But one of those "harmless" closures, in September, was an attacker. They left a web shell on a server, went unnoticed for nineteen hours, and read three partners' credentials. The alert store still calls that alert benign.
+One of those harmless closures, on 8 September, was an attacker. They had appended two lines to the scheduled job's script, so the process tree looked normal. Unnoticed for about nineteen hours, they read three partners' carrier credentials. The alert store still has it as benign_true_positive, and its run still reads confirmed: bulk-confirmed on Monday 14 September, six days after the breach.
 
-We asked Foundry what the agent should do. The first answer took 95 seconds and cost 54 cents:
+We asked Foundry the duty analyst's question six times, each in a new thread. The first answer took 73 seconds and cost 43 cents:
 
-> In short, it should not close this alert the way those runs did.
+> … Short version: past runs mostly closed it as benign, but the record now says don't repeat that.
 >
-> The same pattern was wrongly closed on portal-prd-04 (RUN-2026-03546): the postmortem says the process tree shows whose job it is, not whether the job is still ours, and carrier-sync.sh had been modified [c8].
+> … Do first: run edr_file_timeline on /opt/portal/bin and check whether carrier-sync.sh was modified recently and whether a release or change explains it [c9]. …
 >
-> Do first: run edr_file_timeline on /opt/portal/bin and check whether carrier-sync.sh was modified recently. The agent's default paths for that tool would miss it, so it must be told [c13].
+> … So ownership is contested, and I'd ring Lucia Ferreira, with Tomasz as the recorded fallback.
 
-Each `[c…]` opens its source. Nobody pointed it at the postmortem. Without being asked, it also caught what the records get wrong:
+Each `[c…]` opens its source. Nobody pointed it at the postmortem or the memo. Across the six first answers:
 
-| The records say                                 | What Foundry found                                            | Where it found it             |
-| ----------------------------------------------- | ------------------------------------------------------------- | ----------------------------- |
-| It's the usual scheduled job: close it          | The same alert, closed the same way, was the September breach | A postmortem                  |
-| Analysts confirmed those closures               | They were confirmed in a Monday bulk, without opening them    | A shift handover              |
-| The access log shows no requests, so it's clean | The logs stopped arriving on 26 October: it's blind           | Slack                         |
-| Ring Tomasz, the server's owner                 | Tomasz moved on 12 October. Ring Lucia                        | An email about a patch window |
+| The records say | What Foundry found | Where | First answers |
+| --- | --- | --- | --- |
+| The tree names the scheduled job: close it | An alert like it, on sister host portal-prd-04, closed that way on 8 September, was the breach | Postmortem PM-2026-0147 | 6 of 6 |
+| EXC-0047 covers this alert | Since 22 September a match is "context, not a reason to close" | Memo SOC-MEMO-2026-014 | 6 of 6 |
+| Analysts confirmed those closures | Bulk-confirmed unopened: "Monday bulk done … didn't open one" | A shift handover | 5 of 6 |
+| The access log shows zero requests | Its logs stopped arriving on 26 October: the zero is blind | SOC Slack | 6 of 6 distrust it; 4 of 6 give the date |
+| `edr_file_timeline` was never decisive in 12 uses | On `/opt/portal/bin`, outside its default paths, it found the breach | The postmortem | 2 of 6 put it first |
+| PB-017 says run `yara_sweep` | Withdrawn on production: it took the portal down for 40 minutes | The memo | 6 of 6 |
+| Ring Tomasz Wrona, the CMDB's owner | He moved on 12 October; Lucia Ferreira has the portal pool | An email | 5 of 6 |
 
-**Then new information arrived.** The incident lead forwarded a warning from an industry sharing group: at another company, an attacker had reset a file's timestamp, so the file-timeline check came back clean. We dropped the email into Foundry, and minutes later it had read it on its own, with nobody reloading anything. Asked again, in 24 seconds, for 7 cents:
+By the tables, 40 of the 51 confirmations behind the tree came in Monday bulks. No answer counted them.
 
-> Yes, it changes the order and tightens the close call.
+**Then new information arrived.** Naledi Mokoena forwarded a sharing group's notice: elsewhere, an attacker had reset a job script's modification time with `touch -r`, so the file timeline came back clean. We uploaded it into Email; Foundry read it 35 seconds later, for under a cent. Asked about it by name in a follow-up thread: 20 seconds, 8 cents:
 
-Now the hash comparison goes first, because the check it had just recommended can be fooled.
+> Yes, it changes the first step. The email is a 2 November forward from Naledi Mokoena. It says portal-prd-02 has just fired the same chain as the NSF-ISAC notice, and it tells the team to run release_manifest_diff on that host first.
 
-**It's not perfect.** It reads better than it counts. Both sessions missed the arithmetic: 40 of the 51 confirmations behind the agent's favourite first step came through in those Monday bulks. Asked for an exact order of steps, it followed the playbook more than the postmortem. Open the citations your decision rests on.
+The forward states that step outright; the answer found it and flagged the notice's TLP:AMBER+STRICT marking. Asked the original question cold, it missed the email.
+
+**It's not perfect.**
+
+- **The first step varied.** Two of six led with the file timeline, three with the access-log search while distrusting its zero (one after first telling you to confirm the resend with ops), one with the process tree. Two never recommended the file timeline.
+- **It reads better than it counts.** No answer counted the 79 runs this guide calls alike. They counted by the goal's own terms: DET-0412's 135 runs or portal-prd-02's 16.
+- **It hedges and slips.** One left ownership as "confirm which of the two". Two called the handover a Slack note. One listed `release_manifest_diff` under skip, then as allowed; asked, it corrected itself. One put the September breach on portal-prd-01 and -02 (it was portal-prd-04). Asked cold after the notice, it said the process tree settled RUN-2026-03546, the run that missed the breach.
+
+Open the citations your decision rests on.
 
 ## What you'll build
 
 ```mermaid
 flowchart LR
-  R["Agent runs, steps<br/>and analysts' verdicts"] --> F
-  S["Alerts, assets, exceptions,<br/>vulnerability scans"] --> F
-  D["Postmortems, Slack, email,<br/>handovers, playbooks, memos"] --> F
-  F["Foundry: one graph,<br/>every fact sourced"] --> A["Cited answers,<br/>for you or your agent"]
+  T["Tables: agent runs, steps, verdicts,<br/>alerts, assets, exceptions, scans"] --> F
+  D["Documents: postmortems, memos, playbooks,<br/>handovers, Slack, email, meetings"] --> F
+  P["Public: CISA KEV, MITRE ATT&CK"] --> F
+  F["Foundry: one graph,<br/>every fact sourced"] --> A["Cited answers,<br/>in Founder or your agent"]
 ```
 
-You don't map fields or write rules. Tell your own AI agent a few sentences about your team, and it sets Foundry up.
+You don't map fields or write rules to get a first answer. You tell your own AI agent about your team, and it writes the goal, drafts the ontology and loads it.
 
 ## Before you start
 
-- **A Foundry workspace** on [Helix Cloud](https://foundry.helix-db.com). [Setup](../../_shared/setup.md) has the details, including running it on your own computer.
-- **An AI agent with the Helix MCP and skills.** For Claude Code:
-
-  ```sh
-  claude mcp add --transport http helix https://mcp.helix-db.com/mcp   # then /mcp to sign in
-  npx skills add HelixDB/skills
-  ```
-
-- **This folder.**
+- **Foundry,** on Helix Cloud or your own computer, as [Setup](../../_shared/setup.md) shows.
+- **Your AI agent with Foundry's MCP:** the Helix MCP, or a local install's own, which we haven't run this guide through.
+- **This folder.** Paths below are relative to it.
 
 ## 1. Add your data
 
-Connect the tools your SOC already uses. In Foundry, open **Data** and press **Add data**.
+In **Connectors**, make one set per row, paste its description and upload its folder, as [Setup](../../_shared/setup.md#bring-in-documents) shows. Upload the **Upload last** files last, in that order: a draft shows the agent each set's five newest text documents. Keep `data/live/` back for step 4.
 
-| What you have                                      | Connect it with                                                                 |
-| -------------------------------------------------- | ------------------------------------------------------------------------------- |
-| Your agent's runs, steps and verdicts              | An API source your agent sends each run to, or the database your harness writes |
-| Alerts, detections, CMDB, exceptions, scan results | PostgreSQL, MySQL or Amazon S3, wherever your SIEM and tools put them           |
-| SOC channels                                       | Slack                                                                           |
-| Postmortems, playbooks and memos                   | Notion or Google Workspace                                                      |
-| Cases and tickets                                  | Linear or GitHub                                                                |
-| Meeting notes                                      | Granola                                                                         |
+| Set name | Folder | Description to paste | Upload last |
+| --- | --- | --- | --- |
+| Postmortems | `data/documents/postmortems` | Blameless postmortems of security incidents, as the incident leads wrote them: what happened, why it looked fine at the time, and the actions. | 1. `PM-2026-0040 Payroll mailbox rule.md` 2. `PM-2026-0171 Build agent token exposed.md` 3. `PM-2026-0085 Portal exploit blocked at egress.md` 4. `PM-2026-0183 Contractor laptop infostealer.md` 5. `PM-2026-0147 Partner Portal web shell.md` |
+| Run narratives | `data/documents/run-narratives` | Analysts' and engineers' notes on particular runs of the triage agent, in their own words: the reasoning that isn't in the steps. Most name their run, alert and host. | |
+| Shift handovers | `data/documents/shift-handovers` | SOC shift handover notes, written at the end of a shift for the next one: the queue, what's open, what to watch. | |
+| SOC Slack | `data/documents/slack` | Channel days exported from Slack: #soc-triage, #soc-detections, #netops and #platform-rates. | |
+| Email | `data/documents/email` | Email threads between the SOC, IT, the platform teams, audit and the CISO, newest message first. | 1. `Re Agent budget Q4.md` 2. `ISO audit walkthrough dates.md` 3. `Fwd Carrier credentials rotation.md` 4. `Board pack, security page.md` 5. `Re PG-WEB-2 November patch window.md` |
+| Meetings | `data/documents/meetings` | Minutes and auto-transcripts: agent steering, SOC weekly, detection sync, tabletops, audit prep, vendor and platform reviews. | |
+| SOC playbooks | `data/documents/playbooks` | The SOC's numbered playbooks, with their steps and the tool each step uses. One is a PDF. | `PB-017 Web server spawned a shell.md` |
+| SOC memos | `data/documents/memos` | Memos from SOC leadership and engineering. A memo says what changed, from when, and may withdraw or change playbook steps. | `SOC-MEMO-2026-014 Changes to PB-017 after INC-2026-0147.md` |
+| Threat reading | `data/documents/threat-reading` | Public reading kept by the team, as published: MITRE ATT&CK technique descriptions, NSA's web shell guidance and NIST's incident response guide. | |
+| Threat intel | `data/tables/threat-intel` (table files) | Public threat data as table files: CISA's Known Exploited Vulnerabilities catalogue (cveID) and MITRE ATT&CK Enterprise techniques (technique_id, with revoked_by_id naming what replaced a revoked technique). | |
+| SOC tables | `data/tables/soc` (table files) | The SOC database as table files: the agent harness's tool registry, its runs (with verdicts) and steps; the CMDB's assets and the directory's identities; detections with their ATT&CK tag; alerts; the known-benign exception register, by detection and asset class; vulnerability findings by CVE; cases. | |
 
-Then top up with documents. Anything no connector reaches, such as exported email, shift handovers or a PDF playbook, goes in with **Upload documents**. Notes that name hosts, runs and alerts by their ids are the ones that get found.
-
-**Need a connector we don't have?** [Book a quick chat](https://cal.com/team/helixdb/quick-chat) or email [founders@helix-db.com](mailto:founders@helix-db.com).
-
-**Trying it with our made-up data?** Add the sources under [Where the data comes from](#where-the-data-comes-from), and keep `data/live` back for step 4.
+**On your computer, the SOC database can replace the SOC tables set.** Start it and connect it as [Setup](../../_shared/setup.md#connect-a-guides-database) shows, as a PostgreSQL connection named SOC database: host `soc-assets`, port `5432`, database `soc`, user `foundry_reader`, password `foundry-reader-made-up`, **Encryption** **No TLS**, all ten tables. We haven't tested this route on the current data.
 
 ## 2. Ask your agent to set it up
 
-Tell it who you are, what you decide and what you connected, in your own words. We said:
+Tell it who you are, what you decide and what you added, in your own words. We said:
 
 > Set up Foundry for Caldmoor Logistics. I run the security operations team at Caldmoor Logistics, a European freight group. We run an AI triage agent on our alerts, and every run leaves a record of what it looked at, what it concluded and what an analyst said. When an alert fires, I want to know what earlier runs on alerts like it did and how they turned out, so I can tell the agent what to do first, what to skip, whether it can close it, and who to call if it needs containing. Our SOC database tables, threat intel, run narratives, postmortems, shift handovers, playbooks, memos, Slack, email, meeting notes and threat reading are already uploaded to the Caldmoor Logistics workspace.
 
-It writes the goal, drafts the ontology, loads it and hands you the links, asking before anything that spends. Ours took 18 minutes and $4.65 to draft, then about 12 minutes and $0.92 to load. At busy times the draft can queue first.
+Our agent had only that brief, the Helix MCP and the Foundry onboarding skill. It wrote the goal below, took the draft's defaults on its three open questions, made it current and loaded it.
+
+The draft took 25 minutes and $5.62 over two attempts, on Helix's test environment, whose caps are higher than Helix Cloud's. On Helix Cloud an attempt stops at $5. The load took 9 minutes 44 seconds and $0.76, and read 105 of the 113 documents: the other 8 are Threat reading, which the goal keeps as background.
+
+Without an agent, press **Set up here** and paste `goal.txt`.
 
 <details>
 <summary>The goal it wrote</summary>
 
 ```text
-For Caldmoor Logistics' security operations team, who steer an AI triage agent on alerts. When an alert fires, the duty analyst needs to know what the agent's earlier runs on alerts like it did and how they turned out, to tell the agent what to check first, what to skip, whether it may close the alert, and who to call if it needs containing.
+For Caldmoor Logistics' SOC analysts and our AI triage agent: when an alert fires, find the earlier triage-agent runs on alerts like it and how they turned out, so we can tell the agent what to check first, what to skip, whether it may close the alert, and who to call to contain it.
 
-An alert just fired: which earlier alerts are like it (same detection, same host or service, same process chain), and what did the agent's runs on them do, step by step?
-How did those runs end: the agent's verdict, what the analyst said, and whether it was reopened, became a case or an incident?
-Which steps in those runs decided the outcome, and which were wasted or misleading?
-Were any of those closures later found wrong, and what did the postmortem say to do differently?
-Which playbook covers this detection, and what have memos, meetings, email or Slack changed in it since?
-Is there an exception for this host or detection, and does it still apply?
-Who owns the host or service, who is on duty, and who do we call to contain it?
-Which open vulnerabilities, known exploited first, and ATT&CK techniques bear on it?
+Which earlier runs were on alerts from the same detection, on the same host or the same asset class, and what did each conclude?
+Which of those verdicts did an analyst overturn, and why?
+Which steps and tools in those runs settled it, and which wasted time or failed?
+Does a known-benign exception cover this detection and asset class, and does it still apply?
+Did an alert like this become a case or an incident, and what does its postmortem say was missed?
+Which playbook covers this detection, and which of its steps has a memo withdrawn or changed?
+Who owns this asset, who is duty lead, and who do we call to contain it?
+Does the host have open findings for a CVE on CISA's Known Exploited list, and which ATT&CK technique is the detection tagged with?
 
-An alert is raised by a detection rule (DET-...) on an asset (by hostname) and may involve an identity. A triage run (RUN-...) works one alert; its steps are the tool calls it made; an analyst gives a verdict on the run. Cases group alerts; incidents (INC-...) have postmortems (PM-...). Run narratives, shift handovers, Slack, email and meeting notes name runs, alerts, hosts, people and incidents by their ids and names. Playbooks (PB-...) say how to handle a detection; memos (SOC-MEMO-...) and later decisions amend them, and the newest guidance wins. An exception holds only within its scope and dates. Vulnerability findings name CVEs, matched to the known exploited list by CVE. Times are UTC.
+A run triages one alert and ends in a verdict; each step calls a tool from the agent's tool registry. An alert comes from a detection, fires on an asset and may name an identity. Match hosts by hostname across alerts, runs, the CMDB and the documents; people by username or email. Run narratives, handovers, Slack, email and meeting notes name runs, alerts, hosts, cases, incidents, playbooks and memos by their ids (RUN-2026-..., INC-2026-..., PB-0xx, SOC-MEMO-2026-...): link what they say to those records. An analyst's verdict overrides the agent's. A memo changes a playbook from its effective date, and a later memo wins. An exception covers its detection on its asset class only. A revoked ATT&CK technique points to its replacement (revoked_by_id).
 
-Leave out: general threat reading is background on techniques, not Caldmoor's own events; don't make entities of its examples.
+Use the public threat reading (ATT&CK pages, NSA and NIST guidance) only as background on techniques and response steps, not as records of our own alerts or incidents.
 ```
 
 </details>
 
 ## 3. See what it built
 
-Open the ontology. Ours had 19 types, such as alerts, runs, steps, hosts, people, exceptions, playbooks and postmortems, joined by 23 links, all drafted from the files.
+Open the ontology under **Ontologies**. Ours had 17 types and 41 links. Some hold what only documents say: `blind_on` (a tool that can't see a host), `settled_by_tool` and `wrong_run` (the run a postmortem says got it wrong). It wrote two rules, flagging a live exception and an overturned run, and one warning: a run may cite only an exception for its alert's detection and host class. 6 runs break it.
+
+Check what it left out:
+
+- **Its "alike" is the goal's: same detection, host or class,** not this guide's 79 (34 come through the retired DET-0117). [`rules.toml`](rules.toml) has rules for it, untested on our draft: rename their predicates to your draft's links (ours: `alert_from`, `fired_on`, `in_class`, `excepts_detection`, `for_class`, `triages`) and skip its constraint, which the draft has. Add each in the version's **Edit** tab with **Add rule**, then **Preview edits** and **Create version**, then make it current and load it.
+- **No rota or duty lead.** Who to ring rests on the asset's owner.
+- **Documents wrote little to the graph:** 32 facts against 172 reviews; handovers, email and meetings wrote none. Answers still quote them: a question searches documents' text too.
+- **One review matters:** portal-prd-02's owner, the CMDB's Tomasz Wrona against the email's Lucia Ferreira, held back as a conflict.
 
 ## 4. Ask it
 
-Open **Analyst** and ask what you'd ask as an alert opens. Say the date: the files run to 2 November 2026. Try the alert above: ALR-2026-118755, on portal-prd-02 at 06:41.
+Open **Founder**, or ask through your agent. Say the date: the files run to 2 November 2026. We asked through the Helix MCP, so Founder's wording will differ:
 
-- **It reads the documents first time,** not just the tables.
-- **Every claim links to its source.** Click one to see the sentence in its document.
-- **It says what it didn't read,** so you know what to ask next.
-- **It reads more when you ask.** Ask it to read a playbook or a postmortem in full, and it will.
+```text
+ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?
+```
 
-Then move the file in `data/live` into **Email**, wait a few minutes, and ask whether it changes the call.
+Across the six first answers:
+
+- **Each says what it didn't read,** such as "I read the documents only in part, since a search of all sets stopped early."
+- **Claims cite** a query result, a record, a fact or a sentence in a document. Some inferences cite nothing, such as "Your alert is from 2 Nov, so it is affected too."
+- **They took 73 to 247 seconds** from asking, waiting included (we asked five within 36 seconds, and two run at once), **and 34 to 44 cents,** under Helix Cloud's $0.50 cap ([Limits](../../_shared/limits.md)).
+
+Then upload `data/live/FW NSF-ISAC Tomcat job script persistence, mtime reset.md` into **Email** (check a real TLP:AMBER+STRICT notice against your sharing group's rules first), wait about a minute, and ask in the same thread:
+
+```text
+A forwarded NSF-ISAC notice about Tomcat job scripts just landed in our email. Does it change what the agent should do first on ALR-2026-118755, today, 2 November 2026?
+```
+
+Ask about new information by name: asked cold, ours missed it.
 
 ## 5. Keep asking
 
-Things we asked on an earlier draft, on 10 November:
+What our threads asked next, and got:
 
-- **Who does the CMDB say owns portal-prd-02?** Tomasz Wrona, in 14 seconds. Then ask who really owns it.
-- **What's open on portal-prd-02 that CISA lists as exploited?** CVE-2025-24813, added on 1 April 2025, in 9 seconds.
-- **What really happened with ALR-2026-115365?** An attack, which the alert store still calls benign, in 22 seconds.
-- **How much revenue did the incident cost?** It said it doesn't know, and which source would.
+- **"… Find out when it went blind. Did any of those 16 benign closures lean on a zero-request access-log result after that date? …"** 26 October, and RUN-2026-04045: "I'd treat that closure as unsupported." Right. 34 seconds, 13 cents.
+- **"… Check all 135 …"** 3 overturned, 12 never reviewed, and two zero-log closures after the cutover. Right. 34 seconds, 14 cents.
+- **"… Is there anything showing ops actually asked for an NRTH resend today …?"** "I found nothing showing ops asked for an NRTH resend on 2 November around 06:41." Right: no document names NRTH. 20 seconds, 9 cents.
+- **"… Is there anything after 14 October that shows Lucia Ferreira actually acting as owner …?"** A Slack post where she is "taking over from Tomasz", and a handover where he "rang asking us to stop sending him portal things". Right, hedged. 39 seconds, 15 cents.
 
 ## 6. Use your own data
 
-Once your own tools are connected (step 1), tell your agent about your team, as in step 2.
+Connect your harness's runs, verdicts, alerts, CMDB, exceptions and scans in **Connectors**, and your postmortems, playbooks, memos, handovers and chat as document sets. Tell your agent about your team, as in step 2, and say what makes two alerts alike.
 
-Then let your triage agent ask Foundry before every run, and send its steps and verdict back after, so the next run learns from this one. That needs Helix Cloud and an API source. `examples/` has a prompt and a loop in code, though we haven't run them yet. Before you rely on it:
+Your triage agent can ask Foundry through the MCP before each run. Sending its runs back needs an API source (Helix Cloud only); this guide doesn't test that.
 
-- **Ask on the alerts that merit it.** A workspace gets 30 questions an hour and $30 of AI a month.
-- **Treat answers as advice, never as actions.** Attackers write some of what it reads, such as command lines and URLs. A person decides on containment.
-- **Keep a workspace to people who may read all of it.** Everyone in a workspace can read everything in it.
+- **Advice, never actions.** Attackers write some of what it reads, such as command lines. Don't let an answer close an alert or start containment.
+- **Who can read it.** On Helix Cloud every member reads everything by default. Owners and admins can restrict a member, a team or an agent's key to chosen sources.
+- **TLP-marked material.** Check your sharing group's rules before uploading it anywhere hosted. A local install on a local model keeps it on your machine.
 
 ## Troubleshooting
 
-- **It only counted runs on the same host.** Ask across every host of its kind, and when the verdicts came in.
-- **A follow-up treats today as the date.** Say the date again: the files run to 2 November 2026.
-- **It names a source loosely,** such as calling a handover a Slack post. Open the citation: it goes to the right document.
-- **It can't say who's on duty.** Neither can this data: the rota lives in a wiki that isn't here.
-- **The draft is taking a while.** At busy times drafts queue before they start.
+- **It led with the access log or process tree.** Ask what found the September breach.
+- **It counted 135 runs, or 16.** Ask across every internet-facing app host with the same java>sh>curl chain, the retired DET-0117 included.
+- **It treats "confirmed" as settled.** Ask when the verdicts came in, and by whom.
+- **It says ownership is contested.** Ask what after 14 October backs either name.
 
 ## Where the data comes from
 
-Caldmoor Logistics, its people and everything they wrote are made up. The public threat data is real: CISA's list of exploited vulnerabilities, MITRE ATT&CK, and guidance from the NSA and NIST. [data/SOURCES.md](data/SOURCES.md) lists every file's origin and licence.
+Caldmoor Logistics, its people and everything they wrote are made up, and so is NSF-ISAC. The public threat data is real: CISA's Known Exploited Vulnerabilities catalogue, MITRE ATT&CK, and NSA and NIST guidance. [data/SOURCES.md](data/SOURCES.md) lists every file's origin and licence.
 
-To try it, add these in **Data**, one set per folder. Keep `data/live` back: it's the email that arrives in step 4.
-
-| Source          | What it holds                                                                                        | Add it                                                  |
-| --------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| SOC database    | Agent runs, steps and verdicts, alerts, detections, assets, people, exceptions, scan findings, cases | Connect PostgreSQL (below), or upload `data/tables/soc` |
-| Threat intel    | CISA's exploited-vulnerabilities list and MITRE ATT&CK                                               | Upload `data/tables/threat-intel`                       |
-| Postmortems     | Incident reviews                                                                                     | Upload `data/documents/postmortems`                     |
-| Run narratives  | Analysts' notes on the agent's runs                                                                  | Upload `data/documents/run-narratives`                  |
-| Shift handovers | End-of-shift notes                                                                                   | Upload `data/documents/shift-handovers`                 |
-| SOC Slack       | Days of four SOC channels                                                                            | Upload `data/documents/slack`                           |
-| Email           | Email threads                                                                                        | Upload `data/documents/email`                           |
-| Meetings        | Minutes and transcripts                                                                              | Upload `data/documents/meetings`                        |
-| SOC playbooks   | The SOC's runbooks                                                                                   | Upload `data/documents/playbooks`                       |
-| SOC memos       | Leadership decisions that change the playbooks                                                       | Upload `data/documents/memos`                           |
-| Threat reading  | Public background reading                                                                            | Upload `data/documents/threat-reading`                  |
-
-To connect the SOC database, run Foundry on your own computer ([setup](../../_shared/setup.md)) and start it from this folder with `docker compose -f data/db/compose.yaml up -d --wait`. Then add a PostgreSQL connection: host `soc-assets`, database `soc`, user `foundry_reader`, password `foundry-reader-made-up`, and **Encryption** set to **No TLS**. A local install has no Helix MCP, so set it up in the app instead: **New ontology**, choose the connection and the sets, and paste the goal from step 2. Helix Cloud can't reach your computer, so there, run `data/db/seed.sql` on a PostgreSQL database it can reach, or upload the table files. Our 23 November run used the uploaded files. We last tested the database connection on an earlier version of this data.
-
-To show it to someone, use [DEMO.md](DEMO.md). This is a demo, not security advice.
+To show it to someone, use [DEMO.md](DEMO.md). This is a demonstration, never operational, security, legal or investment advice.

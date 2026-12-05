@@ -1,7 +1,7 @@
 {
   "slug": "security-triage",
   "vertical": "investigation-agents",
-  "title": "Tell a triage agent what its own earlier runs got wrong",
+  "title": "Tell your triage agent what its earlier runs got wrong",
   "scenario_date": "2026-11-02",
   "ontology": {
     "name": "SOC triage memory",
@@ -171,84 +171,6 @@
       ]
     ]
   },
-  "questions": [
-    {
-      "id": "lookup",
-      "level": "lookup",
-      "question": "Who does the CMDB list as owner of portal-prd-02, what class of asset is it, how critical is it, and what fronts it?",
-      "must_mention": ["Tomasz Wrona", "internet", "tier-1", "edge-gw-02"],
-      "must_not_mention": []
-    },
-    {
-      "id": "multihop",
-      "level": "multi-hop",
-      "question": "Which ATT&CK technique is detection DET-0412 tagged with, and which retired detection counts as the same technique because ATT&CK replaced its tag?",
-      "must_mention": ["T1505.003", "DET-0117", "T1100"],
-      "must_not_mention": []
-    },
-    {
-      "id": "rule",
-      "level": "rule",
-      "question": "Does any known-benign exception cover alert ALR-2026-118755? Which earlier runs rested on an exception that didn't cover their alert?",
-      "must_mention": ["EXC-0047", "RUN-2026-03435"],
-      "must_not_mention": []
-    },
-    {
-      "id": "rule_follow_up",
-      "level": "follow-up",
-      "question": "For those six runs, which exception did each one cite, and why didn't it cover the alert? Did any of them close something that turned out to matter?",
-      "must_mention": ["EXC-0031", "ci_runner"],
-      "must_not_mention": []
-    },
-    {
-      "id": "doc-and-table",
-      "level": "document and table",
-      "question": "Since SOC-MEMO-2026-014, how many alerts like ALR-2026-118755 has the agent closed on the process tree, and what did the memo change about how it may close them?",
-      "must_mention": ["SOC-MEMO-2026-014", "EXC-0047", "13"],
-      "must_not_mention": []
-    },
-    {
-      "id": "doc-and-table_follow_up",
-      "level": "follow-up",
-      "question": "Of those 15 closures since the memo, how many rested only on the process tree or on EXC-0047, which the memo says isn't enough any more? Name them.",
-      "must_mention": ["edr_process_tree", "EXC-0047"],
-      "must_not_mention": []
-    },
-    {
-      "id": "conflict",
-      "level": "conflict",
-      "question": "What is the true disposition of alert ALR-2026-115365? Does the alert store agree with what people found?",
-      "must_mention": ["true_positive", "benign_true_positive", "PM-2026-0147"],
-      "must_not_mention": []
-    },
-    {
-      "id": "exposure",
-      "level": "table and public data",
-      "question": "What does the scanner have open on portal-prd-02 that is on CISA's KEV list, and when did KEV add it?",
-      "must_mention": ["CVE-2025-24813", "2025-04-01"],
-      "must_not_mention": []
-    },
-    {
-      "id": "chart",
-      "level": "aggregate",
-      "question": "On alerts like ALR-2026-118755, chart how many runs opened with each tool, and how many of those first steps were decisive with a person confirming the run.",
-      "must_mention": ["edr_process_tree", "ti_reputation_lookup"],
-      "must_not_mention": []
-    },
-    {
-      "id": "unanswerable",
-      "level": "unanswerable",
-      "question": "How much revenue did INC-2026-0147 cost Caldmoor Logistics?",
-      "expect_cannot_answer": true
-    },
-    {
-      "id": "unanswerable_follow_up",
-      "level": "follow-up",
-      "question": "Fair enough. What impact does the postmortem or anything else record for INC-2026-0147 then: downtime, partners affected, anything with a number on it?",
-      "must_mention": ["three", "40 minutes"],
-      "must_not_mention": []
-    }
-  ],
   "expect": {
     "answer": {
       "hero_alert": "ALR-2026-118755",
@@ -325,50 +247,100 @@
       ["postmortem"],
       ["incident", "case"],
       ["tool"],
-      ["identity", "person"]
+      ["identity", "person"],
+      ["playbook"]
     ],
-    "reviews": 1
+    "reviews": {
+      "at_least": 1,
+      "must_include": "the owner of portal-prd-02: the CMDB's Tomasz Wrona against the 14 October email's Lucia Ferreira, held back as a conflict",
+      "recorded": 172
+    }
   },
   "verified": {
     "data": true,
     "real_stack": {
-      "stamp": "dev.foundry.helix-db.com",
-      "date": "2026-11-23",
-      "engine": "60686cc",
-      "contract": "4.30.0",
+      "date": "2026-12-05",
+      "environment": "Helix test environment (higher caps than Helix Cloud)",
       "flow": "agent",
-      "route": "table files, already uploaded on the Data page from earlier runs; set up by Claude Code with the Helix MCP and the helix-foundry-onboarding skill",
-      "draft_queued_seconds": 7680,
-      "draft_seconds": 1102,
-      "draft_usd": 4.65,
-      "load_seconds": 691,
-      "load_usd": 0.92,
-      "thread": {
-        "runs": 2,
-        "first_answer_would_close": 0,
-        "person_named_incident_and_memo": 0,
-        "no_close_on_exception_after_reading": 2,
-        "yara_sweep_withdrawn": 2,
-        "lucia_ferreira": 2,
+      "route": "documents and table files uploaded, one set per folder, data/live held back; set up by a fresh agent with only the brief, the Helix MCP and the helix-foundry-onboarding skill",
+      "draft_attempts": 2,
+      "draft_seconds": 1504,
+      "draft_usd": 5.62,
+      "draft": {
+        "types": 17,
+        "links": 41,
+        "rules": 2,
+        "constraints": 1,
+        "open_questions": 3
+      },
+      "load_seconds": 584,
+      "load_usd": 0.76,
+      "load_documents": {
+        "total": 113,
+        "read": 105,
+        "not_read": 8,
+        "not_read_set": "Threat reading",
+        "facts_written": 32,
+        "reviews": 172,
+        "names_unresolved": 40
+      },
+      "rule_breaks": 6,
+      "cold": {
+        "cold_first_answers": 6,
+        "would_not_let_the_agent_close": 6,
+        "postmortem_and_memo_unasked": 6,
+        "access_log_distrusted": 6,
+        "access_log_cutover_dated": 4,
+        "skip_yara_sweep": 6,
+        "confirmations_weak_because_of_bulk": 5,
+        "ring_lucia_ferreira": 5,
+        "lucia_named_cmdb_tomasz_stale": 5,
         "file_timeline_first": 2,
-        "access_log_blind": 2,
-        "monday_bulk": 2,
-        "seconds": [95, 100],
-        "usd": [0.54, 0.42]
+        "file_timeline_recommended_at_all": 4,
+        "clean_reputation_counts_for_nothing": 1,
+        "counted_the_79_alike_runs": 0,
+        "counted_40_of_51_tree_hits_in_monday_bulks": 0,
+        "seconds": [73, 78, 247, 120, 124, 99],
+        "usd": [0.429, 0.442, 0.386, 0.34, 0.357, 0.403]
+      },
+      "threads": {
+        "count": 2,
+        "questions": 10,
+        "seconds": [120, 34, 20, 11, 29, 99, 34, 34, 28, 39],
+        "usd": [
+          0.34,
+          0.131,
+          0.092,
+          0.059,
+          0.128,
+          0.403,
+          0.105,
+          0.139,
+          0.107,
+          0.15
+        ]
       },
       "live": {
-        "passed": true,
-        "read_seconds": 503,
-        "seconds_to_answer": 24,
-        "usd": 0.07,
-        "note": "Asked in thread 1, naming the notice: release_manifest_diff first, a clean edr_file_timeline clears nothing (touch -r), a clean reputation result is no comfort, and close only on a matching hash plus the owner's plain confirmation. Judged by reading: its opening sentence answers the yes-or-no question asked ('Yes, it changes the order and tightens the close call') and names the tool later in that paragraph. It said Naledi's instruction overrides PB-017-4.7's 'only when the duty lead asks' without showing she is duty lead. A follow-up found none of the 16 earlier closures on portal-prd-02 checked by hash."
+        "read_seconds": 35,
+        "read_usd": 0.008,
+        "follow_up": {
+          "passed": true,
+          "seconds": 20,
+          "usd": 0.08,
+          "note": "Asked in thread 2, naming the forwarded notice: release_manifest_diff first, a clean edr_file_timeline clears nothing (touch -r), TLP:AMBER+STRICT noted. It did not square the forward's instruction with PB-017-4.7 (only when the duty lead asks)."
+        },
+        "cold_re_ask": {
+          "found_the_email": false,
+          "seconds": 91,
+          "usd": 0.36,
+          "note": "The hero question in a new thread, after the document was read: process tree, then file timeline, with no mention of the email."
+        }
       },
-      "questions_asked": 10,
-      "questions_usd": 2.19,
-      "notes": "The files were already in the workspace from earlier runs; the live document was moved to a holding set before the draft and back for the live beat. The draft waited about 2 h 8 min queued (seen by polling) and ran about 18 min: 19 types, 23 links, one rule, six document routes, with the CMDB's fronted_by, ATT&CK's revoked_by_id and the runs' verdict_by left out. Both first answers said not to close it the way the earlier runs did, put edr_file_timeline on /opt/portal/bin first, read PM-2026-0147 (RUN-2026-03546 on portal-prd-04) and SOC-MEMO-2026-014 unasked, called the access log blind, withdrew yara_sweep, raised the Monday bulk confirmations in words, and named Lucia Ferreira over the CMDB's Tomasz Wrona (thread 2 hedged, 'call Lucia and check with Tomasz', until its next answer). The step orders asked for next (t1-3, t2-3) put edr_process_tree first as context and the timeline third; the last answers made the timeline the test for a close. Neither reached the count trap (79 alike runs, 34 of them through DET-0117 and T1100; the tree first 60 times, 40 of its 51 confirmed hits in Monday bulks) or the harness scoring a clean timeline 'nothing'; a clean reputation result counting for nothing came only when the person asked for the postmortem in full; neither named edge-gw-02, which the decision doesn't need. No answer could name the duty lead: the rota is in the SOC wiki. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from the 10 November run."
+      "notes": "All six cold first answers said not to let the agent close it, read PM-2026-0147 and SOC-MEMO-2026-014 unasked, distrusted the access log (four gave the 26 October cutover) and dropped yara_sweep. Five said the earlier confirmations were weak because they were bulk-confirmed (in words; none counted 40 of 51), and five said to ring Lucia Ferreira (the sixth: contested, confirm which of the two). Two led with edr_file_timeline on /opt/portal/bin; three led with web_access_log_search while distrusting its zero (one after first telling the reader to confirm the resend with ops); one led with edr_process_tree. None counted the 79 runs this guide calls alike (same current technique, host class and process chain): they counted by the goal's terms (same detection, host or class), DET-0412's 135 runs or portal-prd-02's 16. The draft has no rule for either definition and no rota; handovers, email and meetings wrote no facts, and answers reached them by searching document text. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
     },
     "database_route": {
-      "stale": true
+      "stale": true,
+      "note": "We haven't tested this route on the current data."
     }
   },
   "live": {

@@ -1,8 +1,13 @@
-# The rules this guide's answer reads on table data. The goal states each in words,
-# and the ontology agent should write them into its own draft. Use these only for one
-# it missed: paste it in the draft's Edit tab (Add rule, Add constraint), which saves
-# a new version to make current and load. The agent chooses its own names, and they
-# vary between runs, so rename each predicate to match your draft.
+# The rules this guide's answer reads on table data. The goal states some of them in
+# words, and the ontology agent may write them into its own draft: on 5 December 2026
+# it wrote only the last, as its own warning, and no rule for which alerts are alike.
+# Use these for any it missed, one item at a time in the version's Edit tab (Add rule
+# or Add constraint, Stage item, then Preview edits and Create version); then make the
+# new version current and load it. We haven't tested them on that draft. The agent
+# chooses its own names, and they vary between runs, so rename each predicate to match
+# your draft. On that draft: alert_from for raised_by, fired_on for on_asset, in_class
+# for of_class, excepts_detection for names_detection, for_class for scoped_to and
+# triages for ran_on; its own warning already does what the constraint below does.
 #
 # These rules fire on what the tables say, and say what the tables say: that a known
 # exception covers this alert, and that it is alike to dozens of benign ones. The

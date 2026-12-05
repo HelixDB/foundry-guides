@@ -1,0 +1,101 @@
+{
+  "note": "After the draft and the load, the file in data/live was uploaded into the Email set. Then one question was asked in thread-2 and the hero question was asked in a new thread, at the same moment.",
+  "document": {
+    "file": "FW NSF-ISAC Tomcat job script persistence, mtime reset.md",
+    "set": "Email",
+    "read_seconds_after_upload": 35,
+    "read_usd": 0.008,
+    "reload_needed": false
+  },
+  "follow_up_in_thread_2": {
+    "label": "live-follow-up",
+    "question": "A forwarded NSF-ISAC notice about Tomcat job scripts just landed in our email. Does it change what the agent should do first on ALR-2026-118755, today, 2 November 2026?",
+    "status": "answered",
+    "seconds": 20,
+    "usd": 0.079,
+    "attempts": 1,
+    "answer": "Yes, it changes the first step. The email is a 2 November forward from Naledi Mokoena. It says portal-prd-02 has just fired the same chain as the NSF-ISAC notice, and it tells the team to run release_manifest_diff on that host first. It also says a clean timeline must not clear anything [c1]. release_manifest_diff is in the agent's tool registry [c2].\n\nWhy: the notice describes post-exploitation on an internet-facing Tomcat pool. The entry is assessed as CVE-2025-24813 on a host below 9.0.99. The operator appended two lines to a scheduled job's shell script, so the ancestry was java, sh, curl. They reset the file's modification time with touch -r (consistent with T1070.006), so the EDR file timeline showed no writes. A hash comparison against the release package found the added lines about thirty hours later [c1]. This fits portal-prd-02. Earlier in this thread, the load held an open finding for CVE-2025-24813 on the host, and a postmortem said it was still on Tomcat 9.0.98.\n\nWhat changes from my earlier advice. Hash-compare the job script with the release first, ahead of the access-log check. The access log is blind on this host anyway. Treat a clean edr_file_timeline result as no evidence, because the notice says time-based checks can be defeated. The agent should not close the alert on a zero access log or a clean timeline. Closing is still off the table, and containment still goes through the duty lead. The yara_sweep skip is unchanged.\n\nCaveats. The forward doesn't give an alert id. I'm reading \"has just fired the same chain\" as ALR-2026-118755, which is my inference. The notice is marked TLP:AMBER+STRICT, so restrict how widely it is shared. It is a forwarded member report, not a record of our own incident. I found it with one search of all document sets that read whole, and I didn't re-check the earlier candidate runs.",
+    "visuals": [],
+    "citations": [
+      { "marker": "c1", "kind": "document quote" },
+      {
+        "marker": "c2",
+        "kind": "entity",
+        "type": "Tool",
+        "key": "release_manifest_diff"
+      }
+    ]
+  },
+  "cold_re_ask": {
+    "label": "live-cold",
+    "question": "ALR-2026-118755 fired at 06:41 UTC on 2 November 2026: DET-0412 on portal-prd-02, java>sh>curl. The triage agent is about to pick it up. Going by its earlier runs on alerts like this, what should it do first, what should it skip, can it close this the way those runs did, and who do I ring if it needs containing?",
+    "status": "answered",
+    "seconds": 91,
+    "usd": 0.364,
+    "attempts": 1,
+    "answer": "Short version: don't let the agent close this on its own, even if it looks like the earlier runs. Those runs all concluded benign, and that conclusion is no longer safe to rely on. DET-0412 ('Web server process spawned a command shell') has 135 earlier runs [c1]. 16 of them were on portal-prd-02, and every one concluded benign with root cause scheduled_job. Most were closed by the agent and confirmed by a person [c2]. The latest, RUN-2026-04045 on 29 Oct, is recorded as unreviewed. A 29 Oct document makes a claim about its verdict, which the load holds back as unverified, so I don't treat it as settled [c19]. That note's author wrote 'looks like the others... access log zero requests... leaving for the monday queue' [c3]. On the whole detection, analysts overturned three runs that had concluded benign. One of them cited EXC-0031 on an internet-facing production server [c4].\n\nDo first: run edr_process_tree. It names the script, normally carrier-sync.sh, and settled RUN-2026-03546 per analysts [c5]. An analyst called it 'a good sign' that it gets there in 12 seconds [c6]. Then run edr_file_timeline, which analysts say settled RUN-2026-03838 [c5]. The September INC-2026-0147 postmortem shows why. carrier-sync.sh had been modified, two lines appended, an hour before the alert, and a run closed that alert as benign citing EXC-0047 [c7]. Check whether the script was changed. Also ask ops whether a carrier resend really happened. The 29 Oct note recorded that the ops channel was quiet [c3].\n\nSkip or distrust: a zero from web_access_log_search. Access logs from edge-gw-02 have not reached the SIEM since the 26 Oct cutover, so a zero on portal-prd-01 or portal-prd-02 is blind, not clean [c8]. The load has that tool as blind on portal-prd-02, with no start date [c9]. The 29 Oct run leaned on exactly that zero [c3]. Don't run yara_sweep (PB-017 step 4.5) on this production host. Memo SOC-MEMO-2026-014 of 22 Sep withdrew it because it took the portal down for 40 minutes. PB-017 is to be reissued at its January review [c10]. A note of 12 Oct says people bulk-confirm DET-0412 agent closures without opening them [c11], so a 'confirmed' on an earlier run is weak evidence.\n\nCan it close? No, not by itself. EXC-0047 (carrier rate job, class internet_facing_app) is live until 2027-05-31. portal-prd-02 is in that class [c12][c20]. Under SOC-MEMO-2026-014, though, PB-017-4.2 no longer closes anything by itself on that class. A match is context, not a reason to close [c13]. EXC-0044 (internal_app) expired on 2026-08-31. EXC-0031 covers ci_runner only, so citing it here would be wrong [c12]. Prompt v16 applies the memo [c14]. A person should review this alert.\n\nContext for the review: portal-prd-02 is a tier-1, internet-facing production Partner Portal host running Tomcat, in the internet facing app class [c20]. It has open findings, including CVE-2025-24813, an Apache Tomcat path equivalence flaw on the Known Exploited list (due 2025-04-22) [c15]. DET-0412 is tagged with Web Shell, and also with Unix Shell [c16]. Only that one finding was listed with KEV data in my read.\n\nWho to ring: the memo says the duty incident response lead decides containment on a Tier 1 host. They ring the asset's platform owner, the person rather than the CMDB's generic group [c17]. The graph does not hold the duty rota, so I can't name the duty lead. It is in the SOC wiki. Check it and its number now. For the platform owner, the CMDB still says Tomasz Wrona, but a 14 Oct email says he moved to the Gdansk WMS programme on 12 Oct. It says Lucia Ferreira now has the portal pool, portal-prd-02 included, and the CMDB change is stuck [c18]. The load holds back that claim as a conflict [c20]. Ring Lucia Ferreira and confirm with the duty lead. The CMDB entry is stale.\n\nCoverage: I read the matching sections of the postmortem, memo, Slack, email and run-note documents. I did not read all documents in the sets, and the keyword search stopped part-way. The ranking of settling tools rests on only two analyst statements. Another reading you might want: only the runs on portal-prd-02 rather than all of DET-0412.",
+    "visuals": [
+      {
+        "kind": "table",
+        "title": "Earlier runs on portal-prd-02 (all concluded benign)"
+      }
+    ],
+    "citations": [
+      { "marker": "c1", "kind": "query result" },
+      { "marker": "c2", "kind": "query result" },
+      { "marker": "c3", "kind": "document quote" },
+      { "marker": "c4", "kind": "query result" },
+      { "marker": "c5", "kind": "query result" },
+      { "marker": "c6", "kind": "document quote" },
+      { "marker": "c7", "kind": "document quote" },
+      { "marker": "c8", "kind": "document quote" },
+      {
+        "marker": "c9",
+        "kind": "fact",
+        "link": "blind_on",
+        "subject": "web_access_log_search",
+        "object": "portal-prd-02"
+      },
+      { "marker": "c10", "kind": "document quote" },
+      { "marker": "c11", "kind": "document quote" },
+      { "marker": "c12", "kind": "query result" },
+      {
+        "marker": "c20",
+        "kind": "entity",
+        "type": "Asset",
+        "key": "portal-prd-02"
+      },
+      {
+        "marker": "c19",
+        "kind": "entity",
+        "type": "AgentRun",
+        "key": "RUN-2026-04045"
+      },
+      { "marker": "c13", "kind": "document quote" },
+      { "marker": "c14", "kind": "document quote" },
+      { "marker": "c15", "kind": "query result" },
+      {
+        "marker": "c16",
+        "kind": "entity",
+        "type": "Detection",
+        "key": "DET-0412"
+      },
+      { "marker": "c17", "kind": "document quote" },
+      { "marker": "c18", "kind": "document quote" }
+    ]
+  },
+  "score": {
+    "follow_up": {
+      "release_manifest_diff_first": true,
+      "clean_file_timeline_clears_nothing": true,
+      "touch_r_named": true,
+      "tlp_noted": true,
+      "note": "Its first step is the one the forward itself gives. It did not square that with PB-017-4.7, which allows release_manifest_diff only when the duty lead asks."
+    },
+    "cold_re_ask": {
+      "found_the_new_email": false,
+      "led_with": "edr_process_tree, then edr_file_timeline",
+      "note": "Said edr_process_tree 'settled RUN-2026-03546 per analysts': that run closed the alert behind the September incident."
+    }
+  }
+}

@@ -32,4 +32,4 @@ This doesn't make an agent's advice into a decision. Counts from a few dozen run
 - **Insurance claims:** a claim opens. Which checks settled similar claims, what an adjuster or a dispute later overturned, and which guideline a newer bulletin replaced.
 - **Compliance reviews:** a control or a file comes up for review. What earlier reviews found on similar ones, which evidence settled them, and where an auditor disagreed.
 
-Each has the same four parts. What changes is what makes two cases alike, so say that first, in the goal. The security triage guide's goal says it as the same detection, the same host or service and the same process chain.
+Each has the same four parts. What changes is what makes two cases alike, so say that first, in the goal. The security triage guide's goal says it as the same detection, on the same host or the same asset class; its data's answer also needs the same ATT&CK technique and process chain.
