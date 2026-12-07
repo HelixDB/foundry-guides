@@ -185,7 +185,7 @@
       },
       {
         "name": "Vellacott Retail Systems",
-        "ruled_out_by": "Fifth on the report, fastest growing. INC-1482 is an open Urgent issue linked to it.",
+        "ruled_out_by": "Fifth on the report, the fastest growing of its top five (184% in 12 weeks). INC-1482 is an open Urgent issue linked to it.",
         "source": "Linear issues, through account_issue_links"
       },
       {
@@ -255,7 +255,8 @@
     "reviews": {
       "at_least": 1,
       "must_include": "Alderquay Insurance's renewal date: the Salesforce Contract row's 15 January 2027 against order form KW-OF-2025-0177's 30 June 2027, held back as a conflict",
-      "must_include_checked_on_verified_run": false,
+      "must_include_checked_on_verified_run": true,
+      "found_on_verified_run": "A prop_conflict review on Contract KW-OF-2025-0177's renewal_date: the load kept the Salesforce Contract row's 2027-01-15 and held the order form's 'Renewal Date 30 June 2027' (2027-06-30) for review. Read from the run's load on 7 December, after the live email's extract.",
       "recorded": 541
     }
   },
@@ -334,7 +335,7 @@
           "note": "The hero question in a new thread, dated Monday 2 November, before the email: Thornmere and Quillhaven, Tallowbrook off on the freeze. Right for that date."
         }
       },
-      "notes": "Four of six cold first answers gave the data's two calls and no decoy (cold-1, 4, 5, 6); cold-2 added Marrowgate (it missed the tender) and cold-3 added Marrowgate and Ostlers (its Gong, Zendesk and notes searches stopped part way). All six called Thornmere (Priya Raman) and Quillhaven (Ngozi Adeyemi) and held off Tallowbrook, Vellacott, Pellbrook, Harrowmere and Sorrel Bay. Five pitched the Frankfurt add-on (cold-1 said not to, because the load holds the region claim as unsure) and five named Joanna Feld's introduction. None sized Thornmere. Every cold first answer cost $0.55 to $0.70, over Helix Cloud's $0.50 question cap. The draft has no rules (the agent's playbook rules were refused over wording and it ran out of budget), leaves the Playbooks set out as policy, and wrote 140 facts against 541 reviews: the tender, the freeze, the backfill and Priya's move are document text only, and answers applied the playbook by hand. Thread 1's first answer was right; thread 2's led with Marrowgate and Tallowbrook and came right after one follow-up. Two earlier runs, on earlier versions of the documents, didn't land. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
+      "notes": "Four of six cold first answers gave the data's two calls and no decoy (cold-1, 4, 5, 6); cold-2 added Marrowgate (it read only its searches' hits and missed the tender) and cold-3 added Marrowgate and Ostlers (its Gong, Zendesk and notes searches stopped part way). All six called Thornmere (Priya Raman) and Quillhaven (Ngozi Adeyemi) and held off Tallowbrook, Vellacott, Pellbrook, Harrowmere and Sorrel Bay. Five pitched the Frankfurt add-on (cold-1 never read Ngozi's email, called Quillhaven on its rank and said not to, because the load holds the region claim as unsure) and five named Joanna Feld's introduction. None sized Thornmere. Every cold first answer cost $0.55 to $0.70, over Helix Cloud's $0.50 question cap. The draft has no rules (the agent's playbook rules were refused over wording and it ran out of budget), leaves the Playbooks set out as policy, and wrote 140 facts against 541 reviews: the tender, the freeze, the backfill and Priya's move are document text only, and answers applied the playbook by hand. The load holds Alderquay's renewal date for review: Salesforce's 15 January 2027 kept, the order form's 30 June 2027 held back. Thread 1's first answer was right; thread 2's led with Marrowgate and Tallowbrook and came right after one follow-up. Two earlier runs, on earlier versions of the documents, didn't land. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
     },
     "database_route": {
       "stale": true,
@@ -345,7 +346,8 @@
     "set": "Customer emails",
     "dir": "data/live",
     "must_mention": ["Tallowbrook", "Renata Carvalho", "6 November"],
-    "must_not_mention": []
+    "must_not_mention": [],
+    "must_lead_with": [["Tallowbrook"]]
   },
   "flow": "agent",
   "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
