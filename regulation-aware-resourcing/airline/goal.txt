@@ -1,0 +1,15 @@
+For Fulmar Airways' duty crew controllers, to replace a pilot who goes sick at short notice: find a captain or first officer who is qualified, current and legal for every flight left in the rotation, London City's steep approach included, and get them to the aircraft with the least disruption.
+
+A pilot has gone sick for a flight and the rest of their rotation: who should I allocate, and how do I get them there?
+Who is qualified and current for London City's steep approach today, who isn't, and why?
+Would this duty, with positioning, keep them inside FDP, rest and cumulative duty limits?
+Who is on standby or reserve, at which base, and what does using them knock on?
+How do I position a pilot to the aircraft: which flights or seats, and when do they get there?
+Whose recency, line check, LPC/OPC, medical or training runs out before the duty ends?
+Which crew notices, emails, Slack messages or meeting notes restrict or clear a pilot, an aircraft or an airport?
+
+Match pilots across the ERP tables, training records, forms, emails, Slack and minutes by staff number where given, else by name. Flights by flight number and date (e.g. YF417); airports by ICAO code, IATA code or name (EGLC, LCY, London City); aircraft by registration. Times are UTC.
+Positioning counts as duty. Legal means within the OM-A Chapter 7 and UK FTL limits from report to the end of the last sector, with the required rest before.
+A line check, training form, crew notice, email or Slack message can restrict, suspend or clear a pilot or an aircraft before the ERP tables show it: say which source each status comes from and its date.
+The regulations, operations manual and AAIB reports explain the rules; they are not crew records.
+Leave out office chatter: crew room moves, coffee, uniforms, expenses and out-of-office replies.

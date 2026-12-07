@@ -1,0 +1,249 @@
+=== CN-2026-094 NW26-A reporting points.md
+# Crew Notice CN-2026/094
+
+**Issued:** 2026-10-02. **From:** Flight Operations. **To:** All crew.
+
+## NW26-A programme: crew reporting points
+
+The NW26-A programme starts on Monday 5 October for crew planning and runs to 29 November.
+
+- **Aberdeen (EGPD):** crew room, first floor, Fulmar operations building. The old terminal desk closes on 17 October.
+- **Edinburgh (EGPH):** crew room behind stand 12. Allow extra time, as the staff car park moved last month.
+- **Belfast City (EGAC):** handling agent's office, then the crew door by gate 3.
+- **Manchester (EGCC):** T3 crew room. Security is slowest between 05:00 and 07:00.
+
+Reporting times themselves have not changed: Part A 7.3 still applies.
+
+## Crew transport
+
+The Edinburgh crew minibus now runs only for reports before 05:30. For anything later, please make your own way. Claims go through the portal as before.
+
+Please tell Crew Control if a reporting point isn't where this notice says.
+
+=== CN-2026-095 Part C EGLC issue 9.md
+# Crew Notice CN-2026/095
+
+**Issued:** 2026-10-05. **From:** Fleet Office E190. **To:** E190 flight crew.
+
+## Part C EGLC, Issue 9
+
+Issue 9 of the London City brief is on the EFB with NW26-A. Two changes matter.
+
+**Recency.** A commander now needs a landing at EGLC, in either seat, within the previous 90 days (3.5). It was the 12-month floor in ORO.FC.105(c)(1) before. The matrix's status field does not change for recency, so a commander can show CURRENT and be out of window. Check your own last landing date.
+
+**Hours.** The winter hours are in section 1. Do not plan on the 30 minutes' grace after the end of hours.
+
+Out of window? Speak to Training Records about an LCY-REF, or ask for an LTC in the right-hand seat.
+
+=== CN-2026-096 De-icing at Aberdeen.md
+# Crew Notice CN-2026/096
+
+**Issued:** 2026-10-15. **From:** Flight Operations. **To:** All flight crew.
+
+## Winter operations: de-icing at Aberdeen
+
+Winter arrives early on this coast. A reminder ahead of the first frost.
+
+1. **Fluid.** Aberdeen's handling agent holds Type II this winter, with Type IV by request and with notice. Holdover tables are on the EFB under Winter 2026/27.
+2. **Remote pad.** The north pad is in use for E190 and ATR 72 when the wind is under 25 kt. The pad adds about 12 minutes to the taxi, so build this into the push time.
+3. **Reporting.** Tell Movement Control as soon as you know a de-ice will delay you. A delayed rotation can push a later crew's FDP, and the duty controller needs the time to act.
+4. **Ground school.** Anyone whose WIN course has lapsed must see Training Records before their next duty. The matrix doesn't show WIN, so the desk won't catch it.
+
+Thanks for your help through the season.
+
+=== CN-2026-098 EFB update 14.2.md
+# Crew Notice CN-2026/098
+
+**Issued:** 2026-10-19. **From:** Flight Operations. **To:** All flight crew.
+
+## EFB update 14.2
+
+EFB software 14.2 rolls out from 21 October. Install it at home on Wi-Fi: it's about 1.4 GB.
+
+What's changed: the Part C viewer now opens at the aerodrome in your flight brief, crew notices are searchable by tail registration, and the wet runway warning at short aerodromes now reads in red.
+
+What hasn't: the fuel calculation, the weather package and the journey log. If you find a fault, use the form in the app, not the group chat.
+
+Old versions stop syncing on 4 November.
+
+=== CN-2026-099 London City stands.md
+# Crew Notice CN-2026/099
+
+**Issued:** 2026-10-20. **From:** Flight Operations. **To:** E190 flight crew.
+
+## London City: stand changes during apron works
+
+London City is resurfacing part of the west apron until the end of January.
+
+- Stands on the west apron close in rotation. The handling agent will give you the stand on first contact with the tower rather than in the morning's plan.
+- Walking routes for passengers change with the stands. Please let the cabin crew know before descent.
+- Marshallers remain on every stand. Do not start up or taxi without one.
+- Expect a longer taxi at peak times, and consider your fuel accordingly.
+
+None of this changes the approach or the qualification requirements. For those see Part C EGLC.
+
+=== CN-2026-100 Tablet tech log.md
+# Crew Notice CN-2026/100
+
+**Issued:** 2026-10-20. **From:** Maintenance Control. **To:** E190 flight crew.
+
+## Tablet tech log: trial on the E190
+
+The tablet tech log goes live on the E190 fleet in December. Before then, four volunteers will run it alongside paper on G-FWEA and G-FWEB. Paper remains the legal record until we tell you otherwise.
+
+Things we want to hear about: how long it takes to raise a defect, whether it works on the stand at City with poor signal, and whether the deferred defect list is any clearer.
+
+Volunteers should talk to Tom Baxter.
+
+=== CN-2026-101 Crew hotel at London City.md
+# Crew Notice CN-2026/101
+
+**Issued:** 2026-10-20. **From:** Crew Services. **To:** All crew.
+
+## Crew hotel at London City
+
+From 26 October the night-stop hotel at London City changes to the one at the Royal Docks.
+
+Pick up is from the crew door. Allow 15 minutes. Late arrivals should call the hotel from the aircraft if arriving after 22:30, and the night desk will hold the room. NW26-A plans no regular night stops at London City, so this will mainly matter on a disrupted day.
+
+If your rest is disturbed at the hotel, submit a fatigue report and say so.
+
+=== CN-2026-103 Simulator programme to Christmas.md
+# Crew Notice CN-2026/103
+
+**Issued:** 2026-10-21. **From:** Training Department. **To:** E190 flight crew.
+
+## Simulator programme to Christmas
+
+FSTD details at the contract centre in Manchester through to Christmas. Positioning to Manchester is on Fulmar flights: Crew Control books the seat.
+
+| Detail | Week commencing | Notes |
+| --- | --- | --- |
+| OPC/LPC | 2 Nov, 16 Nov, 23 Nov | Rostered in the normal way |
+| E190-SA2 differences | 2 Nov, 9 Nov, 16 Nov | Booked by Training Records |
+| LCY-REF | 16 Nov | Booked by Training Records |
+| LTC standardisation | 30 Nov | Helen Fairbairn leads |
+
+If you can't make a detail, speak to Training Records first and not Crew Control.
+
+Sheena Laidlaw has taken over as LTC lead at Edinburgh.
+
+=== CN-2026-104 ATR 72 wing boot checks.md
+# Crew Notice CN-2026/104
+
+**Issued:** 2026-10-22. **From:** Fleet Office ATR. **To:** ATR 72 flight crew.
+
+## ATR 72: walk-round in icing season
+
+Engineering asks for extra care in the walk-round over the winter:
+
+- Check the de-icing boots for chafing at the leading edge and the outboard joint. Note any damage in the tech log and do not assume a previous crew reported it.
+- Propeller blade cuffs are being replaced at the next check on G-FWAA and G-FWAD. No operational limit applies in the meantime.
+- Sumburgh and Kirkwall sectors have seen slush on the apron after snow showers. Look at the undercarriage bay on arrival.
+
+Questions to the ATR fleet manager, Ruth Ogilvie.
+
+=== CN-2026-105 Manchester T3 security.md
+# Crew Notice CN-2026/105
+
+**Issued:** 2026-10-22. **From:** Ground Operations. **To:** Manchester-based crew.
+
+## T3 staff search
+
+Staff search at T3 moves to the south lane from Monday while the north lane's scanners are replaced. Expect it to take longer before 07:00. Reporting times don't change, and "the queue at security" isn't something the desk can do anything about, so please plan for it.
+
+=== CN-2026-106 Reporting sick.md
+# Crew Notice CN-2026/106
+
+**Issued:** 2026-10-23. **From:** Crew Control. **To:** All crew.
+
+## Reporting sick: please use the crew line
+
+Crew Control has had several sick calls through messages to a colleague or a roster-swap chat. Please don't do that.
+
+1. **Ring the crew line** as soon as you know you can't report, whatever the hour. Don't wait for the morning.
+2. Tell the duty controller your staff number, the rotation you're on and whether you expect to be back the next day.
+3. If you're away from base, tell the controller where you are.
+4. The controller records the absence and looks for cover. They'll ring you only if they need to.
+
+Crew who go sick when already on duty should tell the commander, then the crew line. No one will be asked to justify a sick call to the duty controller.
+
+=== CN-2026-107 Christmas bids.md
+# Crew Notice CN-2026/107
+
+**Issued:** 2026-10-26. **From:** Rostering. **To:** All crew.
+
+## Christmas and New Year roster bids
+
+Bids for the Christmas and New Year roster are open until 9 November.
+
+Bid for three of: 10 December, 11 December, 12 December, 17 December, 18 December. Christmas Day's programme is reduced, and no flights operate into London City on that day.
+
+The roster for the period publishes on 16 November. Swaps through the portal open from 18 November, and the usual legality checks apply to any swap.
+
+=== CN-2026-108 Fatigue reports summer review.md
+# Crew Notice CN-2026/108
+
+**Issued:** 2026-10-27. **From:** Fatigue Safety Action Group. **To:** All crew.
+
+## Fatigue reports: what the summer told us
+
+The Fatigue Safety Action Group looked at 74 reports from the summer programme.
+
+- **Late Edinburgh finishes** drew the most reports, particularly the last London City return. The NW26-A programme moves it 25 minutes earlier.
+- **Standby called late in its window** was second. We're looking at how early controllers can call a standby in. Please keep reporting it.
+- **Positioning days** came third: people forget that the wait between flights is duty and feels like it. Rest after a long positioning day isn't less valuable than rest after a flying one.
+
+Reports can be anonymous. Thank you for making them.
+
+=== CN-2026-109 Life jacket stowage.md
+# Crew Notice CN-2026/109
+
+**Issued:** 2026-10-28. **From:** Safety. **To:** All flight crew.
+
+## Life jacket stowage check
+
+A pre-flight check found a crew life jacket stowed outside its pouch on an E190 flight deck. It's a small thing that could matter a good deal.
+
+Please check the stowage of both crew life jackets on your first sector of the day, and note any fault in the tech log. SEP training next year will include a practical on this.
+
+=== CN-2026-110 Contaminated runway reporting.md
+# Crew Notice CN-2026/110
+
+**Issued:** 2026-10-28. **From:** Flight Operations. **To:** All flight crew.
+
+## Runway condition reports this winter
+
+Runway condition codes are now given by every UK aerodrome we use. Please read the code as well as the words, and use the performance tool's contaminated option when the report says so. At short runways the difference is large. If a report looks wrong for what you can see, tell the tower and write it up afterwards.
+
+=== CN-2026-111 E190 fleet update.md
+# Crew Notice CN-2026/111
+
+**Issued:** 2026-10-29. **From:** Fleet Office E190. **To:** E190 flight crew.
+
+## E190 fleet update: November
+
+A round-up of what's changed on the fleet over the past fortnight.
+
+## 1. Fuel policy
+
+The tankering guidance for Aberdeen departures is unchanged, but the planning figure on the Manchester and Dublin sectors dropped this month. Check the flight plan before asking for more.
+
+## 2. Cabin
+
+Water system servicing has moved to the night check. If you find a water fault on the first sector of the day, please write it up rather than asking the handler to deal with it.
+
+## 3. Steep approach standard
+
+G-FWEC and G-FWEE are back from Prestwick and at standard SA-2 from 29 October. G-FWEA, G-FWEB, G-FWED and G-FWEF stay at SA-1 for now. A commander needs the E190-SA2 differences before taking an SA-2 tail into London City (Part B 4.7). Rostering has the list. If you think you've been rostered wrongly, please say so.
+
+## 4. G-FWEF
+
+Into her C-check at Prestwick today, and expected back on 4 November. There's no spare SR tail on the fleet until then.
+
+## 5. Tech log
+
+The tablet version goes live on the E190 fleet in December. Paper remains valid until we tell you otherwise.
+
+Any questions to the fleet office. Fly safe.
+

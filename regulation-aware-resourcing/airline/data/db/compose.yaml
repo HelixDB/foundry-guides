@@ -1,0 +1,29 @@
+# Fulmar Airways' crew ERP: an invented airline's MySQL, on Foundry's own Docker network.
+# It publishes no port. In Foundry its host is this service's name, airline-erp, with
+# Encryption: No TLS, as foundry_reader, who can only select.
+name: guide-airline
+services:
+  airline-erp:
+    image: mysql:8.0.46@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b
+    environment:
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      MYSQL_DATABASE: erp
+    command:
+      [
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci",
+      ]
+    volumes:
+      - ./seed.sql:/docker-entrypoint-initdb.d/seed.sql:ro
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "mysqladmin ping -h 127.0.0.1 -ufoundry_reader -pfulmar-readonly-demo --silent && mysql -h 127.0.0.1 -ufoundry_reader -pfulmar-readonly-demo -N -e 'SELECT 1 FROM erp.fdp_limits LIMIT 1' | grep -q 1",
+        ]
+      interval: 5s
+      retries: 60
+networks:
+  default:
+    name: ${FOUNDRY_NETWORK:-helix-foundry_default}
+    external: true

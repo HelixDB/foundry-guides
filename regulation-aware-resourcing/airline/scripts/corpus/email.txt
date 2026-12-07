@@ -1,0 +1,470 @@
+=== RE December FSTD slots at Manchester.md
+# RE: December FSTD slots at Manchester
+
+**From:** Alasdair Moir <a.moir@fulmarairways.example>
+**To:** Karen Whyte <k.whyte@fulmarairways.example>
+**Cc:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>; Sheena Laidlaw <s.laidlaw@fulmarairways.example>
+**Sent:** Mon 2 Nov 2026 09:12
+
+Karen, please hold all three on Wednesday 9 December. Names to follow by Thursday once Sheena has looked at Edinburgh. If the centre wants a deposit for the third one, tell me and I'll get David to sign it off.
+
+Alasdair
+
+## On Fri 30 Oct 2026 at 16:42, Ruth Ogilvie wrote:
+
+Alasdair, the 9th suits if Karen can hold it. Put Stuart Geddes in one of them for a London City refresher. He's off City until that's done. I spoke to him after Wednesday's go-around and he knows. Nothing has gone to Karen on paper yet, so the matrix will go on showing him as it does now; I'll write it up when I'm back from Prestwick.
+
+Otherwise no strong views. Sheena wanted a slot for the LTC standardisation dry run, which seems sensible, and I'd rather not pay for a fourth if we can avoid it.
+
+Ruth
+
+Sent from my phone
+
+## On Fri 30 Oct 2026 at 11:05, Karen Whyte wrote:
+
+Morning both. The contract centre has come back with E190 FSTD slots in December after their maintenance week. They can do three on Wednesday 9th (0600, 1000, 1400) or two on Friday 11th, nothing else until the new year. They'd like an answer by the end of next week, and there's the usual cancellation charge inside 14 days.
+
+Who do you want in them? I've got nothing outstanding on the matrix for December apart from the OPCs that are already booked.
+
+Karen Whyte
+Training Records Officer, Fulmar Airways
+
+=== Christmas bids E190 Aberdeen coverage.md
+# Christmas bids: E190 Aberdeen coverage
+
+**From:** Anna Kerr <a.kerr@fulmarairways.example>
+**To:** Moira Dunbar <m.dunbar@fulmarairways.example>
+**Sent:** Tue 27 Oct 2026 14:20
+
+Moira, first look at the bids so far, a fortnight to go. Aberdeen E190 captains are the problem as usual.
+
+10 Dec: 11 of 15 have bid it off. 11 Dec: 12 of 15. 12 Dec is fine because the programme is thin. 17 Dec is the one I'm worried about, 9 bids against 7 I can give.
+
+I've told Stuart Geddes and Fraser Mackie they can't both have New Year after they swapped for it last year, and they've taken it in good part. Priya has offered to fly the 25th if she can have the 31st, which helps.
+
+I'll send the full table when bids close on the 9th. Do you want standby kept at one a day over the period or shall I drop it on the 25th when there's nothing going to City anyway?
+
+Anna
+
+=== FW G-FWEC back from Prestwick.md
+# FW: G-FWEC back from Prestwick
+
+**From:** Anna Kerr <a.kerr@fulmarairways.example>
+**To:** Gregor Sim <g.sim@fulmarairways.example>; Laura Petrie <l.petrie@fulmarairways.example>
+**Sent:** Wed 28 Oct 2026 17:31
+
+FYI for the desk. I've rebuilt what I can for this week and next, but there's a roster still out for the 5th and 6th that I won't get to until Friday.
+
+Anna
+
+## On Wed 28 Oct 2026 at 15:02, Jas Sandhu wrote:
+
+Anna, G-FWEC was released from Prestwick at lunchtime and is on her way home. The software load went on without trouble. Crew notice will come from the fleet office tomorrow with the effective date for her and for G-FWEE, which went through last week. I've asked for no ACARS changes until the December load, so nothing else for the flight deck.
+
+G-FWEF goes in next for her C-check, so you've no spare SR for a bit, sorry. Current estimate is she's out on the 4th. She doesn't get the mod this time round, parts for the third kit aren't due until January.
+
+Jas Sandhu
+Modifications Engineer, Technical Services
+
+=== YF417 hotel invoices.md
+# YF417 hotel invoices
+
+**From:** Hazel Nicol <h.nicol@fulmarairways.example>
+**To:** Eilidh Munro <e.munro@fulmarairways.example>
+**Sent:** Thu 15 Oct 2026 10:47
+
+Hi Eilidh, the Royal Docks has invoiced us for six rooms on the night of 8 October, against what they call "YF417 disruption". I can only find four crew on the night stop when I look in the crew system. Do you know who the other two were? Could be cabin crew from the 421 that went tech, but they'd be on a different cost code.
+
+No rush, but I'm closing October on Monday.
+
+Thanks
+Hazel
+
+=== RE LCY stand plan during apron works.md
+# RE: LCY stand plan during apron works
+
+**From:** Mark Hendry <m.hendry@fulmarairways.example>
+**To:** Beth Anderson <b.anderson@fulmarairways.example>; Owen Rennie <o.rennie@fulmarairways.example>
+**Sent:** Tue 20 Oct 2026 08:55
+
+Their latest says west apron stands go in rotation until the end of January, three at a time. They won't commit to telling us the day before. So we find out on first contact with the tower, which the crews won't love.
+
+Turnarounds: I've told them we can't keep to 35 minutes with a bus, so I've asked for walk-in stands on the 13:00 and 17:30 Aberdeen rotations at least, as they're the tightest. No answer yet.
+
+Mark
+Station Manager Aberdeen, covering for London this week
+
+=== Standby call-outs October.md
+# Standby call-outs, October
+
+**From:** Moira Dunbar <m.dunbar@fulmarairways.example>
+**To:** David Ross <d.ross@fulmarairways.example>
+**Cc:** Anna Kerr <a.kerr@fulmarairways.example>
+**Sent:** Mon 19 Oct 2026 16:10
+
+David, as asked.
+
+E190 commander standby, October: 93 standby duties across Aberdeen, Edinburgh and Manchester, 17 called, 3 of those called inside the last hour of the window. ATR: 124 standbys, 22 called.
+
+Average time from a sick call to an allocation was 38 minutes, but that hides the bad ones. The worst was 2 hours 10 on 30 September when the first two people we rang turned out not to be available for reasons nobody had written down, which is a theme.
+
+Belfast is still the hole. We've no E190 commander standby there this programme and every Belfast sick call so far has meant positioning someone across or asking a favour.
+
+Happy to go through it at the Thursday meeting.
+
+Moira
+
+=== Fatigue report follow up.md
+# Fatigue report follow-up (anonymised)
+
+**From:** Fiona Greig <f.greig@fulmarairways.example>
+**To:** Moira Dunbar <m.dunbar@fulmarairways.example>
+**Sent:** Fri 23 Oct 2026 11:30
+
+Moira, the FSAG asked me to raise FR-2026-0213 with you directly. Crew member was called from home standby with 20 minutes of the window to run, to report for an evening rotation, having been awake since 05:30. It was legal under the scheme, and they said so. They still said they wouldn't want to do it again in winter.
+
+The group isn't asking for a rule change. It's asking whether controllers can look at what time standby started when they're picking someone late in the window. I've suggested it could go in the desk notes.
+
+Fiona Greig
+Safety Manager
+
+=== Invite LTC standardisation 30 November.md
+# Invitation: LTC standardisation, Monday 30 November
+
+**From:** Helen Fairbairn <h.fairbairn@fulmarairways.example>
+**To:** Alasdair Moir <a.moir@fulmarairways.example>; Sheena Laidlaw <s.laidlaw@fulmarairways.example>; Declan Rooney <d.rooney@fulmarairways.example>; Ruth Ogilvie <r.ogilvie@fulmarairways.example>
+**Sent:** Thu 22 Oct 2026 09:02
+**When:** Mon 30 Nov 2026 09:00 to 16:00 **Where:** T3 crew room, Manchester, then the contract centre
+
+Agenda, such as it is:
+
+1. How we're writing remarks on the line check form. We don't all do it the same way and Karen only copies across the result.
+2. Grading the manual flight path competency on steep approaches. Are we grading to the gates or to the outcome?
+3. E190-SA2 differences: what we've seen so far.
+4. Two hours in the box to fly each other's approaches, so we're looking at the same thing.
+
+Please bring your last three forms. No one's marking them.
+
+Helen
+
+=== LPC and OPC expiries to end January.md
+# LPC and OPC expiries to end January
+
+**From:** Karen Whyte <k.whyte@fulmarairways.example>
+**To:** Anna Kerr <a.kerr@fulmarairways.example>
+**Sent:** Mon 26 Oct 2026 08:40
+
+Anna, attached as a spreadsheet, the short version is:
+
+- 14 OPCs fall due in January on the E190, 9 on the ATR. Weeks commencing 16 Nov and 23 Nov have room.
+- 3 LPCs I can't see a slot for yet. I'll ring you.
+- Two medicals inside 30 days, both Manchester. They know.
+
+Reminder that the matrix goes across to the ERP on Friday mornings at 05:00 and not before, so if you've rostered someone on the back of a check they did on a Monday, the ERP will think it's lapsed until the Friday. I've had two calls this month.
+
+Karen
+
+=== FDM unstable approaches EGLC.md
+# FDM: unstable approaches at EGLC, October
+
+**From:** Sam Okafor <s.okafor@fulmarairways.example>
+**To:** Fiona Greig <f.greig@fulmarairways.example>; Ruth Ogilvie <r.ogilvie@fulmarairways.example>
+**Sent:** Wed 21 Oct 2026 13:15
+
+October numbers, E190 at EGLC, de-identified as usual. 412 approaches. Exceedances of the 500 ft gate: 9, up from 5 in September. Go-arounds flown: 6. So three continued below the gate, which is the number that bothers me. All three on RWY 09 with a tailwind component, two of them on the same afternoon.
+
+Nothing tail-specific, and too early to say anything about the SA-2 aircraft as there are none in the data yet. I'll split it by standard from December.
+
+The gatekeeper has spoken to the crews through the pilot rep process and I won't be sharing who they are.
+
+Sam
+
+=== RE ATR wing boots at next check.md
+# RE: ATR wing boots at next check
+
+**From:** Tom Baxter <t.baxter@fulmarairways.example>
+**To:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>
+**Sent:** Thu 22 Oct 2026 16:48
+
+Ruth, cuffs are on order for G-FWAA and G-FWAD. Boots are fine on the ones we've looked at, the chafing on AD was the outboard joint only, and it's within limits. Your crews have been good about writing it up.
+
+Can you remind them not to use the pad at Aberdeen's north end for ATRs when it's blowing over 25 kt? We had one nearly lose a ground power cart.
+
+Tom Baxter
+Duty Maintenance Controller
+
+=== Edinburgh crew room move.md
+# Edinburgh crew room move
+
+**From:** Eilidh Munro <e.munro@fulmarairways.example>
+**To:** Sheena Laidlaw <s.laidlaw@fulmarairways.example>; Zoe Milne <z.milne@fulmarairways.example>; Marek Kowalski <m.kowalski@fulmarairways.example>
+**Sent:** Thu 8 Oct 2026 12:05
+
+Hi all, the airport wants our space behind stand 12 back in the spring. They've offered us somewhere near the old cargo shed, which has no windows and a very long walk. I've pushed back and asked for something in the new pier.
+
+If any of you has a view on what you actually need (lockers, a quiet room, printer), I'm happy to take it. Zoe, you said the kettle situation needed raising, so consider it raised.
+
+Eilidh
+
+=== SEP practical dates 2027.md
+# SEP practical dates for 2027
+
+**From:** Karen Whyte <k.whyte@fulmarairways.example>
+**To:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>; Alasdair Moir <a.moir@fulmarairways.example>
+**Sent:** Fri 16 Oct 2026 15:15
+
+Draft dates for the SEP practicals next year: Aberdeen in February and September, Edinburgh in March and October, Manchester in April, Belfast in May. The fire trainer's only available for two weeks at a time so these don't move much.
+
+The life jacket stowage practical that Safety want can go in the same session. Does anyone object to doing it in the door trainer rather than an aircraft? It saves a tail.
+
+Karen
+
+=== Class 1 medical reminders.md
+# Class 1 medical reminders
+
+**From:** Rachel Stewart <r.stewart@fulmarairways.example>
+**To:** All Flight Crew <flightcrew@fulmarairways.example>
+**Sent:** Mon 5 Oct 2026 09:00
+
+This is the automatic reminder sent at the start of each programme. Your medical certificate is your responsibility. If it lapses you will come off the roster until the new certificate reaches Training Records.
+
+Please upload new certificates through the crew portal. We no longer accept photographs sent to a personal mobile. If you're having a difficult conversation with your AME, the Peer Support line is confidential and is not connected to the company.
+
+People Team
+
+=== Uniform order winter.md
+# Winter uniform order
+
+**From:** Eilidh Munro <e.munro@fulmarairways.example>
+**To:** All Crew <allcrew@fulmarairways.example>
+**Sent:** Tue 29 Sep 2026 10:30
+
+Orders for winter coats close on 16 October. Sizes through the portal please, not by replying to this.
+
+The supplier has run out of the old-style hi-vis, so if you need one you'll get the new one. It's a bit more orange. There's nothing we can do about that.
+
+Eilidh
+
+=== RE Belfast E190 standby.md
+# RE: Belfast E190 standby
+
+**From:** Moira Dunbar <m.dunbar@fulmarairways.example>
+**To:** Declan Rooney <d.rooney@fulmarairways.example>
+**Cc:** Conor McAteer <c.mcateer@fulmarairways.example>
+**Sent:** Fri 2 Oct 2026 11:22
+
+Declan, no, it didn't survive the budget round. NW26-A has no E190 commander standby at Belfast City. I've asked again for the summer. Until then a Belfast sick call means someone positioning in on the 651 or the first Edinburgh ATR, or we start ringing round, and I'd rather you heard that from me than from a roster.
+
+I know Conor raised it with you after the 641 on the 19th. He was right to.
+
+Moira
+
+## On Thu 1 Oct 2026 at 18:40, Declan Rooney wrote:
+
+Moira, are we getting a standby commander back at Belfast this winter? Two of mine have been asked to come in on days off this month. The 641 and 642 run full almost every day and there's no slack on the base.
+
+Declan
+
+=== Positioning seats Manchester.md
+# Positioning seats out of Manchester
+
+**From:** Gregor Sim <g.sim@fulmarairways.example>
+**To:** Anna Kerr <a.kerr@fulmarairways.example>
+**Sent:** Sat 24 Oct 2026 07:58
+
+Anna, the 553 to Aberdeen is the only morning way north from Manchester and it isn't early enough for much. If I position anyone on it for an afternoon London rotation the FDP starts at 08:15 and it's a struggle. I've been caught by that twice this month when the standby looked perfect on the board.
+
+Can we talk about it at the next planning call? Not asking for a flight, just for the desk to know it before they ring anyone.
+
+Gregor
+
+=== Line check backlog November.md
+# Line check backlog, November
+
+**From:** Karen Whyte <k.whyte@fulmarairways.example>
+**To:** Alasdair Moir <a.moir@fulmarairways.example>; Sheena Laidlaw <s.laidlaw@fulmarairways.example>; Helen Fairbairn <h.fairbairn@fulmarairways.example>; Declan Rooney <d.rooney@fulmarairways.example>
+**Sent:** Tue 27 Oct 2026 11:40
+
+Thanks for those who've sent forms. Where we are:
+
+- Received and keyed: Aileen Drummond's from yesterday (LC-2026-0612, pass), Priya Nair's (LC-2026-0597, pass) and Stuart Geddes's from October (LC-2026-0588, pass). They go across to the ERP on Friday.
+- Waiting: two from Manchester and one from Belfast. Declan, I think yours is still in your bag.
+- Reminder that I key the result and the validity date. I don't read the remarks for anything. If there's something I need to act on, tell me separately. Otherwise it stays on the form in the folder.
+
+Karen
+
+=== Coffee machine Aberdeen crew room.md
+# Re: coffee machine, Aberdeen crew room
+
+**From:** Hamish Leask <h.leask@fulmarairways.example>
+**To:** Mark Hendry <m.hendry@fulmarairways.example>
+**Sent:** Wed 14 Oct 2026 06:14
+
+Mark, it's now been three weeks. I've been told it's with Facilities, who tell me it's with you. At 05:15 this matters more than the tech log. The cabin crew have started bringing a cafetiere, and I'd like it minuted that they're not sharing.
+
+Hamish
+
+=== Out of office Karen.md
+# Automatic reply: Forms for keying
+
+**From:** Karen Whyte <k.whyte@fulmarairways.example>
+**To:** Declan Rooney <d.rooney@fulmarairways.example>
+**Sent:** Thu 8 Oct 2026 12:44
+
+I'm out of the office until Tuesday 13 October with limited access to email. Matrix changes will go across on the Friday sync as normal. For anything urgent about a qualification, please call the duty controller.
+
+=== CAA audit prep FTL records.md
+# CAA audit prep: FTL records
+
+**From:** David Ross <d.ross@fulmarairways.example>
+**To:** Moira Dunbar <m.dunbar@fulmarairways.example>; Anna Kerr <a.kerr@fulmarairways.example>; Karen Whyte <k.whyte@fulmarairways.example>
+**Sent:** Mon 28 Sep 2026 08:30
+
+The CAA's Oversight team are with us for two days in the week of 11 January. Their letter says they want to look at ORO.FTL.245 records, how standby is counted against ORO.FTL.210, and how we keep Part A Chapter 7 in step with the rostering rules.
+
+Please each pick three disrupted days from this winter that we can walk them through, from the sick call to the allocation. I'd rather choose the examples than have them choose. And Moira, please make sure what's in the crew system is what actually happened. They'll ask how a controller knew what they knew when they rang someone.
+
+David Ross
+Director of Flight Operations
+
+=== Tail assignments NW26-A review.md
+# Tail assignments, NW26-A review
+
+**From:** Iain Cowie <i.cowie@fulmarairways.example>
+**To:** Beth Anderson <b.anderson@fulmarairways.example>; Anna Kerr <a.kerr@fulmarairways.example>
+**Sent:** Mon 12 Oct 2026 14:05
+
+The LR aircraft are carrying 100 seats on routes that sell 75 and the SR is flat out, which is what we expected. Nothing moves before the summer, but while we've got six SRs doing all the London work, one going tech takes out two rotations and there's nothing to put in its place without losing a Manchester or a Dublin.
+
+Can Movement Control tell me how many tail swaps into City there were in the last 28 days and how many cost a cancellation? I can get it from the ERP but the remarks column's a mess.
+
+Iain
+
+=== YF421 slot and late finishes.md
+# YF421 slot and late finishes
+
+**From:** Iain Cowie <i.cowie@fulmarairways.example>
+**To:** Moira Dunbar <m.dunbar@fulmarairways.example>
+**Sent:** Fri 9 Oct 2026 09:36
+
+London City are asking if we'll give up the 18:55 arrival slot on Thursdays for the next three weeks because of the apron works. It would move YF421 about 15 minutes later on those days. That takes YF422 on blocks at Aberdeen nearer 21:40. Any crew reason not to?
+
+Iain
+
+## On Fri 9 Oct 2026 at 10:02, Moira Dunbar wrote:
+
+It's fine for a crew reporting at 12:00. It would hurt anyone positioned in that day, as their FDP's already long by then. Tell them yes but ask for it in writing, please, as last time it turned into four weeks.
+
+=== Sick call protocol reminder.md
+# Sick calls: please use the crew line
+
+**From:** Moira Dunbar <m.dunbar@fulmarairways.example>
+**To:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>; David Ross <d.ross@fulmarairways.example>
+**Sent:** Thu 22 Oct 2026 17:20
+
+I'm putting a notice out tomorrow. We've had three people text a mate on the swap group and assume that reached us. One of them nearly left YF603 without a co-pilot. Ruth, could you back it up if it comes up in the crew room? I don't want it to sound as though we doubt anyone's illness, only that we need to know.
+
+Moira
+
+=== Morag Kinnear LTC course nomination.md
+# Morag Kinnear: LTC course nomination
+
+**From:** Sheena Laidlaw <s.laidlaw@fulmarairways.example>
+**To:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>
+**Sent:** Mon 5 Oct 2026 19:02
+
+Ruth, following her line check last week, I'd like to put Morag Kinnear forward for the LTC course in the spring. She's the best briefer on the Edinburgh base, the FOs ask to fly with her, and I need someone else to share the supervised sectors now that I've taken over as lead.
+
+She hasn't asked for it, so please don't raise it until I've spoken to her. Her Belfast and Southampton lines mean she doesn't get to City as often as she'd like, but she's well inside recency.
+
+Sheena
+
+=== Callum Reith OPC rebook.md
+# Callum Reith OPC rebook
+
+**From:** Karen Whyte <k.whyte@fulmarairways.example>
+**To:** Callum Reith <c.reith@fulmarairways.example>
+**Sent:** Fri 11 Sep 2026 13:50
+
+Callum, your OPC on the 30th has had to move because the device has gone in for maintenance. The centre's offered 23 September at 10:00 or 30 September at 06:00. Crew Control will book the seat on the first flight down, so let me know which and I'll tell Anna.
+
+Karen
+
+## On Fri 11 Sep 2026 at 14:22, Callum Reith wrote:
+
+7th please. Not the 6am one, I've done enough of those.
+
+=== Neil Urquhart recency.md
+# Neil Urquhart: recency and the SMS project
+
+**From:** Alasdair Moir <a.moir@fulmarairways.example>
+**To:** Karen Whyte <k.whyte@fulmarairways.example>
+**Cc:** Fiona Greig <f.greig@fulmarairways.example>
+**Sent:** Thu 15 Oct 2026 12:18
+
+Karen, Neil's on office days with Fiona until Christmas for the SMS rewrite, and he's flying line again from January. His last time into City was at the end of July, so he'll be well out of the 90 days. Please book him an LCY-REF. I'd go for the week commencing 16 November, then he can pick up the line straight after.
+
+He's still showing as current on the matrix because the status doesn't change for recency, as we've said to the desk before.
+
+Alasdair
+
+=== Thomas Ashworth LTC recommendation.md
+# Thomas Ashworth: LTC recommendation
+
+**From:** Helen Fairbairn <h.fairbairn@fulmarairways.example>
+**To:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>
+**Sent:** Thu 1 Oct 2026 20:11
+
+Ruth, I said on the Jersey form that Thomas Ashworth would make a good LTC, and I meant it. He's the one who kept the options open in the fog on Monday. Not in a hurry, as I've no budget for it until April, but I wanted to say so before the planning round.
+
+Helen
+
+=== Ross Imlach back on the City line.md
+# Ross Imlach back on the City line
+
+**From:** Helen Fairbairn <h.fairbairn@fulmarairways.example>
+**To:** Alasdair Moir <a.moir@fulmarairways.example>; Karen Whyte <k.whyte@fulmarairways.example>
+**Sent:** Mon 21 Sep 2026 17:45
+
+I flew the refresher with Ross Imlach in the box this afternoon. No concerns at all. Form to follow (TR-2026-0231), and he's clear to go back on the London line as far as I'm concerned, so the September suspension is lifted from today.
+
+Karen, I know the matrix never showed the suspension because it came and went between the things you'd keyed. Please make sure the form goes in the folder with Alasdair's from September so anyone reading them reads them together.
+
+Helen
+
+=== Roster published NW26-A period 2.md
+# Roster published: NW26-A period 2
+
+**From:** noreply@fulmarairways.example
+**To:** All Flight Crew <flightcrew@fulmarairways.example>
+**Sent:** Sat 17 Oct 2026 18:00
+
+This is an automatic message from the crew system.
+
+The roster for 2 November to 29 November has been published. Log in to the crew portal to view your duties. Swaps open 72 hours after publication. Do not reply to this message.
+
+=== Prestwick visit expenses.md
+# Prestwick visit: who's going
+
+**From:** Ruth Ogilvie <r.ogilvie@fulmarairways.example>
+**To:** Jas Sandhu <j.sandhu@fulmarairways.example>
+**Sent:** Tue 27 Oct 2026 08:05
+
+Jas, I'll come down for the handover meeting on the 2nd and 3rd, and I'll stay over. I'd like to see what they did on EE and EC while I'm there and talk about the January kit. Tell me if they want anything signed.
+
+I'm likely to be hard to get hold of during the day on those two, so anything urgent should go through Alasdair.
+
+Ruth
+
+=== Pilot rep meeting notes request.md
+# Pilot rep meeting: notes request
+
+**From:** Ben Quinn <b.quinn@fulmarairways.example>
+**To:** Rachel Stewart <r.stewart@fulmarairways.example>
+**Sent:** Wed 7 Oct 2026 21:32
+
+Rachel, could I have the notes from the pilot rep meeting of the 24th? I said I'd tell the Manchester FOs what was said about the second standby and I'd like to get it right. Also, are we any further on with the crew car park at T3?
+
+Ben Quinn
+Pilot rep, Manchester
+

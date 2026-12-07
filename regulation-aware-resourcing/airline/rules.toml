@@ -1,0 +1,18 @@
+# Rules read table data. They say what the matrix and the roster show, and the Analyst's
+# reading of the documents overturns them. The goal states the first and the agent should
+# write its own from it: use these only for what its draft missed. They use the names
+# Pilot and Duty and the columns of qualification_matrix and duties, so rename them to
+# match your draft. A rule added this way makes a new version, which you make current and
+# load again.
+
+[rules.on_paper_for_london_city]
+description = "What the matrix alone says: status current, qualification, OPC, line check and medical in date at the last sync, and a landing within the 90 days of Part C EGLC 3.5. It knows nothing of what a form, a notice or an email has said since."
+datalog = 'on_paper_for_london_city(p) :- Pilot(p), p.lcy_status = "CURRENT", p.lcy_valid_to >= p.synced_on, p.opc_valid_to >= p.synced_on, p.line_check_valid_to >= p.synced_on, p.medical_valid_to >= p.synced_on, p.lcy_days_since_landing <= 90.'
+
+[rules.current_but_out_of_recency]
+description = "The matrix status is current, but the last landing at London City was more than 90 days before the sync. The status field doesn't change for recency (Part C EGLC 3.5)."
+datalog = 'current_but_out_of_recency(p) :- Pilot(p), p.lcy_status = "CURRENT", p.lcy_days_since_landing > 90.'
+
+[rules.duty_over_fdp_limit]
+description = "A rostered duty whose worked FDP is over its limit: a comparison a query can't make, and a check the crew system's export can be held to."
+datalog = "duty_over_fdp_limit(d) :- Duty(d), d.fdp_minutes > d.max_fdp_minutes."

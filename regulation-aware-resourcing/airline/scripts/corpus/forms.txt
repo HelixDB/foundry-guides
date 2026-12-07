@@ -1,0 +1,560 @@
+=== LC-2026-0612 Drummond.md
+# Line check report LC-2026-0612
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Aileen Drummond, staff no. 52117 |
+| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
+| **Date** | 2026-10-26 |
+| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
+| **Aircraft** | G-FWEB |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 3 |
+| Communication | 4 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 2 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 3 |
+| Situation awareness | 3 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 16 November 2027.
+
+## Remarks
+
+Aileen flew YF203 onto 09 with about 9 kt behind her. High from 800 ft, not stable at the 500 ft gate, continued and landed long. I've told her I don't want her back into City until she has flown a supervised sector with me. Otherwise a good day's flying, good with the FO and open about it in the debrief. She's filed the ASR herself.
+
+Signed S. Laidlaw
+
+=== LC-2026-0597 Nair.md
+# Line check report LC-2026-0597
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Priya Nair, staff no. 30231 |
+| **Checked by** | Alasdair Moir, staff no. 30021, LTC |
+| **Date** | 2026-10-20 |
+| **Sectors** | YF411 EGPD-EGLC, YF412 EGLC-EGPD |
+| **Aircraft** | G-FWEA |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 5 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 4 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 16 November 2027.
+
+## Remarks
+
+Priya flew a very tidy approach onto 27 in gusty conditions and called the go-around criteria out loud in the brief, which I wish more people did. Frost at Aberdeen on departure, and the de-ice was well handled with Movement Control told early. Nothing to raise.
+
+Signed A. Moir
+
+=== LC-2026-0588 Geddes.md
+# Line check report LC-2026-0588
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Stuart Geddes, staff no. 30147 |
+| **Checked by** | Alasdair Moir, staff no. 30021, LTC |
+| **Date** | 2026-10-06 |
+| **Sectors** | YF413 EGPD-EGLC, YF414 EGLC-EGPD |
+| **Aircraft** | G-FWEA |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 4 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 3 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 4 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+## Remarks
+
+Stuart's an experienced City man and it showed in the planning. Approach a little busy on the stick below 1,000 ft, within the gates at every stage. We talked about letting the aircraft settle. Nothing further.
+
+Signed A. Moir
+
+=== LC-2026-0537 Kinnear.md
+# Line check report LC-2026-0537
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Morag Kinnear, staff no. 52084 |
+| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
+| **Date** | 2026-09-30 |
+| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
+| **Aircraft** | G-FWEB |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 5 |
+| Communication | 5 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 5 |
+| Leadership and teamwork | 5 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 5 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+## Remarks
+
+An exemplary check. Morag's brief to the co-pilot on what she wanted called at the gates was as clear as any I've heard, and the approach onto 27 was stable from capture. I'd like to talk to her about the LTC course.
+
+Signed S. Laidlaw
+
+=== LC-2026-0509 Reith.md
+# Line check report LC-2026-0509
+
+Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Callum Reith, staff no. 52163 |
+| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
+| **Date** | 2026-09-15 |
+| **Sectors** | YF205 EGPH-EGLC, YF206 EGLC-EGPH |
+| **Aircraft** | G-FWEB |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 4 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 3 |
+| Problem solving and decision making | 5 |
+| Situation awareness | 4 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 16 September 2027.
+
+## Remarks
+
+A busy afternoon. Callum raised a query about a tail swap at Edinburgh that morning, and he had it right when others had missed it. A bit short with the dispatcher, which we talked about.
+
+Signed S. Laidlaw
+
+=== LC-2026-0564 McAteer.md
+# Line check report LC-2026-0564
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Conor McAteer, staff no. 61042 |
+| **Checked by** | Declan Rooney, staff no. 61005, LTC |
+| **Date** | 2026-10-01 |
+| **Sectors** | YF601 EGAC-EGLC, YF602 EGLC-EGAC |
+| **Aircraft** | G-FWED |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 4 |
+| Flight path management, automation | 3 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 4 |
+| Workload management | 3 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+## Remarks
+
+Early rotation with low cloud at both ends. Conor told the tower in good time that he'd take the longer exit. A little slow on the FMS on the way back when the routing changed, nothing more.
+
+Signed D. Rooney
+
+=== LC-2026-0544 Ashworth.md
+# Line check report LC-2026-0544
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Thomas Ashworth, staff no. 70356 |
+| **Checked by** | Helen Fairbairn, staff no. 70012, LTC |
+| **Date** | 2026-09-28 |
+| **Sectors** | YF703 EGCC-EGJJ, YF704 EGJJ-EGCC |
+| **Aircraft** | G-FWEE |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 5 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 5 |
+| Problem solving and decision making | 5 |
+| Situation awareness | 5 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+## Remarks
+
+Sea fog at Jersey with a diversion plan to hand. Thomas kept the options open to the last sensible moment and the crew's communication was clear throughout. Worth considering for LTC next year.
+
+Signed H. Fairbairn
+
+=== LC-2026-0488 Imlach.md
+# Line check report LC-2026-0488
+
+Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Ross Imlach, staff no. 30295 |
+| **Checked by** | Alasdair Moir, staff no. 30021, LTC |
+| **Date** | 2026-08-31 |
+| **Sectors** | YF413 EGPD-EGLC, YF414 EGLC-EGPD |
+| **Aircraft** | G-FWEA |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 3 |
+| Communication | 4 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 2 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 3 |
+| Situation awareness | 3 |
+| Workload management | 3 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 16 September 2027.
+
+London City qualification (LCY): SUSPENDED from 2026-08-31 under Part A 5.8, pending an LCY-REF.
+
+## Remarks
+
+Ross went above the glide path at about 700 ft on 27 in a strong crosswind, and the correction took it close to the 500 ft gate. He continued and landed in the touchdown zone. Discussed at length. The suspension's limited to EGLC. He remains available for all other aerodromes.
+
+Signed A. Moir
+
+=== TR-2026-0231 Imlach.md
+# Training report TR-2026-0231
+
+Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Pilot** | Ross Imlach, staff no. 30295, captain |
+| **Trainer** | Helen Fairbairn, staff no. 70012, TRI |
+| **Date** | 2026-09-21 |
+| **Detail** | LCY-REF, E190 FSTD at the contract centre, Manchester |
+
+## Result
+
+LCY-REF: SATISFACTORY. London City qualification (LCY): CURRENT, valid to 17 October 2027. The suspension in LC-2026-0488 is lifted from 2026-09-21.
+
+## Remarks
+
+Four 5.5 degree approaches on each runway with varied wind, two go-arounds, one engine failure on the approach. All within the gates, and the go-around decision was prompt. No concerns.
+
+Signed H. Fairbairn
+
+=== LC-2026-0551 Tait.md
+# Line check report LC-2026-0551
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Ewan Tait, staff no. 52240 |
+| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
+| **Date** | 2026-09-29 |
+| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
+| **Aircraft** | G-FWEB |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 2 |
+| Communication | 3 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 3 |
+| Leadership and teamwork | 3 |
+| Problem solving and decision making | 3 |
+| Situation awareness | 3 |
+| Workload management | 3 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+London City qualification (LCY): SUSPENDED from 2026-09-29 under Part A 5.8, pending an LCY-REF.
+
+## Remarks
+
+A correct sector technically, but neither pilot made the 1,000 ft call and the brief left out the single-engine go-around. Ewan told me in the debrief that he hasn't felt on top of the operation since coming back from his long absence, which I respect. He's going on leave next week and we'll pick this up when he's back.
+
+Signed S. Laidlaw
+
+=== LC-2026-0441 Devlin.md
+# Line check report LC-2026-0441
+
+Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Una Devlin, staff no. 61188 |
+| **Checked by** | Declan Rooney, staff no. 61005, LTC |
+| **Date** | 2026-08-11 |
+| **Sectors** | YF611 EGAC-EGNS, YF612 EGNS-EGAC |
+| **Aircraft** | G-FWAG |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 5 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 4 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 August 2027.
+
+## Remarks
+
+Low cloud both ends. Good use of the cabin crew during a medical query on the outbound. Nothing to raise.
+
+Signed D. Rooney
+
+=== LC-2026-0463 Thain.md
+# Line check report LC-2026-0463
+
+Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Commander** | Rory Thain, staff no. 30612 |
+| **Checked by** | Ruth Ogilvie, staff no. 30004, LTC |
+| **Date** | 2026-08-19 |
+| **Sectors** | YF301 EGPD-EGPA, YF302 EGPA-EGPD |
+| **Aircraft** | G-FWAA |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 3 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 4 |
+| Workload management | 3 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 16 September 2027.
+
+## Remarks
+
+Icing forecast and Rory asked for an early descent, the right call. Monitoring of the boots and anti-ice was sound. Radio work at Kirkwall a little hurried, debriefed.
+
+Signed R. Ogilvie
+
+=== LC-2026-0522 Quinn.md
+# Line check report LC-2026-0522
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Co-pilot** | Ben Quinn, staff no. 70477 |
+| **Checked by** | Helen Fairbairn, staff no. 70012, LTC |
+| **Date** | 2026-09-17 |
+| **Sectors** | YF711 EGCC-EGAC, YF712 EGAC-EGCC |
+| **Aircraft** | G-FWEJ |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 4 |
+| Communication | 4 |
+| Flight path management, automation | 5 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 4 |
+| Situation awareness | 4 |
+| Workload management | 4 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+## Remarks
+
+A busy morning with a delayed de-ice handled calmly. Movement Control told promptly, as the notices ask. Good monitoring by Ben throughout.
+
+Signed H. Fairbairn
+
+=== LC-2026-0571 Magee.md
+# Line check report LC-2026-0571
+
+Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Co-pilot** | Sinead Magee, staff no. 61344 |
+| **Checked by** | Declan Rooney, staff no. 61005, LTC |
+| **Date** | 2026-10-08 |
+| **Sectors** | YF631 EGAC-EGHI, YF632 EGHI-EGAC |
+| **Aircraft** | G-FWEH |
+
+## Grades
+
+| Competency | Grade (1 to 5) |
+| --- | --- |
+| Application of procedures | 3 |
+| Communication | 4 |
+| Flight path management, automation | 4 |
+| Flight path management, manual | 4 |
+| Leadership and teamwork | 4 |
+| Problem solving and decision making | 3 |
+| Situation awareness | 4 |
+| Workload management | 3 |
+
+## Result
+
+Line check: SATISFACTORY. Valid to 17 October 2027.
+
+## Remarks
+
+Southampton inspection held us on the stand for 15 minutes, and Sinead kept the paperwork straight through two changes of slot. Bit behind on the descent brief on the way back. Fine.
+
+Signed D. Rooney
+
+=== TR-2026-0208 Leask.md
+# Training report TR-2026-0208
+
+Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Pilot** | Hamish Leask, staff no. 30655, first officer |
+| **Trainer** | Alasdair Moir, staff no. 30021, TRI |
+| **Date** | 2026-08-04 |
+| **Detail** | Operator's command course, assessment. FSTD and two line sectors |
+
+## Result
+
+Command course assessment: not yet complete. Candidate continues on the course. Next assessment to be booked in the spring.
+
+## Remarks
+
+Good knowledge of Part A Chapter 7 and of the discretion rules. Decision making under time pressure in the FSTD improved over the course, but I'd like to see another winter. Hamish agrees. Very good natured about it.
+
+Signed A. Moir
+
+=== TR-2026-0238 Milne.md
+# Training report TR-2026-0238
+
+Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Pilot** | Zoe Milne, staff no. 52355, first officer |
+| **Trainer** | Sheena Laidlaw, staff no. 52009, TRI |
+| **Date** | 2026-09-24 |
+| **Detail** | OPC, E190 FSTD at the contract centre, Manchester |
+
+## Result
+
+OPC: SATISFACTORY. Next due within 6 months.
+
+## Remarks
+
+Engine failure at V1 and the go-around flown to a good standard. We talked about Part A 7.14 and reporting fatigue after the session.
+
+Signed S. Laidlaw
+
+=== TR-2026-0244 Kowalski.md
+# Training report TR-2026-0244
+
+Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
+
+| | |
+| --- | --- |
+| **Pilot** | Marek Kowalski, staff no. 52461, first officer |
+| **Trainer** | Ruth Ogilvie, staff no. 30004, TRI |
+| **Date** | 2026-10-02 |
+| **Detail** | OPC, ATR 72 FSTD at the contract centre, Manchester |
+
+## Result
+
+OPC: SATISFACTORY. Next due within 6 months.
+
+## Remarks
+
+Non-normal drills were accurate. Crew resource management with a new captain was very good. Nothing to raise.
+
+Signed R. Ogilvie
+

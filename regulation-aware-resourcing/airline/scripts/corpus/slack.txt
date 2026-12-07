@@ -1,0 +1,235 @@
+=== ops-control 2026-09-30.md
+# #ops-control, 2026-09-30
+
+## 05:48
+
+**Gregor Sim** 05:48: morning. Fog at Manchester, RVR 300 and not going anywhere. 701 and 711 both looking at a delay
+**Beth Anderson** 05:52: 701 slot's 0740 at best. City won't hold it past that
+**Gregor Sim** 05:53: crew's fine for an hour or so
+
+## 09:30
+
+**Laura Petrie** 09:30: sick call, E190 commander Aberdeen for the 413/414. rang standby, says he's on the simulator list for today?? board says SBY
+**Gregor Sim** 09:34: that's the rebook from last week, Karen moved it and nobody told Anna
+**Laura Petrie** 09:35: ok who's next
+**Laura Petrie** 09:58: second call also a no, he's on a day off that isn't on the board. this is great
+**Moira Dunbar** 10:06: ring Alasdair, he'll know
+**Laura Petrie** 11:40: sorted. 2 hours 10. can we write down who's actually around please
+
+=== ops-control 2026-10-08.md
+# #ops-control, 2026-10-08
+
+## 18:12
+
+**Owen Rennie** 18:12: YF421 on stand at City, tech. Hydraulic quantity low on the walkround
+**Tom Baxter** 18:19: on it. Nearest SR is EB at Edinburgh. Not getting there before the curfew
+**Owen Rennie** 18:22: 422 cancelled then. 79 to rebook. Crew night stop, Eilidh can you get the Royal Docks to hold rooms
+**Eilidh Munro** 18:25: done, 4 rooms
+**Owen Rennie** 18:26: and two for cabin crew from the positioning pair
+**Eilidh Munro** 18:27: 6 then
+
+## 22:40
+
+**Tom Baxter** 22:40: fitter's arrived by road from Southend. Should be OK for first thing, will confirm by 0500
+
+=== ops-control 2026-10-20.md
+# #ops-control, 2026-10-20
+
+## 06:30
+
+**Gregor Sim** 06:30: standbys as per the board, nobody's asked to swap
+**Beth Anderson** 06:40: de-ice at ABZ this morning, pad's busy. expect 10 on the 411
+**Gregor Sim** 06:41: thanks
+
+## 14:15
+
+**Mark Hendry** 14:15: LCY handler says west apron stand 3 is closed from tomorrow not next week. Who needs to know?
+**Owen Rennie** 14:17: me, and the crews through the notice. I'll tell the fleet office
+**Mark Hendry** 14:18: also they're out of tug drivers on the 16:00 turn so expect 5
+
+=== e190-fleet 2026-10-22.md
+# #e190-fleet, 2026-10-22
+
+## 12:02
+
+**Iain Barclay** 12:02: anyone done the SA-2 differences yet? what's the box like
+**Morag Kinnear** 12:10: did it last week. The capture's a bit earlier and it's less forgiving if you're chasing it from high. Go-around pitch is a touch different. Nothing scary
+**Callum Reith** 12:14: did it yesterday. 40 mins of CBT that could be 15 and one good hour in the sim
+**Iain Barclay** 12:15: I'm not booked till December
+**Morag Kinnear** 12:16: you won't be going near an SA-2 tail until then, Rostering has the list
+
+## 19:44
+
+**Hamish Leask** 19:44: the tablet tech log is coming in December apparently. place your bets on how long the paper one lasts
+
+=== ops-control 2026-10-26.md
+# #ops-control, 2026-10-26
+
+## 06:02
+
+**Gregor Sim** 06:02: Sheena's on the jump seat on 201 to 204 for Aileen's line check, so she's out of the LTC pool until 15:00
+**Beth Anderson** 06:05: rgr
+**Gregor Sim** 06:20: wind at City 150/14 this afternoon and light rain. tailwind on 09 if they keep it
+
+## 16:10
+
+**Owen Rennie** 16:10: EFB 14.2: three crews this morning hadn't updated. Reminder going out from the fleet office
+**Laura Petrie** 16:12: I've got one who says it won't install on the old tablet
+**Owen Rennie** 16:13: send them to Jas, not me
+
+=== ops-control 2026-10-28.md
+# #ops-control, 2026-10-28
+
+## 06:15
+
+**Gregor Sim** 06:15: quiet one so far. ATR 301 will be 10 late with the frost
+
+## 15:02
+
+**Tom Baxter** 15:02: G-FWEC released from Prestwick. Ferry tonight, on the line tomorrow first thing
+**Beth Anderson** 15:03: she's got 650 at 0840 on Thursday then, that's what I'm planning
+**Anna Kerr** 15:40: have you seen the note from Jas? she's coming back different, notice to follow
+
+## 17:04
+
+**Beth Anderson** 17:04: 431 went round at City. RWY 27, landed off the second approach. Nobody hurt, 22 minutes late on stand
+**Laura Petrie** 17:06: who's on it?
+**Beth Anderson** 17:06: Stuart Geddes, he's writing it up
+**Laura Petrie** 17:07: crew OK for the 432?
+**Beth Anderson** 17:12: says yes
+
+=== crew-room 2026-10-29.md
+# #crew-room, 2026-10-29
+
+## 10:20
+
+**Yusuf Ahmed** 10:20: does anyone have a spare hi-vis, the new ones are an interesting colour
+**Zoe Milne** 10:24: "interesting" is one word for it
+**Sinead Magee** 10:31: Belfast has a box of old ones in the handler's office if you're passing. you're not passing
+
+## 21:05
+
+**Rory Thain** 21:05: Kirkwall in a 40 kt crosswind is a character-building experience. that is all
+**Una Devlin** 21:09: Isle of Man had fog that arrived while I was reading the ATIS
+
+=== e190-fleet 2026-10-29.md
+# #e190-fleet, 2026-10-29
+
+## 07:50
+
+**Alasdair Moir** 07:50: notice out this morning, EC and EE are now SA-2. Read it before you fly them. If you haven't done the differences and you're rostered into City on either one, tell Rostering today, don't wait for them to find it
+**Fraser Mackie** 07:58: differences done on the 20th, all good
+**Ben Quinn** 08:15: do FOs need it?
+**Alasdair Moir** 08:17: not for the seat, it's a commander's requirement. Do the CBT anyway
+
+## 13:30
+
+**Hamish Leask** 13:30: Water fault on the first sector again today. Written up
+**Tom Baxter** 13:44: thanks. That's the night check move, working through it
+
+=== ops-control 2026-10-30.md
+# #ops-control, 2026-10-30
+
+## 05:10
+
+**Laura Petrie** 05:10: matrix sync's gone across. 3 line checks and an SEP in, nothing out of the ordinary
+**Gregor Sim** 05:30: morning. No sickness so far
+
+## 16:55
+
+**Owen Rennie** 16:55: City's going to be tight next week with the apron, anyone got any charters I don't know about?
+**Beth Anderson** 16:57: not that I've seen
+**Owen Rennie** 16:58: good
+
+=== crew-room 2026-11-01.md
+# #crew-room, 2026-11-01
+
+## 11:12
+
+**Marek Kowalski** 11:12: Edinburgh crew car park barrier is stuck open again, enjoy it while it lasts
+**Zoe Milne** 11:15: the kettle's been replaced. There is a god
+**Ben Quinn** 11:30: T3 car park rates up £2. Pilot rep is on it, the pilot rep being me, I'm on it
+
+## 20:40
+
+**Priya Nair** 20:40: anyone got a good place to stay near the sim centre on the 9th? I'm on the 10th for differences and the first flight down doesn't work
+**Helen Fairbairn** 20:48: the place by T2 is fine, ask for the back of the building
+
+=== ops-control 2026-11-02.md
+# #ops-control, 2026-11-02
+
+## 06:25
+
+**Gregor Sim** 06:25: standbys tomorrow E190: ABZ Stuart Geddes, EDI Aileen Drummond, MAN Thomas Ashworth. Nothing at BHD as usual
+**Beth Anderson** 06:31: G-FWEF still at Prestwick, Tom says Wednesday
+**Gregor Sim** 06:32: ta
+
+## 17:58
+
+**Morag Kinnear** 17:58: Crew control, I'm on the 233 tomorrow afternoon but home all morning. Phone's on from 7 if you get stuck
+**Laura Petrie** 18:03: appreciated, thanks Morag
+**Conor McAteer** 18:20: 641 is showing 97 tomorrow, is that right?
+**Owen Rennie** 18:24: yes, the football
+
+## 21:15
+
+**Laura Petrie** 21:15: handing over to Gregor for the morning. YF461 Dublin needs a new first officer if Yusuf isn't better by 0900, he's messaged. Nothing else open
+
+=== ops-control 2026-11-03.md
+# #ops-control, 2026-11-03
+
+## 05:35
+
+**Gregor Sim** 05:35: morning. Yusuf's fine for the 461. ABZ 1 deg, no frost yet
+**Beth Anderson** 05:40: 411 on time. ATR 321 to Sumburgh watching the crosswind
+
+## 07:06
+
+**Gregor Sim** 07:06: Fraser Mackie just rang, sick, he's out for the whole of the ABZ-E4 today. 417, 418, 421, 422. 86 on the first one
+**Gregor Sim** 07:08: running the search now
+**Moira Dunbar** 07:09: tell me who you've got when you've got someone
+
+=== e190-fleet 2026-10-05.md
+# #e190-fleet, 2026-10-05
+
+## 09:40
+
+**Alasdair Moir** 09:40: Part C EGLC issue 9 is out with the new programme. Biggest change is that recency's 90 days now, not the 12 months in the old brief. Check yours on the matrix
+**Conor McAteer** 09:52: does that count landings in the right seat?
+**Alasdair Moir** 09:53: either seat
+**Blair Brodie** 10:05: I'm on 100 days, so that's me off until I get a ride-along, I'll call Karen
+
+## 15:12
+
+**Thomas Ashworth** 15:12: Jersey sea fog on the 703 again. Went in third approach with the gap. Worth reading the OM-C Jersey notes if you've not done it for a while
+
+=== ops-control 2026-10-16.md
+# #ops-control, 2026-10-16
+
+## 11:00
+
+**Moira Dunbar** 11:00: Half-term's over and sickness is back to normal. Thanks all for last week
+
+## 16:32
+
+**Owen Rennie** 16:32: Southampton runway inspection at 1800, 241 might hold at the stand for 10
+**Laura Petrie** 16:33: Callum knows. Crew's fine
+**Owen Rennie** 16:40: inspection cancelled
+
+=== ops-control 2026-10-23.md
+# #ops-control, 2026-10-23
+
+## 07:30
+
+**Gregor Sim** 07:30: notice on sick calls goes out this morning, please send everyone to the crew line from now on, no more swap-group texts
+
+## 13:10
+
+**Laura Petrie** 13:10: does anyone know why Ewan Tait still shows on leave into December? I've got him down for a phone call about the LCY-REF
+**Anna Kerr** 13:14: extended, he's seeing the AME again. Don't plan on him
+**Laura Petrie** 13:15: thanks
+
+## 18:45
+
+**Beth Anderson** 18:45: 642 Southampton off blocks, 95 on board. Full again
+

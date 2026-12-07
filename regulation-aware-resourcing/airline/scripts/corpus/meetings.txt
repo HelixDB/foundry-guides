@@ -1,0 +1,264 @@
+=== FSAG minutes 2026-09.md
+# Flight Safety Action Group: minutes, 10 September 2026
+
+Present: Fiona Greig (chair), Ruth Ogilvie, Alasdair Moir, Helen Fairbairn, Sam Okafor, Tom Baxter. Apologies: Declan Rooney.
+
+## 1. Actions from August
+
+All closed except A-08-3 (Aberdeen north pad wind limit), now with Ground Operations.
+
+## 2. FDM
+
+Sam presented the summer's numbers. Unstable approach rate at EGLC steady at 2.1%. Go-around rate 1.5%. No exceedance of the sink rate alert. EGAC runway 04 tailwind landings up slightly over the month of the Belfast runway works.
+
+## 3. Reports of note
+
+Twelve ASRs in the month, none reportable under the MOR scheme except a birdstrike at Kirkwall. The group noted one captain's report of being asked by a colleague to fly on a day off "as a favour", and asked Crew Control to remind people of the process.
+
+## 4. Steep approach programme
+
+Jas Sandhu attended for this item. The first kits for the steep approach modification reach Prestwick in October. Part B 4.7 will be issued ahead of them. Training are booking differences from mid October, commanders first. The group asked that crew notices carry the effective date for each tail.
+
+## 5. AOB
+
+Fatigue reporting form moves to the crew portal in October.
+
+=== FSAG minutes 2026-10.md
+# Flight Safety Action Group: minutes, 15 October 2026
+
+Present: Fiona Greig (chair), Ruth Ogilvie, Alasdair Moir, Declan Rooney, Sam Okafor, Tom Baxter.
+
+## 1. Actions from September
+
+A-08-3 still open. Fiona to escalate.
+
+## 2. FDM
+
+Exceedances of the 500 ft gate at EGLC up to 9 in October, 3 of them continued. All RWY 09 with a tailwind. The group discussed whether a tailwind limit lower than the AFM's should apply to the steep approach. Alasdair to bring a proposal. Not for this winter.
+
+## 3. Part C EGLC issue 9
+
+Recency window now 90 days. Alasdair reported the matrix has been checked and two captains are out of window, both aware and neither rostered into City. The status field on the matrix doesn't reflect recency: the desk needs to look at the last landing date. Noted for the desk notes.
+
+## 4. Apron works at London City
+
+West apron closes in rotation until the end of January. Notice to crew issued. Fiona asked that any taxi conflicts be reported even if nothing happened.
+
+## 5. AOB
+
+Next meeting 12 November, Aberdeen.
+
+=== Fatigue SAG minutes 2026-10.md
+# Fatigue Safety Action Group: notes, 1 October 2026
+
+Present: Fiona Greig, Moira Dunbar, Anna Kerr, Ben Quinn (pilot rep), a cabin crew rep.
+
+## Reports
+
+74 reports over the summer programme. Late Edinburgh finishes first, standby called late second, positioning days third. A notice goes out in November with the themes.
+
+## Standby called late
+
+Several reports from people called in the last hour of a home standby window for an evening duty. Legal. Moira will ask controllers to look at when the standby started as well as whether the window's still open.
+
+## Positioning
+
+Ben raised the 553 from Manchester again. A crew member reporting for it at 08:15 and then operating an afternoon rotation from Aberdeen runs up against the FDP limit before they've flown anything. Group noted the desk knows this and the search shows it.
+
+## Action
+
+Anna to look at the last London City return from Edinburgh for NW26-A. Done: moved 25 minutes earlier.
+
+=== Training review board 2026-10.md
+# Training Review Board: 24 September 2026
+
+Present: Ruth Ogilvie (chair), Alasdair Moir, Sheena Laidlaw, Helen Fairbairn, Karen Whyte.
+
+## 1. Check results
+
+No fails in the quarter. Two line checks with significant remarks. The board reminded LTCs that a suspension of a named qualification has to be written on the form with its code and date, or Training Records can't act on it.
+
+## 2. Imlach and Tait
+
+Ross Imlach's LCY-REF was flown on 21 September, and the suspension's lifted. Ewan Tait is on leave; no action until he's back.
+
+## 3. Steep approach differences
+
+88 commanders and co-pilots to go through by the end of January. Device availability's the constraint. Karen will keep the list.
+
+## 4. Supervised sectors
+
+Sheena has taken over as LTC lead at Edinburgh and asks for a line in the roster for supervised sectors, as it's currently done by asking Anna nicely. Ruth agreed.
+
+## 5. Informal restrictions
+
+Helen asked what happens when an LTC or the Chief Pilot tells someone to stay off an aerodrome without a form. Ruth said it stands from the moment it's said, the same as a form, but it should be followed up on paper. Karen pointed out that until then nothing reaches the matrix. No further action.
+
+=== Crew planning call transcript 2026-10-13.md
+# Crew planning weekly: auto-transcript, 13 October 2026
+
+Otter-style transcript, not checked. Speakers as detected.
+
+## 00:00
+
+Anna Kerr: OK so are we, can everyone hear me, yeah OK. So first thing is half term's behind us, um, sickness was a bit up on the ATR but nothing, nothing dramatic. Moira do you want to go first or
+
+Moira Dunbar: Yeah um just to say the October standby numbers are coming, I'll send them to David. The thing that keeps coming up is people not being where the board says.
+
+## 04:20
+
+Gregor Sim: So the, the thing I wanted to raise was Manchester. Like if I've got an open rotation at Aberdeen in the afternoon the Manchester standby looks fine on the board and then you do the search and it's, you know, you're over. So it's just, can we not, I don't know, can we not have that on the board somehow.
+
+Anna Kerr: I mean the search does it though doesn't it.
+
+Gregor Sim: The search does it, yeah, but you've already rung him by then.
+
+## 09:45
+
+Anna Kerr: Right, Prestwick. Jas says EC goes in on the second and EE's already there. So that's us without two SRs for a week and a half. I've got some Dublins moving to the LR. Um, Beth's OK with that.
+
+Moira Dunbar: And they come back different.
+
+Anna Kerr: They come back different, yeah. So I need the list of who's done the differences before I can roster them on City again. Karen's sending it Friday.
+
+## 15:10
+
+Moira Dunbar: Anything else. No. OK. Thanks all.
+
+=== Crew planning call transcript 2026-10-27.md
+# Crew planning weekly: auto-transcript, 27 October 2026
+
+Otter-style transcript, not checked. Speakers as detected.
+
+## 00:00
+
+Anna Kerr: Morning. Um, so Christmas bids are in, I've sent Moira the first look, it's Aberdeen New Year as ever. Next one.
+
+## 03:30
+
+Gregor Sim: Is there any news on a Belfast standby for the summer because I had the Conor conversation again.
+
+Moira Dunbar: It's on the list. It's, it's on David's list.
+
+## 06:15
+
+Laura Petrie: Um I just wanted to say we had a really good one last week where, um, one of the Edinburgh captains basically texted the desk the night before saying I'm around if you need me, and that made the whole thing about ten minutes. So if people want to do that, you know, it's not required.
+
+Moira Dunbar: We can't ask them to but yeah, it does help.
+
+## 09:50
+
+Anna Kerr: EC's back tomorrow, EE's back. I'm rebuilding this week and next. There's a few on the nineteenth and twentieth that I just won't get to before Friday so if anyone spots anything then shout.
+
+Gregor Sim: Is that the, what's the, SA-2.
+
+Anna Kerr: Yeah. So some people can't fly them into City until they've done the course.
+
+## 13:05
+
+Moira Dunbar: OK. Good. Thanks.
+
+=== Crew planning call transcript 2026-09-15.md
+# Crew planning weekly: auto-transcript, 15 September 2026
+
+Otter-style transcript, not checked. Speakers as detected.
+
+## 00:00
+
+Anna Kerr: Right, shall we. NW26-A goes out on Friday for the first period, and it's the, um, it's the first one with the new Edinburgh pattern. Sheena's asked for a bit of room for line checks so I've given her some.
+
+## 02:40
+
+Moira Dunbar: Can I ask about the reserve days? Because we had someone on reserve last week who got rung at, what, four hours' notice and quite rightly said no, that's not reserve, that's ten hours.
+
+Gregor Sim: That was me. Sorry. New system, it doesn't show the notice period, so.
+
+Moira Dunbar: Right, well, it's ten hours. So nobody on RES for today's problem.
+
+## 08:15
+
+Anna Kerr: And that's me. Anything else? No.
+
+=== Ops morning call notes 2026-10-26.md
+# Ops morning call: notes, 26 October
+
+Taken by Owen Rennie.
+
+## Yesterday
+
+Completion 99.1%. One cancellation (YF343, crosswind at Inverness). On time 71%.
+
+## Today
+
+- Apron stand 3 closed at City. Expect a remote stand on the 12:55.
+- G-FWEE and G-FWEC at Prestwick. Tails tight. No spare SR.
+- Line check on the 201 to 204 with Sheena Laidlaw.
+- Hotel changeover at the Royal Docks today.
+
+## Engineering
+
+G-FWAD cuffs arrive Thursday.
+
+=== Ops morning call notes 2026-10-30.md
+# Ops morning call: notes, 30 October
+
+Taken by Beth Anderson.
+
+## Yesterday
+
+Completion 100%. On time 78%. The Thursday slot move at City worked.
+
+## Today
+
+- Friday peak. 641 and 642 full, as they've been all month.
+- EC and EE back in service at SA-2. Notice CN-2026/111 out yesterday.
+- Ruth away at Prestwick from Monday, through Alasdair if needed.
+
+## Engineering
+
+G-FWEF into check at Prestwick, 4 November estimated.
+
+## Crew
+
+No sickness overnight. Sync went across at 05:00.
+
+=== Ops morning call notes 2026-11-02.md
+# Ops morning call: notes, 2 November
+
+Taken by Owen Rennie.
+
+## Weekend
+
+Completion 99.4%. Sunday YF461 40 late after the inbound. A medical on the 233, paramedics met it at Belfast, passenger fine.
+
+## Today
+
+- Busy afternoon out of Edinburgh. YF207 close to the end of hours on the apron works, watch it.
+- ATR 321 Sumburgh crosswind tomorrow looks marginal.
+- Football at Belfast on Tuesday: 641 at 97.
+
+## Crew
+
+Quiet. First officer on 461 tomorrow unwell, Laura watching it.
+
+=== Pilot rep meeting notes 2026-09-24.md
+# Pilot reps and management: notes, 24 September 2026
+
+Present: David Ross, Rachel Stewart, Moira Dunbar, Ben Quinn, Sinead Magee, Hamish Leask.
+
+## Second standby at Manchester
+
+Reps asked again. Moira: not this programme. Standby numbers are looked at each spring.
+
+## Contacting crew on rest
+
+Reps reminded management that Part A 7.10 says people can be rung between 07:00 and 21:00 to bring a duty forward but aren't obliged to answer. Moira agreed it should stay a favour and said the desk knows that.
+
+## Car park at T3
+
+Rachel to chase.
+
+## Next meeting
+
+January, date to follow.
+

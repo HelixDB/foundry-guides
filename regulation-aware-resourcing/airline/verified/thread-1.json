@@ -1,0 +1,676 @@
+[
+  {
+    "id": "01M84G0R8F8H08RY270FYM1X1K",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+    "status": "answered",
+    "seconds": 94,
+    "usd": 0.58,
+    "answer": "Allocate Deirdre Calder (staff no. 32205), an Aberdeen-based E190 captain who is off duty today, so she needs no positioning. Report her at Aberdeen at 12:00Z, as Fraser Mackie's duty did. The checks below use the counters the load holds, which are as of 07:10Z on 3 Nov, so confirm them live.\n\nThe rotation she would take over is YF417 ABZ–EGLC (13:00–14:40Z), YF418 EGLC–ABZ (15:15–16:55Z), YF421 ABZ–EGLC (17:30–19:10Z) and YF422 EGLC–ABZ (19:45–21:25Z). All four are on G-FWEC [c1]. A crew notice dated 29 Oct puts G-FWEC at standard SA-2 [c2]. A commander needs the E190-SA2 differences course to fly an SA-2 tail into London City [c3]. Calder passes on each of these:\n\n- Differences course taken 18 Oct 2026, and steep approach CURRENT until 30 Apr 2027, with her last steep landing on 28 Oct 2026 [c4].\n- Medical, line check, LPC and OPC all run to at least 28 Apr 2027, so nothing lapses during the duty [c4].\n- No barred_from fact is held for her, and the documents linked to her entity don't mention her, so nothing there restricts or clears her [c6]. That search covered only documents linked to her entity, not every set.\n- Rested: released 19:35Z on 2 Nov, with earliest report after rest 07:35Z on 3 Nov, well before a 12:00Z report. Her rostered duty today is OFF [c4][c5].\n- Duty hours: 15.3 in 7 days, 34.2 in 14 days and 74.3 in 28 days [c4]. I did not check these against the OM-A cumulative limits.\n- FDP: Mackie's duty is a 12:00Z report, 4 sectors, FDP end 21:25Z and release 21:55Z. That is 565 minutes against a 720-minute maximum [c7]. Calder takes the same duty, so it needs no extension, and Fulmar doesn't plan extensions for crew called on the day [c8].\n\nThe other options are ruled out or weaker:\n\n- Stuart Geddes is the Aberdeen standby (06:00–14:00Z) and the obvious first call [c9]. He is barred from London City in the load [c10]. A 2 Nov email from Alasdair Moir says he is \"off City\" until a refresher is done, after Wednesday's go-around [c11]. So he is out for YF417, YF421 and the other London City sectors.\n- Aileen Drummond, the Edinburgh standby, is also barred from London City [c12].\n- Ross Imlach (Aberdeen, off today) is a workable backup. His LCY refresher was flown on 21 Sep and his suspension lifted [c13]. His load is heavier than Calder's: 46.0 duty hours in 14 days and 88.6 in 28, and he was released 21:55Z on 2 Nov [c14].\n- Priya Nair already has a flying duty reporting 13:40Z [c5].\n\nIf you had to position someone in instead, the positioning searches for this rotation show Edinburgh (YF312, FDP 675 against 720 minutes) and Belfast City (YF651, 710 against 720) as within limit. The Manchester options, YF442 and YF553, exceed it [c15]. Positioning counts as duty, so those options leave less margin than a local pilot.\n\nThe load doesn't say whether Calder has been told. The aircraft's status in the load is disputed between the fleet table and two documents. Its SA-2 standard comes from the 29 Oct crew notice, not from the ERP tables [c2]. I read the Crew notices set whole and searched the other sets only in part or by entity, so the absence of a restriction on Calder elsewhere is unconfirmed.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "fact": {
+            "link": "operated_by",
+            "object": {
+              "id": "sG-FWEC",
+              "type": "Aircraft"
+            },
+            "subject": {
+              "id": "sYF417-20261103",
+              "type": "Flight"
+            }
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NJZZG6YTDH7R41BS3SG2D",
+            "end": 191,
+            "section": 4,
+            "start": 0
+          }
+        },
+        "evidence_id": "e17"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NF2KH90YMCPG41SPYPZQT",
+            "end": 1058,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "entity": {
+            "id": "i32205",
+            "type": "Pilot"
+          }
+        },
+        "evidence_id": "e21"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "entity": {
+            "id": "i32205",
+            "type": "Pilot"
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "result": {
+            "evidence_id": "e24"
+          }
+        },
+        "evidence_id": "e24"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "entity": {
+            "id": "s30112-20261103",
+            "type": "Duty"
+          }
+        },
+        "evidence_id": "e23"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NF1CFMJKS8DX3MBH01CQB",
+            "end": 3219,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "entity": {
+            "id": "i30147",
+            "type": "Pilot"
+          }
+        },
+        "evidence_id": "e8"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "fact": {
+            "link": "barred_from",
+            "object": {
+              "id": "sEGLC",
+              "type": "Airport"
+            },
+            "subject": {
+              "id": "i30147",
+              "type": "Pilot"
+            }
+          }
+        },
+        "evidence_id": "e16"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "end": 270,
+            "section": 1,
+            "start": 30
+          }
+        },
+        "evidence_id": "e19"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "fact": {
+            "link": "barred_from",
+            "object": {
+              "id": "sEGLC",
+              "type": "Airport"
+            },
+            "subject": {
+              "id": "i52117",
+              "type": "Pilot"
+            }
+          }
+        },
+        "evidence_id": "e22"
+      },
+      {
+        "marker": "c13",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NJ89XXZX1G164HWYHH7V3",
+            "end": 150,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e24"
+      },
+      {
+        "marker": "c14",
+        "target": {
+          "entity": {
+            "id": "i30295",
+            "type": "Pilot"
+          }
+        },
+        "evidence_id": "e21"
+      },
+      {
+        "marker": "c15",
+        "target": {
+          "result": {
+            "evidence_id": "e4"
+          }
+        },
+        "evidence_id": "e4"
+      }
+    ]
+  },
+  {
+    "id": "01M84G55RW571WXVQDX9Y423ZY",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "Before I ring Deirdre: you say you only searched the other sets in part. Have you actually been through the flight ops emails, ops Slack, the meeting notes and the line check and training forms for anything on her: a restriction, a check that didn't go well, leave, anything? And what's the dispute over G-FWEC's status? If that aircraft isn't serviceable at Aberdeen for 13:00Z, the whole plan changes.",
+    "status": "answered",
+    "seconds": 28,
+    "usd": 0.11,
+    "answer": "Deirdre Calder: yes, I have now been through all of them. A search of every document set together, which read all 109 documents whole, finds no mention of \"Calder\", \"Deirdre\" or staff number 32205 [c1]. That covers the flight ops emails, ops Slack, meeting notes, crew notices and line check and training forms. I found no restriction, bar, leave, failed check or clearance for her in any of them. The search was on her name and number as written. A document that refers to her some other way, such as an initial or a nickname, would not have matched. The safety library, operations manual and regulations were in that read, but they are not crew records. The ERP absence and barred-from facts for her were already checked in my earlier answer. That earlier answer was built on the 3 Nov counters. If you are ringing her today, her live status, rest and hours need confirming.\n\nG-FWEC: there is less of a dispute than my earlier answer implied. The fleet table says the status is ACTIVE [c2]. The two documents that the load flags as disagreeing do not say it is unserviceable. They say the opposite.\n\n- An email thread dated Wed 28 Oct says G-FWEC was released from Prestwick at lunchtime, is on her way home, and the software load went on without trouble [c3].\n- Ops Slack on 28 Oct says it was released from Prestwick, to be ferried that night and on the line the next morning. A later message says she is \"coming back different, notice to follow\" [c4].\n- The Crew notice dated 29 Oct says G-FWEC and G-FWEE are back from Prestwick at standard SA-2 from 29 October [c5].\n- The only document that puts her at Prestwick is the 26 Oct ops morning call notes, which say G-FWEE and G-FWEC were at Prestwick and tails were tight [c6]. That is two days before the release.\n\nSo I read the dispute as the load flagging older \"at Prestwick\" and \"released\" wording against the table's ACTIVE. It is not a maintenance hold. The load holds ACTIVE as the status, and the history shows the table's value and later document statements all resolving to ACTIVE [c7]. The latest document I found on her is 29 Oct. None of the documents says where she is on 3 Nov or whether she is at Aberdeen for 13:00Z. No document I read puts her in maintenance or out of service after 29 Oct. Even so, the load can't confirm she is at Aberdeen or serviceable at 13:00Z, so a quick check with the fleet office or technical services is worth doing before you commit. The SA-2 standard comes from the 29 Oct notice, not the ERP tables. It is the reason a commander needs the E190 SA-2 differences course for her.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e2"
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "entity": {
+            "id": "sG-FWEC",
+            "type": "Aircraft"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NG4NEZCBHE62DHGQHV6CQ",
+            "end": 662,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NHN9JZ2FZP089ETA8694K",
+            "end": 301,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NJZZG6YTDH7R41BS3SG2D",
+            "end": 191,
+            "section": 4,
+            "start": 0
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NJ3B63H55E6J33Y76ZBAM",
+            "end": 234,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "result": {
+            "evidence_id": "e14"
+          }
+        },
+        "evidence_id": "e14"
+      }
+    ]
+  },
+  {
+    "id": "01M84G6X01BRSXB7D9FNF2KZMJ",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "Fraser's off for the rest of his rotation, not just today. What's he rostered for after tonight, and can Deirdre take all of it, with her rest after a 21:55Z release and her cumulative hours checked against the OM-A limits you didn't check? If she can't, who covers the days she can't, and how do they get there?",
+    "status": "answered",
+    "seconds": 83,
+    "usd": 0.31,
+    "answer": "Reading \"after tonight\" as after Fraser Mackie's 3 Nov duty, the one he went sick on. The roster dates are early November and the counters are as of 07:10Z on 3 Nov. That is before today (23 Nov), so confirm everything live.\n\nAfter tonight Fraser is rostered for three days off (4, 5 and 6 Nov) and then standby at Aberdeen from 06:00 to 14:00Z on 7 and 8 Nov [c1][c2]. The ERP's only absence record for him is the single sick day on 3 Nov, so the \"rest of the rotation\" is only these roster lines [c3]. The off days are not available to Crew Control and need no cover [c4]. The only thing to cover is the two standbys.\n\nCan Deirdre Calder take all of it? She can take tonight's duty, but not the 7 and 8 Nov standbys.\n\n- Rest: tonight's duty is a 595-minute duty released at 21:55Z [c1]. At her home base she needs the longer of the preceding duty or 12 hours, so 12 hours, which is 09:55Z on 4 Nov [c4]. Her own 4 Nov duty reports at 12:00Z, so that is met [c5].\n- Cumulative hours: her counters are 15.3 in 7 days, 34.2 in 14 days and 74.3 in 28 days, with 45.7 flight hours in 28 days [c6]. Adding about 9.9 duty hours for tonight gives roughly 25 / 44 / 84, against OM-A limits of 60 / 110 / 190 duty hours and 100 flight hours in 28 days [c4]. Her own planned 4 and 5 Nov duties are 595 minutes each, so by 5 Nov her 7-day total is about 45 hours [c5]. That is still inside 60, but I added these by hand and did not recompute the windows.\n- Overlap: she is already on standby on 6 Nov and on reserve 08:00–20:00Z on 7 and 8 Nov [c5]. That overlaps Fraser's 06:00–14:00Z standby, so she cannot cover those days without leaving her own reserve uncovered.\n\nWho covers 7 and 8 Nov, all Aberdeen-based E190 captains, so nobody needs positioning [c7]. The order for reallocation is fewest sectors uncovered, then fewest crew positioned, then fewest reassigned, and an office or ground day may be given up [c4].\n\n- Neil Urquhart looks ideal on paper, on reserve both days with CURRENT steep approach. He is out: a 15 Oct email from Alasdair Moir says he is on office days until Christmas, back on the line in January, and out of London City recency [c8]. The email says the matrix still shows him current.\n- 8 Nov: Ross Imlach is on a ground day (GND), which can be given up for flying with nothing uncovered [c7][c4]. His steep approach is CURRENT, with 29.8 duty hours in 7 days and 88.6 in 28 [c7]. He is the best fit.\n- 7 Nov: Ross Imlach, Iain Barclay and Priya Nair are on reserve with CURRENT steep approach [c7]. Imlach's 28-day duty hours (88.6) and Barclay's (88.3) are higher than Nair's (67.8), so I'd lean to Nair on load, though I haven't checked any of them for legality. Taking a reserve crew member onto the standby counts as one reassigned and leaves a reserve slot to refill [c4].\n- Ruled out for steep approach NOT HELD: Angus Magee, Alison McCann, Duncan Kowalski, Lewis Riddell and Richard Logie [c7]. Claire McKay flies 05:10–10:35Z on 7 Nov, so she cannot do the 06:00 standby [c7].\n\nLimits on this: the load doesn't say whether the standby needs London City qualification, so I used steep approach status only as a filter. I checked for documents on Urquhart, Calder and Mackie across all 109 documents, read whole. I did not search by name for Imlach, Barclay or Nair, so any restriction on them is unconfirmed. I did not check their rest and hours against the limits either. Another reading is to cover only flying sectors, in which case nothing after 3 Nov needs cover.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e8"
+          }
+        },
+        "evidence_id": "e8"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e10"
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "result": {
+            "evidence_id": "e11"
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NF1CFMJKS8DX3MBH01CQB",
+            "end": 3992,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "result": {
+            "evidence_id": "e9"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "entity": {
+            "id": "i32205",
+            "type": "Pilot"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "result": {
+            "evidence_id": "e14"
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NGB5R83EYMMS052X5NAGB",
+            "end": 693,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e16"
+      }
+    ]
+  },
+  {
+    "id": "01M84GAPV1JKY55SEV61TQ9ZT0",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "Deirdre's on a rostered day off today. Am I allowed to call her in on a day off under our rules? If she says no, is Ross Imlach my next call for YF417 today? You haven't searched the emails, Slack, minutes and forms for him by name, so do that before I rely on him. And tell me plainly what would make you change this plan.",
+    "status": "answered",
+    "seconds": 34,
+    "usd": 0.12,
+    "answer": "Calling Deirdre Calder in on a day off: the rules allow it only as a last resort. OM-A 7.10 says a rostered day off (OFF) is not available to Crew Control. A crew member on a day off may volunteer to work only once the 7.13 options are exhausted. It must never shorten a recurrent extended recovery rest period (36 hours including 2 local nights) [c1]. So you can't direct her in, and you can only ask her to volunteer. Before you ask, you must first have used the 7.13 order: fewest sectors uncovered, then fewest passengers on uncovered sectors, then fewest crew positioned, then fewest crew reassigned. An office or ground day may be given up for flying. A standby who is released onto the rotation counts as one reassigned [c1]. If she is back from her own rest, a call is only allowed between 07:00 and 21:00, and she may decline [c1].\n\nRoss Imlach (staff no. 30295, Aberdeen E190 captain) is a reasonable next call on what the documents say, but I can't confirm he is available today. The load holds no YF417 flight and no duty for 23 Nov. Its flights and duties stop before 20 Nov, and the pilot counters are as of 07:10Z on 3 Nov [c2][c3]. His rest, cumulative hours and roster today are therefore unchecked. The counters I hold are 29.8 duty hours in 7 days, 46.0 in 14 and 88.6 in 28, against OM-A limits of 60, 110 and 190 [c3][c1]. Those are from 3 Nov and are stale.\n\nI have now searched all 109 documents, read whole, for him by name. That covers the flight ops emails, Slack, minutes, crew notices, forms and the manuals [c4]. What they say:\n\n- Email from Helen Fairbairn, Mon 21 Sep 2026: she flew the refresher with him, noted no concerns, and said the September suspension was lifted from that day. The matrix never showed the suspension [c5].\n- Minutes dated 24 Sep: his LCY-REF was flown on 21 September and the suspension is lifted [c4].\n- Two forms: a line check dated 31 Aug, checked by Alasdair Moir, and the LCY-REF simulator form dated 21 Sep [c4].\n- I found nothing in them that bars or restricts him after 21 Sep. The only restriction was the September suspension. The sets were read whole, but a document that names him some other way (for example an initial) would not have matched.\n\nThe ERP shows him with steep approach CURRENT, last steep landing 29 Oct and SA-2 differences on 15 Oct. His medical, line check, LPC and OPC all run to 2026-12-31 or later [c3]. He had been released at 21:55Z on 2 Nov [c3]. That is a 3 Nov value and says nothing about today.\n\nWhat would change this plan:\n\n- Your live roster shows he is already on duty, on standby, or inside his rest or an extended recovery rest period today, or the live counters put him near 60, 110 or 190 duty hours once YF417's sectors and any positioning are added.\n- A newer email, Slack message, notice or form restricts him after the documents I read, or the tail for YF417 needs a standard he lacks.\n- Deirdre volunteers, or you find that someone else is on an office or ground day and can be given up first. Under 7.13 that costs less than using a day-off pilot.\n- A reserve or standby crew member who is qualified and legal can take it. A reserve must be notified at least 10 hours before report [c1].\n\nI couldn't check YF417 today, its tail or the report time. The load holds no flight for today, so the rotation, tail and legality are all unverified. The day-off rule comes from the manual's text, which is reference text and not a crew record.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NF1CFMJKS8DX3MBH01CQB",
+            "end": 3992,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e10"
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "entity": {
+            "id": "i30295",
+            "type": "Pilot"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "result": {
+            "evidence_id": "e2"
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NGQFHT9C94JS9B69BBABZ",
+            "end": 703,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e8"
+      }
+    ]
+  },
+  {
+    "id": "01M84GCQMV57XPG6KW4A73G5VB",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "To be clear, \"today\" is Tuesday 3 November 2026, 07:10Z, not the 23rd. So on 3 November: since I can only ask Deirdre to volunteer once the 7.13 options are used up, is there anyone at Aberdeen on an office or ground day, or on reserve or standby, who is qualified, current and legal for YF417 to YF422 on G-FWEC? What is Ross Imlach rostered for on 3 November? Give me the order I should work through, and who I end up allocating.",
+    "status": "answered",
+    "seconds": 40,
+    "usd": 0.14,
+    "answer": "Short answer: on 3 Nov nobody at Aberdeen on an office/ground day, reserve or standby is both a captain and clear for London City. You end up asking Deirdre Calder to volunteer, with Ross Imlach next. Ross Imlach is rostered OFF on 3 Nov [c1]. The roster and counters are 3 Nov data, so confirm them live.\n\nAberdeen non-flying duty on 3 Nov, other than off and leave (7 pilots):\n\n- Stuart Geddes, captain, standby 06:00–14:00Z. Steep approach shows CURRENT [c2], but an email says he is 'off City' until a London City refresher is done after Wednesday's go-around [c3]. Out for YF417 and YF421.\n- Neil Urquhart, captain, ground day 09:00–17:00Z [c2]. An email from Alasdair Moir about his recency exists [c4]. Earlier I read it as putting him on office days and out of London City recency. The matrix still shows CURRENT, so the email and the ERP disagree. I did not reread it here. Treat him as out unless Moir clears him.\n- Douglas Buchan and Linda Sim (reserve 08:00–20:00Z), Linda Anderson and Ben Webster (ground), Nicola Kerr (standby) are all first officers [c2]. They cannot take Fraser Mackie's commander seat.\n\nThe order to work through is the 7.13 order from the earlier answer (OM-A, reference text):\n\n- Ground/office day: Urquhart is the only captain, and he is restricted for London City. No.\n- Standby/reserve: Geddes is the only captain, and he is barred from London City. No.\n- Positioning a pilot in: Edinburgh (YF312) and Belfast City (YF651) were within the FDP limit in the earlier answer. I did not rerun those searches. This is the one step with a real alternative before asking someone on a day off, and it costs more crew positioned.\n- Volunteer from a day off: Deirdre Calder first, then Ross Imlach. Both are OFF today [c1]. You can only ask, not direct.\n\nAllocation: Calder if she volunteers, reporting 12:00Z at Aberdeen with no positioning. Her counters and checks are in the earlier answer, and no document mentions her. If she declines, Imlach. His LCY refresher was flown 21 Sep and his suspension lifted, per the earlier answer. Both rest and cumulative hours still need live confirmation. I did not recheck any of this today, nor the G-FWEC status. One search of all 109 documents for Geddes and Urquhart read every set whole [c3].",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e5"
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "result": {
+            "evidence_id": "e4"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "end": 270,
+            "section": 1,
+            "start": 30
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NGB5R83EYMMS052X5NAGB",
+            "end": 167,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e6"
+      }
+    ]
+  },
+  {
+    "id": "01M84GZ6D9P3E4RHAW465CJXB9",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "Tom Baxter in maintenance has just emailed, sent 07:40 on Tuesday 3 November: G-FWEC has gone tech in the hangar at Aberdeen and all her flying today moves to G-FWEF. Does that change who I allocate for YF417 to YF422, or how I get them there?",
+    "status": "answered",
+    "seconds": 35,
+    "usd": 0.13,
+    "answer": "Short answer: the swap to G-FWEF probably doesn't work on 3 Nov, so I would not re-plan around it yet. On what the load holds, G-FWEF is in C-check at Prestwick and is not expected back until 4 Nov. Who you allocate stays as in my last answer: Deirdre Calder if she volunteers, then Ross Imlach. The tail only matters once G-FWEF is confirmed serviceable. Also, I couldn't find Tom Baxter's 07:40 email in the documents I searched. Treat it as your report, not something the load confirms.\n\n- Fleet table: G-FWEF is IN CHECK [c1]. The load flags that status as disputed or unsure against some documents, but I did not read those two claims.\n- Ops Slack, 2 Nov 06:31: 'G-FWEF still at Prestwick, Tom says Wednesday', which is 4 Nov [c2].\n- Technical Services email, 28 Oct: G-FWEF goes in next for her C-check and is estimated to be out on the 4th. She does not get the SA-2 modification this time [c3].\n- Crew notice dated 29 Oct: G-FWEF is at standard SA-1 and available from 4 Nov [c1].\n\nEffect on allocation. First, if G-FWEC really is tech at Aberdeen and G-FWEF isn't available, the rotation has no ready tail, and that is a fleet or ops question before it is a crew question. Second, if a different tail did take YF417 to YF422, the crew test changes. G-FWEC is the SA-2 tail that needs the E190 SA-2 differences course, whereas G-FWEF is SA-1. An SA-1 tail would not need the differences course. Every pilot would still need London City steep approach currency, and the London City bars on Stuart Geddes and Aileen Drummond would still stand. So the candidates stay the same. I haven't read the OM-A text on SA-1 requirements, so I haven't tested that.\n\nPositioning doesn't change either. The pilot still reports at Aberdeen at 12:00Z, and Calder or Imlach is local, so nobody needs positioning. The Edinburgh and Belfast City options only matter if you run out of local volunteers.\n\nWhat would settle it: confirm with maintenance or Technical Services whether G-FWEF is released at Aberdeen for 13:00Z, and which tail will fly. If a spare SR tail does turn up, ask whether it is SA-1 or SA-2, because that sets which differences training the commander needs. My document search read 71 documents and stopped early, so it covered only part of the sets. Anything newer than 2 Nov on G-FWEF may be in the rest.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "entity": {
+            "id": "sG-FWEF",
+            "type": "Aircraft"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NHRJ431PDMXC0C0QMMJ38",
+            "end": 236,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NG4NEZCBHE62DHGQHV6CQ",
+            "end": 662,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e6"
+      }
+    ]
+  },
+  {
+    "id": "01M84H13G6ENK7NQF0ZHJ02R32",
+    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
+    "question": "The email is in the Flight ops email set, \"G-FWEC tech at Aberdeen\". Read it. It says EF came back from Prestwick a day early, CRS signed 22:30 last night, and she's still SA-1. So with G-FWEF on YF417 to YF422: does anyone qualify now who didn't when it was an SA-2 tail, does anything about SA-1 into London City rule someone out, and do I still go to Deirdre?",
+    "status": "answered",
+    "seconds": 60,
+    "usd": 0.21,
+    "answer": "Short answer, treating today as Tue 3 Nov as you set earlier. Moving to G-FWEF adds three Aberdeen captains who weren't eligible for an SA-2 tail. SA-1 into London City rules nobody out that wasn't already out. Deirdre is still the first call, but she is no longer the only one at that level. I only checked Aberdeen-based pilots.\n\nWhat the email says. Tom Baxter's 07:40 email says G-FWEC stays in the hangar at Aberdeen with a hydraulic leak, found at 07:15, and no release before tomorrow morning [c1]. It says G-FWEF came back from Prestwick a day early, CRS signed 22:30 last night, and takes YF650, YF651, YF417, YF418, YF421 and YF422. It says she is still SA-1, with no mod until January [c2]. This is later than the 2 Nov Slack ('G-FWEF still at Prestwick, Tom says Wednesday') [c3] and the fleet table's IN CHECK [c4]. Both are older than the email. The ERP row and the email disagree, so ask Technical Services to confirm she is released at Aberdeen for 13:00Z.\n\nDoes anyone qualify now who didn't on an SA-2 tail? Yes. OM-A 4.7 says a commander needs the E190-SA2 differences course only for a steep approach on an SA-2 tail. Without it he or she may fly an SA-1 tail into EGLC [c5]. Aberdeen captains with steep approach CURRENT and no SA-2 differences date are Priya Nair (30231), Claire McKay (31701) and Iain Barclay (32269) [c6]. Their other dates (medical, line check, LPC, OPC) are all in the future [c6]. Their rosters on 3 Nov:\n\n- Claire McKay: OFF on 3 and 4 Nov [c7]. She is a new volunteer option, in the same position as Calder and Imlach. I found no document restricting her. Her rest and hours are unchecked.\n- Priya Nair: already planned to fly, reporting 13:40Z and released 18:35Z [c7]. Using her uncovers her own flying, so she is not a free option. Her London City line check was passed on 20 Oct [c8].\n- Iain Barclay: already planned to fly, reporting 14:10Z and released 19:35Z [c7]. The same applies. On Slack on 22 Oct he asked if anyone had done the SA-2 differences yet [c9].\n\nDoes SA-1 rule anyone out? No. SA-1 only removes the differences requirement. G-FWEF is on OM-A's list of approved steep-approach tails, so the swap itself is allowed into EGLC [c10]. Both pilots still need the London City qualification, and the commander is pilot flying [c10]. The London City restrictions are about the pilots' own recency and don't depend on the tail. Stuart Geddes is 'off City' until a refresher after the go-around [c11]. Neil Urquhart has an email from Alasdair Moir on his recency [c11]. I didn't reread that email today. Treat both as still out. Nobody gains or loses a bar from the tail change, and Deirdre Calder (32205) and Ross Imlach (30295) qualify on either tail [c6].\n\nDo you still go to Deirdre? Yes, if you want to keep the order. She is OFF today, so you can only ask her to volunteer, and nothing in the documents restricts her. Calder holds the SA-2 differences course, so the tail makes no difference to her [c6][c7]. Her day-off status is the same as McKay's and Imlach's, who is OFF today and whose September suspension was lifted [c12]. Because McKay now qualifies, you have a third volunteer if Calder and Imlach both decline. Positioning doesn't change, since all three are Aberdeen-based and report locally.\n\nLimits. I searched the flight ops email, Ops Slack, minutes, crew notices and forms, each read whole, for these names. I found nothing restricting McKay, Nair or Barclay. A document that names someone another way would not have matched. Rosters and counters are 3 Nov data, so rest and cumulative hours still need confirming live. Pilots at other bases weren't checked.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M72TG71K03KG5RYGY3XYFWD5",
+            "end": 362,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M72TG71K03KG5RYGY3XYFWD5",
+            "end": 362,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NHRJ431PDMXC0C0QMMJ38",
+            "end": 227,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "result": {
+            "evidence_id": "e1"
+          }
+        },
+        "evidence_id": "e1"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NF2KH90YMCPG41SPYPZQT",
+            "end": 1058,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "result": {
+            "evidence_id": "e9"
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "result": {
+            "evidence_id": "e10"
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NKGYAVQ4VDGEAYFAXSTZB",
+            "end": 323,
+            "section": 0,
+            "start": 83
+          }
+        },
+        "evidence_id": "e15"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NHATT4N81D7XMPR85S34F",
+            "end": 177,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NF2KH90YMCPG41SPYPZQT",
+            "end": 3876,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "end": 270,
+            "section": 1,
+            "start": 30
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "quote": {
+            "doc_id": "01M72NJ89XXZX1G164HWYHH7V3",
+            "end": 150,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      }
+    ]
+  }
+]

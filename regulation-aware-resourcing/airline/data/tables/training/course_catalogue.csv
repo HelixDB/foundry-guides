@@ -1,0 +1,17 @@
+course_code,title,validity_months,applies_to,om_reference
+OPC,Operator proficiency check,6,All flight crew,ORO.FC.230(b); OM-A 5.4
+LPC,Licence proficiency check,12,All flight crew,OM-A 5.4
+LC,Line check,12,All flight crew,ORO.FC.230(c); OM-A 5.4
+SEP,Emergency and safety equipment,12,All flight crew,ORO.FC.230(d); OM-A 5.4
+CRM,Modular crew resource management,12,All flight crew,ORO.FC.230(e); OM-A 5.4
+DG,Dangerous goods,24,All flight crew,OM-A 5.4
+FAT,Fatigue management,24,All flight crew and crew control,ORO.FTL.250; OM-A 7.15
+WIN,Winter operations ground school,12,All flight crew,OM-A 5.4
+LCY-INI,London City initial qualification,12,E190 flight crew,OM-C EGLC 3
+LCY-REF,London City annual refresher (FSTD),12,E190 flight crew,OM-C EGLC 3
+LCY-SUP,London City supervised sector with a Line Training Captain,0,E190 flight crew,OM-C EGLC 3
+E190-SA2,E190 steep approach standard SA-2 differences,0,E190 commanders,OM-B 4.7
+CMD,Operator's command course,0,Upgrading co-pilots,ORO.FC.105(b)(3); OM-A 5.3
+LTC,Line Training Captain course,36,Selected commanders,OM-A 5.6
+TRI,Type rating instructor refresher,36,Selected commanders,OM-A 5.6
+CAT-B,Category B aerodrome self-briefing,12,Commanders,AMC1 ORO.FC.105(b)(2);(c); OM-A 5.5
