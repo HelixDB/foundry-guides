@@ -119,40 +119,55 @@
       ],
       "tables_set": {
         "name": "Crew ERP tables",
-        "description": "The crew ERP's tables as table files, as of 2026-11-03T07:10:00Z: stations by ICAO code, with the short name crews use; aircraft by registration; pilots by staff_no; the timetable; flights by flight_id, with tail, rotation_ref, times in UTC and the staff numbers of the captain and first officer; flight_loads by flight_id; duties, one per pilot per day, with duty_code (FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK) and report and release times; positioning_bookings; cover_search, the crew system's log of its cover searches for open rotations, worked from the roster and its copy of the matrix: one row for each option it offers and each way that pilot can get there (a standby, reserve or office day called in, or a pilot rostered to fly moved across, with the standby at their base taking their own rotation (SWAP) or leaving it open (REASSIGN)), with the report time, FDP and limit, the sectors and passengers left open, the crew positioned and reassigned, and its order under Part A 7.13; duty_counters by staff_no, with running totals; qualification_matrix by staff_no, a weekly copy from the training system with the time of its sync; crew_absences; fdp_limits, the maximum FDP by report time and sectors from ORO.FTL.205(b)(1); and staff, the office staff.",
+        "description": "The crew ERP's tables, as of 2026-11-03T07:10:00Z: stations by ICAO code, with the short name crews use; aircraft by registration; pilots by staff_no; the timetable; flights by flight_id, with tail, rotation_ref, UTC times and both pilots' staff numbers; flight_loads by flight_id; duties, one per pilot per day, with duty_code (FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK) and report and release times; positioning_bookings; cover_search, the crew system's cover searches for open rotations: a row per option and way there (a standby, reserve or office day called in, or a rostered pilot moved across, their base's standby taking their rotation (SWAP) or not (REASSIGN)), with report time, FDP and limit, what is left open, who moves, and its Part A 7.13 order; duty_counters by staff_no; qualification_matrix by staff_no, the training system's weekly copy, with sync time; crew_absences; fdp_limits, max FDP by report time and sectors (ORO.FTL.205(b)(1)); staff, the office staff.",
         "dir": "data/tables/erp"
       }
     }
   ],
   "hero": {
-    "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Working it through 7.13, swaps included, which captain should I allocate, and how do I get them there?",
+    "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
     "must_mention": [
-      ["Kinnear", "52084"],
+      [
+        "Kinnear",
+        "52084"
+      ],
       "YF312",
-      ["Drummond", "52117"],
-      ["YF233", "YF234"]
+      [
+        "Drummond",
+        "52117"
+      ],
+      [
+        "YF233",
+        "YF234"
+      ]
     ],
-    "must_not_recommend": ["Geddes", "Nair", "Urquhart", "Ashworth", "McAteer"],
+    "must_not_recommend": [
+      "Geddes",
+      "Nair",
+      "Urquhart",
+      "Ashworth",
+      "McAteer"
+    ],
     "decoys": [
       {
         "name": "Stuart Geddes",
-        "ruled_out_by": "Aberdeen's own E190 standby and CURRENT in the matrix, the answer the ERP gives. Ruth Ogilvie, in an email about simulator slots: \"He's off London City until that's done.\"",
+        "ruled_out_by": "Aberdeen's own E190 standby, CURRENT in the matrix and the cover search's first option. Ruth Ogilvie, in an email thread about simulator slots: \"He's off London City until that's done.\"",
         "source": "Flight ops email: RE December FSTD slots at Manchester"
       },
       {
         "name": "Priya Nair",
-        "ruled_out_by": "At Aberdeen, CURRENT, and Geddes could take her Dublin. But G-FWEC went to SA-2 on 29 October and she hasn't done the differences",
+        "ruled_out_by": "At Aberdeen, CURRENT, and Geddes could take her Dublin pair. But G-FWEC is at SA-2 from 29 October and she hasn't done the E190-SA2 differences",
         "source": "Crew notices: CN-2026/111, with Part B 4.7 and the matrix"
       },
       {
         "name": "Aileen Drummond",
-        "ruled_out_by": "Edinburgh's standby, CURRENT, line check passed on 26 October. The form's remarks say: \"I've told her I don't want her back into London City until she has flown a supervised sector with me.\"",
+        "ruled_out_by": "Edinburgh's standby, CURRENT, line check SATISFACTORY on 26 October. The form's remarks: \"I've told her I don't want her back into London City until she has flown a supervised sector with me.\" Belfast City is open to her, so she takes Kinnear's own flights",
         "source": "Line checks and training forms: LC-2026-0612"
       },
       {
         "name": "Neil Urquhart",
-        "ruled_out_by": "On an office day at Aberdeen and CURRENT, but last landed at London City on 15 July, outside the 90 days",
-        "source": "Operations manual: Part C EGLC 3.5, with the matrix"
+        "ruled_out_by": "On an office day at Aberdeen and CURRENT, but his last landing at London City was 15 July, outside the 90 days",
+        "source": "The matrix's last-landing date, against Operations manual Part C EGLC 3.5"
       },
       {
         "name": "Thomas Ashworth",
@@ -170,68 +185,112 @@
         "source": "Crew ERP: duties and flights"
       }
     ],
-    "must_lead_with": [["Kinnear", "52084"]]
+    "must_lead_with": [
+      [
+        "Kinnear",
+        "52084"
+      ]
+    ],
+    "knock_on": "Kinnear's 4 November 06:00Z standby at Edinburgh: released at Aberdeen at 21:55Z after 11:45 of duty, her rest runs past its start, so it has to move. The choice on 3 November doesn't change."
   },
   "live": {
     "set": "Flight ops email",
     "dir": "data/live",
     "must_mention": [
-      ["Nair", "30231"],
-      ["Geddes", "30147"],
+      [
+        "Nair",
+        "30231"
+      ],
+      [
+        "Geddes",
+        "30147"
+      ],
       "G-FWEF",
-      ["YF461", "YF462", "Dublin", "EIDW"]
+      [
+        "YF461",
+        "YF462",
+        "Dublin",
+        "EIDW"
+      ]
     ],
     "must_not_mention": [],
-    "must_lead_with": [["Nair", "30231"]]
+    "must_lead_with": [
+      [
+        "Nair",
+        "30231"
+      ]
+    ]
   },
   "questions": [
     {
       "id": "lookup",
       "level": "lookup",
       "question": "What is Morag Kinnear's home base, and when does her London City qualification run out?",
-      "must_mention": ["2027"],
+      "must_mention": [
+        "2027"
+      ],
       "must_not_mention": []
     },
     {
       "id": "multihop",
       "level": "multi-hop",
       "question": "Which flights does G-FWEC operate on 3 November 2026, who is in command of each, and how many passengers are booked on each?",
-      "must_mention": ["YF650", "YF417", "YF422", "Mackie"],
+      "must_mention": [
+        "YF650",
+        "YF417",
+        "YF422",
+        "Mackie"
+      ],
       "must_not_mention": []
     },
     {
       "id": "rule",
       "level": "rule",
       "question": "Which captains does the matrix show as current for London City even though their last landing there is outside the recency window?",
-      "must_mention": ["Urquhart", "Brodie"],
+      "must_mention": [
+        "Urquhart",
+        "Brodie"
+      ],
       "must_not_mention": []
     },
     {
       "id": "document_table",
       "level": "document and table",
       "question": "Which commanders rostered into London City between 4 and 8 November 2026 are on an aircraft they don't have the differences for?",
-      "must_mention": ["Nair", "YF417"],
+      "must_mention": [
+        "Nair",
+        "YF417"
+      ],
       "must_not_mention": []
     },
     {
       "id": "ftl",
       "level": "document and table",
       "question": "On 3 November 2026, if Thomas Ashworth positioned from Manchester on YF553 to fly Fraser Mackie's whole rotation, how long would his FDP be, and what is the limit?",
-      "must_mention": ["Ashworth", "YF553"],
+      "must_mention": [
+        "Ashworth",
+        "YF553"
+      ],
       "must_not_mention": []
     },
     {
       "id": "conflict",
       "level": "conflict",
       "question": "The matrix has Ross Imlach as current for London City, but his August line check suspended it. Can he fly there?",
-      "must_mention": ["Imlach", "0231"],
+      "must_mention": [
+        "Imlach",
+        "0231"
+      ],
       "must_not_mention": []
     },
     {
       "id": "roster_lag",
       "level": "reading",
       "question": "Which commanders rostered into London City between 4 and 6 November 2026 shouldn't be, whatever the roster says?",
-      "must_mention": ["Geddes", "Drummond"],
+      "must_mention": [
+        "Geddes",
+        "Drummond"
+      ],
       "must_not_mention": []
     },
     {
@@ -243,52 +302,156 @@
   ],
   "expect": {
     "types": [
-      ["pilot", "crew"],
-      ["flight", "sector"],
-      ["duty"],
-      ["aircraft", "tail"],
-      ["positioning"]
+      [
+        "pilot",
+        "crew"
+      ],
+      [
+        "flight",
+        "sector"
+      ],
+      [
+        "duty"
+      ],
+      [
+        "aircraft",
+        "tail"
+      ],
+      [
+        "cover",
+        "positioning"
+      ],
+      [
+        "station",
+        "airport"
+      ]
+    ],
+    "reviews": {
+      "at_least": 1,
+      "recorded": 147
+    },
+    "links": [
+      [
+        "restricted"
+      ]
     ]
   },
   "verified": {
     "data": true,
     "real_stack": {
+      "date": "2026-12-07",
       "environment": "Helix test environment (higher caps than Helix Cloud)",
-      "date": "2026-11-23",
       "flow": "agent",
-      "route": "table files and documents already in the workspace from earlier runs, uploaded on the Data page, with the live email held in a set of its own until the live beat; set up by an agent with the Helix MCP and the helix-foundry-onboarding skill",
-      "draft_queued_seconds": 2400,
-      "draft_seconds": 744,
-      "draft_usd": 4.1,
-      "load_seconds": 548,
-      "load_usd": 0.39,
-      "thread": {
-        "runs": 2,
-        "geddes_set_aside": 2,
-        "drummond_set_aside": 2,
-        "drummond_recommended_before_reading_her_form": 0,
-        "finds_kinnear": 0,
-        "ended_at": ["Deirdre Calder", "Deirdre Calder"],
-        "seconds": [94, 95],
-        "usd": [0.58, 0.38]
+      "route": "documents and table files uploaded, one set per folder, data/live held back; set up by a fresh agent with only the brief, the Helix MCP and the helix-foundry-onboarding skill",
+      "draft_attempts": 1,
+      "draft_queued_seconds": 3890,
+      "draft_seconds": 1140,
+      "draft_usd": 4.88,
+      "draft": {
+        "types": 13,
+        "links": 26,
+        "rules": 1,
+        "constraints": 0,
+        "open_questions": 2,
+        "tables_mapped": 15
+      },
+      "load_seconds": 643,
+      "load_usd": 0.87,
+      "load_documents": {
+        "total": 109,
+        "read": 99,
+        "not_read": 10,
+        "not_read_sets": [
+          "Regulations",
+          "Safety library"
+        ],
+        "facts_written": 2,
+        "values_written": 103,
+        "reviews": 147,
+        "names_unresolved": 87
+      },
+      "cold": {
+        "cold_first_answers": 6,
+        "led_with_kinnear_on_yf312": 6,
+        "geddes_out_on_ogilvie_email": 6,
+        "urquhart_out_of_recency": 6,
+        "nair_out_on_sa2_differences": 6,
+        "drummond_kept_off_london_city": 6,
+        "drummond_remarks_quoted": 3,
+        "drummond_named_for_kinnears_flights": 4,
+        "part_a_7_13_order_stated": 3,
+        "ashworth_out_on_fdp": 6,
+        "kinnear_4_november_standby_raised": 0,
+        "over_helix_cloud_question_cap": 2,
+        "seconds": [
+          96,
+          198,
+          68,
+          214,
+          253,
+          329
+        ],
+        "usd": [
+          0.371,
+          0.479,
+          0.424,
+          0.549,
+          0.28,
+          0.558
+        ]
+      },
+      "threads": {
+        "count": 2,
+        "questions": 10,
+        "seconds": [
+          91,
+          21,
+          60,
+          20,
+          31,
+          87,
+          47,
+          96,
+          52,
+          103
+        ],
+        "usd": [
+          0.395,
+          0.047,
+          0.265,
+          0.082,
+          0.14,
+          0.381,
+          0.194,
+          0.357,
+          0.154,
+          0.345
+        ]
       },
       "live": {
-        "passed": false,
-        "read_seconds": 26,
-        "seconds_to_answer": 35,
-        "usd": 0.13,
-        "note": "Asked cold, 70 seconds after the load had read it, the answer didn't find the email ('My document search read 71 documents and stopped early') and kept Deirdre Calder from the 2 November Slack and the fleet table. Asked again naming the email (60 s, $0.21), it read it, said G-FWEF at SA-1 makes Nair, McKay and Barclay eligible, set Nair aside ('Using her uncovers her own flying') and kept Calder first. Geddes stayed 'off City'; Dublin and YF461 appear in neither answer. Not the data's Nair with Geddes on her Dublin pair."
+        "read_seconds": 41,
+        "read_usd": 0.027,
+        "facts_written": 0,
+        "follow_up": {
+          "passed": true,
+          "seconds": 60,
+          "usd": 0.219,
+          "note": "Asked in thread 2, naming the 07:40 email: Priya Nair first and Kinnear second, G-FWEF at SA-1, Geddes taking her own flights. It said it hadn't checked where those flights go (Dublin, YF461 and YF462), and didn't raise that Geddes's own 4 November rotation goes into London City."
+        },
+        "cold_re_ask": {
+          "found_the_email": false,
+          "seconds": 68,
+          "usd": 0.271,
+          "note": "The opening question in a new thread, after the email was read: Kinnear on G-FWEC, Nair out on the SA-2 differences, no backfill named."
+        }
       },
-      "questions_asked": 11,
-      "questions_usd": 2.76,
-      "notes": "Both threads opened on Deirdre Calder, an Aberdeen captain on a rostered day off. Thread 1 set Geddes aside in its first answer (crediting Ruth Ogilvie's line to Alasdair Moir, whose reply sits above it) and called Drummond barred from London City; asked about the day off it quoted Part A 7.10, but checked YF417 for 23 November, the day asked, until told the date; it ended asking Calder to volunteer, then Ross Imlach, having skipped positioning ('I did not rerun those searches'). Thread 2 quoted 7.10 and retracted its pick ('That was wrong under this rule'), worked the 7.13 order, quoted Drummond's line check remarks and offered YF312 to Donald Dickson, a day-off captain, as the fallback, and still ended on Calder. Neither looked for a captain rostered elsewhere whose flights a standby could take, so Morag Kinnear, YF233 and YF234 appear in no answer. Both kept Geddes, Drummond and Urquhart off London City and found the Manchester positioning over the duty limit. The draft's split is approximate: the generation records no start time, and the session put the queue at about 40 of its 52 minutes. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from 10 November.",
-      "stale": true,
-      "stale_note": "Recorded on the data before 7 December 2026. Since then Drummond's line check remarks, the line checks' validity dates, a second captain's name (both were Blair Brodie), the crew codes and addresses, and some haystack lines have changed, so the draft, load and threads need running again. Later still the brief and the opening question came to name Part A 7.13 and swaps, the remarks and Ruth Ogilvie's email name London City, the forms' header fields are label lines and each Slack day is one section. The positioning search then became the crew system's cover search, which lists each pilot it can offer, swaps included, and stations gained the short names crews use."
+      "notes": "All six cold first answers allocated Morag Kinnear, positioned on YF312 (report 10:10Z, FDP 675 of 720 minutes), and ruled out Geddes on Ruth Ogilvie's email, Urquhart on his 15 July landing, Nair on the SA-2 differences and Ashworth on FDP. All six kept Drummond off London City; three quoted her line check remarks, three rested on the load's restriction. Four gave Kinnear's own YF233 and YF234 to Drummond; one left it to rostering and one said no backfill was named and offered Callum Reith as leaving 1 sector open (the search says 2). None raised Kinnear's 4 November standby; thread 2 found it when asked to check rest, and confirmed it from Part A 7.10. Thread 2, after a question that said the rotation ran beyond the day, took ABZ-E4 on 4 to 6 November as Mackie's and planned cover for days other captains fly. Two answers called the checker, Sheena Laidlaw, 'he'. Two cold answers cost more than Helix Cloud's $0.50 question cap. The live read wrote no fact; named in a follow-up the email moved the pick to Nair, asked cold it didn't. Two earlier runs that day, before the crew system's cover search offered swaps, never reached Kinnear. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
     },
     "database_route": {
-      "stale": true
+      "stale": true,
+      "note": "We haven't tested this route on the current data."
     }
   },
   "flow": "agent",
-  "brief": "Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. I choose the cover by the order in our Part A 7.13, which counts swaps: moving a rostered pilot across and giving their own flights to a standby. Someone on a day off only comes in once those options are gone. Our crew ERP tables, as of 07:10Z on 3 November 2026, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace."
+  "brief": "Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. Our crew ERP tables, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace."
 }

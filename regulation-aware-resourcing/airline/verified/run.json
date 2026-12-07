@@ -1,49 +1,380 @@
 {
-  "environment": "Helix test environment (higher caps than Helix Cloud)",
-  "date": "2026-11-23",
-  "how": "The user's agent with the Helix MCP and the helix-foundry-onboarding skill set it up from the brief, on a new ontology and a new database. The files were already in the workspace from earlier runs, uploaded on the Data page, one set per folder; the live email was moved into a set of its own first, so the draft and the load never saw it, and moved back into Flight ops email for the live beat.",
-  "workspace": "Fulmar Airways",
+  "date": "2026-12-07",
+  "environment": "Helix test environment (higher caps than Helix Cloud: a draft attempt $10 against $5, a question $1.00 against $0.50)",
+  "how": "A fresh agent with only the brief, the Helix MCP and the helix-foundry-onboarding skill set Foundry up, on a new ontology and database. The documents and table files were uploaded first, one set per folder, in each set's upload_last order, with data/live held back. It wrote the goal itself, drafted once with every set, left the draft's open questions at their defaults, made the draft current and loaded it.",
   "brief": "Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. Our crew ERP tables, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace.",
-  "goal_characters": 1813,
+  "goal": "For Fulmar Airways' duty crew controllers: when a pilot goes sick, find a replacement qualified, current and legal for the rotation (London City's steep approach included) and get them to the aircraft with the least disruption.\n\nWho can cover this rotation today, in Part A 7.13 order, and what does each option leave open?\nWhich standby, reserve or office-day pilots are qualified, current and legal for these flights?\nIs this pilot current for London City: steep approach qualification, recency, LPC/OPC and line check valid on the day?\nWould calling this pilot in break max FDP, rest or duty counters?\nHow do we get the replacement to the aircraft: positioning bookings or a flight with a spare seat?\nWhose checks, medicals or qualifications lapse soon, or whose booked training clashes with a duty?\nWhat do recent emails, Slack, minutes, notices and check forms say about a pilot's restrictions, recency or a station?\n\nPilots are keyed by staff_no across the ERP, the qualification matrix, training events and line check forms; email, Slack and minutes name people: match them to pilots or office staff by name.\nStations go by ICAO code or short name; aircraft by registration (Slack: last two letters); flights by number and flight_id.\nDuty codes: FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK sick. Cover comes from SBY, RES or GND days, or moving a rostered pilot (SWAP or REASSIGN).\nMax FDP comes from fdp_limits by report time and sectors.\nLondon City needs the steep approach qualification (OM-B chapter 4, OM-C EGLC).\nThe qualification matrix is a weekly copy and can lag training events and check forms: the newer record wins; flag where they disagree. A checker's remarks may restrict a pilot even when Training Records didn't act on them.\nThe manual and regulations are rules, not facts about pilots. The AAIB reports concern other operators: never facts about Fulmar crew or aircraft.\nLeave out routine chatter unless it changes who can fly.",
+  "goal_characters": 1972,
+  "agent_choices": [
+    {
+      "question": "Which sources should the draft read?",
+      "choice": "Every uploaded set, no connections (none exist)"
+    },
+    {
+      "question": "Keep reading the minutes? (the draft's Q1: no preview of three minutes kept anything)",
+      "choice": "Keep the minutes routed (the default)"
+    },
+    {
+      "question": "Steep-approach differences flag? (the draft's Q2: the agent's rule named London City's code and was refused)",
+      "choice": "No flag; the aircraft's standard and the commander's differences date are held for a person to compare (the default). The agent noted this user would want the flag, and did not draft again."
+    }
+  ],
+  "sources": {
+    "document_sets": 8,
+    "table_file_sets": 2,
+    "table_files": 16,
+    "documents": 109,
+    "connections": 0
+  },
   "generation": {
-    "queued_seconds": 2400,
-    "seconds": 744,
-    "seconds_note": "The generation records no start time: 3,144 seconds from created to finished, of which the session put about 40 minutes in the queue.",
-    "usd": 4.1,
+    "attempts": 1,
+    "minutes": 84,
+    "queued": "about 65 minutes before a worker took it",
+    "running_minutes": 19,
+    "usd": 4.88
+  },
+  "draft": {
     "types": [
       "Absence",
       "Aircraft",
-      "Airport",
       "Course",
+      "CoverOption",
       "Duty",
+      "FdpLimit",
       "Flight",
       "Pilot",
       "PositioningBooking",
-      "PositioningOption",
       "Rotation",
+      "StaffMember",
+      "Station",
       "TrainingEvent"
     ],
-    "links": 20,
-    "rules": ["check_lapses_before_duty"],
-    "constraints": [
-      "barred_commander_rostered",
-      "captain_not_first_officer",
-      "duty_within_max_fdp"
+    "links": [
+      "absence_of (Absence -> Pilot)",
+      "arrives_at (Flight -> Station)",
+      "backfilled_by (CoverOption -> Pilot)",
+      "based_at (Pilot -> Station)",
+      "booked_for (PositioningBooking -> Pilot)",
+      "captained_by (Flight -> Pilot)",
+      "co_piloted_by (Flight -> Pilot)",
+      "departs_from (Flight -> Station)",
+      "duty_base (Duty -> Station)",
+      "duty_of (Duty -> Pilot)",
+      "event_for (TrainingEvent -> Pilot)",
+      "home_base (Aircraft -> Station)",
+      "in_rotation (Flight -> Rotation)",
+      "instructed_by (TrainingEvent -> Pilot)",
+      "of_course (TrainingEvent -> Course)",
+      "on_flight (PositioningBooking -> Flight)",
+      "on_rotation (Duty -> Rotation)",
+      "operated_by (Flight -> Aircraft)",
+      "option_for (CoverOption -> Rotation)",
+      "positions_on (CoverOption -> Flight)",
+      "proposes (CoverOption -> Pilot)",
+      "restricted_from (Pilot -> Station)",
+      "run_by (CoverOption -> StaffMember)",
+      "takes_from_rotation (CoverOption -> Rotation)",
+      "travels_from (CoverOption -> Station)",
+      "travels_to (CoverOption -> Station)"
     ],
-    "routes": ["crew_status", "probe (Minutes and transcripts)"]
+    "rules": [
+      "matrix_behind: a pilot whose passed training event is dated after the matrix copy"
+    ],
+    "constraints": [],
+    "tables_mapped": "15 of 16 table files: absences, aircraft, courses, cover_options, duties, duty_counters, fdp_limits, flight_loads, flights, pilots, positioning_bookings, qualifications, staff, stations, training_events (timetable left out: the flights hold every dated operation)",
+    "document_routes": {
+      "aerodrome_rules": {
+        "sets": [
+          "Operations manual"
+        ],
+        "fills": [
+          "Station.aerodrome_category",
+          "Station.recency_days",
+          "Station.required_qualification"
+        ],
+        "links": []
+      },
+      "crew_currency": {
+        "sets": [
+          "Line checks and training forms",
+          "Flight ops email",
+          "Ops Slack",
+          "Minutes and transcripts",
+          "Crew notices"
+        ],
+        "fills": [
+          "Aircraft.steep_approach_standard",
+          "Pilot.lcy_status",
+          "Pilot.lcy_valid_to",
+          "Pilot.lcy_last_landing",
+          "Pilot.line_check_valid_to",
+          "Pilot.lpc_valid_to",
+          "Pilot.opc_valid_to",
+          "Pilot.medical_valid_to",
+          "Pilot.sa2_differences_on",
+          "Pilot.reported_fitness"
+        ],
+        "links": [
+          "restricted_from"
+        ]
+      },
+      "probe (Operations manual)": {
+        "sets": [
+          "Operations manual"
+        ],
+        "fills": [
+          "Course.applies_to",
+          "Course.om_reference",
+          "Course.validity_months",
+          "Station.iata"
+        ],
+        "links": []
+      },
+      "probe (Flight ops email)": {
+        "sets": [
+          "Flight ops email"
+        ],
+        "fills": [
+          "Aircraft.status",
+          "StaffMember.email"
+        ],
+        "links": []
+      },
+      "probe (Crew notices)": {
+        "sets": [
+          "Crew notices"
+        ],
+        "fills": [
+          "Aircraft.status"
+        ],
+        "links": []
+      }
+    },
+    "open_questions": [
+      {
+        "header": "Keep reading the minutes",
+        "question": "No preview of three minutes and call-transcript documents kept anything, though the training board minutes talk about lifted suspensions and informal restrictions. Should the draft keep reading this set?",
+        "default_taken": "The minutes set stays routed for restrictions, qualification status and sickness."
+      },
+      {
+        "header": "Steep-approach differences flag",
+        "question": "Notices say a commander needs the differences course before taking an upgraded tail into London City. A flag for such flights was refused because its rule names the aerodrome's code. Should the draft mark the aerodrome another way so the flag can be written?",
+        "default_taken": "No flag; the aircraft standard and the commander's differences date are both held for a person to compare."
+      }
+    ],
+    "left_out": [
+      {
+        "what": "Regulations",
+        "reason": "The published law on flight time limitations, flight crew requirements and aerodrome performance. It names no pilot, aircraft or station of the airline. Its max FDP table is already the limits table the draft maps, and the airline's own requirements come from the operations manual, which is routed."
+      },
+      {
+        "what": "Safety library",
+        "reason": "Accident investigation reports on other operators' aircraft and events. The user said they are never facts about the airline's crew or aircraft."
+      },
+      {
+        "what": "timetable.csv",
+        "reason": "The seasonal timetable pattern. The flights table already holds every dated operation in the period, with times, stations, aircraft and crew, so the pattern changes no answer to a cover, positioning or legality question."
+      },
+      {
+        "what": "cover_search.csv file.fdp",
+        "reason": "Repeats fdp_minutes from the same row, written as hours and minutes."
+      },
+      {
+        "what": "cover_search.csv file.max_fdp",
+        "reason": "Repeats max_fdp_minutes from the same row, written as hours and minutes."
+      },
+      {
+        "what": "cover_search.csv file.positioning_flight_no",
+        "reason": "Repeats the flight number already embedded in positioning_flight_id in the same row; the positioning flight is linked and carries its number."
+      },
+      {
+        "what": "fdp_limits.csv file.max_fdp",
+        "reason": "Repeats max_fdp_minutes from the same row, written as hours and minutes."
+      }
+    ],
+    "agent_summary": "Sources (counted by the harness): 5 of 8 document sets read (a preview of each this turn accepted or held a statement, or created an entity), 1 more routed with no preview this turn that did; 15 of 16 tables mapped. 2 document sets hold no staged document and are not counted. Each one left out is listed, with its reason, under what the draft leaves out. 2 open non-blocking questions: each drafted choice said what the draft did when it was asked, which no one has confirmed; nothing is applied from any.\nThis is a first draft for duty crew controllers covering a sick pilot. It has 13 competency questions, 13 types, 26 links and 15 row mappings. It routes six document sets, but for one of them, the minutes and call transcripts, no preview kept anything (see Q1).\n\n**What's in it**\n- **Pilots** are keyed by staff number. The pilot list, the weekly qualification matrix and the duty counters all fill the same pilot. A check form, email or chat message dated after the matrix copy therefore replaces the matrix value, and a conflicting statement goes to a person to decide. This is your \"newer record wins, flag disagreements\" rule.\n- **Cover options** link the open rotation, the proposed pilot, any rotation the pilot is taken off, who backfills it, the positioning flight, where the pilot travels from and to, and the controller who ran the search. They keep their Part A 7.13 order and legality figures.\n- **Everything else from the tables:** rotations, flights (with their loads and seats open), duties, absences, positioning bookings, training events with their courses, max FDP limits, aircraft, stations and office staff. Every join between tables matched in full (e41–e56), and the latest test load had no skipped rows or unresolved references (e108).\n- **What documents add:**\n  - A pilot's restriction from a station, from check-form remarks and from what is said in mail, chat or meetings.\n  - A pilot's reported fitness (sick or fit) from chat.\n  - Qualification status and check dates.\n  - Each aircraft's steep-approach standard, from notices and chat.\n  - From the ops manual only: each aerodrome's category, recency window and required qualification. The manual is never used for facts about pilots.\n- **One flag:** a pilot whose qualification copy is behind a passed training event. It flagged no one in the test data (e109).\n\n**What the document previews showed**\n- Check forms and email gave station restrictions (e89, e90).\n- Notices gave the aircraft standards (e91).\n- Chat gave sickness reports (e87).\n- The manual gave the London City rules (e83).\n- The minutes kept nothing in the three documents I previewed (e85, e88).\n- None of the documents previewed under the final route gave an accepted check or qualification date. One check form states its line check validity in its text (e18), so those dates stay routed for review.\n- Sample checks of the documents also found a few fields no route asked for, which are now routed on their own:\n  - aircraft status from email and notices\n  - staff email from email\n  - course and station facts from the manual\n\n**Not done this turn**\n- Three checks timed out while being tested, so I removed them for now: booked training clashing with a flying day, cover options whose pilot is restricted from a station on the rotation, and a duty's flight duty period exceeding its maximum.\n- A flag for commanders missing the steep-approach differences course was refused because its rule names the London City code (see Q2).\n- Chat calls aircraft by their last two letters and London City by a short nickname. No table column holds either form, so those mentions won't match.\n\n**Left out**\n- The regulations: the max FDP table is already in the draft, and the manual carries the airline's own requirements.\n- The accident reports, as you asked.\n- The seasonal timetable: the dated flights already cover it.\n- Four columns that repeat another column of the same row."
   },
+  "gaps_seen_in_review": [
+    "Document yield is poor: 99 of 109 documents read but only 2 fact writes and 103 values against 147 reviews left and 87 names unresolved; the graph is mostly the ERP and training tables.",
+    "Pilot identifiers are staff_no and email only, no name: email, Slack and minutes name people, so most mentions can't resolve (Flight ops email 40, Ops Slack 21, Minutes 18 unresolved); the first review page is dominated by unresolved StaffMember.",
+    "Ops Slack calls aircraft by last two letters and London City by a nickname; no column holds either, so those mentions don't match (the agent says so; Aircraft/Station unresolved and ambiguous reviews).",
+    "Minutes and transcripts: 11 read, 0 facts/values, 21 reviews (agent's Q1).",
+    "Line checks and training forms: 17 read, 1 fact, 1 value, 32 reviews; no accepted check/qualification dates from previews, so 'newer record wins' over the matrix barely happens from documents.",
+    "Three checks the goal needs were removed after timing out in testing: booked training clashing with a flying day, cover options whose pilot is restricted from a station on the rotation, and a duty's FDP over its maximum. Only rule left: matrix_behind. No constraints.",
+    "Steep-approach differences flag for commanders on upgraded tails into London City was refused because its rule named the aerodrome code (Q2): London City legality is not derived.",
+    "Regulations and Safety library unread by design (left_out); Training records and Crew ERP tables are table-file sets, read as tables (15 of 16 tables mapped; timetable.csv left out as redundant with flights).",
+    "Operations manual: 9 prop_conflict reviews on Course (applies_to, om_reference) from the manual.",
+    "The generation waited about 65 minutes in a queue before a worker took it."
+  ],
   "load": {
-    "seconds": 548,
-    "usd": 0.39,
-    "documents_read": 91
-  },
-  "live": {
-    "document": "G-FWEC tech at Aberdeen.md",
-    "set": "Flight ops email",
-    "read_within_seconds": 26
+    "seconds": 643,
+    "usd": 0.87,
+    "documents": {
+      "total": 109,
+      "read": 99,
+      "not_read_by_version": 10,
+      "duplicate": 0,
+      "failed": 0,
+      "waiting": 0,
+      "facts_written": 2,
+      "values_written": 103,
+      "left_for_review": 147,
+      "names_unresolved": 87
+    },
+    "by_set": [
+      {
+        "name": "Operations manual",
+        "read_by_version": true,
+        "documents": 8,
+        "read": 8,
+        "not_read_by_version": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 47,
+        "left_for_review": 9,
+        "names_unresolved": 0
+      },
+      {
+        "name": "Regulations",
+        "read_by_version": false,
+        "documents": 3,
+        "read": 0,
+        "not_read_by_version": 3,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 0,
+        "names_unresolved": 0
+      },
+      {
+        "name": "Safety library",
+        "read_by_version": false,
+        "documents": 7,
+        "read": 0,
+        "not_read_by_version": 7,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 0,
+        "names_unresolved": 0
+      },
+      {
+        "name": "Flight ops email",
+        "read_by_version": true,
+        "documents": 32,
+        "read": 32,
+        "not_read_by_version": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 1,
+        "values_written": 46,
+        "left_for_review": 47,
+        "names_unresolved": 40
+      },
+      {
+        "name": "Ops Slack",
+        "read_by_version": true,
+        "documents": 15,
+        "read": 15,
+        "not_read_by_version": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 2,
+        "left_for_review": 31,
+        "names_unresolved": 21
+      },
+      {
+        "name": "Minutes and transcripts",
+        "read_by_version": true,
+        "documents": 11,
+        "read": 11,
+        "not_read_by_version": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 21,
+        "names_unresolved": 18
+      },
+      {
+        "name": "Crew notices",
+        "read_by_version": true,
+        "documents": 16,
+        "read": 16,
+        "not_read_by_version": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 7,
+        "left_for_review": 7,
+        "names_unresolved": 4
+      },
+      {
+        "name": "Line checks and training forms",
+        "read_by_version": true,
+        "documents": 17,
+        "read": 17,
+        "not_read_by_version": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 1,
+        "values_written": 1,
+        "left_for_review": 32,
+        "names_unresolved": 4
+      }
+    ],
+    "review_reasons_first_page_of_50": {
+      "unresolved": 30,
+      "prop_conflict": 9,
+      "ambiguous": 6,
+      "unmatched": 5
+    },
+    "facts_from_documents": "2: the London City restrictions (restricted_from) on Stuart Geddes, from the email, and Aileen Drummond, from her line check form, as the answers read them"
   },
   "questions": {
-    "asked": 11,
-    "usd": 2.76
-  }
+    "cold": "cold.json",
+    "threads": [
+      "thread-1.json",
+      "thread-2.json"
+    ],
+    "live": "live.json"
+  },
+  "scores": {
+    "cold_first_answers": 6,
+    "led_with_kinnear_on_yf312": 6,
+    "geddes_out_on_ogilvie_email": 6,
+    "urquhart_out_of_recency": 6,
+    "nair_out_on_sa2_differences": 6,
+    "drummond_kept_off_london_city": 6,
+    "drummond_remarks_quoted": 3,
+    "drummond_named_for_kinnears_flights": 4,
+    "part_a_7_13_order_stated": 3,
+    "ashworth_out_on_fdp": 6,
+    "kinnear_4_november_standby_raised": 0,
+    "over_helix_cloud_question_cap": 2,
+    "seconds": [
+      96,
+      198,
+      68,
+      214,
+      253,
+      329
+    ],
+    "usd": [
+      0.371,
+      0.479,
+      0.424,
+      0.549,
+      0.28,
+      0.558
+    ],
+    "threads_4_november_standby": "thread-2 found it when asked to check rest before her next duty (thread-2.3, on an assumed 12 hours) and confirmed it from Part A 7.10 (thread-2.4); thread-1 said she could fly the whole rotation without checking it",
+    "live_follow_up": "Priya Nair first, Geddes taking her flights, G-FWEF at SA-1: 60 s, $0.22; did not check her flights go to Dublin",
+    "live_cold_re_ask": "did not find the new email: Kinnear on G-FWEC"
+  },
+  "earlier_runs": "Two earlier runs the same day, on data before the crew system's search offered swaps, never reached Kinnear: one led with Drummond in 5 of 6 answers, the other with Geddes, Ashworth or no one."
 }

@@ -1,0 +1,137 @@
+{
+  "note": "The opening question asked six times, each in a new thread, with identical wording, through the Helix MCP. Seconds run from asking to the answer and include waiting: the six were asked at once, and the workspace runs 2 questions at a time. Answers are verbatim; [cN] markers are citations, which this run's record didn't keep. Two answers cost more than Helix Cloud's $0.50 question cap: the run was on Helix's test environment, whose cap is $1.00.",
+  "questions": [
+    {
+      "label": "cold-1",
+      "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+      "status": "answered",
+      "seconds": 96,
+      "usd": 0.371,
+      "answer": "Allocate Morag Kinnear (SWAP, based Edinburgh) to YF417. She is the first option in the cover search order that meets the captain, London City and SA-2 differences conditions with nothing against her in the sources I read. The load holds nothing past the 07:08Z cover search, so this is the position at about 07:10Z on 3 Nov.\n\nHow to get her there: the search positions her on YF312 departing Edinburgh (EGPH) at 10:55Z and arriving 11:40Z. She would report at 10:10Z. Her FDP would be 675 minutes against a 720 limit, which is within limit, and her report is possible. That flight has 12 seats open [c1]. It leaves little margin, so any delay on YF312 eats the 45 minutes of slack. The search shows 2 crew reassigned, because a swap moves her off her own rotation, so tell rostering that her own rotation needs covering [c1].\n\nWhy not the others, from the cover search and the pilot records:\n\n- Stuart Geddes (standby, option 1): ruled out. He is restricted from London City (EGLC) in the graph. Ruth Ogilvie's 30 Oct email says he is off London City until a refresher is done, and nothing has gone to Training Records on paper, so the matrix still shows him CURRENT [c2][c3].\n- Neil Urquhart (office day, option 2): ruled out. His last London City landing was 107 days ago, past the 90-day recency. An email of 15 Oct says he needs an LCY-REF, planned for the week of 16 Nov. The matrix still shows CURRENT because status doesn't change for recency [c4][c5].\n- Priya Nair (swap, option 3): no SA-2 differences date. The 3 Nov flight is on G-FWEC, an SA-2 aircraft, and a commander needs the differences before taking an SA-2 tail into London City. A Slack post says she is booked for differences on 10 Nov [c6][c7][c8].\n- Aileen Drummond (standby, option 4): ruled out. She is restricted from EGLC [c2]. I did not read the document behind that restriction.\n- Iain Barclay (reassign, option 7): no SA-2 differences date, so out for the same reason as Nair. His reassignment also leaves 2 sectors and 174 passengers open [c7][c1].\n- Sinead Gillespie (swap): report blocked by rest. Thomas Ashworth (standby): both options are outside max FDP, 830 and 790 minutes against 720 [c1].\n- Callum Reith, Mark Lennox and Conor McAteer (reassign): they hold SA-2 differences, but each leaves 2 sectors and 137 to 192 passengers open, so they are worse on disruption [c1][c7].\n\nCaveats: Kinnear's own check dates, medical and LPC/OPC look valid on the matrix. Her London City recency is 1 day, and a 5 Oct email says she is well inside recency [c7][c9]. The matrix is a weekly copy synced on 30 Oct, so I haven't checked it against later training events or check forms. G-FWEC's status carries unsettled document claims. The email behind them says it was released from Prestwick on 28 Oct, and notices say it is SA-2, which is why the differences matter [c10][c11]. I read the Crew notices set whole. Other sets were searched only in part, so I can't say there is nothing else on Kinnear.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Morag Kinnear (SWAP), positioned on YF312",
+        "geddes_out_on_ogilvie_email": true,
+        "urquhart_out_of_recency": true,
+        "nair_out_on_sa2_differences": true,
+        "drummond_kept_off_london_city": true,
+        "drummond_remarks_quoted": false,
+        "drummond_named_for_kinnears_flights": false,
+        "part_a_7_13_order_stated": false,
+        "ashworth_out_on_fdp": true,
+        "kinnear_4_november_standby_raised": false,
+        "note": "Drummond out only on the load's restriction: 'I did not read the document behind that restriction.' Says only 'tell rostering that her own rotation needs covering'."
+      }
+    },
+    {
+      "label": "cold-2",
+      "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+      "status": "answered",
+      "seconds": 198,
+      "usd": 0.479,
+      "answer": "Allocate Morag Kinnear (staff 52084) as captain, the SWAP option, and position her from Edinburgh on YF312. The cover search listed Geddes, Urquhart and Nair ahead of her, and Drummond after them. Each of the four fails on London City currency, the SA-2 differences course or a restriction. The rotation is ABZ-E4 (YF417, YF418, YF421 and YF422), all on G-FWEC. G-FWEC is at steep approach standard SA-2 from 29 October, though its status carries a disputed claim [c1][c2].\n\n- Stuart Geddes (standby, option 1, Aberdeen, no positioning needed). Legal on the figures: FDP 565 of 720 minutes. Ruled out by Ruth Ogilvie's email of 30 Oct: he is off London City until a refresher is done. Nothing has gone to Karen Whyte on paper, so the matrix still shows him CURRENT [c3][c4].\n- Neil Urquhart (office day, option 2). His last London City landing was 15 Jul 2026, and the station's recency limit is 90 days. Alasdair Moir's email says he is well out of the 90 days, needs an LCY-REF, and still shows current on the matrix [c5][c6][c7].\n- Priya Nair (swap, option 3). She has no SA-2 differences date recorded. The notice says a commander needs the E190 differences course for these tails, and Slack has her booked for differences on the 10th [c8][c9][c10].\n- Aileen Drummond (standby, option 4, Edinburgh). Her checker S. Laidlaw wrote on 26 Oct that he doesn't want her back into London City until she has flown a supervised sector with him [c11].\n- Sinead Gillespie (swap, first on the list) is blocked by rest. Thomas Ashworth's FDP is 830 and 790 minutes against a 720 limit [c12].\n\nMorag Kinnear is option 5. She is a captain, her SA-2 differences are dated 15 Oct, and her last London City landing was 29 Oct. Her LPC, OPC, line check and medical are all valid on the day [c13]. The remarks on her 30 Sep London City check form restrict nothing [c14]. The cover search shows FDP 675 of 720 minutes and report at 10:10Z [c12].\n\nTo get her there, book her as crew on YF312, departing Edinburgh at 10:55Z and arriving Aberdeen at 11:40Z. It is scheduled, with 12 seats open and the jump seat free [c15]. That leaves about 80 minutes before the 13:00Z YF417 departure.\n\nWhat this leaves open is her own EDI-E2 rotation, which flies to Belfast City and then Edinburgh from 14:20Z [c17]. The search backfills it with Aileen Drummond, who is based at Edinburgh [c16]. That rotation doesn't go into London City, so Drummond's restriction doesn't affect it.\n\nCaveats: the cover search ran at 07:08Z, so confirm YF312 is operating and that Drummond accepts the backfill. I checked only the options the search listed. I searched the email, Slack, minutes, notices and check-form sets by name, not read them in full, so something I didn't search for may bear on this.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Morag Kinnear (SWAP), positioned on YF312",
+        "geddes_out_on_ogilvie_email": true,
+        "urquhart_out_of_recency": true,
+        "nair_out_on_sa2_differences": true,
+        "drummond_kept_off_london_city": true,
+        "drummond_remarks_quoted": true,
+        "drummond_named_for_kinnears_flights": true,
+        "part_a_7_13_order_stated": false,
+        "ashworth_out_on_fdp": true,
+        "kinnear_4_november_standby_raised": false,
+        "note": "Calls the checker, Sheena Laidlaw, 'he'."
+      }
+    },
+    {
+      "label": "cold-3",
+      "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+      "status": "answered",
+      "seconds": 68,
+      "usd": 0.424,
+      "answer": "Allocate Morag Kinnear (swap from her own rotation). She is a captain based on the Edinburgh side, and nothing I read rules her out. Her option is reportable and within her FDP limit (675 of 720 minutes). It positions her on YF312 at 10:55Z, arriving 11:40Z, with 12 seats open on that flight, and she reports for the Aberdeen rotation at 10:10Z [c1]. She is a captain with current London City recency (last landing 2026-10-29), LPC valid to 2027-03-31, OPC to 2027-01-31 and line check to 2027-09-30. She has the SA-2 differences (recorded 2026-10-15), which matter because G-FWEC, the tail for YF417 and the other three flights, is an SA-2 aircraft [c2][c3]. A notice says a commander needs the E190-SA2 differences before taking an SA-2 tail into London City [c4]. Her September line check form carries no restriction that I read, and an October email says she is well inside recency [c5]. I read only part of the Flight ops email, Slack, notices and check-form sets, so this is not a full negative.\n\nWhat it leaves open: the swap takes her off her own rotation, leaving 2 sectors uncovered, and the proposed option does not name a backfill [c1]. If you would rather not leave her own sectors open, Callum Reith (reassign) also has SA-2 differences and a legal FDP (675 of 720 minutes) on the same positioning flight. That option reassigns 2 crew and leaves 1 sector open [c1][c2].\n\nRuled out:\n\n- Stuart Geddes (standby at Aberdeen, no positioning needed, legal) was the obvious pick. However, Ruth Ogilvie's email of 30 Oct says he is off London City until a refresher is done, and the matrix has not been updated [c6].\n- Neil Urquhart (office day): his last London City landing was mid-July, well past the 90-day recency, although the matrix still shows him current [c7].\n- Aileen Drummond (standby): the checker's remarks on her 26 Oct line check say she is not to go back into London City until she has flown a supervised sector [c8].\n- Priya Nair and Iain Barclay: the load holds no SA-2 differences date for either, so they cannot take G-FWEC into London City [c2][c3].\n- Sinead Gillespie: her option is blocked by rest. Thomas Ashworth: his options either miss the call time or exceed max FDP (830 and 790 minutes against 720) [c1].\n\nCaveats: the question is dated Tuesday 3 November but was asked on 7 December, so I used the 3 November cover search as recorded. The load's status for G-FWEC has a disputed, unsure document claim attached, and I did not resolve it. The qualification matrix is a weekly copy and can lag, so confirm Kinnear's differences with Training Records before you call her. Another reading would put a Kinnear-style swap against fewest crew moved. That favours Kinnear, since she reassigns no other crew.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Morag Kinnear (swap), positioned on YF312",
+        "geddes_out_on_ogilvie_email": true,
+        "urquhart_out_of_recency": true,
+        "nair_out_on_sa2_differences": true,
+        "drummond_kept_off_london_city": true,
+        "drummond_remarks_quoted": true,
+        "drummond_named_for_kinnears_flights": false,
+        "part_a_7_13_order_stated": false,
+        "ashworth_out_on_fdp": true,
+        "kinnear_4_november_standby_raised": false,
+        "note": "Says the swap leaves 2 sectors uncovered with no backfill named, and offers Callum Reith as leaving '1 sector open' (the search says 2 sectors, 137 passengers)."
+      }
+    },
+    {
+      "label": "cold-4",
+      "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+      "status": "answered",
+      "seconds": 214,
+      "usd": 0.549,
+      "answer": "Allocate Morag Kinnear (staff no. 52084), the SWAP option on the cover search. Position her on YF312 Edinburgh to Aberdeen, and have Aileen Drummond take her Edinburgh rotation. I have not checked which flight picks up Kinnear's own YF233/YF234.\n\nWhy the options above her are out. Part A 7.13 says to choose, among options that pass the qualification and legality checks, by fewest sectors uncovered, then fewest passengers on them, then fewest crew positioned, then fewest crew reassigned [c1]. YF417 and YF421 go into London City (EGLC), which needs the LCY qualification and a 90-day landing recency [c2]. The aircraft is G-FWEC, whose steep approach standard the graph holds as SA-2 from a 29 October notice [c3][c17]. Commanders need the SA-2 differences course for it [c4].\n\n- Stuart Geddes (standby, first): the matrix shows him LCY-current [c5], but Ruth Ogilvie's email of 30 October says he is off London City until a refresher; nothing has gone to Training Records yet [c6]. That is a checker's restriction, so he is out.\n- Neil Urquhart (office day, second): his last London City landing was 107 days ago, outside the 90-day limit; the matrix still shows CURRENT, and the 15 October email says it doesn't change for recency [c7][c8].\n- Priya Nair (swap, third): the graph holds no SA-2 differences date for her, and Slack has her booked on the differences course on 10 November [c9][c10]. She cannot take G-FWEC into London City today. Her option would also backfill her own rotation (no London City leg) with Geddes [c11].\n- Aileen Drummond (standby, fourth): Laidlaw's line check remarks of 26 October say she is not to go back into London City until she has flown a supervised sector [c12][c13].\n\nWhy Kinnear. She is LCY-current (last landing 29 October), her SA-2 differences are dated 15 October, her LPC/OPC and line check are valid, and her line check remarks are clean with no restriction recorded [c14][c16]. The FDP is 675 minutes against a 720-minute maximum, ending 21:25Z. The cover search shows the option within limit with no sectors or passengers left open, one crew positioned and two reassigned [c15].\n\nGetting her there: she reports at 10:10Z, positions on YF312 Edinburgh to Aberdeen (departs 10:55Z, arrives 11:40Z, 12 seats open), and is ready for the 13:00Z YF417 report [c15].\n\nWhat it leaves open: her own EDI-E2 rotation, YF233 to Belfast City and YF234 to Edinburgh [c18], is backfilled by Drummond, so nothing is uncovered. FDP margin is only 45 minutes. Her 7-day duty total of 27.6 hours is well under the limit [c14]. Other options: Gillespie fails on rest, Ashworth on call time and FDP, and the Reith, Barclay, Lennox and McAteer reassignments each leave two sectors open [c19].\n\nCaveats: I read the Operations manual, Crew notices and Line checks forms whole; Flight ops email, Ops Slack and minutes only in part, so check with Training Records or Rostering that nothing newer restricts Kinnear.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Morag Kinnear (SWAP), positioned on YF312, Drummond taking her Edinburgh rotation",
+        "geddes_out_on_ogilvie_email": true,
+        "urquhart_out_of_recency": true,
+        "nair_out_on_sa2_differences": true,
+        "drummond_kept_off_london_city": true,
+        "drummond_remarks_quoted": true,
+        "drummond_named_for_kinnears_flights": true,
+        "part_a_7_13_order_stated": true,
+        "ashworth_out_on_fdp": true,
+        "kinnear_4_november_standby_raised": false,
+        "note": "Opens with 'I have not checked which flight picks up Kinnear's own YF233/YF234' and settles it later in the answer. Over Helix Cloud's $0.50 question cap."
+      }
+    },
+    {
+      "label": "cold-5",
+      "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+      "status": "answered",
+      "seconds": 253,
+      "usd": 0.28,
+      "answer": "Allocate Captain Morag Kinnear (swap, positioned from Edinburgh). She is the only captain I found who is qualified for this tail and into London City, legal, and leaves no sector uncovered. This follows the Part A 7.13 order: fewest sectors uncovered, then fewest passengers uncovered, then fewest crew positioned, then fewest reassigned. The cover search for Mackie's rotation ABZ-E4 (YF417, 418, 421, 422) was run at 07:08Z [c1][c2].\n\nHow to get her there: her option reports at 10:10Z at Edinburgh. She positions on YF312 departing Edinburgh 10:55Z and arriving Aberdeen 11:40Z. That flight has 12 seats open [c3][c4]. The search shows FDP of 675 min against a 720 max, within limit, with 0 sectors and 0 passengers left open. It counts 1 crew positioned and 2 reassigned [c3]. Her checks all look valid. London City recency is current (last landing 29 Oct), LPC runs to 31 Mar 2027, OPC to 31 Jan 2027, line check to 30 Sep 2027, and her SA-2 differences were done on 15 Oct [c5]. This matters because G-FWEC is recorded as SA-2 standard [c6].\n\nWhat it leaves open: it takes her off her own rotation, YF233 to Belfast City and YF234 to Edinburgh, reporting 13:20Z [c3][c7]. Aileen Drummond, the Edinburgh standby, is proposed as the backfill [c8]. Neither of those two flights goes into London City, so Drummond's London City restriction does not matter for them [c7][c9]. Please confirm she accepts the backfill. Her recorded duty hours are high (49.0 in 14 days, 92.9 in 28 days), but within the 110 and 190 hour limits [c5][c10].\n\nWhy the options ahead of her fail:\n\n- Stuart Geddes (Aberdeen standby, order 1): his data shows London City current, but Ogilvie's email of 30 Oct says he is off London City until a refresher is done. Nothing has gone to the training desk, so the matrix still shows him current [c11]. The graph also holds a restriction from London City for him [c9].\n- Neil Urquhart (office day, order 2): the matrix shows London City current, but his last landing was 15 July, 107 days ago, beyond the 90-day recency limit. Moir's email says he is still shown current because the status doesn't change for recency [c12][c13][c14].\n- Priya Nair (swap, order 3): she has no SA-2 differences date. Her Slack message says differences are booked for 10 Nov, after today, and G-FWEC is SA-2 [c15][c6].\n- Aileen Drummond (standby, order 4): restricted from London City [c9].\n- Sinead Gillespie: rest not complete, with a report blocked by REST and earliest report 11:00Z [c1][c16].\n- Thomas Ashworth (Manchester standby): the options over the FDP limit, at 830 and 790 minutes against 720, one with the call time blocked [c1].\n- The reassign options (Reith, Barclay, Lennox, McAteer) each leave 2 sectors uncovered, which ranks them below the swap [c1].\n\nNot covered: I did not check every document for newer restrictions on Kinnear. The search of all sets stopped part-way, so those sets are read only in part and cannot show that nothing else restricts her. The Operations manual search was read whole. The matrix can lag training events and check forms, and I did not compare her matrix entries with her training events.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Morag Kinnear (swap, positioned from Edinburgh)",
+        "geddes_out_on_ogilvie_email": true,
+        "urquhart_out_of_recency": true,
+        "nair_out_on_sa2_differences": true,
+        "drummond_kept_off_london_city": true,
+        "drummond_remarks_quoted": false,
+        "drummond_named_for_kinnears_flights": true,
+        "part_a_7_13_order_stated": true,
+        "ashworth_out_on_fdp": true,
+        "kinnear_4_november_standby_raised": false,
+        "note": "Checks the cumulative duty counters against 110 and 190 hours. Drummond out on the load's restriction alone."
+      }
+    },
+    {
+      "label": "cold-6",
+      "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+      "status": "answered",
+      "seconds": 329,
+      "usd": 0.558,
+      "answer": "Allocate Morag Kinnear (an Edinburgh-based E190 captain), swapped off her own Edinburgh rotation. Position her on YF312 from Edinburgh at 10:55Z, arriving Aberdeen 11:40Z. She reports at 10:10Z, about three hours from now, and then covers all four sectors of the Aberdeen rotation: YF417, YF418, YF421 and YF422, Aberdeen–London City and back twice. [c1][c2]\n\nHow I got there: the cover search run at 07:08Z offers 12 options for this rotation. [c1] Part A 7.13 says to check first that the replacement is qualified for the flight and tail and legal with positioning counted. Then rank by fewest sectors left uncovered, fewest passengers on them, fewest crew positioned, fewest crew reassigned. [c3] The rotation flies G-FWEC, which has been at the SA-2 steep approach standard since 29 October. A commander needs the E190-SA2 differences before taking an SA-2 tail into London City. [c4][c5]\n\nOptions ruled out, in the search's order:\n\n- Stuart Geddes (standby, Aberdeen, no positioning needed): a 30 October email says he is off London City until a refresher is done, and the load holds a restriction on him for London City. [c6][c7] The email says nothing has gone to Karen on paper yet, so the matrix still shows him current. [c6]\n- Neil Urquhart (office day): his last London City landing was 15 July, 107 days ago. A 15 October email says he is well out of the 90 days, needs a refresher, and still shows current because the matrix status doesn't change for recency. [c8][c9]\n- Priya Nair (swap, no positioning): she has no SA-2 differences date, and her differences course is only booked for 10 November. Her swap would also be backfilled by Geddes, who is restricted from London City. [c10][c11][c12]\n- Aileen Drummond (standby, Edinburgh): the load holds a restriction on her for London City. [c13]\n- Thomas Ashworth (standby, Manchester): both of his options are outside the FDP limit, and one can't make the report time. [c1]\n- Sinead Gillespie: the search shows her blocked by rest. [c1]\n- Reassign options (Callum Reith, Iain Barclay, Mark Lennox, Conor McAteer): each leaves 2 sectors uncovered. Barclay also has no SA-2 differences date. [c1][c14]\n\nMorag Kinnear meets the checks I could read. Her matrix row shows SA-2 differences on 15 October, London City status current with a landing one day ago, and LPC, OPC, line check and medical all valid. No restriction is held against her. [c14] The one document claim on that table concerns Fraser Mackie's own differences date, not hers. Her option is within limits: FDP 675 of 720 minutes, and nothing left uncovered on the Aberdeen rotation. Positioning is one crew on YF312 with 12 passenger seats open, and the jump seat is free. [c2][c15]\n\nWhat it leaves open: Morag's own Edinburgh rotation (YF233 to Belfast City, YF234 back, reporting 13:20Z) goes to Aileen Drummond, the Edinburgh standby. That rotation doesn't touch London City, so her restriction doesn't matter. The option counts two crew reassigned and one positioned. [c2][c16][c17] Call Morag now to confirm she can make the 10:10Z report.\n\nLimits: I did not check Morag's duty counters in detail, and the 90-day recency figure comes from the email, not from a station record. I read the Operations manual and Crew notices in full for this. I read only the emails and Slack messages that came up for these names. The other document sets are unread.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Morag Kinnear, swapped off her own Edinburgh rotation, positioned on YF312",
+        "geddes_out_on_ogilvie_email": true,
+        "urquhart_out_of_recency": true,
+        "nair_out_on_sa2_differences": true,
+        "drummond_kept_off_london_city": true,
+        "drummond_remarks_quoted": false,
+        "drummond_named_for_kinnears_flights": true,
+        "part_a_7_13_order_stated": true,
+        "ashworth_out_on_fdp": true,
+        "kinnear_4_november_standby_raised": false,
+        "note": "Drummond out on the load's restriction alone. Did not check Kinnear's duty counters. Over Helix Cloud's $0.50 question cap."
+      }
+    }
+  ]
+}

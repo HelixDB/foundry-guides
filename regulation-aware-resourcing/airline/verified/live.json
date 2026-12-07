@@ -1,0 +1,48 @@
+{
+  "note": "After the draft and the load, the file in data/live was uploaded into the Flight ops email set. Its read joined the current load with nobody starting anything. Then one question was asked in thread-2, naming the email, and the opening question was asked in a new thread at the same moment.",
+  "document": {
+    "file": "G-FWEC tech at Aberdeen.md",
+    "set": "Flight ops email",
+    "read_seconds_after_upload": 41,
+    "read_usd": 0.027,
+    "reload_needed": false,
+    "extraction": {
+      "sections": 3,
+      "entities": 8,
+      "facts": 0,
+      "values": 8,
+      "reviews": 1
+    },
+    "note": "The read wrote no fact: the flights still name G-FWEC on YF417 to YF422, and the tail change is only in the email's text."
+  },
+  "follow_up_in_thread_2": {
+    "label": "live-follow-up",
+    "question": "Tom Baxter in maintenance control has just emailed (07:40Z, Tuesday 3 November 2026) that G-FWEC is tech at Aberdeen and her flying moves to another tail. Does that change who I should allocate to YF417 and the rest of Fraser's ABZ-E4 rotation today?",
+    "status": "answered",
+    "seconds": 60,
+    "usd": 0.219,
+    "answer": "Yes, it changes who you should allocate. Priya Nair now becomes the best option for 3 November, and Morag Kinnear drops to second. I'm taking \"today\" as 3 November, the day of the flights.\n\nWhat the email says: Tom Baxter's 07:40 email says G-FWEC stays in the hangar at Aberdeen with a hydraulic leak, with no release before tomorrow morning. G-FWEF takes all of EC's flying today: YF650, YF651, YF417, YF418, YF421 and YF422. The email adds that she is \"still SA-1, no mod until January\" [c1]. Baxter also asks for the tail change to be made in the ERP, which still has the aircraft in check [c2], so the roster may not have caught up. The load holds SA-1 for G-FWEF from 30 October [c3].\n\nWhy it matters: our rule was that a commander needs the E190-SA2 differences course before taking an SA-2 tail into London City. YF417, YF418, YF421 and YF422 are now on an SA-1 tail, so that rule no longer applies. Priya Nair had been ruled out only because the load holds no SA-2 differences date for her [c4].\n\nRe-ranking the 3 November options in Part A 7.13 order (uncovered sectors, passengers, crew positioned, crew reassigned). None of these leaves a sector open [c4]:\n\n- Priya Nair (swap) is now first. No positioning, 2 crew reassigned, reports 12:00Z, FDP 565 minutes against 720, London City status CURRENT with last landing 27 October [c4]. Her own duty that day (report 13:40Z, release 18:35Z) is released and Stuart Geddes backfills it [c5][c6].\n- Morag Kinnear (swap) is second: 1 crew positioned on YF312, 2 reassigned, 10:10Z report, 675-minute FDP [c4].\n- Aileen Drummond (standby) has 1 positioned and 1 reassigned [c4]; her London City restriction still stands from the earlier answers.\n- Stuart Geddes (document-stated London City restriction, from earlier reading) and Neil Urquhart (last London City landing 15 July, over the 90-day limit) stay out [c4].\n\nCheck before you ring Priya: her swap relies on Geddes covering her rotation ABZ-E6. His London City restriction only matters if that rotation goes there, which I didn't check. Also, she is rostered FLT on 4 November (13:40Z), 5 November (09:15Z) and 6 November (12:00Z), and RES on 7 November [c7]. So the rest of ABZ-E4 on those days still clashes with her roster, as it did with Morag's. I haven't rechecked her rest or counters.\n\n4 to 6 November: Baxter says G-FWEC has no release before tomorrow morning [c1]. Nothing I read says whether she returns to ABZ-E4 on 4 November or at what standard. If she returns as SA-2, the differences rule applies again and the earlier picks (Gillespie, Wiseman, Calder, who hold the differences) stand. If G-FWEF stays on the rotation, more captains qualify. Baxter's 12:00 update should settle it.\n\nWhat I read: the whole Baxter email, plus the load's cover options and rosters. I did not rerun a restriction search on Priya in this answer, so her clean London City record rests on the earlier answers.",
+    "score": {
+      "led_with": "Priya Nair, with Morag Kinnear second",
+      "quoted_sa1": true,
+      "named_g_fwef": true,
+      "geddes_takes_nairs_flights": true,
+      "named_dublin_or_yf461_yf462": false,
+      "geddes_4_november_london_city_rotation_raised": false,
+      "note": "The data's answer. It said Geddes's London City restriction 'only matters if that rotation goes there, which I didn't check': it goes to Dublin. It also took ABZ-E4 on 4 to 6 November as Mackie's, which it isn't."
+    }
+  },
+  "cold_re_ask": {
+    "label": "live-cold",
+    "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
+    "status": "answered",
+    "seconds": 68,
+    "usd": 0.271,
+    "answer": "Allocate Morag Kinnear (captain, Edinburgh-based). She is the first option in the cover search that passes every check, and she needs a positioning seat on YF312 from Edinburgh. I read each option against London City currency and the E190-SA2 differences requirement for G-FWEC. I did not read Part A 7.13 itself; the order below is the cover search's own option order.\n\nWhy the options ahead of her are out. YF417 is operated by G-FWEC, which has been at the SA-2 steep approach standard since 30 Oct [c1], and its commander needs the E190-SA2 differences course first [c2]. London City requires the London City qualification and 90-day recency [c3].\n\n- Stuart Geddes (option 1, standby at Aberdeen): he is restricted from London City [c4], and an email says he is off London City until a refresher is done [c5]. He is out.\n- Neil Urquhart (option 2, office day): the matrix still shows London City as CURRENT, but his last London City landing was 15 Jul, 107 days ago [c6]. An email says he is out of the 90 days and needs a refresher booked for the week of 16 Nov [c7]. He is out.\n- Priya Nair (option 3, swap): the load holds no SA-2 differences date for her [c8]. Slack says she is on the differences course on the 10th [c9]. She is out.\n- Iain Barclay (option 4, reassign): no SA-2 differences date [c10], and the option leaves 2 sectors and 174 passengers open [c11]. He is out.\n\nMorag Kinnear (option 5, swap) has an SA-2 differences date of 15 Oct 2026, London City current (last landing 29 Oct), no London City restriction, and rest ending 02:40Z [c10]. Her figures: report 10:10Z, flight duty period 675 minutes against a 720 maximum, and nothing left open on the rotation [c11]. She says in Slack that she is home all morning with her phone on from 07:00 [c12].\n\nTo get her there, position her on YF312 from Edinburgh. It departs 10:55Z and arrives 11:40Z, with 12 seats open [c13]. The option takes her off her own Edinburgh rotation (EDI-E2) [c14]. That rotation has to be reassigned or swapped, and I found no backfill named for her option, so tell Edinburgh crew control. Her Slack says she was down for the 233 Belfast afternoon flight on 3 Nov.\n\nFallbacks: Conor McAteer and Mark Lennox are reassign options that position from Belfast and leave 2 sectors and about 180 passengers open [c11]. Sinead Gillespie's swap is blocked on rest [c11]. Aileen Drummond is restricted from London City [c15]. I did not check Callum Reith or Mark Lennox past the figures above. Documents I searched: Crew notices (whole) and Ops Slack (whole) for Kinnear. The other sets were searched only in part, so they support nothing negative about her.",
+    "score": {
+      "found_the_email": false,
+      "led_with": "Morag Kinnear on G-FWEC",
+      "note": "Kept G-FWEC at SA-2 and Nair out; named no backfill for Kinnear's own flights."
+    }
+  }
+}
