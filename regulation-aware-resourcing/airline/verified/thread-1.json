@@ -1,7 +1,5 @@
 [
   {
-    "id": "01M84G0R8F8H08RY270FYM1X1K",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
     "status": "answered",
     "seconds": 94,
@@ -14,11 +12,9 @@
           "fact": {
             "link": "operated_by",
             "object": {
-              "id": "sG-FWEC",
               "type": "Aircraft"
             },
             "subject": {
-              "id": "sYF417-20261103",
               "type": "Flight"
             }
           }
@@ -29,7 +25,7 @@
         "marker": "c2",
         "target": {
           "quote": {
-            "doc_id": "01M72NJZZG6YTDH7R41BS3SG2D",
+            "document": "CN-2026-111 E190 fleet update.md",
             "end": 191,
             "section": 4,
             "start": 0
@@ -41,7 +37,7 @@
         "marker": "c3",
         "target": {
           "quote": {
-            "doc_id": "01M72NF2KH90YMCPG41SPYPZQT",
+            "document": "OM-B E190 Chapter 4 Steep approach.pdf",
             "end": 1058,
             "section": 1,
             "start": 0
@@ -53,7 +49,6 @@
         "marker": "c4",
         "target": {
           "entity": {
-            "id": "i32205",
             "type": "Pilot"
           }
         },
@@ -63,7 +58,6 @@
         "marker": "c5",
         "target": {
           "entity": {
-            "id": "i32205",
             "type": "Pilot"
           }
         },
@@ -82,7 +76,6 @@
         "marker": "c7",
         "target": {
           "entity": {
-            "id": "s30112-20261103",
             "type": "Duty"
           }
         },
@@ -92,7 +85,7 @@
         "marker": "c8",
         "target": {
           "quote": {
-            "doc_id": "01M72NF1CFMJKS8DX3MBH01CQB",
+            "document": "OM-A Chapter 7 Flight time limitations.pdf",
             "end": 3219,
             "section": 1,
             "start": 0
@@ -104,7 +97,6 @@
         "marker": "c9",
         "target": {
           "entity": {
-            "id": "i30147",
             "type": "Pilot"
           }
         },
@@ -116,11 +108,9 @@
           "fact": {
             "link": "barred_from",
             "object": {
-              "id": "sEGLC",
               "type": "Airport"
             },
             "subject": {
-              "id": "i30147",
               "type": "Pilot"
             }
           }
@@ -131,7 +121,7 @@
         "marker": "c11",
         "target": {
           "quote": {
-            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "document": "RE December FSTD slots at Manchester.md",
             "end": 270,
             "section": 1,
             "start": 30
@@ -145,11 +135,9 @@
           "fact": {
             "link": "barred_from",
             "object": {
-              "id": "sEGLC",
               "type": "Airport"
             },
             "subject": {
-              "id": "i52117",
               "type": "Pilot"
             }
           }
@@ -160,7 +148,7 @@
         "marker": "c13",
         "target": {
           "quote": {
-            "doc_id": "01M72NJ89XXZX1G164HWYHH7V3",
+            "document": "Training review board 2026-10.md",
             "end": 150,
             "section": 2,
             "start": 0
@@ -172,7 +160,6 @@
         "marker": "c14",
         "target": {
           "entity": {
-            "id": "i30295",
             "type": "Pilot"
           }
         },
@@ -190,8 +177,6 @@
     ]
   },
   {
-    "id": "01M84G55RW571WXVQDX9Y423ZY",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "Before I ring Deirdre: you say you only searched the other sets in part. Have you actually been through the flight ops emails, ops Slack, the meeting notes and the line check and training forms for anything on her: a restriction, a check that didn't go well, leave, anything? And what's the dispute over G-FWEC's status? If that aircraft isn't serviceable at Aberdeen for 13:00Z, the whole plan changes.",
     "status": "answered",
     "seconds": 28,
@@ -211,7 +196,6 @@
         "marker": "c2",
         "target": {
           "entity": {
-            "id": "sG-FWEC",
             "type": "Aircraft"
           }
         },
@@ -221,7 +205,7 @@
         "marker": "c3",
         "target": {
           "quote": {
-            "doc_id": "01M72NG4NEZCBHE62DHGQHV6CQ",
+            "document": "FW G-FWEC back from Prestwick.md",
             "end": 662,
             "section": 1,
             "start": 0
@@ -233,7 +217,7 @@
         "marker": "c4",
         "target": {
           "quote": {
-            "doc_id": "01M72NHN9JZ2FZP089ETA8694K",
+            "document": "ops-control 2026-10-28.md",
             "end": 301,
             "section": 2,
             "start": 0
@@ -245,7 +229,7 @@
         "marker": "c5",
         "target": {
           "quote": {
-            "doc_id": "01M72NJZZG6YTDH7R41BS3SG2D",
+            "document": "CN-2026-111 E190 fleet update.md",
             "end": 191,
             "section": 4,
             "start": 0
@@ -257,7 +241,7 @@
         "marker": "c6",
         "target": {
           "quote": {
-            "doc_id": "01M72NJ3B63H55E6J33Y76ZBAM",
+            "document": "Ops morning call notes 2026-10-26.md",
             "end": 234,
             "section": 2,
             "start": 0
@@ -277,8 +261,6 @@
     ]
   },
   {
-    "id": "01M84G6X01BRSXB7D9FNF2KZMJ",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "Fraser's off for the rest of his rotation, not just today. What's he rostered for after tonight, and can Deirdre take all of it, with her rest after a 21:55Z release and her cumulative hours checked against the OM-A limits you didn't check? If she can't, who covers the days she can't, and how do they get there?",
     "status": "answered",
     "seconds": 83,
@@ -316,7 +298,7 @@
         "marker": "c4",
         "target": {
           "quote": {
-            "doc_id": "01M72NF1CFMJKS8DX3MBH01CQB",
+            "document": "OM-A Chapter 7 Flight time limitations.pdf",
             "end": 3992,
             "section": 3,
             "start": 0
@@ -337,7 +319,6 @@
         "marker": "c6",
         "target": {
           "entity": {
-            "id": "i32205",
             "type": "Pilot"
           }
         },
@@ -356,7 +337,7 @@
         "marker": "c8",
         "target": {
           "quote": {
-            "doc_id": "01M72NGB5R83EYMMS052X5NAGB",
+            "document": "Neil Urquhart recency.md",
             "end": 693,
             "section": 0,
             "start": 0
@@ -367,8 +348,6 @@
     ]
   },
   {
-    "id": "01M84GAPV1JKY55SEV61TQ9ZT0",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "Deirdre's on a rostered day off today. Am I allowed to call her in on a day off under our rules? If she says no, is Ross Imlach my next call for YF417 today? You haven't searched the emails, Slack, minutes and forms for him by name, so do that before I rely on him. And tell me plainly what would make you change this plan.",
     "status": "answered",
     "seconds": 34,
@@ -379,7 +358,7 @@
         "marker": "c1",
         "target": {
           "quote": {
-            "doc_id": "01M72NF1CFMJKS8DX3MBH01CQB",
+            "document": "OM-A Chapter 7 Flight time limitations.pdf",
             "end": 3992,
             "section": 3,
             "start": 0
@@ -400,7 +379,6 @@
         "marker": "c3",
         "target": {
           "entity": {
-            "id": "i30295",
             "type": "Pilot"
           }
         },
@@ -419,7 +397,7 @@
         "marker": "c5",
         "target": {
           "quote": {
-            "doc_id": "01M72NGQFHT9C94JS9B69BBABZ",
+            "document": "Ross Imlach back on the City line.md",
             "end": 703,
             "section": 0,
             "start": 0
@@ -430,8 +408,6 @@
     ]
   },
   {
-    "id": "01M84GCQMV57XPG6KW4A73G5VB",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "To be clear, \"today\" is Tuesday 3 November 2026, 07:10Z, not the 23rd. So on 3 November: since I can only ask Deirdre to volunteer once the 7.13 options are used up, is there anyone at Aberdeen on an office or ground day, or on reserve or standby, who is qualified, current and legal for YF417 to YF422 on G-FWEC? What is Ross Imlach rostered for on 3 November? Give me the order I should work through, and who I end up allocating.",
     "status": "answered",
     "seconds": 40,
@@ -460,7 +436,7 @@
         "marker": "c3",
         "target": {
           "quote": {
-            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "document": "RE December FSTD slots at Manchester.md",
             "end": 270,
             "section": 1,
             "start": 30
@@ -472,7 +448,7 @@
         "marker": "c4",
         "target": {
           "quote": {
-            "doc_id": "01M72NGB5R83EYMMS052X5NAGB",
+            "document": "Neil Urquhart recency.md",
             "end": 167,
             "section": 0,
             "start": 0
@@ -483,8 +459,6 @@
     ]
   },
   {
-    "id": "01M84GZ6D9P3E4RHAW465CJXB9",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "Tom Baxter in maintenance has just emailed, sent 07:40 on Tuesday 3 November: G-FWEC has gone tech in the hangar at Aberdeen and all her flying today moves to G-FWEF. Does that change who I allocate for YF417 to YF422, or how I get them there?",
     "status": "answered",
     "seconds": 35,
@@ -495,7 +469,6 @@
         "marker": "c1",
         "target": {
           "entity": {
-            "id": "sG-FWEF",
             "type": "Aircraft"
           }
         },
@@ -505,7 +478,7 @@
         "marker": "c2",
         "target": {
           "quote": {
-            "doc_id": "01M72NHRJ431PDMXC0C0QMMJ38",
+            "document": "ops-control 2026-11-02.md",
             "end": 236,
             "section": 1,
             "start": 0
@@ -517,7 +490,7 @@
         "marker": "c3",
         "target": {
           "quote": {
-            "doc_id": "01M72NG4NEZCBHE62DHGQHV6CQ",
+            "document": "FW G-FWEC back from Prestwick.md",
             "end": 662,
             "section": 1,
             "start": 0
@@ -528,8 +501,6 @@
     ]
   },
   {
-    "id": "01M84H13G6ENK7NQF0ZHJ02R32",
-    "thread_id": "01M84G0R8F8H08RY270FYM1X1K",
     "question": "The email is in the Flight ops email set, \"G-FWEC tech at Aberdeen\". Read it. It says EF came back from Prestwick a day early, CRS signed 22:30 last night, and she's still SA-1. So with G-FWEF on YF417 to YF422: does anyone qualify now who didn't when it was an SA-2 tail, does anything about SA-1 into London City rule someone out, and do I still go to Deirdre?",
     "status": "answered",
     "seconds": 60,
@@ -540,7 +511,7 @@
         "marker": "c1",
         "target": {
           "quote": {
-            "doc_id": "01M72TG71K03KG5RYGY3XYFWD5",
+            "document": "G-FWEC tech at Aberdeen.md",
             "end": 362,
             "section": 1,
             "start": 0
@@ -552,7 +523,7 @@
         "marker": "c2",
         "target": {
           "quote": {
-            "doc_id": "01M72TG71K03KG5RYGY3XYFWD5",
+            "document": "G-FWEC tech at Aberdeen.md",
             "end": 362,
             "section": 1,
             "start": 0
@@ -564,7 +535,7 @@
         "marker": "c3",
         "target": {
           "quote": {
-            "doc_id": "01M72NHRJ431PDMXC0C0QMMJ38",
+            "document": "ops-control 2026-11-02.md",
             "end": 227,
             "section": 1,
             "start": 0
@@ -585,7 +556,7 @@
         "marker": "c5",
         "target": {
           "quote": {
-            "doc_id": "01M72NF2KH90YMCPG41SPYPZQT",
+            "document": "OM-B E190 Chapter 4 Steep approach.pdf",
             "end": 1058,
             "section": 1,
             "start": 0
@@ -615,7 +586,7 @@
         "marker": "c8",
         "target": {
           "quote": {
-            "doc_id": "01M72NKGYAVQ4VDGEAYFAXSTZB",
+            "document": "LC-2026-0597 Nair.md",
             "end": 323,
             "section": 0,
             "start": 83
@@ -627,7 +598,7 @@
         "marker": "c9",
         "target": {
           "quote": {
-            "doc_id": "01M72NHATT4N81D7XMPR85S34F",
+            "document": "e190-fleet 2026-10-22.md",
             "end": 177,
             "section": 1,
             "start": 0
@@ -639,7 +610,7 @@
         "marker": "c10",
         "target": {
           "quote": {
-            "doc_id": "01M72NF2KH90YMCPG41SPYPZQT",
+            "document": "OM-B E190 Chapter 4 Steep approach.pdf",
             "end": 3876,
             "section": 0,
             "start": 0
@@ -651,7 +622,7 @@
         "marker": "c11",
         "target": {
           "quote": {
-            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "document": "RE December FSTD slots at Manchester.md",
             "end": 270,
             "section": 1,
             "start": 30
@@ -663,7 +634,7 @@
         "marker": "c12",
         "target": {
           "quote": {
-            "doc_id": "01M72NJ89XXZX1G164HWYHH7V3",
+            "document": "Training review board 2026-10.md",
             "end": 150,
             "section": 2,
             "start": 0

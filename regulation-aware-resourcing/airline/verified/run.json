@@ -1,21 +1,15 @@
 {
-  "stamp": "dev.foundry.helix-db.com",
+  "environment": "Helix test environment (higher caps than Helix Cloud)",
   "date": "2026-11-23",
-  "engine": "60686cc",
-  "contract": "4.30.0",
   "how": "The user's agent with the Helix MCP and the helix-foundry-onboarding skill set it up from the brief, on a new ontology and a new database. The files were already in the workspace from earlier runs, uploaded on the Data page, one set per folder; the live email was moved into a set of its own first, so the draft and the load never saw it, and moved back into Flight ops email for the live beat.",
   "workspace": "Fulmar Airways",
-  "workspace_id": "01M72NER6FET0EN9J5W89Z1Y7K",
-  "ontology_id": "01M84C7XR2WRK9V2K0M6D76VZ4",
   "brief": "Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. Our crew ERP tables, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace.",
   "goal_characters": 1813,
   "generation": {
-    "id": "01M84CBGJ8GGM7VGSN1XE4GBF1",
     "queued_seconds": 2400,
     "seconds": 744,
-    "seconds_note": "The generation records no start time: 3,144 seconds from created to finished, of which the session put about 40 minutes in dev's queue.",
+    "seconds_note": "The generation records no start time: 3,144 seconds from created to finished, of which the session put about 40 minutes in the queue.",
     "usd": 4.1,
-    "version_id": "01M84FBFBNRN2TNZPZ0F8RBSDR",
     "types": [
       "Absence",
       "Aircraft",
@@ -40,11 +34,10 @@
     ],
     "routes": [
       "crew_status",
-      "probe_01M72NHTW5A0TTEPB1NYQDP56A"
+      "probe (Minutes and transcripts)"
     ]
   },
   "load": {
-    "id": "01M84FDVK37BA4HEGEVCJA4K4S",
     "seconds": 548,
     "usd": 0.39,
     "documents_read": 91
@@ -52,9 +45,7 @@
   "live": {
     "document": "G-FWEC tech at Aberdeen.md",
     "set": "Flight ops email",
-    "read_within_seconds": 26,
-    "question_id": "01M84GZ6D9P3E4RHAW465CJXB9",
-    "follow_up_id": "01M84H13G6ENK7NQF0ZHJ02R32"
+    "read_within_seconds": 26
   },
   "questions": {
     "asked": 11,

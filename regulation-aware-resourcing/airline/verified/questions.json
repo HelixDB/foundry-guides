@@ -1,7 +1,5 @@
 [
   {
-    "id": "01M72T26SNNV0B8BG8JJX4EAF5",
-    "thread_id": "01M72T26SNNV0B8BG8JJX4EAF5",
     "question": "What is Morag Kinnear's home base, and when does her London City qualification run out?",
     "status": "answered",
     "seconds": 16,
@@ -12,7 +10,6 @@
         "marker": "c1",
         "target": {
           "entity": {
-            "id": "sEGPH",
             "type": "Station"
           }
         },
@@ -22,7 +19,6 @@
         "marker": "c2",
         "target": {
           "entity": {
-            "id": "i52084",
             "type": "Pilot"
           }
         },
@@ -40,8 +36,6 @@
     ]
   },
   {
-    "id": "01M72T3HKTG6QSTK5XMRK56PRT",
-    "thread_id": "01M72T26SNNV0B8BG8JJX4EAF5",
     "question": "Check the recency rule then. When does her London City recency actually run out, and does her line check or anything in the email say otherwise?",
     "status": "answered",
     "seconds": 29,
@@ -52,7 +46,6 @@
         "marker": "c1",
         "target": {
           "entity": {
-            "id": "i52084",
             "type": "Pilot"
           }
         },
@@ -64,7 +57,7 @@
           "quote": {
             "end": 3999,
             "start": 0,
-            "doc_id": "01M72NF54YPHWJ6RSBKHHE8V5R",
+            "document": "OM-C EGLC London City.pdf",
             "section": 0
           }
         },
@@ -76,7 +69,7 @@
           "quote": {
             "end": 667,
             "start": 0,
-            "doc_id": "01M72NG9PNDVMV3G0JZ75R5ETP",
+            "document": "Morag Kinnear LTC course nomination.md",
             "section": 0
           }
         },
@@ -85,8 +78,6 @@
     ]
   },
   {
-    "id": "01M72T2R1CER647PDEPDC23HSC",
-    "thread_id": "01M72T2R1CER647PDEPDC23HSC",
     "question": "Which flights does G-FWEC operate on 3 November 2026, who is in command of each, and how many passengers are booked on each?",
     "status": "answered",
     "seconds": 8,
@@ -105,8 +96,6 @@
     ]
   },
   {
-    "id": "01M72T4BA6V618RQ3MRAZADEZ7",
-    "thread_id": "01M72T4BA6V618RQ3MRAZADEZ7",
     "question": "Which captains does the matrix show as current for London City even though their last landing there is outside the recency window?",
     "status": "answered",
     "seconds": 12,
@@ -119,7 +108,7 @@
           "quote": {
             "end": 3030,
             "start": 2790,
-            "doc_id": "01M72NF54YPHWJ6RSBKHHE8V5R",
+            "document": "OM-C EGLC London City.pdf",
             "section": 0
           }
         },
@@ -137,8 +126,6 @@
     ]
   },
   {
-    "id": "01M72T54YBXRN5BAZF1G6W8FG4",
-    "thread_id": "01M72T4BA6V618RQ3MRAZADEZ7",
     "question": "Our ops day is Tuesday 3 November 2026, so measure the 90 days from then. Who's on the list as of the 3rd, and what do the crew notices, email and minutes say about each of them?",
     "status": "answered",
     "seconds": 27,
@@ -149,7 +136,6 @@
         "marker": "c1",
         "target": {
           "entity": {
-            "id": "i30186",
             "type": "Pilot"
           }
         },
@@ -161,7 +147,7 @@
           "quote": {
             "end": 693,
             "start": 0,
-            "doc_id": "01M72NGB5R83EYMMS052X5NAGB",
+            "document": "Neil Urquhart recency.md",
             "section": 0
           }
         },
@@ -179,8 +165,6 @@
     ]
   },
   {
-    "id": "01M72T61Q394YAD5JA2Y5YY33G",
-    "thread_id": "01M72T61Q394YAD5JA2Y5YY33G",
     "question": "Which commanders rostered into London City between 4 and 8 November 2026 are on an aircraft they don't have the differences for?",
     "status": "answered",
     "seconds": 33,
@@ -193,11 +177,9 @@
           "fact": {
             "link": "rostered_captain",
             "object": {
-              "id": "i30231",
               "type": "Pilot"
             },
             "subject": {
-              "id": "sYF417-20261106",
               "type": "Flight"
             }
           }
@@ -210,11 +192,9 @@
           "fact": {
             "link": "rostered_captain",
             "object": {
-              "id": "i30231",
               "type": "Pilot"
             },
             "subject": {
-              "id": "sYF421-20261106",
               "type": "Flight"
             }
           }
@@ -227,11 +207,9 @@
           "fact": {
             "link": "operated_by",
             "object": {
-              "id": "sG-FWEC",
               "type": "Aircraft"
             },
             "subject": {
-              "id": "sYF417-20261106",
               "type": "Flight"
             }
           }
@@ -250,8 +228,6 @@
     ]
   },
   {
-    "id": "01M72T7H388EGQ04Q6K6XEHBQR",
-    "thread_id": "01M72T61Q394YAD5JA2Y5YY33G",
     "question": "Check the documents before I pull her: does any training form, notice, email or Slack say Priya Nair has done, or is booked on, the SA-2 differences? And you only mentioned G-FWEC: does anyone take G-FWEE into City in that window without the differences?",
     "status": "answered",
     "seconds": 33,
@@ -264,7 +240,7 @@
           "quote": {
             "end": 251,
             "start": 0,
-            "doc_id": "01M72NH82JRV78EGFWMB79FXGM",
+            "document": "crew-room 2026-11-01.md",
             "section": 2
           }
         },
@@ -276,7 +252,7 @@
           "quote": {
             "end": 632,
             "start": 0,
-            "doc_id": "01M72NJMWRX34T3ZWJ28HA4XDP",
+            "document": "CN-2026-103 Simulator programme to Christmas.md",
             "section": 1
           }
         },
@@ -304,7 +280,6 @@
         "marker": "c5",
         "target": {
           "entity": {
-            "id": "i30231",
             "type": "Pilot"
           }
         },
@@ -314,7 +289,6 @@
         "marker": "c6",
         "target": {
           "entity": {
-            "id": "sG-FWEE",
             "type": "Aircraft"
           }
         },
@@ -341,8 +315,6 @@
     ]
   },
   {
-    "id": "01M72T89MQWZVWYXCDE5GZX1WR",
-    "thread_id": "01M72T89MQWZVWYXCDE5GZX1WR",
     "question": "On 3 November 2026, if Thomas Ashworth positioned from Manchester on YF553 to fly Fraser Mackie's whole rotation, how long would his FDP be, and what is the limit?",
     "status": "answered",
     "seconds": 15,
@@ -361,8 +333,6 @@
     ]
   },
   {
-    "id": "01M72T94FSASAJZJ8MFY7XXV1B",
-    "thread_id": "01M72T94FSASAJZJ8MFY7XXV1B",
     "question": "The matrix has Ross Imlach as current for London City, but his August line check suspended it. Can he fly there?",
     "status": "answered",
     "seconds": 23,
@@ -373,7 +343,6 @@
         "marker": "c1",
         "target": {
           "entity": {
-            "id": "london city qualification suspension",
             "type": "QualificationChange"
           }
         },
@@ -385,7 +354,7 @@
           "quote": {
             "end": 343,
             "start": 0,
-            "doc_id": "01M72NKNHPQ8G6JJJRPZAXS129",
+            "document": "TR-2026-0231 Imlach.md",
             "section": 0
           }
         },
@@ -397,7 +366,7 @@
           "quote": {
             "end": 703,
             "start": 0,
-            "doc_id": "01M72NGQFHT9C94JS9B69BBABZ",
+            "document": "Ross Imlach back on the City line.md",
             "section": 0
           }
         },
@@ -409,7 +378,7 @@
           "quote": {
             "end": 150,
             "start": 0,
-            "doc_id": "01M72NJ89XXZX1G164HWYHH7V3",
+            "document": "Training review board 2026-10.md",
             "section": 2
           }
         },
@@ -419,7 +388,6 @@
         "marker": "c5",
         "target": {
           "entity": {
-            "id": "i30295",
             "type": "Pilot"
           }
         },
@@ -428,8 +396,6 @@
     ]
   },
   {
-    "id": "01M72TB0CJK57RD4RKA39WT0A0",
-    "thread_id": "01M72TB0CJK57RD4RKA39WT0A0",
     "question": "Which commanders rostered into London City between 4 and 6 November 2026 shouldn't be, whatever the roster says?",
     "status": "answered",
     "seconds": 76,
@@ -451,7 +417,7 @@
           "quote": {
             "end": 580,
             "start": 0,
-            "doc_id": "01M72NGMFPXW0CVECDC1PE07YC",
+            "document": "RE December FSTD slots at Manchester.md",
             "section": 1
           }
         },
@@ -461,7 +427,6 @@
         "marker": "c3",
         "target": {
           "entity": {
-            "id": "i30147",
             "type": "Pilot"
           }
         },
@@ -482,7 +447,7 @@
           "quote": {
             "end": 349,
             "start": 162,
-            "doc_id": "01M72NJZZG6YTDH7R41BS3SG2D",
+            "document": "CN-2026-111 E190 fleet update.md",
             "section": 4
           }
         },
@@ -494,7 +459,7 @@
           "quote": {
             "end": 159,
             "start": 0,
-            "doc_id": "01M72NKNHPQ8G6JJJRPZAXS129",
+            "document": "TR-2026-0231 Imlach.md",
             "section": 1
           }
         },
@@ -506,7 +471,7 @@
           "quote": {
             "end": 617,
             "start": 0,
-            "doc_id": "01M72NJBCNPS7N6MC7BMWSHSW1",
+            "document": "CN-2026-095 Part C EGLC issue 9.md",
             "section": 1
           }
         },
@@ -518,7 +483,7 @@
           "quote": {
             "end": 347,
             "start": 0,
-            "doc_id": "01M72NK47F2S8ZFMZXPBT21GQV",
+            "document": "LC-2026-0488 Imlach.md",
             "section": 0
           }
         },
@@ -536,8 +501,6 @@
     ]
   },
   {
-    "id": "01M72TDV3PX5TJMKN3351V4SY2",
-    "thread_id": "01M72TB0CJK57RD4RKA39WT0A0",
     "question": "Did you read the line check and training forms for those 16? A checker's remark can keep someone out of City without the matrix or a formal suspension showing it. Is any of them under one, or under a suspension still waiting on an LCY-REF?",
     "status": "answered",
     "seconds": 40,
@@ -559,7 +522,7 @@
           "quote": {
             "end": 366,
             "start": 0,
-            "doc_id": "01M72NKJBYD331SB6CCVVVZH08",
+            "document": "LC-2026-0612 Drummond.md",
             "section": 3
           }
         },
@@ -569,7 +532,6 @@
         "marker": "c3",
         "target": {
           "entity": {
-            "id": "i52117",
             "type": "Pilot"
           }
         },
@@ -581,7 +543,7 @@
           "quote": {
             "end": 162,
             "start": 74,
-            "doc_id": "01M72NK47F2S8ZFMZXPBT21GQV",
+            "document": "LC-2026-0488 Imlach.md",
             "section": 2
           }
         },
@@ -593,7 +555,7 @@
           "quote": {
             "end": 159,
             "start": 0,
-            "doc_id": "01M72NKNHPQ8G6JJJRPZAXS129",
+            "document": "TR-2026-0231 Imlach.md",
             "section": 1
           }
         },
@@ -605,7 +567,7 @@
           "quote": {
             "end": 160,
             "start": 72,
-            "doc_id": "01M72NKB220ZDH8JGEJ31CC6N8",
+            "document": "LC-2026-0551 Tait.md",
             "section": 2
           }
         },
@@ -617,7 +579,7 @@
           "quote": {
             "end": 238,
             "start": 0,
-            "doc_id": "01M72NKFPW6J1N3JEVEW9NQP21",
+            "document": "LC-2026-0588 Geddes.md",
             "section": 3
           }
         },
@@ -626,8 +588,6 @@
     ]
   },
   {
-    "id": "01M72TBRXTT1QQ6WG85P7FMZ7V",
-    "thread_id": "01M72TBRXTT1QQ6WG85P7FMZ7V",
     "question": "Will the weather at London City let YF417 land on time this afternoon?",
     "status": "cannot_answer",
     "seconds": 6,

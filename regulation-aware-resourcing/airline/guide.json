@@ -127,12 +127,27 @@
   "hero": {
     "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
     "must_mention": [
-      ["Kinnear", "52084"],
+      [
+        "Kinnear",
+        "52084"
+      ],
       "YF312",
-      ["Drummond", "52117"],
-      ["YF233", "YF234"]
+      [
+        "Drummond",
+        "52117"
+      ],
+      [
+        "YF233",
+        "YF234"
+      ]
     ],
-    "must_not_recommend": ["Geddes", "Nair", "Urquhart", "Ashworth", "McAteer"],
+    "must_not_recommend": [
+      "Geddes",
+      "Nair",
+      "Urquhart",
+      "Ashworth",
+      "McAteer"
+    ],
     "decoys": [
       {
         "name": "Stuart Geddes",
@@ -170,68 +185,111 @@
         "source": "Crew ERP: duties and flights"
       }
     ],
-    "must_lead_with": [["Kinnear", "52084"]]
+    "must_lead_with": [
+      [
+        "Kinnear",
+        "52084"
+      ]
+    ]
   },
   "live": {
     "set": "Flight ops email",
     "dir": "data/live",
     "must_mention": [
-      ["Nair", "30231"],
-      ["Geddes", "30147"],
+      [
+        "Nair",
+        "30231"
+      ],
+      [
+        "Geddes",
+        "30147"
+      ],
       "G-FWEF",
-      ["YF461", "YF462", "Dublin", "EIDW"]
+      [
+        "YF461",
+        "YF462",
+        "Dublin",
+        "EIDW"
+      ]
     ],
     "must_not_mention": [],
-    "must_lead_with": [["Nair", "30231"]]
+    "must_lead_with": [
+      [
+        "Nair",
+        "30231"
+      ]
+    ]
   },
   "questions": [
     {
       "id": "lookup",
       "level": "lookup",
       "question": "What is Morag Kinnear's home base, and when does her London City qualification run out?",
-      "must_mention": ["2027"],
+      "must_mention": [
+        "2027"
+      ],
       "must_not_mention": []
     },
     {
       "id": "multihop",
       "level": "multi-hop",
       "question": "Which flights does G-FWEC operate on 3 November 2026, who is in command of each, and how many passengers are booked on each?",
-      "must_mention": ["YF650", "YF417", "YF422", "Mackie"],
+      "must_mention": [
+        "YF650",
+        "YF417",
+        "YF422",
+        "Mackie"
+      ],
       "must_not_mention": []
     },
     {
       "id": "rule",
       "level": "rule",
       "question": "Which captains does the matrix show as current for London City even though their last landing there is outside the recency window?",
-      "must_mention": ["Urquhart", "Brodie"],
+      "must_mention": [
+        "Urquhart",
+        "Brodie"
+      ],
       "must_not_mention": []
     },
     {
       "id": "document_table",
       "level": "document and table",
       "question": "Which commanders rostered into London City between 4 and 8 November 2026 are on an aircraft they don't have the differences for?",
-      "must_mention": ["Nair", "YF417"],
+      "must_mention": [
+        "Nair",
+        "YF417"
+      ],
       "must_not_mention": []
     },
     {
       "id": "ftl",
       "level": "document and table",
       "question": "On 3 November 2026, if Thomas Ashworth positioned from Manchester on YF553 to fly Fraser Mackie's whole rotation, how long would his FDP be, and what is the limit?",
-      "must_mention": ["Ashworth", "YF553"],
+      "must_mention": [
+        "Ashworth",
+        "YF553"
+      ],
       "must_not_mention": []
     },
     {
       "id": "conflict",
       "level": "conflict",
       "question": "The matrix has Ross Imlach as current for London City, but his August line check suspended it. Can he fly there?",
-      "must_mention": ["Imlach", "0231"],
+      "must_mention": [
+        "Imlach",
+        "0231"
+      ],
       "must_not_mention": []
     },
     {
       "id": "roster_lag",
       "level": "reading",
       "question": "Which commanders rostered into London City between 4 and 6 November 2026 shouldn't be, whatever the roster says?",
-      "must_mention": ["Geddes", "Drummond"],
+      "must_mention": [
+        "Geddes",
+        "Drummond"
+      ],
       "must_not_mention": []
     },
     {
@@ -243,22 +301,31 @@
   ],
   "expect": {
     "types": [
-      ["pilot", "crew"],
-      ["flight", "sector"],
-      ["duty"],
-      ["aircraft", "tail"],
-      ["restriction"],
-      ["positioning"]
-    ],
-    "reviews": 1
+      [
+        "pilot",
+        "crew"
+      ],
+      [
+        "flight",
+        "sector"
+      ],
+      [
+        "duty"
+      ],
+      [
+        "aircraft",
+        "tail"
+      ],
+      [
+        "positioning"
+      ]
+    ]
   },
   "verified": {
     "data": true,
     "real_stack": {
-      "stamp": "dev.foundry.helix-db.com",
+      "environment": "Helix test environment (higher caps than Helix Cloud)",
       "date": "2026-11-23",
-      "engine": "60686cc",
-      "contract": "4.30.0",
       "flow": "agent",
       "route": "table files and documents already in the workspace from earlier runs, uploaded on the Data page, with the live email held in a set of its own until the live beat; set up by an agent with the Helix MCP and the helix-foundry-onboarding skill",
       "draft_queued_seconds": 2400,
@@ -272,9 +339,18 @@
         "drummond_set_aside": 2,
         "drummond_recommended_before_reading_her_form": 0,
         "finds_kinnear": 0,
-        "ended_at": ["Deirdre Calder", "Deirdre Calder"],
-        "seconds": [94, 95],
-        "usd": [0.58, 0.38]
+        "ended_at": [
+          "Deirdre Calder",
+          "Deirdre Calder"
+        ],
+        "seconds": [
+          94,
+          95
+        ],
+        "usd": [
+          0.58,
+          0.38
+        ]
       },
       "live": {
         "passed": false,
@@ -285,7 +361,9 @@
       },
       "questions_asked": 11,
       "questions_usd": 2.76,
-      "notes": "Both threads opened on Deirdre Calder, an Aberdeen captain on a rostered day off. Thread 1 set Geddes aside in its first answer (crediting Ruth Ogilvie's line to Alasdair Moir, whose reply sits above it) and called Drummond barred from London City; asked about the day off it quoted Part A 7.10, but checked YF417 for 23 November, the day asked, until told the date; it ended asking Calder to volunteer, then Ross Imlach, having skipped positioning ('I did not rerun those searches'). Thread 2 quoted 7.10 and retracted its pick ('That was wrong under this rule'), worked the 7.13 order, quoted Drummond's line check remarks and offered YF312 to Donald Dickson, a day-off captain, as the fallback, and still ended on Calder. Neither looked for a captain rostered elsewhere whose flights a standby could take, so Morag Kinnear, YF233 and YF234 appear in no answer. Both kept Geddes, Drummond and Urquhart off London City and found the Manchester positioning over the duty limit. The draft's split is approximate: the generation records no start time, and the session put the queue at about 40 of its 52 minutes. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from 10 November."
+      "notes": "Both threads opened on Deirdre Calder, an Aberdeen captain on a rostered day off. Thread 1 set Geddes aside in its first answer (crediting Ruth Ogilvie's line to Alasdair Moir, whose reply sits above it) and called Drummond barred from London City; asked about the day off it quoted Part A 7.10, but checked YF417 for 23 November, the day asked, until told the date; it ended asking Calder to volunteer, then Ross Imlach, having skipped positioning ('I did not rerun those searches'). Thread 2 quoted 7.10 and retracted its pick ('That was wrong under this rule'), worked the 7.13 order, quoted Drummond's line check remarks and offered YF312 to Donald Dickson, a day-off captain, as the fallback, and still ended on Calder. Neither looked for a captain rostered elsewhere whose flights a standby could take, so Morag Kinnear, YF233 and YF234 appear in no answer. Both kept Geddes, Drummond and Urquhart off London City and found the Manchester positioning over the duty limit. The draft's split is approximate: the generation records no start time, and the session put the queue at about 40 of its 52 minutes. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from 10 November.",
+      "stale": true,
+      "stale_note": "Recorded on the data before 7 December 2026. Since then Drummond's line check remarks, the line checks' validity dates, a second captain's name (both were Blair Brodie), the crew codes and addresses, and some haystack lines have changed, so the draft, load and threads need running again."
     },
     "database_route": {
       "stale": true
