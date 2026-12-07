@@ -17,7 +17,7 @@ For a head of sales, RevOps lead or founder at a usage-priced company, with thei
 
 **Follow what it flags.** The answers say what they didn't read and what they're unsure of. Let them pick at that, in their own words. In this data, the threads worth pulling are:
 
-- the report's top three, each ruled out by a line in a document: a departure in Slack and a tender on a call at Marrowgate, a backfill that ends on 6 November at Ostlers, a freeze in a CSM's note about an audit log at Tallowbrook;
+- the report's top three, each ruled out by a line in a document: a departure in Slack and a tender on a call at Marrowgate, a backfill that ends on 6 November at Ostlers, a freeze in the account executive's note on Tallowbrook's proposal;
 - anyone who has said the money is there or a rollout is coming, which the playbook puts first whatever the rank: a new VP Data's support ticket at Thornmere, 85th of 157 on the report, and a buyer's email at Quillhaven asking for a Frankfurt region;
 - the person who left Marrowgate, where she went, and who on Kelpwire's side knew her there;
 - how big Thornmere's rollout is: eight more plants on one plant's run rate.
@@ -39,7 +39,7 @@ Where an answer says it read a set "whole", check it against what it cites. Aski
 
 ## The three objections
 
-**"We already have a health score and a PQL model."** Keep them. In this data they'd all say Marrowgate. None of what changed the list is in a column: a departure in Slack, a tender on a call, a freeze in a CSM's note, a rollout in a support ticket, a region in an email. Your score can be a table here, read beside the text. Foundry reads your systems and writes nothing back to them.
+**"We already have a health score and a PQL model."** Keep them. In this data they'd all say Marrowgate. None of what changed the list is in a column: a departure in Slack, a tender on a call, a freeze in a rep's note, a rollout in a support ticket, a region in an email. Your score can be a table here, read beside the text. Foundry reads your systems and writes nothing back to them.
 
 **"Can I trust what it read from a call or a Slack message?"** Check it, as you would a new rep's work. Every claim carries a citation, and a quote opens the sentence in the document. It says what it didn't read: "Those searches are keyword matches, so a customer who put it in other words could be missed." It can also overstate what it read, so open the citations a call rests on. And it knows only what people wrote down: one line in Slack says Priya left. Treat "nothing found" as nothing found, not as all clear.
 

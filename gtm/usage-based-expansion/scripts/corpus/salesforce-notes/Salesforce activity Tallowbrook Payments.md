@@ -2,11 +2,17 @@
 
 Salesforce account 001MS5IBzkX4jFHF4d | Kelpwire account ACC-10988 | Owner: Elif Demir | CSM: Hannah Brandt | Report: Activity by account, newest first | Exported by Mira Castellan, 2 Nov 2026
 
+## 19 Oct 2026, Elif Demir: 50K proposal, Tallowbrook Payments
+
+Type: Call | Status: Completed | Contacts: Renata Carvalho
+
+Rang Renata about the 50K proposal after Hannah's FYI. Finance has frozen all new vendor commits until the FY27 plan is signed, and that's 1 February 2027 at the earliest. Overage is fine, it's run budget. She's asking finance to let the ledger team's budget through as an exception, wouldn't count on it. Proposal on hold. Haven't moved the opp yet, will talk to Theo.
+
 ## 16 Oct 2026, Hannah Brandt: Tallowbrook Payments audit log export, closed
 
 Type: Call | Status: Completed | Contacts: Dev Mehta, Renata Carvalho
 
-Escalation closed, Dev happy with the fix. Renata joined for the end and said in passing that finance has frozen all new vendor commits until the FY27 plan is signed, February 2027 at the earliest. Overage is fine, that's run budget. Elif FYI for the 50K proposal. Nothing else open on my side.
+Escalation closed, Dev happy with the fix. Renata joined for the end, said something about finance and new vendor spend, told her to talk to Elif. Elif FYI for the 50K proposal. Nothing else open on my side.
 
 ## 5 Oct 2026, Elif Demir: Commit conversation, Tallowbrook Payments
 

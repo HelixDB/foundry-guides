@@ -30,7 +30,7 @@ Foundry has no connector for a call recorder, a helpdesk or a CRM's notes, so th
 
 ## How the documents are written
 
-Nothing in a document was written for the machine. There is no record section and no sentence that restates a fact for a verifier. The lines that decide the answer are asides from people busy with something else: a QBR template reminder on Slack, a SAML question on a ticket, the last line of a note about an audit log.
+Nothing in a document was written for the machine. There is no record section and no sentence that restates a fact for a verifier. The lines that decide the answer are asides from people busy with something else: a QBR template reminder on Slack, a SAML question on a ticket, a rep's note on a proposal put on hold.
 
 What was done for the machine is structure, and only as far as real exports already go. Earlier versions of Foundry read only the first 400 bytes of a section when answering, and a Markdown heading starts one, so each deciding line sits near the top of its chapter, comment or activity. Foundry now reads a section it finds whole; `scripts/verify.mjs` still checks each line with `reach()` against the stricter bound, and they can be read as people wrote them. Tickets and notes name their account in a header, and the people on a call name theirs when it comes up, as someone reading a report off a screen would.
 
@@ -46,7 +46,7 @@ Kelpwire's playbook, order forms and thresholds are invented, and are this guide
 - Ramp schedules and overage on each step: [Flexprice](https://flexprice.io/glossary/ramp-pricing).
 - A weekly list from billing signals, usage growth, adoption gaps and retention risk, and expansion only once a customer is unlikely to leave: [PostHog's handbook](https://posthog.com/handbook/growth/sales/expansion-and-retention).
 
-We found no public source for holding commercial outreach during an open SEV-1, a collections hold or a stated budget freeze, or for putting stated intent above a usage rank. Sections 2.4, 3 and 4 of the playbook are this guide's invention, from how such a policy would plausibly read. A practitioner should treat them as an example to replace with their own.
+We found no public source for holding commercial outreach during an open SEV-1, a collections hold or a stated budget freeze, or for putting stated intent above a usage rank. Sections 2.4, 3, 4 and the Monday list's steps 2 and 3 of the playbook are this guide's invention, from how such a policy would plausibly read. A practitioner should treat them as an example to replace with their own.
 
 ## What disagrees on purpose
 

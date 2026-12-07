@@ -27,7 +27,7 @@ Each `[c…]` opens its source. Nobody pointed it at the ticket or the playbook.
 | Marrowgate tops the report: ask for Priya Raman | Priya left on 2 October. She's VP Data at Thornmere now             | Slack             |
 | Thornmere is 85th of 157                        | Eight more plants move over in Q1, budget signed off                | A support ticket  |
 | Ostlers' usage is climbing                      | It's a one-off backfill that ends on 6 November                     | A recorded call   |
-| Tallowbrook's bigger commit is in negotiation   | Finance froze new vendor commits until February at the earliest     | A CSM's CRM note  |
+| Tallowbrook's bigger commit is in negotiation   | Finance froze new vendor commits until February at the earliest     | A rep's CRM note  |
 | Quillhaven is "a lower-priority call"           | Its buyer wrote "Budget's mine and it's there", and needs Frankfurt | A customer email  |
 
 A second session, in a new thread, ended on the data's answer: two real asks this week, Quillhaven and Thornmere, with Tallowbrook, Marrowgate and Ostlers kept warm.
@@ -88,7 +88,7 @@ Then top up with documents. Anything no connector reaches, such as CRM report ex
 
 Tell it who you are, what you decide and what you connected, in your own words. We said:
 
-> Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The report only says who to look at. Our expansion playbook says who we call, in what order and what rules an account out, and what customers have told us on calls, tickets, Slack and email often changes the list: a buyer who tells us a rollout is decided or the money is there goes first, wherever they sit on the report, and when a champion moves to another customer, we follow them there. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.
+> Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The usage report only says who to look at; what customers have told us decides it. A buyer who says a rollout is decided or the money is there goes first, on the report or not, and when a champion moves to another customer, we follow them there. A freeze, a tender, a one-off migration or an open incident takes an account off the list however high it ranks, and we never call someone who has left. Most of that is only in calls, tickets, Slack, Salesforce notes and email. Our expansion playbook has the rules. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.
 
 It writes the goal, drafts the ontology, loads it and hands you the links, asking before anything that spends. Ours took 17 minutes and $4.95 to draft, then 17 minutes and $2.44 to load. At busy times the draft can queue first: ours waited about 90 minutes.
 

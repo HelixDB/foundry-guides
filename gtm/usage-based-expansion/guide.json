@@ -138,7 +138,7 @@
     }
   ],
   "hero": {
-    "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+    "question": "It's Monday 2 November 2026. Who should we call this week to expand, who do we ask for there, and what do we pitch? Go by what customers have told us, not just the usage report.",
     "must_mention": [
       "Thornmere",
       "Priya Raman",
@@ -175,8 +175,8 @@
       },
       {
         "name": "Tallowbrook Payments",
-        "ruled_out_by": "Third on the report and in Commit for December. Finance has frozen new vendor commits until the FY27 plan is signed, February 2027 at the earliest.",
-        "source": "A Salesforce note about an audit log escalation"
+        "ruled_out_by": "Third on the report and in Commit for December. Finance has frozen new vendor commits until the FY27 plan is signed, 1 February 2027 at the earliest, so the 50K proposal is on hold.",
+        "source": "The account executive's Salesforce note on the 50K proposal"
       },
       {
         "name": "Cadwick Insurance",
@@ -288,7 +288,7 @@
       "date": "2026-11-23",
       "environment": "Helix test environment (higher caps than Helix Cloud)",
       "stale": true,
-      "stale_because": "Run on the data before the Tallowbrook order form's ramp was dated to match Stripe, the Alderquay conflict was moved into the Salesforce Contract row, Linear's issues were numbered in the order they were made and the open uplifts were priced as the playbook says. Since then, the Thornmere ticket and the Tallowbrook note give their dates in full (first cutover 11 January 2027, budget signed off 24 September, freeze to February 2027 at the earliest), Quillhaven's order form states its Frankfurt add-on as a clause, Joanna Feld offers the introduction in the Slack thread about Priya's move, and the brief says the playbook orders the list. The hero, its decoys and the answer are unchanged.",
+      "stale_because": "Run on the data before the Tallowbrook order form's ramp was dated to match Stripe, the Alderquay conflict was moved into the Salesforce Contract row, Linear's issues were numbered in the order they were made and the open uplifts were priced as the playbook says. Since then, the Thornmere ticket and the Tallowbrook note give their dates in full (first cutover 11 January 2027, budget signed off 24 September, freeze to February 2027 at the earliest), Quillhaven's order form states its Frankfurt add-on as a clause, Joanna Feld offers the introduction in the Slack thread about Priya's move, the freeze is the account executive's own note on the 50K proposal rather than an aside in a CSM's note about an audit log, the playbook's Monday list says to look for stated intent on every account before the report and to read each PQA's calls, tickets, notes and email before dialling, the brief says what takes an account off the list, and the question no longer starts from the report. The hero, its decoys and the answer are unchanged.",
       "flow": "agent",
       "route": "table files, uploaded in Foundry on an earlier run and kept, the live email held in a set the draft didn't read; set up by Claude Code with the Helix MCP and the current helix-foundry-onboarding skill, on a new ontology (Kelpwire revenue) and a new database",
       "draft_seconds": 1050,
@@ -334,5 +334,5 @@
     "must_not_mention": []
   },
   "flow": "agent",
-  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The report only says who to look at. Our expansion playbook says who we call, in what order and what rules an account out, and what customers have told us on calls, tickets, Slack and email often changes the list: a buyer who tells us a rollout is decided or the money is there goes first, wherever they sit on the report, and when a champion moves to another customer, we follow them there. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
+  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The usage report only says who to look at; what customers have told us decides it. A buyer who says a rollout is decided or the money is there goes first, on the report or not, and when a champion moves to another customer, we follow them there. A freeze, a tender, a one-off migration or an open incident takes an account off the list however high it ranks, and we never call someone who has left. Most of that is only in calls, tickets, Slack, Salesforce notes and email. Our expansion playbook has the rules. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
 }

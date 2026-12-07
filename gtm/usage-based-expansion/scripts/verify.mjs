@@ -200,7 +200,7 @@ const LINES = {
   freeze: {
     source: "notes",
     file: "Salesforce activity Tallowbrook Payments.md",
-    line: "finance has frozen all new vendor commits until the FY27 plan is signed, February 2027 at the earliest",
+    line: "Finance has frozen all new vendor commits until the FY27 plan is signed, and that's 1 February 2027 at the earliest",
   },
   tender: {
     source: "gong",
