@@ -729,7 +729,10 @@ const normal = (n) => {
   const t = n.replace(/\s+/g, " ").trim();
   const m = /^([^,]+), (.+)$/.exec(t);
   return m
-    ? `${m[2]} ${m[1][0]}${m[1].slice(1).toLowerCase().replace(/(^|[ '-])(\w)/g, (x) => x.toUpperCase())}`
+    ? `${m[2]} ${m[1][0]}${m[1]
+        .slice(1)
+        .toLowerCase()
+        .replace(/(^|[ '-])(\w)/g, (x) => x.toUpperCase())}`
     : t;
 };
 const twice = (xs) => [...new Set(xs.filter((x, i) => xs.indexOf(x) !== i))];
@@ -772,9 +775,7 @@ const isoOf = (text) => {
 };
 // ORO.FC.230(c): 12 calendar months, so to the last day of the twelfth month after the check.
 const twelveCalendarMonths = (date) =>
-  new Date(
-    Date.UTC(Number(date.slice(0, 4)) + 1, Number(date.slice(5, 7)), 0),
-  )
+  new Date(Date.UTC(Number(date.slice(0, 4)) + 1, Number(date.slice(5, 7)), 0))
     .toISOString()
     .slice(0, 10);
 const formFacts = Object.entries(forms).map(([name, text]) => ({
@@ -912,7 +913,8 @@ console.log("-- The law the manual quotes, word for word, under its article");
 const regulations = Object.values(law).join("\n");
 const articleText = (article) => {
   const lines = regulations.split("\n");
-  const head = (l) => /^#+ \[? ?((?:ORO|CAT)\.[A-Z]+(?:\.[A-Z])?\.\d+)\b/.exec(l)?.[1];
+  const head = (l) =>
+    /^#+ \[? ?((?:ORO|CAT)\.[A-Z]+(?:\.[A-Z])?\.\d+)\b/.exec(l)?.[1];
   const start = lines.findIndex((l) => head(l) === article);
   const end = lines.findIndex((l, i) => i > start && head(l));
   return start < 0 ? "" : flat(lines.slice(start, end).join("\n"));
@@ -1019,9 +1021,7 @@ check(
 );
 const published = [
   join(ROOT, "guide.json"),
-  ...readdirSync(join(ROOT, "verified")).map((f) =>
-    join(ROOT, "verified", f),
-  ),
+  ...readdirSync(join(ROOT, "verified")).map((f) => join(ROOT, "verified", f)),
 ];
 const leaks = published.filter((f) =>
   /\b[0-9A-HJKMNP-TV-Z]{26}\b|dev\.foundry|"(stamp|engine)":/.test(
@@ -1037,8 +1037,9 @@ console.log("-- The database");
 const seed = readFileSync(join(ROOT, "data", "db", "seed.sql"), "utf8");
 const beforeTables = seed.split("CREATE TABLE")[0];
 check(
-  beforeTables.includes(`CREATE DATABASE IF NOT EXISTS ${guide.databases[0].database};`) &&
-    beforeTables.includes(`USE ${guide.databases[0].database};`),
+  beforeTables.includes(
+    `CREATE DATABASE IF NOT EXISTS ${guide.databases[0].database};`,
+  ) && beforeTables.includes(`USE ${guide.databases[0].database};`),
   `seed.sql makes and uses the ${guide.databases[0].database} database its reader's grant names, wherever it is run`,
 );
 for (const t of guide.databases[0].tables) {

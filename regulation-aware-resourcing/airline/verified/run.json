@@ -24,18 +24,13 @@
       "TrainingEvent"
     ],
     "links": 20,
-    "rules": [
-      "check_lapses_before_duty"
-    ],
+    "rules": ["check_lapses_before_duty"],
     "constraints": [
       "barred_commander_rostered",
       "captain_not_first_officer",
       "duty_within_max_fdp"
     ],
-    "routes": [
-      "crew_status",
-      "probe (Minutes and transcripts)"
-    ]
+    "routes": ["crew_status", "probe (Minutes and transcripts)"]
   },
   "load": {
     "seconds": 548,
