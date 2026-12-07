@@ -69,8 +69,10 @@ Always bring the numbers: what the same volume costs at overage, and what it cos
 ## 6. The Monday list
 
 1. RevOps publishes the report by 09:00 each Monday.
-2. Account executives work their part of it by Friday. A list of more than three accounts a week per region means the thresholds have drifted; tell RevOps.
-3. Outcomes go in the CRM: `connected`, `pitched`, `quote sent`, `not now`.
+2. Before the report, look for stated intent (2.4) from the last month: tickets, calls, email, Slack and notes, on every account, and wherever a buyer we know has moved to. Those accounts go to the top, on the report or not.
+3. Then the report. Before anyone dials a PQA, read its activity history and its last month of calls, tickets and email. A freeze, a tender, a one-off or a departure (3.4, 3.6, 4.4) is almost never in a column.
+4. Account executives work their part of it by Friday. A list of more than three accounts a week per region means the thresholds have drifted; tell RevOps.
+5. Outcomes go in the CRM: `connected`, `pitched`, `quote sent`, `not now`.
 
 ## 7. Crediting
 
@@ -91,6 +93,6 @@ The account executive on the account gets full expansion credit on the annual va
 
 ## 9. Change log
 
-- v3.2 (September 2026): added 3.3 after six wasted calls to fixed-fee accounts; added 2.4 and 3.6; breadth now counts teams active, not workspaces.
+- v3.2 (September 2026): added 3.3 after six wasted calls to fixed-fee accounts; added 2.4 and 3.6, and steps 2 and 3 of the Monday list; breadth now counts teams active, not workspaces.
 - v3.1 (April 2026): renewal window moved from 60 to 90 days, to match the renewals desk.
 - v3.0 (January 2026): first version on PostHog group properties.
