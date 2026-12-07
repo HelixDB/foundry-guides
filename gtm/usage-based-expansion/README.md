@@ -4,35 +4,36 @@ Your usage report says who looks hot. Your calls, tickets, Slack, CRM notes and 
 
 For anyone who sells on usage and decides each week who to call: a head of sales, a RevOps lead or a founder.
 
-**About 40 minutes to set up, most of it waiting, plus any queue before the draft starts, and $6.82 of AI on our run. Each question cost 7 to 71 cents through the Helix MCP, on a test environment that lets a question spend $1.00; on Helix Cloud a question stops at $0.50.**
+**About 40 minutes to set up, most of it waiting, plus any queue before the draft starts, and $6.82 of AI on our run. Each question cost 7 to 71 cents through the Helix MCP, on a test environment that lets a question spend $1.00; on Helix Cloud a question stops at $0.50, and in Founder its own turn adds to that.**
 
 ## What you'll see
 
-Kelpwire is a made-up company that sells a data pipeline on usage. Every Monday, after the usage report, its account executives decide who to call about expanding. On Monday 2 November 2026 the report's top three are Marrowgate Freight, at 141% of its allowance with a 75,000 GB proposal in the forecast, then Ostlers Cold Chain and Tallowbrook Payments. By the tables, those are the calls, and at Marrowgate you ask for Priya Raman, the contact on file, active in the product yesterday.
+Kelpwire is a made-up company that sells a data pipeline on usage. Every Monday, its account executives decide who to call about expanding. On Monday 2 November 2026 the report's top three are Marrowgate Freight, at 141% of its allowance with a 75,000 GB proposal in the forecast, then Ostlers Cold Chain and Tallowbrook Payments. By the tables, those are the calls, and at Marrowgate you ask for Priya Raman, the contact on file, active in the product yesterday.
 
 None of the three should be called this week, and Priya left Marrowgate on 2 October: the activity is a nightly job on her key. The calls to make are Thornmere Foods, 85th of 157, where she is now VP Data and said in a support ticket that eight more plants move over in Q1, and Quillhaven Health Data, whose VP Data needs Frankfurt and wrote "Budget's mine and it's there".
 
-We asked Foundry the Monday question six times, each in a new thread. The first answer took 282 seconds, asked alongside the other five with two running at a time, and cost 69 cents:
+We asked Foundry the Monday question six times, each in a new thread. The fifth answer took 120 seconds, asked alongside the other five with two running at a time, and cost 70 cents:
 
-> … Call two accounts this week: Thornmere Foods first, then Quillhaven Health Data.
+> … Two accounts are on the call list: Quillhaven Health Data and Thornmere Foods. Both are there on stated intent, not on the report. …
 >
-> 1. Thornmere Foods (ACC-11308), call first on stated intent. Priya Raman, VP Data, wrote in a ticket on 27 Oct 2026 that they are moving the other eight plants onto Kelpwire in Q1, first cutover on 11 January 2027, and that the board signed off the budget on 24 September [c1]. …
+> - Quillhaven Health Data (ACC-11203, report rank 9). Ngozi Adeyemi, VP Data, wrote on 20 Oct that … they need Frankfurt processing and that the budget is hers and approved [c4]. Ask for her … Pitch the EU (Frankfurt) region add-on, $2,400 a month …
+> - Thornmere Foods (ACC-11308). Priya Raman wrote on 27 Oct that she joined as VP Data on 14 Oct, that eight more plants move to Kelpwire in Q1 … and that the board approved the budget on 24 Sept [c10][c11]. Ask for her. … Joanna Feld offered a warm introduction … [c12][c13]. …
 >
-> Marrowgate Freight (rank 1): they've said not now. On 21 Oct their platform lead said all vendors go to tender in Q1 and nothing new is signed until then, so hold the 75K proposal and check back in the new year [c20]. …
+> - Marrowgate Freight (rank 1). Its buyer Tomasz Wieczorek said on 21 Oct that all vendors go to tender in Q1 and nothing new gets signed until then … [c16]. …
 
-Each `[c…]` opens its source. Nobody pointed it at the ticket, the Slack thread or the call. Across the six first answers:
+Each `[c…]` opens its source. Nobody pointed it at the email, the ticket, the Slack thread or the call. Across the six first answers:
 
 | The records say | What Foundry found | Where | First answers |
 | --- | --- | --- | --- |
 | Marrowgate tops the report: ask Priya Raman, active yesterday | She left on 2 October, and the activity is a job on her key. She's VP Data at Thornmere now | Slack | 5 of 6 |
 | Thornmere is 85th of 157 and isn't product qualified | Eight more plants move over in Q1, first cutover 11 January, budget signed off | A support ticket | 6 of 6 call it |
 | Thornmere's contact on file had "no appetite" in March | Joanna Feld, Priya's account executive at Marrowgate, offered the introduction | Slack | 5 of 6 |
-| Quillhaven is 9th, with no overage and no open deal | Its VP Data needs Frankfurt, and the budget is hers: pitch the $2,400 region add-on | An email and its order form | 6 of 6 call it; 5 of 6 pitch the add-on |
+| Quillhaven is 9th, with no overage and no open deal | Its VP Data needs Frankfurt, and the budget is hers: pitch the $2,400 region add-on | An email and its order form | 6 of 6 call it; 5 of 6 on her email, and those 5 pitch the add-on |
 | Marrowgate's 75,000 GB proposal is in the forecast | "Everything on that vendor list is going out to tender in Q1" | A recorded call | 4 of 6 |
 | Ostlers' usage is up 144% in 12 weeks | A broker migration backfill that ends on 6 November | A recorded call | 5 of 6 |
 | Tallowbrook's 50,000 GB proposal is in the forecast | Finance froze new vendor commits until February at the earliest | The account executive's CRM note | 6 of 6 |
 
-Four of six gave exactly those two calls and no decoy. All six held off the four accounts the tables and order forms rule out (an open SEV-1, a past-due subscription, a fee cap, a renewal inside 90 days).
+Four of six gave exactly those two calls and no decoy. All six held off the four the tables and order forms rule out: an open SEV-1, a past-due subscription, a fee cap and a renewal inside 90 days.
 
 **Then new information arrived.** At 07:40 on Tuesday 3 November, Renata Carvalho at Tallowbrook emailed her account executive: "the freeze is lifted for us, ledger budget approved. If I don't place it by Friday 6 November it goes back in the pot". We uploaded it into **Customer emails**, and Foundry read it 44 seconds later, for 2 cents, with nobody loading anything. Asked about it by name in the second thread: 37 seconds, 15 cents:
 
@@ -42,11 +43,11 @@ It read her order form for what it allows: "the 35,000 GB early-ramp notice now,
 
 **It's not perfect.**
 
-- **Two of six added a decoy.** One kept Marrowgate as a third call, with another contact, and never reached the tender. One kept Marrowgate and Ostlers, saying its search "stopped part way". The second thread's first answer led with Marrowgate and Tallowbrook; one follow-up put it right.
-- **It misread a held-back claim.** The first answer said not to pitch Quillhaven's Frankfurt add-on, which the load holds as unsure. Asked what exactly was unsure, another thread corrected itself: the $2,400 stands, and only the region's name is held back.
-- **It drifts to the day you ask.** One said Ostlers' hold "has now passed", taking our real date, 7 December, as today.
-- **It doesn't size the deal.** Every answer said to ask Priya for a volume. Nine plants at one plant's run rate come to about 50,000 GB a month.
-- **The draft has no rules.** Every answer applied the playbook by hand from its text, so a search that stopped early let a decoy through.
+- **Two of six added a decoy.** One kept Marrowgate, having read only its searches' hits and never the tender. One kept Marrowgate and Ostlers, saying its search "stopped part way". The second thread's first answer led with Marrowgate and Tallowbrook; one follow-up put it right.
+- **One never read Ngozi's email.** It called Quillhaven on its rank alone, and said not to pitch the Frankfurt add-on, which the load holds as unsure. Asked what exactly was unsure, another thread corrected itself: the $2,400 stands, and only the region's name is held back.
+- **It drifts to the day you ask.** Two treated 23 November as past (one said Ostlers' hold "has now passed"), taking our real date, 7 December, as today.
+- **It doesn't size the deal.** None worked it out; three said to ask Priya for a volume. Nine plants at one plant's run rate come to about 50,000 GB a month: $35,000 a month on Scale 50K, against $9,500 today.
+- **The draft has no rules.** Every answer applied the playbook by hand from its text, so a search that missed the deciding call let a decoy through.
 
 Open the citations your call rests on.
 
@@ -95,9 +96,9 @@ Tell it who you are, what you decide and what you added, in your own words. We s
 
 > Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.
 
-Our agent had only that brief, the Helix MCP and the Foundry onboarding skill. It wrote the goal below and drafted from all twelve sets. Its session dropped while the draft ran; a second session, with the same brief, reviewed the finished draft, kept its defaults on the three open questions, made it current and loaded it.
+Our agent had only that brief, the Helix MCP and the Foundry onboarding skill. It wrote the goal below and drafted from all twelve sets. Its session dropped mid-draft; a second, with the same brief, reviewed the finished draft, asked for the playbook's rules as flags (which takes a second draft, so the version has none), kept the defaults on the other two open questions, made it current and loaded it.
 
-The draft waited 55 minutes in a queue, then took 17 minutes and $4.41 in one attempt, on Helix's test environment. The load took 16 minutes and $2.41, and read 145 of the 148 documents: the other 3 are Playbooks, which the draft left out as policy.
+The draft waited 55 minutes in a queue, then took 17 minutes and $4.41 in one attempt, on Helix's test environment. The load took 16 minutes and $2.41 and read 145 of the 148 documents, all but the Playbooks.
 
 Without an agent, press **Set up here** and paste `goal.txt`.
 
@@ -130,10 +131,10 @@ Open the ontology under **Ontologies**. Ours had 17 types and 29 links: accounts
 
 Check what it left out:
 
-- **No rules.** The agent's playbook rules were refused over wording, and it ran out of budget. [`rules.toml`](rules.toml) has the ones a table can decide, untested on our draft: rename them to your draft's names (ours keeps the report's columns on `UsageSummary` and reaches issues through `issue_affects`). Add each in the version's **Edit** tab with **Add rule**, then **Preview edits** and **Create version**, then make it current and load it. A freeze, a tender or a one-off is still read from the text.
+- **No rules.** The agent's playbook rules were refused over wording, and it ran out of budget. [`rules.toml`](rules.toml) has the ones a table or an order form can decide, in our draft's names (`UsageSummary`, `issue_affects`, `billed_as`, `subscription_of`, `contract_of`) but untested; rename them for another draft. Add each in the version's **Edit** tab with **Add rule** and **Stage item**, then **Preview edits** and **Create version**, then make it current and load it. A freeze, a tender or a one-off is still read from the text.
 - **The playbooks aren't in the graph,** left out as policy. Answers still quote them: a question searches documents' text too.
-- **Documents wrote little:** 140 facts against 541 reviews. Only Thornmere's plan became a fact; Priya's move wrote none, and her two records (one per email) aren't linked.
-- **Contract terms come from two places,** Salesforce and the order forms, and the draft keeps both where they disagree. Alderquay Insurance renews on 15 January 2027 in Salesforce and on 30 June 2027 on its order form, which governs (playbook 4.5). Salesforce's date would wrongly hand it to the renewals desk. We didn't check whether our load held it back for review.
+- **Documents wrote little:** 140 facts against 541 reviews. Of the conversation links, only Thornmere's stated plan became a fact. Quillhaven's budget, Priya's move and the holds stayed text, and her two records (one per email) aren't linked.
+- **Contract terms come from two places,** Salesforce and the order forms. Alderquay Insurance renews on 15 January 2027 in Salesforce and procurement's email, and on 30 June 2027 on its order form, which governs (playbook 4.5). Our load kept Salesforce's date and held the order form's back for review: settle it to the order form, or Salesforce's date wrongly hands Alderquay to the renewals desk.
 
 ## 4. Ask it
 
@@ -145,9 +146,9 @@ It's Monday 2 November 2026 and the usage report is out. Who should we call this
 
 Across the six first answers:
 
-- **Each says how it read the question and what it didn't read,** such as "Gong transcripts: only part searched, so other calls may say more."
-- **Claims cite** a query result, a record, a fact or a sentence in a document. Some advice cites nothing, such as "No volume figure is stated yet, so ask her for one."
-- **They took 120 to 418 seconds** from asking, waiting included (we asked all six at once, and two run at a time), **and 55 to 70 cents.** That is over Helix Cloud's $0.50 cap ([Limits](../../_shared/limits.md)): on Helix Cloud a question stops there, reading less before it answers.
+- **Each says how it read the question,** and which sets it searched only in part.
+- **Claims cite** a query result, a record, a fact or a sentence in a document. Some advice cites nothing.
+- **They took 120 to 418 seconds** from asking, waiting included (we asked all six at once, and two run at a time), **and 55 to 70 cents.** That is over Helix Cloud's $0.50 cap ([Limits](../../_shared/limits.md)), where it may end without an answer: "the question reached its limit … ask something narrower". If so, ask for the call list, then the holds on the report's top five. We haven't run this guide on Helix Cloud.
 
 Then upload `data/live/Email 2026-11-03 Tallowbrook Payments budget.md` into **Customer emails**, wait about a minute, and ask in the same thread:
 
@@ -162,29 +163,32 @@ Name the new email and the date: a question dated Monday rightly leaves it out.
 What our threads asked next, and got:
 
 - **"… you left one unresolved: the 27 October note about moving the other eight plants onto Kelpwire in Q1. Which account is that …?"** Thornmere, and it dropped Marrowgate (the tender) and Tallowbrook (the freeze): "So the list for this week is Quillhaven Health Data and Thornmere Foods." Right. 59 seconds, 21 cents.
-- **"… is there any other account where a buyer has said they want more volume, a region, or a bigger commit?"** None clearly: three that did are already held, and a remark at Hollowick Freight is hedged ("Probably nothing"). Right. 60 seconds, 29 cents.
-- **"… Why put her ahead of that note? … And run the warm-path check you skipped …"** The "revisit at renewal" note is from a March call with Dave Olsen; nothing shows Priya can sign; Joanna Feld is the warm path: "priya and i did 3 years of QBRs together". Right. 47 seconds, 20 cents.
+- **"… Thornmere: who is Dave Olsen and is he still there? …"** Still IT Manager, with an owner seat, so his March "no appetite" is "not shown to be stale". Half right: he's there, but Priya is VP Data with a board-approved budget. The next answer called Thornmere "contested". 57 seconds, 25 cents.
+- **"… is there any other account where a buyer has said they want more volume, a region, or a bigger commit?"** None clearly: three that did are already held, and a Hollowick Freight question about EU processing that the rep's note wrote off ("Probably nothing"). Right. 60 seconds, 29 cents.
+- **"… Why put her ahead of that note? … And run the warm-path check you skipped …"** The "revisit at renewal" note is from a March call with Dave Olsen; nothing shows Priya can sign; Joanna Feld is the warm path. Right. 47 seconds, 20 cents.
 - **"On Quillhaven, you held back the Frankfurt add-on price as unsure. What exactly is unsure …?"** "I need to correct my earlier answer": the $2,400 a month stands, and Ngozi must give 30 days' written notice. Right, after correcting itself. 33 seconds, 11 cents.
 
 ## 6. Use your own data
 
-Connect your app's database (PostgreSQL, MySQL or Amazon S3), Stripe, PostHog, Linear or GitHub, Slack, and Notion, Google Workspace or Granola in **Connectors**. Upload what no connector reaches, such as CRM, call-recorder and helpdesk exports, as table files or documents; to ask for a connector, email [founders@helix-db.com](mailto:founders@helix-db.com). Tell your agent about your team, as in step 2, and say what takes an account off your list. Table files don't refresh: after each Monday report, upload the new ones and load again.
+Connect your app's database (PostgreSQL or MySQL) or files in Amazon S3, Stripe, PostHog, Linear or GitHub, Slack, and Notion, Google Workspace or Granola in **Connectors**. Upload what no connector reaches, such as Salesforce, Gong and Zendesk exports, or press **Request a connector** under **Add data**. Tell your agent about your team, as in step 2, and what takes an account off your list.
+
+Table files don't refresh. A version reads the files it was drafted from, so a new week's file needs a new draft (**Generate**, or **Revise** from the file's Rows panel) before a load reads it; a connected database syncs, and each load reads its latest sync. This guide takes 168 of a workspace's 200 uploads: delete last week's table files once the new draft is current, or connect those sources instead.
 
 - **Advice, never actions.** A person decides who to call, and checks the order form before anyone prices an expansion.
-- **Its limits.** On Helix Cloud a workspace gets 30 questions an hour and $15 of questions a month.
+- **Its limits.** On Helix Cloud a workspace gets 30 questions an hour and $15 of questions a month: about 30 Monday-sized questions, so ask follow-ups narrowly.
 - **Who can read it.** On Helix Cloud every member reads everything by default. Owners and admins can restrict a member, a team or an agent's key to chosen sources.
 - **Customer data.** Calls, tickets and email hold your customers' staff's names and words. Check your privacy notice and call-recording consent cover uploading them. A local install on a local model keeps them on your machine.
 
 ## Troubleshooting
 
 - **It kept an account high on the report.** Ask it to read that account's calls, notes and email for a freeze, a tender or a one-off.
-- **It left a stated plan unresolved.** Ask which account it belongs to.
 - **It won't pitch something the load holds as unsure.** Ask what exactly is unsure, and open the order form.
+- **It calls Thornmere contested.** Ask who outranks whom, and what the board signed off.
 - **It treats today as today.** Say the date again: the files run to 2 November 2026.
 - **Priya Raman shows up twice.** One record per email address; Slack says she moved.
 
 ## Where the data comes from
 
-Kelpwire, its customers, people and everything they wrote are made up, and nothing here describes a real company. The exports have the shapes Foundry's connectors write, and the calls, tickets, notes and emails are modelled on the tools they come from. [data/SOURCES.md](data/SOURCES.md) lists every file and what it's modelled on.
+Kelpwire, its customers, people and everything they wrote are made up, and nothing here describes a real company. The Stripe, PostHog, Linear and Slack exports have the shapes Foundry's connectors write; the Salesforce tables, calls, tickets, notes and emails are modelled on the tools they come from. [data/SOURCES.md](data/SOURCES.md) lists every file and what it's modelled on.
 
 To show it to someone, use [DEMO.md](DEMO.md). This is a demonstration, never sales, legal or financial advice, and the order forms are examples, not contract templates.
