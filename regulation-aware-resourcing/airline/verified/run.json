@@ -84,9 +84,7 @@
     "tables_mapped": "15 of 16 table files: absences, aircraft, courses, cover_options, duties, duty_counters, fdp_limits, flight_loads, flights, pilots, positioning_bookings, qualifications, staff, stations, training_events (timetable left out: the flights hold every dated operation)",
     "document_routes": {
       "aerodrome_rules": {
-        "sets": [
-          "Operations manual"
-        ],
+        "sets": ["Operations manual"],
         "fills": [
           "Station.aerodrome_category",
           "Station.recency_days",
@@ -114,14 +112,10 @@
           "Pilot.sa2_differences_on",
           "Pilot.reported_fitness"
         ],
-        "links": [
-          "restricted_from"
-        ]
+        "links": ["restricted_from"]
       },
       "probe (Operations manual)": {
-        "sets": [
-          "Operations manual"
-        ],
+        "sets": ["Operations manual"],
         "fills": [
           "Course.applies_to",
           "Course.om_reference",
@@ -131,22 +125,13 @@
         "links": []
       },
       "probe (Flight ops email)": {
-        "sets": [
-          "Flight ops email"
-        ],
-        "fills": [
-          "Aircraft.status",
-          "StaffMember.email"
-        ],
+        "sets": ["Flight ops email"],
+        "fills": ["Aircraft.status", "StaffMember.email"],
         "links": []
       },
       "probe (Crew notices)": {
-        "sets": [
-          "Crew notices"
-        ],
-        "fills": [
-          "Aircraft.status"
-        ],
+        "sets": ["Crew notices"],
+        "fills": ["Aircraft.status"],
         "links": []
       }
     },
@@ -337,10 +322,7 @@
   },
   "questions": {
     "cold": "cold.json",
-    "threads": [
-      "thread-1.json",
-      "thread-2.json"
-    ],
+    "threads": ["thread-1.json", "thread-2.json"],
     "live": "live.json"
   },
   "scores": {
@@ -356,22 +338,8 @@
     "ashworth_out_on_fdp": 6,
     "kinnear_4_november_standby_raised": 0,
     "over_helix_cloud_question_cap": 2,
-    "seconds": [
-      96,
-      198,
-      68,
-      214,
-      253,
-      329
-    ],
-    "usd": [
-      0.371,
-      0.479,
-      0.424,
-      0.549,
-      0.28,
-      0.558
-    ],
+    "seconds": [96, 198, 68, 214, 253, 329],
+    "usd": [0.371, 0.479, 0.424, 0.549, 0.28, 0.558],
     "threads_4_november_standby": "thread-2 found it when asked to check rest before her next duty (thread-2.3, on an assumed 12 hours) and confirmed it from Part A 7.10 (thread-2.4); thread-1 said she could fly the whole rotation without checking it",
     "live_follow_up": "Priya Nair first, Geddes taking her flights, G-FWEF at SA-1: 60 s, $0.22; did not check her flights go to Dublin",
     "live_cold_re_ask": "did not find the new email: Kinnear on G-FWEC"

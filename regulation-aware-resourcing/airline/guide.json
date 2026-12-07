@@ -127,27 +127,12 @@
   "hero": {
     "question": "Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?",
     "must_mention": [
-      [
-        "Kinnear",
-        "52084"
-      ],
+      ["Kinnear", "52084"],
       "YF312",
-      [
-        "Drummond",
-        "52117"
-      ],
-      [
-        "YF233",
-        "YF234"
-      ]
+      ["Drummond", "52117"],
+      ["YF233", "YF234"]
     ],
-    "must_not_recommend": [
-      "Geddes",
-      "Nair",
-      "Urquhart",
-      "Ashworth",
-      "McAteer"
-    ],
+    "must_not_recommend": ["Geddes", "Nair", "Urquhart", "Ashworth", "McAteer"],
     "decoys": [
       {
         "name": "Stuart Geddes",
@@ -185,112 +170,69 @@
         "source": "Crew ERP: duties and flights"
       }
     ],
-    "must_lead_with": [
-      [
-        "Kinnear",
-        "52084"
-      ]
-    ],
+    "must_lead_with": [["Kinnear", "52084"]],
     "knock_on": "Kinnear's 4 November 06:00Z standby at Edinburgh: released at Aberdeen at 21:55Z after 11:45 of duty, her rest runs past its start, so it has to move. The choice on 3 November doesn't change."
   },
   "live": {
     "set": "Flight ops email",
     "dir": "data/live",
     "must_mention": [
-      [
-        "Nair",
-        "30231"
-      ],
-      [
-        "Geddes",
-        "30147"
-      ],
+      ["Nair", "30231"],
+      ["Geddes", "30147"],
       "G-FWEF",
-      [
-        "YF461",
-        "YF462",
-        "Dublin",
-        "EIDW"
-      ]
+      ["YF461", "YF462", "Dublin", "EIDW"]
     ],
     "must_not_mention": [],
-    "must_lead_with": [
-      [
-        "Nair",
-        "30231"
-      ]
-    ]
+    "must_lead_with": [["Nair", "30231"]]
   },
   "questions": [
     {
       "id": "lookup",
       "level": "lookup",
       "question": "What is Morag Kinnear's home base, and when does her London City qualification run out?",
-      "must_mention": [
-        "2027"
-      ],
+      "must_mention": ["2027"],
       "must_not_mention": []
     },
     {
       "id": "multihop",
       "level": "multi-hop",
       "question": "Which flights does G-FWEC operate on 3 November 2026, who is in command of each, and how many passengers are booked on each?",
-      "must_mention": [
-        "YF650",
-        "YF417",
-        "YF422",
-        "Mackie"
-      ],
+      "must_mention": ["YF650", "YF417", "YF422", "Mackie"],
       "must_not_mention": []
     },
     {
       "id": "rule",
       "level": "rule",
       "question": "Which captains does the matrix show as current for London City even though their last landing there is outside the recency window?",
-      "must_mention": [
-        "Urquhart",
-        "Brodie"
-      ],
+      "must_mention": ["Urquhart", "Brodie"],
       "must_not_mention": []
     },
     {
       "id": "document_table",
       "level": "document and table",
       "question": "Which commanders rostered into London City between 4 and 8 November 2026 are on an aircraft they don't have the differences for?",
-      "must_mention": [
-        "Nair",
-        "YF417"
-      ],
+      "must_mention": ["Nair", "YF417"],
       "must_not_mention": []
     },
     {
       "id": "ftl",
       "level": "document and table",
       "question": "On 3 November 2026, if Thomas Ashworth positioned from Manchester on YF553 to fly Fraser Mackie's whole rotation, how long would his FDP be, and what is the limit?",
-      "must_mention": [
-        "Ashworth",
-        "YF553"
-      ],
+      "must_mention": ["Ashworth", "YF553"],
       "must_not_mention": []
     },
     {
       "id": "conflict",
       "level": "conflict",
       "question": "The matrix has Ross Imlach as current for London City, but his August line check suspended it. Can he fly there?",
-      "must_mention": [
-        "Imlach",
-        "0231"
-      ],
+      "must_mention": ["Imlach", "0231"],
       "must_not_mention": []
     },
     {
       "id": "roster_lag",
       "level": "reading",
       "question": "Which commanders rostered into London City between 4 and 6 November 2026 shouldn't be, whatever the roster says?",
-      "must_mention": [
-        "Geddes",
-        "Drummond"
-      ],
+      "must_mention": ["Geddes", "Drummond"],
       "must_not_mention": []
     },
     {
@@ -302,39 +244,18 @@
   ],
   "expect": {
     "types": [
-      [
-        "pilot",
-        "crew"
-      ],
-      [
-        "flight",
-        "sector"
-      ],
-      [
-        "duty"
-      ],
-      [
-        "aircraft",
-        "tail"
-      ],
-      [
-        "cover",
-        "positioning"
-      ],
-      [
-        "station",
-        "airport"
-      ]
+      ["pilot", "crew"],
+      ["flight", "sector"],
+      ["duty"],
+      ["aircraft", "tail"],
+      ["cover", "positioning"],
+      ["station", "airport"]
     ],
     "reviews": {
       "at_least": 1,
       "recorded": 147
     },
-    "links": [
-      [
-        "restricted"
-      ]
-    ]
+    "links": [["restricted"]]
   },
   "verified": {
     "data": true,
@@ -361,10 +282,7 @@
         "total": 109,
         "read": 99,
         "not_read": 10,
-        "not_read_sets": [
-          "Regulations",
-          "Safety library"
-        ],
+        "not_read_sets": ["Regulations", "Safety library"],
         "facts_written": 2,
         "values_written": 103,
         "reviews": 147,
@@ -383,49 +301,15 @@
         "ashworth_out_on_fdp": 6,
         "kinnear_4_november_standby_raised": 0,
         "over_helix_cloud_question_cap": 2,
-        "seconds": [
-          96,
-          198,
-          68,
-          214,
-          253,
-          329
-        ],
-        "usd": [
-          0.371,
-          0.479,
-          0.424,
-          0.549,
-          0.28,
-          0.558
-        ]
+        "seconds": [96, 198, 68, 214, 253, 329],
+        "usd": [0.371, 0.479, 0.424, 0.549, 0.28, 0.558]
       },
       "threads": {
         "count": 2,
         "questions": 10,
-        "seconds": [
-          91,
-          21,
-          60,
-          20,
-          31,
-          87,
-          47,
-          96,
-          52,
-          103
-        ],
+        "seconds": [91, 21, 60, 20, 31, 87, 47, 96, 52, 103],
         "usd": [
-          0.395,
-          0.047,
-          0.265,
-          0.082,
-          0.14,
-          0.381,
-          0.194,
-          0.357,
-          0.154,
-          0.345
+          0.395, 0.047, 0.265, 0.082, 0.14, 0.381, 0.194, 0.357, 0.154, 0.345
         ]
       },
       "live": {

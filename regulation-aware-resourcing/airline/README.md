@@ -10,7 +10,7 @@ For a duty crew controller, and whoever looks after crew control's data.
 
 Fulmar Airways is a made-up regional airline flying E190s around Scotland and the UK. At 07:05Z on Tuesday 3 November 2026, Captain Fraser Mackie called in sick for YF417, Aberdeen to London City at 13:00Z, and the three sectors after it on G-FWEC. London City needs its own steep approach qualification and a landing there in the last 90 days.
 
-The crew system's cover search ranked its options by Part A 7.13: Stuart Geddes, Aberdeen's standby; Neil Urquhart, on an office day; Priya Nair, swapped off her own flights; Aileen Drummond, Edinburgh's standby. All four are CURRENT for London City. Fifth came Morag Kinnear, an Edinburgh captain positioned on YF312, with Drummond taking her own Belfast City flights.
+The crew system's cover search ranked its options by Part A 7.13: Stuart Geddes, Aberdeen's standby; Neil Urquhart, on an office day; Priya Nair, swapped off her own flights; Aileen Drummond, Edinburgh's standby. All four are CURRENT for London City. Fifth came Morag Kinnear, an Edinburgh captain due at Belfast City that afternoon: positioned on YF312, with Drummond taking her Belfast City flights.
 
 The first four can't fly it. In a Friday email thread about booking simulator slots, the chair of the training review board wrote:
 
