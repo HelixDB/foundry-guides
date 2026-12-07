@@ -724,8 +724,323 @@ for (const [needle, cap] of [
   );
 }
 
+console.log("-- One person, one name, one code, one address");
+const normal = (n) => {
+  const t = n.replace(/\s+/g, " ").trim();
+  const m = /^([^,]+), (.+)$/.exec(t);
+  return m
+    ? `${m[2]} ${m[1][0]}${m[1].slice(1).toLowerCase().replace(/(^|[ '-])(\w)/g, (x) => x.toUpperCase())}`
+    : t;
+};
+const twice = (xs) => [...new Set(xs.filter((x, i) => xs.indexOf(x) !== i))];
+const sameName = twice(
+  [...pilots, ...staff].map((p) => normal(p.full_name).toLowerCase()),
+);
+check(
+  sameName.length === 0,
+  `No two people in the ERP share a name ${sameName.join(", ")}`,
+);
+const sameCode = twice(pilots.map((p) => p.crew_code));
+check(
+  sameCode.length === 0 && pilots.every((p) => /^[A-Z]{3}$/.test(p.crew_code)),
+  `Every crew code is three letters and belongs to one pilot ${sameCode.join(", ")}`,
+);
+const sameAddress = twice([...pilots, ...staff].map((p) => p.email));
+check(
+  sameAddress.length === 0,
+  `Every address belongs to one person ${sameAddress.join(", ")}`,
+);
+
+console.log("-- Validity dates, on the forms and in the records");
+const MONTHS = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+const isoOf = (text) => {
+  const [d, m, y] = text.split(" ");
+  return `${y}-${String(MONTHS.indexOf(m) + 1).padStart(2, "0")}-${d.padStart(2, "0")}`;
+};
+// ORO.FC.230(c): 12 calendar months, so to the last day of the twelfth month after the check.
+const twelveCalendarMonths = (date) =>
+  new Date(
+    Date.UTC(Number(date.slice(0, 4)) + 1, Number(date.slice(5, 7)), 0),
+  )
+    .toISOString()
+    .slice(0, 10);
+const formFacts = Object.entries(forms).map(([name, text]) => ({
+  name,
+  text,
+  staff: /staff no\. (\d+)/.exec(text)[1],
+  date: /\| \*\*Date\*\* \| (\d{4}-\d\d-\d\d) \|/.exec(text)[1],
+  lineCheck: /Line check: SATISFACTORY\. Valid to (\d+ \w+ \d{4})\./.exec(
+    text,
+  )?.[1],
+  lcy: /London City qualification \(LCY\): CURRENT, valid to (\d+ \w+ \d{4})\./.exec(
+    text,
+  )?.[1],
+}));
+const lineChecks = formFacts.filter((f) => f.lineCheck);
+const wrongValidity = lineChecks.filter(
+  (f) =>
+    isoOf(f.lineCheck) !== twelveCalendarMonths(f.date) ||
+    isoOf(f.lineCheck) !== matrix[f.staff].line_check_valid_to,
+);
+check(
+  lineChecks.length === 13 && wrongValidity.length === 0,
+  `Each of ${lineChecks.length} line checks is valid to the end of the twelfth calendar month after it, as the matrix has it ${wrongValidity.map((f) => `${f.name}: ${f.lineCheck}`).join(", ")}`,
+);
+const yearOn = (date) => `${Number(date.slice(0, 4)) + 1}${date.slice(4)}`;
+const lcyForms = formFacts.filter((f) => f.lcy);
+check(
+  lcyForms.length > 0 &&
+    lcyForms.every(
+      (f) =>
+        isoOf(f.lcy) === yearOn(f.date) &&
+        isoOf(f.lcy) === matrix[f.staff].lcy_valid_to,
+    ),
+  `An LCY-REF form's qualification runs 12 months from its detail (Part C 3.3), as the matrix has it: ${lcyForms.map((f) => `${f.name}, ${f.lcy}`).join("; ")}`,
+);
+const lastRef = (s) =>
+  events
+    .filter(
+      (e) =>
+        e.staff_no === s && e.course_code === "LCY-REF" && e.result === "PASS",
+    )
+    .map((e) => e.event_date)
+    .sort()
+    .at(-1);
+const refOff = matrixRows.filter(
+  (m) => m.lcy_valid_to && yearOn(lastRef(m.staff_no) ?? "") !== m.lcy_valid_to,
+);
+check(
+  refOff.length === 0,
+  `Every holder's lcy_valid_to is 12 months from their last LCY-REF ${refOff.map((m) => m.staff_no).join(", ")}`,
+);
+const refRestores = matrixRows.filter(
+  (m) =>
+    m.lcy_status === "CURRENT" &&
+    Number(m.lcy_days_since_landing) > RECENCY &&
+    ms(lastRef(m.staff_no)) > ms(m.synced_on) - RECENCY * 86_400_000,
+);
+check(
+  refRestores.length === 0,
+  `Nobody out of recency by landing has had an LCY-REF in the 90 days that would restore it (Part C 3.3) ${refRestores.map((m) => m.staff_no).join(", ")}`,
+);
+
+console.log("-- What the records say happened, against the manual");
+// Part B 4.5: an approach not stable at the 500 ft gate is a go-around, and one continued
+// is assessed under Part A 5: no passed check may record one.
+const breaches = formFacts.filter(
+  (f) =>
+    /SATISFACTORY/.test(f.text) &&
+    /(not stable|unstable)[^.]*500 ft gate[^.]*continued|500 ft gate[^.]*(not stable|unstable)[^.]*continued/i.test(
+      f.text,
+    ),
+);
+check(
+  breaches.length === 0,
+  `No passed check records an approach continued unstable through the 500 ft gate ${breaches.map((f) => f.name).join(", ")}`,
+);
+const drummondForm = forms["LC-2026-0612 Drummond.md"];
+check(
+  /Stable at the 500 ft gate/.test(drummondForm) &&
+    /SATISFACTORY/.test(drummondForm),
+  "LC-2026-0612: Drummond was stable at the gate, passed, and is still kept off City in the remarks",
+);
+// EGLC's runway 09/27 lies on about 093/273 degrees.
+const RUNWAY = { "09": 93, 27: 273 };
+const winds = Object.entries(slack).flatMap(([name, text]) =>
+  [
+    ...text.matchAll(
+      /wind at City (\d{3})\/(\d{2})[^\n]*?(tailwind|headwind) on (09|27)/g,
+    ),
+  ].map((m) => ({ name, from: +m[1], kt: +m[2], said: m[3], rwy: m[4] })),
+);
+const wrongWind = winds.filter((w) => {
+  const along = w.kt * Math.cos(((w.from - RUNWAY[w.rwy]) * Math.PI) / 180);
+  return w.said === "tailwind" ? along >= 0 : along <= 0;
+});
+check(
+  winds.length > 0 && wrongWind.length === 0,
+  `Every wind Slack gives for City has the component it says on that runway ${wrongWind.map((w) => `${w.name}: ${w.from}/${w.kt} ${w.said} on ${w.rwy}`).join(", ")}`,
+);
+const drummondWind = winds.find((w) => w.name === "ops-control 2026-10-26.md");
+check(
+  /onto 09 with about (\d+) kt behind her/.test(drummondForm) &&
+    Math.abs(
+      -drummondWind.kt *
+        Math.cos(((drummondWind.from - RUNWAY["09"]) * Math.PI) / 180) -
+        Number(/onto 09 with about (\d+) kt behind her/.exec(drummondForm)[1]),
+    ) <= 3,
+  `Drummond's tailwind on 09 on 26 October agrees with that day's wind in Slack, ${drummondWind.from}/${drummondWind.kt}`,
+);
+const geddesEmail = emails["RE December FSTD slots at Manchester.md"]
+  .split(/\n(?=#)/)
+  .find((x) => x.includes("He's off City until that's done."));
+check(
+  /go-around, which he left until well below the gate/.test(geddesEmail) &&
+    /below 500 ft/.test(yf431.ops_remark),
+  `Geddes's restriction gives its cause, a go-around started below the gate, as the YF431 remark has it: "${yf431.ops_remark}"`,
+);
+check(
+  /last time into City was in mid-July/.test(
+    emails["Neil Urquhart recency.md"],
+  ) && /^2026-07-1\d$/.test(matrix[URQUHART].lcy_last_landing),
+  `Urquhart's email and the matrix agree on his last landing at City: mid-July, ${matrix[URQUHART].lcy_last_landing}`,
+);
+// AIRAC cycles run every 28 days; 22 January 2026 is one.
+const airac = /AIRACeffective(\d{4}-\d\d-\d\d)/.exec(partC)?.[1];
+const partCEffective = /Effective(\d{4}-\d\d-\d\d)/.exec(partC)?.[1];
+check(
+  airac &&
+    ((ms(airac) - ms("2026-01-22")) / 86_400_000) % 28 === 0 &&
+    airac <= partCEffective,
+  `Part C cites AIRAC ${airac}, a real cycle date, in force when it took effect on ${partCEffective}`,
+);
+
+console.log("-- The law the manual quotes, word for word, under its article");
+const regulations = Object.values(law).join("\n");
+const articleText = (article) => {
+  const lines = regulations.split("\n");
+  const head = (l) => /^#+ \[? ?((?:ORO|CAT)\.[A-Z]+(?:\.[A-Z])?\.\d+)\b/.exec(l)?.[1];
+  const start = lines.findIndex((l) => head(l) === article);
+  const end = lines.findIndex((l, i) => i > start && head(l));
+  return start < 0 ? "" : flat(lines.slice(start, end).join("\n"));
+};
+const manual = partA5 + partA7 + partB;
+const QUOTES = [
+  [
+    "ORO.FTL.105",
+    "‘duty’ means any task that a crew member performs for the operator, including flight duty, administrative work, giving or receiving training and checking, positioning, and some elements of standby;",
+    "‘flight duty period (“FDP”)’ means a period that commences when a crew member is required to report for duty, which includes a sector or a series of sectors, and finishes when the aircraft finally comes to rest and the engines are shut down, at the end of the last sector on which the crew member acts as an operating crew member;",
+    "‘positioning’ means the transferring of a non-operating crew member from one place to another, at the behest of the operator, excluding:",
+    "the time of travel from a private place of rest to the designated reporting place at home base and vice versa, and",
+    "the time for local transfer from a place of rest to the commencement of duty and vice versa;",
+    "‘reserve’ means a period of time during which a crew member is required by the operator to be available to receive an assignment for an FDP, positioning or other duty notified at least 10 hours in advance;",
+    "‘rest period’ means a continuous, uninterrupted and defined period of time, following duty or prior to duty, during which a crew member is free of all duties, standby and reserve;",
+    "‘sector’ means the segment of an FDP between an aircraft first moving for the purpose of taking off until it comes to rest after landing on the designated parking position;",
+    "‘standby’ means a pre-notified and defined period of time during which a crew member is required by the operator to be available to receive an assignment for a flight, positioning or other duty without an intervening rest period;",
+    "‘other standby’ means a standby either at home or in a suitable accommodation;",
+  ],
+  [
+    "ORO.FTL.205",
+    "The maximum daily FDP without the use of extensions for acclimatised crew members shall be in accordance with the following table:",
+    "The maximum daily FDP may be extended by up to 1 hour not more than twice in any 7 consecutive days.",
+    "the minimum pre-flight and post-flight rest periods shall be increased by 2 hours; or",
+    "the post-flight rest period shall be increased by 4 hours.",
+    "The use of the extension shall be planned in advance, and shall be limited to a maximum of:",
+    "5 sectors when the WOCL is not encroached; or",
+    "4 sectors, when the WOCL is encroached by 2 hours or less; or",
+    "2 sectors, when the WOCL is encroached by more than 2 hours.",
+    "The conditions to modify the limits on flight duty, duty and rest periods by the commander in the case of unforeseen circumstances in flight operations, which start at or after the reporting time, shall comply with the following:",
+    "the maximum daily FDP which results after applying points (b) and (e) of point ORO.FTL.205 or point ORO.FTL.220 may not be increased by more than 2 hours unless the flight crew has been augmented, in which case the maximum flight duty period may be increased by not more than 3 hours;",
+  ],
+  [
+    "ORO.FTL.215",
+    "If an operator positions a crew member, the following shall apply:",
+    "positioning after reporting but prior to operating shall be counted as FDP but shall not count as a sector;",
+    "all time spent on positioning shall count as duty period.",
+  ],
+  [
+    "ORO.FTL.235",
+    "The minimum rest period provided before undertaking an FDP starting at home base shall be at least as long as the preceding duty period, or 12 hours, whichever is greater.",
+    "The minimum rest period provided before undertaking an FDP starting away from home base shall be at least as long as the preceding duty period, or 10 hours, whichever is greater. This period shall include an 8-hour sleep opportunity in addition to the time for travelling and physiological needs.",
+    "Flight time specification schemes shall specify recurrent extended recovery rest periods to compensate for cumulative fatigue. The minimum recurrent extended recovery rest period shall be 36 hours, including 2 local nights, and in any case the time between the end of one recurrent extended recovery rest period and the start of the next extended recovery rest period shall not be more than 168 hours.",
+  ],
+  [
+    "ORO.FTL.210",
+    "The total duty periods to which a crew member may be assigned shall not exceed:",
+    "60 duty hours in any 7 consecutive days;",
+    "110 duty hours in any 14 consecutive days; and",
+    "190 duty hours in any 28 consecutive days, spread as evenly as practicable throughout that period.",
+    "The total flight time of the sectors on which an individual crew member is assigned as an operating crew member shall not exceed:",
+    "100 hours of flight time in any 28 consecutive days;",
+    "900 hours of flight time in any calendar year; and",
+    "1 000 hours of flight time in any 12 consecutive calendar months.",
+    "Post-flight duty shall count as duty period. The operator shall specify in its operations manual the minimum time period for post-flight duties.",
+  ],
+  [
+    "ORO.FC.200",
+    "There shall not be more than one inexperienced flight crew member in any flight crew.",
+  ],
+  [
+    "ORO.FC.105",
+    "The operator shall only designate a flight crew member to act as pilot-in-command/commander if he/she has:",
+    "the minimum level of experience specified in the operations manual;",
+    "adequate knowledge of the route or area to be flown and of the aerodromes, including alternate aerodromes, facilities and procedures to be used;",
+    "in the case of multi-crew operations, completed an operator’s command course if upgrading from co-pilot to pilot-in-command/commander.",
+    "In the case of commercial operations of aeroplanes and helicopters, the pilot-in-command or commander, or the pilot to whom the conduct of the flight may be delegated, must have had initial familiarisation training on the route or area to be flown and aerodrome, facilities and procedures, and must maintain this knowledge by:",
+    "operating at least once on the aerodrome within a 12 month period;",
+    "operating at least once to the route or area within a 36 month period.",
+  ],
+  [
+    "ORO.FC.230",
+    "The operator proficiency check remains valid for 6 consecutive months except as provided for in point (4).",
+    "Each flight crew member must complete a line check on the aircraft which remains valid for 12 calendar months.",
+    "Each flight crew member must complete recurrent training and checking on the location and use of all emergency and safety equipment carried on board the aircraft. This remains valid for 12 calendar months.",
+  ],
+  [
+    "ORO.FC.125",
+    "Flight crew members shall complete differences or familiarisation training when required by Annex I (Part-FCL) to Regulation (EU) No 1178/2011 and when changing equipment or procedures requiring additional knowledge on types or variants currently operated.",
+    "The operations manual shall specify when such differences or familiarisation training is required.",
+  ],
+  [
+    "CAT.POL.A.245",
+    "Steep approach operations using glideslope angles of 4,5° or more and with screen heights of less than 60 ft, but not less than 35 ft, require prior approval by the",
+  ],
+];
+for (const [article, ...phrases] of QUOTES) {
+  const text = articleText(article);
+  const missing = phrases.filter(
+    (x) => !text.includes(flat(x)) || !manual.includes(flat(x)),
+  );
+  check(
+    text.length > 0 && missing.length === 0,
+    `${article}: the manual's ${phrases.length} quoted passages are its words ${missing.map((x) => `"${x.slice(0, 50)}…"`).join(", ")}`,
+  );
+}
+
+console.log("-- What the guide publishes");
+const sourcesMd = readFileSync(join(ROOT, "data", "SOURCES.md"), "utf8");
+check(
+  sourcesMd.includes(`${Object.keys(emails).length} email threads`) &&
+    sourcesMd.includes(`${Object.keys(slack).length} days of Slack exports`),
+  `SOURCES.md counts ${Object.keys(emails).length} email threads and ${Object.keys(slack).length} Slack days, as the folders hold`,
+);
+const published = [
+  join(ROOT, "guide.json"),
+  ...readdirSync(join(ROOT, "verified")).map((f) =>
+    join(ROOT, "verified", f),
+  ),
+];
+const leaks = published.filter((f) =>
+  /\b[0-9A-HJKMNP-TV-Z]{26}\b|dev\.foundry|"(stamp|engine)":/.test(
+    readFileSync(f, "utf8"),
+  ),
+);
+check(
+  leaks.length === 0,
+  `guide.json and verified/ name no environment, engine build or record id ${leaks.join(", ")}`,
+);
+
 console.log("-- The database");
 const seed = readFileSync(join(ROOT, "data", "db", "seed.sql"), "utf8");
+const beforeTables = seed.split("CREATE TABLE")[0];
+check(
+  beforeTables.includes(`CREATE DATABASE IF NOT EXISTS ${guide.databases[0].database};`) &&
+    beforeTables.includes(`USE ${guide.databases[0].database};`),
+  `seed.sql makes and uses the ${guide.databases[0].database} database its reader's grant names, wherever it is run`,
+);
 for (const t of guide.databases[0].tables) {
   const rows = csv("erp", t).length;
   const block = seed.split(`CREATE TABLE ${t} (`)[1].split("CREATE TABLE")[0];
