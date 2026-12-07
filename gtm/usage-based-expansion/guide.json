@@ -175,7 +175,7 @@
       },
       {
         "name": "Tallowbrook Payments",
-        "ruled_out_by": "Third on the report and in Commit for December. Finance has frozen new vendor commits until the FY27 plan is signed, February at the earliest.",
+        "ruled_out_by": "Third on the report and in Commit for December. Finance has frozen new vendor commits until the FY27 plan is signed, February 2027 at the earliest.",
         "source": "A Salesforce note about an audit log escalation"
       },
       {
@@ -334,5 +334,5 @@
     "must_not_mention": []
   },
   "flow": "agent",
-  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
+  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The report only says who to look at. Our expansion playbook says who we call, in what order and what rules an account out, and what customers have told us on calls, tickets, Slack and email often changes the list: a buyer who tells us a rollout is decided or the money is there goes first, wherever they sit on the report, and when a champion moves to another customer, we follow them there. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
 }

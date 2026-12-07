@@ -195,12 +195,12 @@ const LINES = {
   rollout: {
     source: "zendesk",
     file: "ZD-48213 SAML group mapping for additional sites.md",
-    line: "We're moving the other eight plants onto Kelpwire in Q1, first cutover 11 January, our board signed off the budget in September",
+    line: "We're moving the other eight plants onto Kelpwire in Q1, first cutover on 11 January 2027, and our board signed off the budget on 24 September",
   },
   freeze: {
     source: "notes",
     file: "Salesforce activity Tallowbrook Payments.md",
-    line: "finance has frozen all new vendor commits until the FY27 plan is signed, February at the earliest",
+    line: "finance has frozen all new vendor commits until the FY27 plan is signed, February 2027 at the earliest",
   },
   tender: {
     source: "gong",
@@ -233,6 +233,26 @@ for (const [key, { source, file, line }] of Object.entries(LINES)) {
 const CAP_LINE = "Annual Fee Cap: $620,000";
 const capForm = "Harrowmere Energy order form 2025-0022.pdf";
 check(forms[capForm].includes(CAP_LINE), `the fee cap is in ${capForm}`);
+// Quillhaven's form prices the Frankfurt region it can add, in its table and in
+// a clause of its own. Words may wrap in the PDF, so spaces match any spacing.
+const ADDON_LINE =
+  "Customer may add EU (Frankfurt) as a processing region at any time during the Term, at $2,400 per month, by 30 days' written notice";
+const addonForm = "Quillhaven Health Data order form KW-OF-2026-0007.pdf";
+const loose = (s) =>
+  new RegExp(
+    s
+      .split(/\s+/)
+      .map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+      .join("\\s*"),
+  );
+const addonStated = loose(ADDON_LINE).test(forms[addonForm]);
+check(addonStated, `the Frankfurt add-on and its price are in ${addonForm}`);
+check(
+  /Joanna Feld\*\* \d\d:\d\d: elif if she's buying there i'll do the intro/.test(
+    slack["#cs-emea, 2026-10-12.md"],
+  ),
+  "Joanna Feld offers Elif the introduction, in the thread about Priya's move",
+);
 const holdsPath = join(HERE, "..", "verified", "holds.json");
 const LIVE_FILE = "Email 2026-11-03 Tallowbrook Payments budget.md";
 const LIVE_LINE =
@@ -402,7 +422,10 @@ function solve(without = [], extra = {}) {
       account: "Quillhaven Health Data",
       ask: "Ngozi Adeyemi",
       why: "Berlin live in January, budget approved",
-      pitch: has("orderforms") ? "EU (Frankfurt) region add-on" : "more volume",
+      pitch:
+        has("orderforms") && addonStated
+          ? "EU (Frankfurt) region add-on"
+          : "more volume",
       stated: true,
     });
   const stated = new Set(calls.map((c) => nameIs(c.account)));

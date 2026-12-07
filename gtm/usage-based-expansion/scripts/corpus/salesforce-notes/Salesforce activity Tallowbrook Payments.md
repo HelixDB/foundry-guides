@@ -6,7 +6,7 @@ Salesforce account 001MS5IBzkX4jFHF4d | Kelpwire account ACC-10988 | Owner: Elif
 
 Type: Call | Status: Completed | Contacts: Dev Mehta, Renata Carvalho
 
-Escalation closed, Dev happy with the fix. Renata joined for the end. In passing: finance has frozen all new vendor commits until the FY27 plan is signed, February at the earliest. Overage is fine, that's run budget. Nothing else open on my side.
+Escalation closed, Dev happy with the fix. Renata joined for the end and said in passing that finance has frozen all new vendor commits until the FY27 plan is signed, February 2027 at the earliest. Overage is fine, that's run budget. Elif FYI for the 50K proposal. Nothing else open on my side.
 
 ## 5 Oct 2026, Elif Demir: Commit conversation, Tallowbrook Payments
 

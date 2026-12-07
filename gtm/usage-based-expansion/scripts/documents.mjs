@@ -113,6 +113,7 @@ function formC(f) {
     ${row("Payment", "Monthly in arrears, net 30")}
   </table>
   <h2>Notes to this schedule</h2>
+  ${f.regionAddOnNote ? `<p>Region add-on. ${f.regionAddOnNote}</p>` : ""}
   <p>Metering. ${BOILERPLATE.metering}</p>
   <p>Support. ${BOILERPLATE.support}</p>
   <p>Data. ${BOILERPLATE.data}</p>
@@ -189,6 +190,8 @@ const forms = [
     additional: true,
     regionAddOn:
       "EU (Frankfurt) processing region, $2,400 per month, on 30 days' notice",
+    regionAddOnNote:
+      "Customer may add EU (Frankfurt) as a processing region at any time during the Term, at $2,400 per month, by 30 days' written notice. No new order form is needed: the add-on is billed under this Order Form from the first day of the month after the notice period ends.",
     region: "US East (Virginia)",
     notice: 90,
     uplift: 5,
