@@ -4,7 +4,7 @@ Organization: Thornmere Foods | Requester: Priya Raman <priya.raman@thornmerefoo
 
 ## Priya Raman, 27 Oct 2026 09:14
 
-Hi, I joined Thornmere Foods as VP Data two weeks ago. We're moving the other eight plants onto Kelpwire in Q1, first cutover 11 January, our board signed off the budget in September. So SAML group mapping has to cover all nine sites, right now it only does Leeds. Also who's our account manager these days? Nobody's been in touch.
+Hi, I joined Thornmere Foods as VP Data on 14 October. We're moving the other eight plants onto Kelpwire in Q1, first cutover on 11 January 2027, and our board signed off the budget on 24 September. So SAML group mapping has to cover all nine sites, right now it only does Leeds. Also who's our account manager these days? Nobody's been in touch.
 
 Thanks
 Priya

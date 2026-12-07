@@ -288,7 +288,7 @@
       "date": "2026-11-23",
       "environment": "Helix test environment (higher caps than Helix Cloud)",
       "stale": true,
-      "stale_because": "Run on the data before the Tallowbrook order form's ramp was dated to match Stripe, the Alderquay conflict was moved into the Salesforce Contract row, Linear's issues were numbered in the order they were made and the open uplifts were priced as the playbook says. The hero, its decoys and the deciding lines are unchanged.",
+      "stale_because": "Run on the data before the Tallowbrook order form's ramp was dated to match Stripe, the Alderquay conflict was moved into the Salesforce Contract row, Linear's issues were numbered in the order they were made and the open uplifts were priced as the playbook says. Since then, the Thornmere ticket and the Tallowbrook note give their dates in full (first cutover 11 January 2027, budget signed off 24 September, freeze to February 2027 at the earliest), Quillhaven's order form states its Frankfurt add-on as a clause, Joanna Feld offers the introduction in the Slack thread about Priya's move, and the brief says the playbook orders the list. The hero, its decoys and the answer are unchanged.",
       "flow": "agent",
       "route": "table files, uploaded in Foundry on an earlier run and kept, the live email held in a set the draft didn't read; set up by Claude Code with the Helix MCP and the current helix-foundry-onboarding skill, on a new ontology (Kelpwire revenue) and a new database",
       "draft_seconds": 1050,
