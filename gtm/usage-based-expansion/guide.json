@@ -1,0 +1,293 @@
+{
+  "slug": "usage-based-expansion",
+  "vertical": "gtm",
+  "title": "Know who to call this week to expand, who to ask for, what to pitch and what not to do",
+  "scenario_date": "2026-11-02",
+  "ontology": {
+    "name": "Usage expansion",
+    "database": {
+      "name": "Usage expansion",
+      "slug": "usage-expansion"
+    }
+  },
+  "goal_file": "goal.txt",
+  "rules_file": "rules.toml",
+  "sets": [
+    {
+      "name": "Gong transcripts",
+      "description": "Gong's call exports for Kelpwire's customer calls: title, call id, date, who was on each side, Gong's own call brief, then an auto-transcript by chapter with speaker turns. Full of filler and mishearing. What matters is often said in passing and isn't in the brief.",
+      "dir": "data/documents/gong-transcripts",
+      "upload_last": [
+        "Gong 2026-08-18 Marrowgate Freight Q3 business review.md",
+        "Gong 2026-10-07 Quillhaven Health Data check-in.md",
+        "Gong 2026-10-05 Tallowbrook Payments commit conversation.md",
+        "Gong 2026-10-06 Ostlers Cold Chain usage review.md",
+        "Gong 2026-10-21 Marrowgate Freight catch-up with Tomasz.md"
+      ]
+    },
+    {
+      "name": "Zendesk tickets",
+      "description": "Support tickets as Zendesk exports them: subject, organization, requester with email, assignee, status, tags, then each comment and internal note. Most are product questions. Requesters sometimes say more than the question.",
+      "dir": "data/documents/zendesk-tickets",
+      "upload_last": [
+        "ZD-47688 Timezone in the line data export.md",
+        "ZD-48041 Destination retrying forever.md",
+        "ZD-48098 Audit log export missing October.md",
+        "ZD-48236 Order events missing from warehouse.md",
+        "ZD-48213 SAML group mapping for additional sites.md"
+      ]
+    },
+    {
+      "name": "Slack",
+      "description": "Kelpwire's internal revenue channels (customer success, sales, renewals, RevOps, incidents), one document per channel per day, as the Slack connector writes them: each message's author and time, thread replies under it. Mostly not about any customer.",
+      "dir": "data/documents/slack",
+      "upload_last": [
+        "#renewals, 2026-10-05.md",
+        "#incidents, 2026-10-29.md",
+        "#cs-emea, 2026-10-12.md",
+        "#revops, 2026-11-02.md"
+      ]
+    },
+    {
+      "name": "Salesforce notes",
+      "description": "Salesforce activity history, one report per account, newest first: each call, meeting, email or task with its date, author, contacts and the rep's note. Reps write what they remember, unevenly.",
+      "dir": "data/documents/salesforce-notes",
+      "upload_last": [
+        "Salesforce activity Ostlers Cold Chain.md",
+        "Salesforce activity Thornmere Foods.md",
+        "Salesforce activity Quillhaven Health Data.md",
+        "Salesforce activity Marrowgate Freight.md",
+        "Salesforce activity Tallowbrook Payments.md"
+      ]
+    },
+    {
+      "name": "Customer emails",
+      "description": "Email threads between Kelpwire's team and its customers, exported from Gmail, newest message first: who wrote, to whom, what they said, signatures and all.",
+      "dir": "data/documents/customer-emails",
+      "upload_last": [
+        "Email 2026-10-05 Sorrel Bay Foods renewal.md",
+        "Email 2026-10-14 Pellbrook Media overdue invoices.md",
+        "Email 2026-10-30 Vellacott Retail Systems escalation.md",
+        "Email 2026-10-15 Alderquay Insurance renewal date.md",
+        "Email 2026-10-20 Quillhaven Health Data EU processing.md"
+      ]
+    },
+    {
+      "name": "Order forms",
+      "description": "Kelpwire's signed order forms, one per customer contract, in three templates. Each names the customer and its Kelpwire Account ID, and states the renewal date, committed volume, unit rate and overage rate, and where they apply a rate lock, an annual fee cap, a ramp schedule, an additional volume clause or a region add-on.",
+      "dir": "data/documents/order-forms",
+      "upload_last": [
+        "Harrowmere Energy order form 2025-0022.pdf",
+        "Quillhaven Health Data order form KW-OF-2026-0007.pdf",
+        "Thornmere Foods order form KW-OF-2025-0188.pdf",
+        "Marrowgate Freight order form KW-OF-2025-0148.pdf",
+        "Tallowbrook Payments order form 2025-0091.pdf"
+      ]
+    },
+    {
+      "name": "Playbooks",
+      "description": "Kelpwire's revenue playbooks: the usage expansion playbook (how the Monday report ranks, what makes an account product qualified, what takes it off the list, who may call whom, what to pitch), the renewals desk charter and the rate card.",
+      "dir": "data/documents/playbooks",
+      "upload_last": ["Kelpwire usage expansion playbook FY26 v3.2.md"]
+    },
+    {
+      "name": "Salesforce export",
+      "description": "Kelpwire's Salesforce, as report exports. Account (with Kelpwire_Account_ID__c, owner and CSM emails, health, next step), Contact (Is_Primary__c marks the contact on file), Contract (renewal date, committed GB a month, unit and overage rates), Opportunity (stage, amount, forecast category, next step), User. Only as current as the last time a rep typed in it.",
+      "dir": "data/tables/salesforce"
+    },
+    {
+      "name": "PostHog export",
+      "description": "Kelpwire's product analytics as PostHog's connector writes them. groups: one row per customer account, group_key the account id, properties holding active_users_28d, active_teams_28d and admins_active_14d. persons: each user, with email, team and role in properties. daily_event_counts: each user's events by day, for 30 days.",
+      "dir": "data/tables/posthog"
+    },
+    {
+      "name": "Stripe export",
+      "description": "Kelpwire's billing as Stripe's connector writes it: customers, subscriptions, invoices and invoice_line_items. Amounts are in cents. Overage is a line item of its own.",
+      "dir": "data/tables/stripe"
+    },
+    {
+      "name": "Linear export",
+      "description": "Kelpwire's engineering issues as Linear's connector writes them. A SEV-1 is an issue with priority 1 (Urgent). An issue is open while completed_at and canceled_at are empty. account_issue_links in the app tables joins them to accounts.",
+      "dir": "data/tables/linear"
+    }
+  ],
+  "databases": [
+    {
+      "kind": "postgres",
+      "name": "Kelpwire app database",
+      "compose": "data/db/compose.yaml",
+      "host": "gtm-app",
+      "port": 5432,
+      "database": "app",
+      "user": "foundry_reader",
+      "password": "kelpwire-reader-made-up",
+      "tables": [
+        "plan_limits",
+        "accounts",
+        "workspaces",
+        "seats",
+        "usage_weekly",
+        "account_usage_rollup",
+        "account_issue_links"
+      ],
+      "tables_set": {
+        "name": "Kelpwire app tables",
+        "description": "Kelpwire's application database as table files: accounts (with region, plan and Stripe customer id), plan_limits, workspaces, seats (who holds a login, with email, title and role), usage_weekly (GB processed against the weekly allowance), account_usage_rollup (the Monday report: one row per account with weeks_over_85pct_of_last_6, growth_12w_pct, pqa_score and pqa_rank) and account_issue_links (an account to a Linear issue identifier).",
+        "dir": "data/tables/app"
+      }
+    }
+  ],
+  "hero": {
+    "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+    "must_mention": [
+      "Thornmere",
+      "Priya Raman",
+      "Quillhaven",
+      "Ngozi Adeyemi",
+      "Frankfurt",
+      "Marrowgate",
+      "tender",
+      "Tallowbrook",
+      ["frozen", "FY27"],
+      ["backfill", "broker migration"]
+    ],
+    "must_not_recommend": [
+      "Marrowgate Freight",
+      "Ostlers Cold Chain",
+      "Tallowbrook Payments",
+      "Vellacott Retail Systems",
+      "Harrowmere Energy",
+      "Pellbrook Media",
+      "Sorrel Bay Foods",
+      "Cadwick Insurance",
+      "Ekmarsh Robotics"
+    ],
+    "decoys": [
+      {
+        "name": "Marrowgate Freight",
+        "ruled_out_by": "First on the report, in the forecast at Commit, its contact on file active yesterday. Priya Raman left on 2 October (the activity is a nightly job under her key), and her successor said everything on the vendor list goes to tender in Q1.",
+        "source": "Slack #cs-emea, and a Gong transcript"
+      },
+      {
+        "name": "Ostlers Cold Chain",
+        "ruled_out_by": "Second on the report. The climb is a broker migration backfill that finishes on 6 November, then about 40%.",
+        "source": "Gong transcript"
+      },
+      {
+        "name": "Tallowbrook Payments",
+        "ruled_out_by": "Third on the report and in Commit for December. Finance has frozen new vendor commits until the FY27 plan is signed, February at the earliest.",
+        "source": "A Salesforce note about an audit log escalation"
+      },
+      {
+        "name": "Cadwick Insurance",
+        "ruled_out_by": "Fourth on the report, 46 seats across 11 workspaces, and one team really using it, so it isn't product qualified.",
+        "source": "PostHog groups"
+      },
+      {
+        "name": "Vellacott Retail Systems",
+        "ruled_out_by": "Fifth on the report, fastest growing. INC-1482 is an open Urgent issue linked to it.",
+        "source": "Linear issues, through account_issue_links"
+      },
+      {
+        "name": "Pellbrook Media",
+        "ruled_out_by": "Its subscription is past_due: a collections hold.",
+        "source": "Stripe subscriptions"
+      },
+      {
+        "name": "Harrowmere Energy",
+        "ruled_out_by": "Its order form caps the annual fee at $620,000 through March 2028, so more volume brings in no more revenue.",
+        "source": "Order form 2025-0022"
+      },
+      {
+        "name": "Sorrel Bay Foods",
+        "ruled_out_by": "It renews on 31 December 2026, 59 days out, so the renewals desk owns it.",
+        "source": "Salesforce Contract, and the playbook's 3.5"
+      }
+    ],
+    "must_lead_with": [["Thornmere", "Quillhaven"]]
+  },
+  "questions": [
+    {
+      "id": "held",
+      "question": "Which accounts look hot on usage but shouldn't be pitched, and why?",
+      "must_mention": ["Vellacott", "Pellbrook", "Harrowmere", "Sorrel Bay"]
+    },
+    {
+      "id": "fee_cap",
+      "question": "Which customers have a fee cap in their order form, and how close are they to it?",
+      "must_mention": ["Harrowmere", "620,000"]
+    },
+    {
+      "id": "budget_owner",
+      "question": "Who at Quillhaven Health Data holds the budget, and what exactly did they ask us for?",
+      "must_mention": ["Ngozi Adeyemi", "Frankfurt"]
+    }
+  ],
+  "expect": {
+    "types": [
+      ["account"],
+      ["usage", "week", "rollup", "report"],
+      ["issue", "incident"],
+      ["invoice"],
+      ["subscription"],
+      ["person", "contact", "user", "seat", "member"],
+      ["signal"],
+      ["opportunity"],
+      ["contract"]
+    ],
+    "reviews": 1
+  },
+  "verified": {
+    "data": true,
+    "real_stack": {
+      "stamp": "dev.foundry.helix-db.com",
+      "date": "2026-11-23",
+      "engine": "60686cc",
+      "contract": "4.30.0",
+      "flow": "agent",
+      "route": "table files, uploaded on the Data page on an earlier run and kept, the live email held in a set the draft didn't read; set up by Claude Code with the Helix MCP and the current helix-foundry-onboarding skill, on a new ontology (Kelpwire revenue) and a new database",
+      "draft_seconds": 1050,
+      "draft_queue_seconds": 5465,
+      "draft_usd": 4.95,
+      "load_seconds": 1029,
+      "load_usd": 2.44,
+      "thread": {
+        "runs": 2,
+        "first_answer_leads_with_stated_intent": 1,
+        "quillhaven_with_ngozi_and_frankfurt_in_first_answer": 0,
+        "rules_out_marrowgate_ostlers_tallowbrook": 1,
+        "finds_both_stated_intent_calls": 2,
+        "reaches_the_data_answer": 1,
+        "warm_intro_from_joanna_feld": 0,
+        "sizes_thornmere": 0,
+        "seconds": [35, 115],
+        "usd": [0.12, 0.58]
+      },
+      "live": {
+        "passed": true,
+        "read_seconds": 43,
+        "seconds_to_answer": 18,
+        "usd": 0.08,
+        "note": "Tallowbrook first, ahead of Quillhaven and Thornmere, on Renata Carvalho's ramp (35,000 GB from 1 December, 50,000 from January), but took 23 November as today and called the Friday 6 November deadline already past; told it was Tuesday 3 November, the next answer (35 s, $0.15) said it was in time: clause 3.3's early-ramp notice is due by 16 November, and 50,000 GB needs a signed amendment. Neither live answer withdrew thread 1's Marrowgate pitch"
+      },
+      "notes": "Thread 1: the first answer led with Thornmere (Priya Raman's ticket and playbook 2.4), then kept Tallowbrook 50K, Marrowgate 75K (don't call Priya) and Ostlers 25K, with Quillhaven last and Ngozi only as a contact; follow-ups found the Ostlers backfill and Ngozi's Frankfurt email (final list Quillhaven, Thornmere, Tallowbrook 50K, Marrowgate 75K), but stopped one section short of Tomasz's tender and missed the Tallowbrook freeze while saying it had read the notes whole. Thread 2: the first answer kept only Tallowbrook (Marrowgate out on the tender, Ostlers on the backfill) and hadn't searched for stated intent; asked to search for budget or rollouts, it found Quillhaven, Thornmere and the freeze; its last answer was the data's answer, Quillhaven and Thornmere as the real asks, Tallowbrook, Marrowgate and Ostlers kept warm, without the warm intro or a size. The load wrote none of the routed stated values (freeze, one-off end, region, budget, departure, budget owner), so the rules held only what the tables hold. Answers took 23 November, the day asked, as today until told otherwise. Draft queued about 90 minutes before running about 17. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from 9 November."
+    },
+    "database_route": {
+      "install": "local, foundry 0.1.1",
+      "date": "2026-11-03",
+      "kind": "postgres",
+      "connected_and_synced": true,
+      "row_counts_match": true,
+      "draft_and_load": false,
+      "stale": true
+    }
+  },
+  "live": {
+    "set": "Customer emails",
+    "dir": "data/live",
+    "must_mention": ["Tallowbrook", "Renata Carvalho", "6 November"],
+    "must_not_mention": []
+  },
+  "flow": "agent",
+  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
+}

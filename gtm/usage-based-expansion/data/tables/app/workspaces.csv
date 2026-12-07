@@ -1,0 +1,474 @@
+workspace_id,account_id,name,team,status,created_at
+ws_i1CIwUUusI,ACC-10427,Marrowgate Data Platform,Data Platform,active,2023-10-08T10:33:00.000Z
+ws_HVg9xrxPkf,ACC-10427,Marrowgate Platform Engineering,Platform Engineering,active,2023-05-28T14:25:00.000Z
+ws_89scIFnioV,ACC-10427,Marrowgate Track and Trace,Track and Trace,active,2023-11-21T09:12:00.000Z
+ws_mxXI30ClCu,ACC-10427,Marrowgate Fleet Analytics,Fleet Analytics,active,2023-04-21T11:14:00.000Z
+ws_JffTIsyy4g,ACC-10427,Marrowgate Finance Systems,Finance Systems,active,2023-03-31T07:23:00.000Z
+ws_2l5YwpEgxf,ACC-10427,Marrowgate Warehouse Ops,Warehouse Ops,active,2023-07-01T17:03:00.000Z
+ws_w27Lyy4vKf,ACC-11308,Thornmere IT,IT,active,2025-02-23T15:15:00.000Z
+ws_KjiAedSeSF,ACC-11308,Thornmere Leeds Plant,Leeds Plant,active,2025-01-12T12:11:00.000Z
+ws_UBjFmRakd4,ACC-11203,Quillhaven Data Engineering,Data Engineering,active,2024-10-27T13:06:00.000Z
+ws_GrasYpDn8V,ACC-11203,Quillhaven Berlin Analytics,Berlin Analytics,active,2024-06-17T18:53:00.000Z
+ws_0neZRKiVg0,ACC-11203,Quillhaven Clinical Analytics,Clinical Analytics,active,2024-02-17T17:31:00.000Z
+ws_jSYVAGUpGo,ACC-11203,Quillhaven Imaging,Imaging,active,2024-09-21T11:15:00.000Z
+ws_GwND3a7eWp,ACC-10988,Tallowbrook Data Engineering,Data Engineering,active,2023-10-05T14:02:00.000Z
+ws_we0J41L9tQ,ACC-10988,Tallowbrook Ledger,Ledger,active,2024-01-07T11:32:00.000Z
+ws_ZAjZNjVgL4,ACC-10988,Tallowbrook Procurement,Procurement,active,2024-01-04T15:38:00.000Z
+ws_51xS2Ybjby,ACC-10988,Tallowbrook Risk,Risk,active,2023-10-30T11:40:00.000Z
+ws_GdOkVkN4yW,ACC-10988,Tallowbrook Merchant Analytics,Merchant Analytics,active,2024-03-27T13:41:00.000Z
+ws_ayrZgCCc6Z,ACC-10988,Tallowbrook Fraud,Fraud,active,2023-09-24T17:23:00.000Z
+ws_izbfTAyH4D,ACC-11560,Vellacott Platform,Platform,active,2024-06-18T12:34:00.000Z
+ws_45jM2fNwsp,ACC-11560,Vellacott Orders,Orders,active,2025-03-12T12:17:00.000Z
+ws_zp98WtlzJX,ACC-11560,Vellacott Inventory,Inventory,active,2024-09-02T09:55:00.000Z
+ws_OvZUTn3vMZ,ACC-11560,Vellacott Storefront,Storefront,active,2024-10-15T16:23:00.000Z
+ws_68UoyxuAss,ACC-11560,Vellacott Merchandising,Merchandising,active,2024-09-06T14:19:00.000Z
+ws_9XCOpVtu9S,ACC-10211,Harrowmere Grid Data,Grid Data,active,2023-02-13T13:21:00.000Z
+ws_hFRTjyhXr8,ACC-10211,Harrowmere Trading,Trading,active,2023-03-04T17:11:00.000Z
+ws_eyTntJZEyw,ACC-10211,Harrowmere Metering,Metering,active,2022-11-27T11:57:00.000Z
+ws_9C2TpION3l,ACC-10211,Harrowmere Field Ops,Field Ops,active,2023-04-05T14:22:00.000Z
+ws_XccS1ERsqR,ACC-10754,Pellbrook Streaming,Streaming,active,2024-05-14T13:14:00.000Z
+ws_qHRIBHVHuq,ACC-10754,Pellbrook Finance,Finance,active,2024-05-13T15:56:00.000Z
+ws_GGchT7bsZZ,ACC-10754,Pellbrook Ads Data,Ads Data,active,2023-10-06T08:46:00.000Z
+ws_ixbciZgEy9,ACC-10754,Pellbrook Audience,Audience,active,2024-03-07T16:03:00.000Z
+ws_IiyyqHNDcO,ACC-10754,Pellbrook Content Ops,Content Ops,active,2024-01-03T07:21:00.000Z
+ws_90m03GBVaW,ACC-11318,Ostlers IT,IT,active,2025-02-27T16:59:00.000Z
+ws_3bx5ibWnN2,ACC-11318,Ostlers Integration,Integration,active,2025-02-04T17:45:00.000Z
+ws_BOGiVeo8rI,ACC-11318,Ostlers Sensor Data,Sensor Data,active,2025-01-22T12:46:00.000Z
+ws_SdLEnf0Pq7,ACC-11318,Ostlers Route Planning,Route Planning,active,2025-01-22T18:20:00.000Z
+ws_VIKaeaUcOV,ACC-10639,Cadwick Data Platform,Data Platform,active,2024-04-26T10:17:00.000Z
+ws_2W8LmZKiw1,ACC-10639,Cadwick Claims,Claims,active,2024-07-18T16:47:00.000Z
+ws_uoxRQ50MhM,ACC-10639,Cadwick Underwriting,Underwriting,active,2024-09-22T14:13:00.000Z
+ws_wdc0ylBvAg,ACC-10639,Cadwick Actuarial,Actuarial,active,2024-08-23T13:22:00.000Z
+ws_Vaexfq543W,ACC-10639,Cadwick Fraud,Fraud,active,2024-01-25T11:10:00.000Z
+ws_TmlrqtNKbx,ACC-10639,Cadwick Finance,Finance,active,2024-07-03T07:54:00.000Z
+ws_38QIkzMFyC,ACC-10639,Cadwick Broker Portal,Broker Portal,active,2024-02-06T10:39:00.000Z
+ws_X49TJ9DlhU,ACC-10639,Cadwick Customer Ops,Customer Ops,active,2024-01-28T09:10:00.000Z
+ws_Fh1FQ659lc,ACC-10639,Cadwick Pricing,Pricing,active,2024-06-01T09:16:00.000Z
+ws_i8wQm9R0pr,ACC-10639,Cadwick Risk,Risk,active,2024-09-19T08:22:00.000Z
+ws_rgR1TppH2k,ACC-10639,Cadwick Compliance,Compliance,active,2023-12-05T09:54:00.000Z
+ws_6aINe5mVBl,ACC-11092,Ekmarsh Fleet Software,Fleet Software,active,2024-07-27T11:28:00.000Z
+ws_Y3uZYCtDMG,ACC-11092,Ekmarsh Perception,Perception,active,2024-05-03T16:57:00.000Z
+ws_tMs92HSQHU,ACC-11092,Ekmarsh Manufacturing,Manufacturing,active,2024-04-27T11:26:00.000Z
+ws_z3XqNouJA6,ACC-11092,Ekmarsh Field Service,Field Service,active,2024-08-02T07:56:00.000Z
+ws_IUksg9DFmm,ACC-11092,Ekmarsh Simulation,Simulation,active,2024-03-26T12:10:00.000Z
+ws_q8Lguk7mvt,ACC-11092,Ekmarsh Customer Support,Customer Support,active,2024-05-25T08:41:00.000Z
+ws_cphT7xTSCG,ACC-10876,Sorrel IT,IT,active,2023-05-12T18:14:00.000Z
+ws_BrcpQGlY46,ACC-10876,Sorrel Supply Chain Data,Supply Chain Data,active,2023-06-22T13:26:00.000Z
+ws_LVF7naPpiN,ACC-10876,Sorrel Plant Ops,Plant Ops,active,2023-07-28T14:54:00.000Z
+ws_su12zBBVFd,ACC-10876,Sorrel Sales Analytics,Sales Analytics,active,2023-02-18T10:36:00.000Z
+ws_prVBgOsqPv,ACC-10345,Alderquay Data,Data,active,2024-09-17T07:57:00.000Z
+ws_oX0FN4t4z2,ACC-10345,Alderquay Claims,Claims,active,2024-12-30T16:38:00.000Z
+ws_YK8qiPOF86,ACC-10345,Alderquay Finance,Finance,active,2024-09-24T08:12:00.000Z
+ws_BE2wuvRUqH,ACC-10345,Alderquay Broker Ops,Broker Ops,active,2025-01-18T18:19:00.000Z
+ws_baSVZL0hfU,ACC-11477,Brackenhurst Engineering,Engineering,active,2025-07-25T16:29:00.000Z
+ws_butoK9bicY,ACC-11477,Brackenhurst Risk,Risk,active,2025-05-02T09:02:00.000Z
+ws_9B8NKsJTlM,ACC-10523,Dunmere Product,Product,active,2024-10-26T07:59:00.000Z
+ws_q5IQkEMDli,ACC-10523,Dunmere Engineering,Engineering,active,2024-10-19T07:43:00.000Z
+ws_R7pwpAIdS8,ACC-11644,Greyfriars Routing,Routing,active,2025-09-28T11:14:00.000Z
+ws_BPWxuAf1Iw,ACC-11644,Greyfriars Depot Systems,Depot Systems,active,2026-01-07T13:47:00.000Z
+ws_80p3KQNPTv,ACC-10198,Ketterby Engineering,Engineering,active,2022-08-15T08:57:00.000Z
+ws_czYLScofrr,ACC-10198,Ketterby Analytics,Analytics,active,2023-02-14T18:35:00.000Z
+ws_CJ3GuDF2Xt,ACC-10198,Ketterby Loyalty,Loyalty,active,2022-08-20T11:21:00.000Z
+ws_ruNnnKnvH7,ACC-10902,Oakhanger Controls,Controls,active,2024-08-10T08:44:00.000Z
+ws_JB1OIatlyi,ACC-10902,Oakhanger Vision,Vision,active,2025-03-21T09:40:00.000Z
+ws_gSOSogZAJ9,ACC-10902,Oakhanger Test Rig,Test Rig,active,2024-08-19T14:08:00.000Z
+ws_6og3zZ0De8,ACC-10902,Oakhanger Cloud,Cloud,active,2025-01-26T17:22:00.000Z
+ws_p3zDn2WgPy,ACC-11731,Wexcombe Platform,Platform,active,2025-03-21T10:34:00.000Z
+ws_oxuGU9t73U,ACC-11731,Wexcombe Editorial Tools,Editorial Tools,active,2025-11-20T14:17:00.000Z
+ws_RSGMMcDyJV,ACC-10810,Harlowe Integrations,Integrations,archived,2024-06-19T11:31:00.000Z
+ws_ThfkkzrKQp,ACC-10803,Kilnsea Integrations,Integrations,archived,2023-12-27T13:30:00.000Z
+ws_QJxRWYbrde,ACC-10803,Kilnsea Analytics,Analytics,archived,2023-08-13T07:49:00.000Z
+ws_Tx32a4x4OZ,ACC-10493,Ravensden Finance Systems,Finance Systems,archived,2024-06-10T11:05:00.000Z
+ws_hgBoRYoTHt,ACC-10493,Ravensden Data Platform,Data Platform,archived,2024-10-22T07:54:00.000Z
+ws_rJborboPSY,ACC-10493,Ravensden Product,Product,archived,2024-03-16T08:39:00.000Z
+ws_xsISoHYZKi,ACC-10493,Ravensden Operations,Operations,archived,2024-07-27T13:04:00.000Z
+ws_Pfbr2C26RM,ACC-10493,Ravensden Customer Data,Customer Data,archived,2024-03-22T14:55:00.000Z
+ws_Jz6fbgDubL,ACC-10727,Greywell Platform,Platform,archived,2023-04-20T17:33:00.000Z
+ws_7DTGyf825R,ACC-10727,Greywell Machine Learning,Machine Learning,archived,2023-02-27T13:17:00.000Z
+ws_MNWhZOK6ht,ACC-10727,Greywell Security,Security,archived,2022-10-19T08:08:00.000Z
+ws_SDo1kkr3Mi,ACC-10727,Greywell Analytics,Analytics,archived,2022-10-21T16:01:00.000Z
+ws_8D5BPqUBAS,ACC-10727,Greywell Growth,Growth,archived,2022-11-26T17:23:00.000Z
+ws_MKYv922PfM,ACC-11334,Yewdale Product,Product,archived,2026-04-25T13:09:00.000Z
+ws_XBOTPukVeP,ACC-11504,Vexley Security,Security,archived,2024-09-26T17:18:00.000Z
+ws_1JVDARS0oT,ACC-11504,Vexley Reporting,Reporting,archived,2024-06-13T18:57:00.000Z
+ws_jtFNjZgDVK,ACC-11504,Vexley Engineering,Engineering,archived,2024-09-28T10:56:00.000Z
+ws_RV2ODayR7k,ACC-11504,Vexley Machine Learning,Machine Learning,archived,2024-12-12T14:27:00.000Z
+ws_oYzFAQ0PvF,ACC-11504,Vexley Growth,Growth,archived,2024-11-05T17:52:00.000Z
+ws_g10JZuJf2h,ACC-10543,Iverstone Customer Data,Customer Data,archived,2025-11-15T11:30:00.000Z
+ws_4NFpmnitD2,ACC-10543,Iverstone Operations,Operations,archived,2025-06-16T13:33:00.000Z
+ws_KnGM3O3nbX,ACC-10935,Merrivale Integrations,Integrations,archived,2024-11-29T16:46:00.000Z
+ws_HExqtREYy0,ACC-10935,Merrivale Machine Learning,Machine Learning,archived,2024-06-22T12:30:00.000Z
+ws_MXVMQM0ALM,ACC-10935,Merrivale Growth,Growth,archived,2024-06-29T08:22:00.000Z
+ws_D19YdlTvMS,ACC-10935,Merrivale Operations,Operations,archived,2024-04-02T09:43:00.000Z
+ws_jsYN17Lp4e,ACC-10935,Merrivale Product,Product,archived,2024-12-08T17:24:00.000Z
+ws_79gd7O40Bh,ACC-11206,Tamblyn Analytics,Analytics,archived,2025-06-09T07:27:00.000Z
+ws_qvstjMMrFI,ACC-11206,Tamblyn Growth,Growth,archived,2025-07-17T17:52:00.000Z
+ws_PwxTlQXCO0,ACC-11206,Tamblyn Customer Data,Customer Data,archived,2025-09-06T12:29:00.000Z
+ws_Lm6oLS6S42,ACC-11061,Nutbourne Billing,Billing,archived,2024-04-25T07:02:00.000Z
+ws_dw9HcPybIr,ACC-11061,Nutbourne Data Platform,Data Platform,archived,2024-03-25T12:26:00.000Z
+ws_Pmokp8EWnN,ACC-11824,Pendrith Risk,Risk,archived,2024-10-19T13:24:00.000Z
+ws_I3wX7TIhdb,ACC-11824,Pendrith Customer Data,Customer Data,archived,2024-09-27T08:55:00.000Z
+ws_WBarAXcFIU,ACC-10669,Jessamy Platform,Platform,active,2023-09-25T17:11:00.000Z
+ws_j8rNMFBDbz,ACC-10728,Barrowleigh Finance Systems,Finance Systems,active,2023-10-12T10:47:00.000Z
+ws_HxajO6SIkG,ACC-10728,Barrowleigh Integrations,Integrations,active,2023-04-23T16:07:00.000Z
+ws_ZxYVbiNbhA,ACC-11223,Greywell Finance Systems,Finance Systems,active,2025-01-24T16:38:00.000Z
+ws_noZbF94yZz,ACC-11223,Greywell Growth,Growth,active,2025-08-13T07:59:00.000Z
+ws_jcbhKGQnwM,ACC-11223,Greywell Machine Learning,Machine Learning,active,2025-05-16T10:24:00.000Z
+ws_3klImymiSs,ACC-11223,Greywell Operations,Operations,active,2025-08-25T07:54:00.000Z
+ws_Vv17LMK3Ub,ACC-11223,Greywell Engineering,Engineering,active,2025-04-16T13:35:00.000Z
+ws_oADTWj7B9k,ACC-11223,Greywell Product,Product,active,2025-08-09T12:56:00.000Z
+ws_htonPtwdYz,ACC-11223,Greywell Billing,Billing,active,2025-05-14T13:34:00.000Z
+ws_0iLTT8rNBd,ACC-10532,Hartsop Machine Learning,Machine Learning,active,2023-01-13T13:57:00.000Z
+ws_71IOKgcuuK,ACC-10532,Hartsop Customer Data,Customer Data,active,2023-07-26T09:10:00.000Z
+ws_Try1MVzDVP,ACC-10532,Hartsop Risk,Risk,active,2022-10-11T10:59:00.000Z
+ws_ZMHp8TZ3da,ACC-10532,Hartsop Engineering,Engineering,active,2022-12-01T09:34:00.000Z
+ws_WIXDrcDDHo,ACC-10532,Hartsop Analytics,Analytics,active,2022-12-04T13:59:00.000Z
+ws_9iX7wE1yXy,ACC-10532,Hartsop Operations,Operations,active,2022-11-17T15:42:00.000Z
+ws_XLNll2gxT9,ACC-10532,Hartsop Integrations,Integrations,active,2022-12-25T12:57:00.000Z
+ws_rp9NG4STDM,ACC-10518,Inchbrook Operations,Operations,active,2026-05-08T07:32:00.000Z
+ws_nx5OTxGSFl,ACC-10518,Inchbrook Data Platform,Data Platform,active,2026-01-18T17:40:00.000Z
+ws_5DgdY6euLj,ACC-11036,Selworth Data Platform,Data Platform,active,2023-07-20T14:45:00.000Z
+ws_LnfO89pehD,ACC-10931,Wetherden Growth,Growth,active,2022-11-09T16:17:00.000Z
+ws_FT6TsJY4Db,ACC-10931,Wetherden Operations,Operations,active,2022-10-01T14:40:00.000Z
+ws_UJNm3zOjk9,ACC-11767,Fenwold Product,Product,active,2023-09-06T13:31:00.000Z
+ws_EAxJtsK9dv,ACC-11767,Fenwold Billing,Billing,active,2023-06-17T13:42:00.000Z
+ws_6DjbexlKHi,ACC-10455,Arkenby Engineering,Engineering,active,2022-04-13T11:35:00.000Z
+ws_lPV0QCE9PQ,ACC-10951,Iverstone Integrations,Integrations,active,2025-07-15T07:37:00.000Z
+ws_4GBHC6PLvn,ACC-10951,Iverstone Platform,Platform,active,2025-12-03T07:48:00.000Z
+ws_73AZFDqhYq,ACC-10662,Stanwick Integrations,Integrations,active,2024-03-08T10:15:00.000Z
+ws_JxLw8VimEO,ACC-10662,Stanwick Analytics,Analytics,active,2024-03-20T07:43:00.000Z
+ws_S49L4NIymA,ACC-10330,Kilnsea Product,Product,active,2024-07-11T14:29:00.000Z
+ws_1S31HDqXV1,ACC-11343,Nutbourne Analytics,Analytics,active,2024-06-19T15:40:00.000Z
+ws_tVORiCvxNg,ACC-11232,Daneswick Product,Product,active,2025-04-14T09:08:00.000Z
+ws_zjSazvqa0B,ACC-11232,Daneswick Data Platform,Data Platform,active,2024-10-30T09:56:00.000Z
+ws_12BOI5Wkkd,ACC-11688,Greywell Security,Security,active,2024-02-04T17:02:00.000Z
+ws_uD7bjc9ELj,ACC-11688,Greywell Platform,Platform,active,2024-05-12T17:18:00.000Z
+ws_4oQmt4Fd3O,ACC-10934,Underley Billing,Billing,active,2025-06-28T14:29:00.000Z
+ws_zry31EWEui,ACC-10934,Underley Customer Data,Customer Data,active,2024-10-23T08:23:00.000Z
+ws_C9z0yCtqZn,ACC-10841,Harlowe Analytics,Analytics,active,2024-05-05T09:09:00.000Z
+ws_BHeOWFf8Xv,ACC-10168,Orlowick Security,Security,active,2025-06-23T14:24:00.000Z
+ws_wFGi9vGzsC,ACC-10166,Wetherden Risk,Risk,active,2024-01-16T14:29:00.000Z
+ws_hzSwJdhpK7,ACC-10166,Wetherden Growth,Growth,active,2024-06-24T07:48:00.000Z
+ws_a8XGVzEjdY,ACC-11655,Nethercote Engineering,Engineering,active,2022-10-16T15:20:00.000Z
+ws_lmQfSPB8XP,ACC-11655,Nethercote Integrations,Integrations,active,2022-11-08T13:12:00.000Z
+ws_sd0sAxsUut,ACC-10519,Jorvane Finance Systems,Finance Systems,active,2023-12-31T14:28:00.000Z
+ws_iy50JFLw7c,ACC-11029,Corvane Machine Learning,Machine Learning,active,2022-11-20T18:04:00.000Z
+ws_my8nvhKfVW,ACC-11029,Corvane Engineering,Engineering,active,2022-04-06T18:54:00.000Z
+ws_5b8vGjFLZG,ACC-10983,Kellaway Customer Data,Customer Data,active,2025-09-06T08:31:00.000Z
+ws_UMLLXBEJSj,ACC-10983,Kellaway Finance Systems,Finance Systems,active,2025-11-01T10:19:00.000Z
+ws_GCAzAlMWkJ,ACC-11871,Larkmoor Reporting,Reporting,active,2023-08-24T17:14:00.000Z
+ws_1OtPUbbigo,ACC-11871,Larkmoor Customer Data,Customer Data,active,2023-08-18T10:56:00.000Z
+ws_gi7yC6Bfbl,ACC-10767,Penwarne Machine Learning,Machine Learning,active,2024-12-11T10:42:00.000Z
+ws_p1g8UR9uPW,ACC-11393,Stanwick Machine Learning,Machine Learning,active,2025-02-03T18:59:00.000Z
+ws_sjKOkTqJL0,ACC-11393,Stanwick Risk,Risk,active,2025-05-19T17:04:00.000Z
+ws_l8sYHdMKax,ACC-11393,Stanwick Operations,Operations,active,2025-05-16T16:20:00.000Z
+ws_YNwz8xz46r,ACC-11393,Stanwick Security,Security,active,2025-08-07T13:59:00.000Z
+ws_QizlEAHDOy,ACC-11393,Stanwick Engineering,Engineering,active,2025-01-25T12:12:00.000Z
+ws_1tJI2cphnB,ACC-11393,Stanwick Platform,Platform,active,2025-04-07T10:22:00.000Z
+ws_l4Xioa2ohz,ACC-11261,Jorvane Growth,Growth,active,2024-08-01T10:26:00.000Z
+ws_XxMZDCXGHm,ACC-11261,Jorvane Platform,Platform,active,2024-10-03T17:19:00.000Z
+ws_ilvOENstbi,ACC-11261,Jorvane Engineering,Engineering,active,2024-04-23T09:30:00.000Z
+ws_U4pEYJ6iGc,ACC-10799,Jorvane Risk,Risk,active,2025-04-28T12:32:00.000Z
+ws_aQAtE2XTGt,ACC-10199,Larkmoor Growth,Growth,active,2022-08-27T12:19:00.000Z
+ws_vu0ixBC5En,ACC-10199,Larkmoor Engineering,Engineering,active,2023-01-20T18:00:00.000Z
+ws_Oyq7zRktJ0,ACC-10301,Lowdham Growth,Growth,active,2025-04-16T18:44:00.000Z
+ws_IE2R3A8VWR,ACC-10301,Lowdham Reporting,Reporting,active,2025-07-30T14:24:00.000Z
+ws_Il1jkpcDTK,ACC-10301,Lowdham Finance Systems,Finance Systems,active,2025-08-28T11:12:00.000Z
+ws_MOQmT2V7sK,ACC-10301,Lowdham Platform,Platform,active,2025-07-04T18:17:00.000Z
+ws_6YFpoMzEF1,ACC-10822,Ashcombe Reporting,Reporting,active,2024-09-15T08:11:00.000Z
+ws_TgDoy5qefk,ACC-11283,Faircroft Platform,Platform,active,2024-05-20T14:13:00.000Z
+ws_og69WTNkb1,ACC-11283,Faircroft Data Platform,Data Platform,active,2024-08-27T07:37:00.000Z
+ws_HslHQ6C1TX,ACC-10298,Nutbourne Customer Data,Customer Data,active,2024-10-27T08:30:00.000Z
+ws_gb4Ceh8MX1,ACC-10298,Nutbourne Platform,Platform,active,2025-07-15T13:17:00.000Z
+ws_4SAjkstkmE,ACC-10298,Nutbourne Machine Learning,Machine Learning,active,2025-05-14T11:01:00.000Z
+ws_ohqoDv0DgU,ACC-10298,Nutbourne Growth,Growth,active,2025-06-17T15:39:00.000Z
+ws_8sTMUXSqtu,ACC-10638,Inchbrook Operations,Operations,active,2024-01-24T18:51:00.000Z
+ws_d4sZZVJPvP,ACC-11600,Marlpit Integrations,Integrations,active,2024-09-01T11:11:00.000Z
+ws_HfNEnCRD05,ACC-11600,Marlpit Customer Data,Customer Data,active,2024-09-01T15:57:00.000Z
+ws_SXOxY5JbIJ,ACC-11846,Barrowleigh Data Platform,Data Platform,active,2023-11-09T15:44:00.000Z
+ws_EibkdGo6iU,ACC-11846,Barrowleigh Growth,Growth,active,2023-08-31T12:19:00.000Z
+ws_UaZdcSexLw,ACC-11846,Barrowleigh Finance Systems,Finance Systems,active,2024-03-28T09:34:00.000Z
+ws_be6VsK1llo,ACC-11846,Barrowleigh Analytics,Analytics,active,2024-02-21T17:19:00.000Z
+ws_qYyh17yzWU,ACC-11846,Barrowleigh Customer Data,Customer Data,active,2023-10-26T08:25:00.000Z
+ws_wxq7TiWFQm,ACC-11846,Barrowleigh Product,Product,active,2023-12-02T09:27:00.000Z
+ws_7V6aGctZtL,ACC-11846,Barrowleigh Billing,Billing,active,2023-12-27T18:18:00.000Z
+ws_RkFxb6XPkk,ACC-10429,Stanwick Finance Systems,Finance Systems,active,2023-05-30T07:56:00.000Z
+ws_VgY8D0Au7i,ACC-10429,Stanwick Risk,Risk,active,2023-01-02T15:23:00.000Z
+ws_540fGbVLqu,ACC-10429,Stanwick Reporting,Reporting,active,2023-06-29T10:34:00.000Z
+ws_DIDNKeUWr0,ACC-10429,Stanwick Integrations,Integrations,active,2023-06-09T18:32:00.000Z
+ws_wgPnsOsNDt,ACC-10429,Stanwick Product,Product,active,2023-07-17T07:05:00.000Z
+ws_5EO7R4C4aR,ACC-10139,Wolsingham Growth,Growth,active,2024-11-17T16:41:00.000Z
+ws_RddQUEuh7Z,ACC-10139,Wolsingham Product,Product,active,2025-03-29T12:31:00.000Z
+ws_Tp1J9gZxSE,ACC-10139,Wolsingham Integrations,Integrations,active,2025-05-10T09:41:00.000Z
+ws_UTPKy1gTXe,ACC-10139,Wolsingham Data Platform,Data Platform,active,2025-04-07T10:46:00.000Z
+ws_fJyuTVyX6C,ACC-10139,Wolsingham Risk,Risk,active,2024-10-03T11:45:00.000Z
+ws_7iaMP7Ia8R,ACC-10139,Wolsingham Reporting,Reporting,active,2025-02-01T11:16:00.000Z
+ws_wu6coPFsIL,ACC-10936,Eastwold Integrations,Integrations,active,2024-12-07T12:18:00.000Z
+ws_e8uMmV3LqU,ACC-10123,Fenwold Data Platform,Data Platform,active,2025-12-28T17:47:00.000Z
+ws_seSEKEFnrY,ACC-10606,Sallowfield Risk,Risk,active,2026-01-09T14:00:00.000Z
+ws_IxHgRyO5oC,ACC-10606,Sallowfield Product,Product,active,2025-11-04T09:15:00.000Z
+ws_AanXXJJAoL,ACC-10975,Lanyon Platform,Platform,active,2025-08-08T10:45:00.000Z
+ws_OtLbV2U1rh,ACC-10975,Lanyon Integrations,Integrations,active,2025-01-27T12:11:00.000Z
+ws_CJqg2z24la,ACC-10975,Lanyon Product,Product,active,2024-12-11T12:50:00.000Z
+ws_OG0uRU5TDg,ACC-10975,Lanyon Analytics,Analytics,active,2025-04-09T17:36:00.000Z
+ws_GPI5trA0Ee,ACC-10975,Lanyon Finance Systems,Finance Systems,active,2025-08-10T08:39:00.000Z
+ws_5nB7mB17KH,ACC-11662,Pendrith Engineering,Engineering,active,2025-08-28T12:22:00.000Z
+ws_c5gxix3jc6,ACC-11662,Pendrith Finance Systems,Finance Systems,active,2025-12-13T14:24:00.000Z
+ws_Xt9RwIgdGm,ACC-11662,Pendrith Operations,Operations,active,2025-11-15T07:32:00.000Z
+ws_4wxosuV1OZ,ACC-11662,Pendrith Platform,Platform,active,2025-11-17T15:45:00.000Z
+ws_BpFk33YQxf,ACC-11662,Pendrith Reporting,Reporting,active,2026-02-10T16:25:00.000Z
+ws_NF2q5Nwknt,ACC-11662,Pendrith Product,Product,active,2025-11-17T09:32:00.000Z
+ws_RvlnTwyPrz,ACC-11662,Pendrith Integrations,Integrations,active,2026-03-16T09:29:00.000Z
+ws_LhPQvveCQw,ACC-11822,Penwarne Engineering,Engineering,active,2025-11-23T07:41:00.000Z
+ws_GO9ZbDq9YA,ACC-11822,Penwarne Integrations,Integrations,active,2026-04-19T13:01:00.000Z
+ws_wGTqGaNFWp,ACC-11822,Penwarne Machine Learning,Machine Learning,active,2026-05-08T08:02:00.000Z
+ws_jSTep63WVz,ACC-11822,Penwarne Platform,Platform,active,2026-02-26T10:49:00.000Z
+ws_e3YVorWlfe,ACC-11822,Penwarne Security,Security,active,2026-04-25T09:02:00.000Z
+ws_VjrwghuVee,ACC-10481,Ulverby Growth,Growth,active,2025-10-29T11:56:00.000Z
+ws_vnWmwLLKY8,ACC-10481,Ulverby Reporting,Reporting,active,2026-02-06T13:30:00.000Z
+ws_fOJ3X1eCig,ACC-10481,Ulverby Risk,Risk,active,2025-11-20T10:41:00.000Z
+ws_2RXzurG96t,ACC-10898,Wrenbury Machine Learning,Machine Learning,active,2025-07-12T15:21:00.000Z
+ws_fpaO0B2KYy,ACC-11645,Brindlow Integrations,Integrations,active,2026-06-20T10:19:00.000Z
+ws_AOTBCOc12C,ACC-11645,Brindlow Machine Learning,Machine Learning,active,2025-10-30T17:29:00.000Z
+ws_UxBxouOn9q,ACC-10545,Tamblyn Reporting,Reporting,active,2026-02-25T12:50:00.000Z
+ws_p7CLGrLN54,ACC-10545,Tamblyn Machine Learning,Machine Learning,active,2025-08-02T16:21:00.000Z
+ws_JBu6x1XLNp,ACC-10545,Tamblyn Platform,Platform,active,2025-11-06T12:37:00.000Z
+ws_j4jE6gPIIf,ACC-10545,Tamblyn Data Platform,Data Platform,active,2025-12-19T17:52:00.000Z
+ws_CNC4bz8Ge8,ACC-10545,Tamblyn Operations,Operations,active,2025-09-20T11:37:00.000Z
+ws_aY5Gbm6FB2,ACC-10753,Wetherden Platform,Platform,active,2023-02-26T10:20:00.000Z
+ws_kG87mZ8ElO,ACC-10753,Wetherden Engineering,Engineering,active,2022-09-15T18:22:00.000Z
+ws_Hso6U00nQv,ACC-10993,Varnley Data Platform,Data Platform,active,2023-10-04T13:00:00.000Z
+ws_0kUDAXzDsK,ACC-10993,Varnley Platform,Platform,active,2023-08-30T13:48:00.000Z
+ws_5zNcHQIlWc,ACC-10433,Fenwold Finance Systems,Finance Systems,active,2023-06-16T18:59:00.000Z
+ws_DVQQ4Uz2Ej,ACC-11576,Pendrith Billing,Billing,active,2022-09-06T16:40:00.000Z
+ws_FTxNc5mVXf,ACC-10290,Harlowe Product,Product,active,2024-09-13T09:27:00.000Z
+ws_ossbtM0bNV,ACC-10290,Harlowe Growth,Growth,active,2024-08-28T13:51:00.000Z
+ws_kSzK9fu4Aa,ACC-10290,Harlowe Data Platform,Data Platform,active,2025-06-01T09:05:00.000Z
+ws_op3ufTXPsj,ACC-10290,Harlowe Machine Learning,Machine Learning,active,2024-08-08T08:40:00.000Z
+ws_qHDS0M5KUS,ACC-10290,Harlowe Analytics,Analytics,active,2025-01-29T08:14:00.000Z
+ws_LbcYacXtvL,ACC-10173,Harlowe Engineering,Engineering,active,2026-03-05T08:06:00.000Z
+ws_IG2dHFs9qJ,ACC-10173,Harlowe Product,Product,active,2025-07-17T15:03:00.000Z
+ws_auJ6jqGpF8,ACC-10173,Harlowe Customer Data,Customer Data,active,2025-06-18T12:45:00.000Z
+ws_1HxmgKq84v,ACC-10173,Harlowe Machine Learning,Machine Learning,active,2026-02-15T07:27:00.000Z
+ws_925xEdHdYs,ACC-10173,Harlowe Integrations,Integrations,active,2025-12-23T13:44:00.000Z
+ws_BaxZKciuKM,ACC-10173,Harlowe Analytics,Analytics,active,2025-09-20T07:55:00.000Z
+ws_IaUIKFEW4H,ACC-11080,Elmsgrove Engineering,Engineering,active,2023-01-29T09:56:00.000Z
+ws_OyKIRtnaFC,ACC-11080,Elmsgrove Operations,Operations,active,2023-03-22T16:02:00.000Z
+ws_MS6dUytHTh,ACC-11080,Elmsgrove Machine Learning,Machine Learning,active,2023-06-16T18:37:00.000Z
+ws_Fi6Z3qrpJh,ACC-11080,Elmsgrove Product,Product,active,2023-03-06T07:50:00.000Z
+ws_YumavdII5R,ACC-11080,Elmsgrove Data Platform,Data Platform,active,2023-06-01T07:09:00.000Z
+ws_sCAMNbF874,ACC-11112,Rookhope Growth,Growth,active,2022-09-26T11:31:00.000Z
+ws_f18uDCmED8,ACC-11112,Rookhope Billing,Billing,active,2022-03-24T09:55:00.000Z
+ws_UsENFwakbH,ACC-11630,Ardmillan Machine Learning,Machine Learning,active,2024-08-09T16:55:00.000Z
+ws_e3OLO2Rnl9,ACC-10335,Underley Engineering,Engineering,active,2022-10-26T07:32:00.000Z
+ws_JCY5F3k6fU,ACC-10335,Underley Operations,Operations,active,2022-12-18T12:14:00.000Z
+ws_89sa3HYI5C,ACC-10335,Underley Integrations,Integrations,active,2022-11-19T17:24:00.000Z
+ws_AV5UmEjULi,ACC-10335,Underley Customer Data,Customer Data,active,2022-07-04T09:00:00.000Z
+ws_QO6BLf2ydd,ACC-10338,Blackthorn Operations,Operations,active,2026-02-16T17:25:00.000Z
+ws_0JdTwU4ZtO,ACC-10338,Blackthorn Data Platform,Data Platform,active,2026-02-17T10:31:00.000Z
+ws_R1DWQ8weuA,ACC-11611,Varnley Integrations,Integrations,active,2025-07-31T16:31:00.000Z
+ws_urLtDxtul6,ACC-11611,Varnley Security,Security,active,2025-02-08T17:15:00.000Z
+ws_oIKAAqtQ1d,ACC-11611,Varnley Platform,Platform,active,2025-07-27T10:22:00.000Z
+ws_3iaILgvt4e,ACC-11611,Varnley Machine Learning,Machine Learning,active,2025-01-08T15:53:00.000Z
+ws_s2Hu6JE7xa,ACC-11611,Varnley Reporting,Reporting,active,2025-01-02T17:19:00.000Z
+ws_Xwy1mZnYh1,ACC-10774,Glasmere Growth,Growth,active,2025-06-15T10:36:00.000Z
+ws_bK9U9ex4mJ,ACC-11840,Dunholt Integrations,Integrations,active,2022-06-15T14:23:00.000Z
+ws_VVLnlikext,ACC-11840,Dunholt Data Platform,Data Platform,active,2022-10-20T10:49:00.000Z
+ws_RRZpIwNupB,ACC-10113,Faircroft Analytics,Analytics,active,2024-06-21T11:41:00.000Z
+ws_mUFyIKZJvt,ACC-10113,Faircroft Reporting,Reporting,active,2025-03-17T14:04:00.000Z
+ws_4p3GfsRkvl,ACC-10113,Faircroft Machine Learning,Machine Learning,active,2025-01-26T10:40:00.000Z
+ws_ACnaxqTLI6,ACC-10113,Faircroft Platform,Platform,active,2024-09-01T10:32:00.000Z
+ws_PV1mIIohb4,ACC-10630,Mossgarth Customer Data,Customer Data,active,2022-09-20T11:27:00.000Z
+ws_OkKllsPh8b,ACC-10630,Mossgarth Reporting,Reporting,active,2022-10-11T12:55:00.000Z
+ws_zrD9RITpjJ,ACC-10630,Mossgarth Product,Product,active,2022-07-22T13:34:00.000Z
+ws_4lIUGLQrGA,ACC-10630,Mossgarth Billing,Billing,active,2022-07-29T12:51:00.000Z
+ws_lEA38QiNhp,ACC-10904,Zennor Operations,Operations,active,2025-01-11T09:36:00.000Z
+ws_Z00R0bpiA5,ACC-10904,Zennor Product,Product,active,2025-01-20T13:57:00.000Z
+ws_rV6WvWKSWn,ACC-10904,Zennor Integrations,Integrations,active,2025-07-04T15:06:00.000Z
+ws_whJFAFlmEX,ACC-10904,Zennor Customer Data,Customer Data,active,2025-10-27T17:43:00.000Z
+ws_nuA1reArKd,ACC-10904,Zennor Reporting,Reporting,active,2025-01-09T12:03:00.000Z
+ws_tJxTSOS8zq,ACC-10904,Zennor Risk,Risk,active,2025-07-14T14:52:00.000Z
+ws_r9YE1RzMQ2,ACC-10904,Zennor Machine Learning,Machine Learning,active,2025-03-12T09:29:00.000Z
+ws_rVibmcMBXW,ACC-11582,Barrowleigh Engineering,Engineering,active,2022-11-06T11:18:00.000Z
+ws_BYpFbkMfp0,ACC-11582,Barrowleigh Operations,Operations,active,2023-03-15T12:34:00.000Z
+ws_Xxu6v31HfC,ACC-11634,Yewdale Security,Security,active,2024-12-27T16:58:00.000Z
+ws_sypAd1Vo0D,ACC-11634,Yewdale Customer Data,Customer Data,active,2025-01-27T11:34:00.000Z
+ws_sF5ghTGpDM,ACC-10671,Drennick Risk,Risk,active,2023-10-23T12:58:00.000Z
+ws_A7g4uA2THu,ACC-10671,Drennick Operations,Operations,active,2023-08-02T12:10:00.000Z
+ws_ixqtrTeJcZ,ACC-10671,Drennick Data Platform,Data Platform,active,2024-01-01T18:00:00.000Z
+ws_5wOWZfWHT9,ACC-11429,Iverstone Product,Product,active,2025-02-04T13:27:00.000Z
+ws_lhuu9ic68n,ACC-11429,Iverstone Operations,Operations,active,2024-12-03T16:33:00.000Z
+ws_gYa7EMxtS9,ACC-11429,Iverstone Growth,Growth,active,2024-09-21T17:10:00.000Z
+ws_gPedBBXbRu,ACC-11429,Iverstone Finance Systems,Finance Systems,active,2025-03-01T08:12:00.000Z
+ws_T6kLuFZVQi,ACC-10275,Quenby Billing,Billing,active,2025-09-29T14:11:00.000Z
+ws_l5CQDkV1lo,ACC-10275,Quenby Operations,Operations,active,2025-05-01T13:14:00.000Z
+ws_YTNIkoNfT2,ACC-10275,Quenby Customer Data,Customer Data,active,2026-01-16T11:20:00.000Z
+ws_JqCQ3oD0EH,ACC-10275,Quenby Finance Systems,Finance Systems,active,2025-06-11T07:11:00.000Z
+ws_9i8LNx5Qcm,ACC-10275,Quenby Machine Learning,Machine Learning,active,2026-01-21T12:09:00.000Z
+ws_o0PSZOJIu7,ACC-10275,Quenby Growth,Growth,active,2025-05-08T12:07:00.000Z
+ws_7IRViOr5dC,ACC-10275,Quenby Integrations,Integrations,active,2025-12-01T14:17:00.000Z
+ws_d4bXgJfukm,ACC-10590,Hartsop Growth,Growth,active,2022-03-22T14:19:00.000Z
+ws_ARjQ0KvONv,ACC-11030,Harlowe Reporting,Reporting,active,2023-07-14T07:51:00.000Z
+ws_pSkRE1CpfX,ACC-11030,Harlowe Machine Learning,Machine Learning,active,2023-08-30T15:40:00.000Z
+ws_HMrMbY0SpB,ACC-11030,Harlowe Platform,Platform,active,2023-11-06T18:25:00.000Z
+ws_0FrhOcMChl,ACC-11030,Harlowe Product,Product,active,2023-08-24T16:11:00.000Z
+ws_pkSQwJzK3Y,ACC-11030,Harlowe Customer Data,Customer Data,active,2023-07-15T18:23:00.000Z
+ws_5mTrKNBDxO,ACC-11030,Harlowe Risk,Risk,active,2023-12-27T15:02:00.000Z
+ws_mTL3DPkihZ,ACC-11030,Harlowe Data Platform,Data Platform,active,2023-07-18T16:08:00.000Z
+ws_HeVymHS9NR,ACC-11132,Jessamy Platform,Platform,active,2024-04-18T16:57:00.000Z
+ws_abpqUdzweT,ACC-11386,Wrenbury Risk,Risk,active,2023-12-16T09:51:00.000Z
+ws_cUxBSW3SGe,ACC-11386,Wrenbury Product,Product,active,2024-02-25T07:02:00.000Z
+ws_gIY29P3BhI,ACC-11386,Wrenbury Integrations,Integrations,active,2024-01-09T18:43:00.000Z
+ws_EFWAepUAQh,ACC-11438,Underley Security,Security,active,2023-07-24T16:34:00.000Z
+ws_8S7IGVJBBL,ACC-11539,Ulverby Analytics,Analytics,active,2025-10-16T11:17:00.000Z
+ws_UXTbm8Nya7,ACC-11539,Ulverby Data Platform,Data Platform,active,2025-08-25T12:41:00.000Z
+ws_EAv7Qzxx4P,ACC-11539,Ulverby Engineering,Engineering,active,2025-07-22T12:18:00.000Z
+ws_qn18b9Za0L,ACC-11674,Quenby Finance Systems,Finance Systems,active,2024-06-08T15:28:00.000Z
+ws_OlSIubV2wS,ACC-10245,Larkmoor Risk,Risk,active,2026-02-25T16:11:00.000Z
+ws_zUYC25Oo1v,ACC-10245,Larkmoor Product,Product,active,2026-04-18T08:59:00.000Z
+ws_GNvZ635Ed0,ACC-10245,Larkmoor Machine Learning,Machine Learning,active,2026-03-09T15:41:00.000Z
+ws_GomELMOOXC,ACC-10245,Larkmoor Reporting,Reporting,active,2026-01-19T14:43:00.000Z
+ws_MEwuLj9o1w,ACC-10245,Larkmoor Growth,Growth,active,2026-02-15T11:51:00.000Z
+ws_Pq5pU8X25E,ACC-11567,Kellaway Risk,Risk,active,2023-02-09T14:34:00.000Z
+ws_nn0uhIqjNS,ACC-11567,Kellaway Reporting,Reporting,active,2023-08-14T11:15:00.000Z
+ws_uY44lJ2tP6,ACC-11806,Corvane Integrations,Integrations,active,2026-05-05T18:41:00.000Z
+ws_ILQwIm3CAX,ACC-11806,Corvane Platform,Platform,active,2026-04-01T13:22:00.000Z
+ws_tSQOcHtEtu,ACC-11742,Varnley Security,Security,active,2025-06-05T10:04:00.000Z
+ws_dgGoN860UI,ACC-11742,Varnley Machine Learning,Machine Learning,active,2025-07-05T10:49:00.000Z
+ws_DS9WiS8ZY0,ACC-10872,Barrowleigh Engineering,Engineering,active,2025-06-12T09:32:00.000Z
+ws_9bCpvCboTD,ACC-10772,Ulverby Customer Data,Customer Data,active,2022-11-24T18:27:00.000Z
+ws_0DbBH4QnOs,ACC-10772,Ulverby Finance Systems,Finance Systems,active,2022-08-13T14:53:00.000Z
+ws_KqMFKAZuL0,ACC-10772,Ulverby Platform,Platform,active,2022-09-11T11:32:00.000Z
+ws_72sBYTC3ia,ACC-10772,Ulverby Billing,Billing,active,2022-12-28T16:43:00.000Z
+ws_vVBdHSpWmd,ACC-11141,Norbreck Analytics,Analytics,active,2025-02-03T16:48:00.000Z
+ws_fcLGiDtLqe,ACC-11141,Norbreck Operations,Operations,active,2024-05-10T12:55:00.000Z
+ws_cDy3IaicDh,ACC-11141,Norbreck Platform,Platform,active,2024-05-31T13:32:00.000Z
+ws_URSCnGNyKO,ACC-11141,Norbreck Customer Data,Customer Data,active,2024-08-01T12:02:00.000Z
+ws_mOWsBtZejx,ACC-11141,Norbreck Finance Systems,Finance Systems,active,2024-07-12T16:39:00.000Z
+ws_dKbSyumwNI,ACC-11160,Rookhope Data Platform,Data Platform,active,2023-05-17T11:18:00.000Z
+ws_GmRoIPlXJx,ACC-11160,Rookhope Growth,Growth,active,2023-10-01T09:27:00.000Z
+ws_mJNTlXMh9C,ACC-11659,Wrenbury Billing,Billing,active,2022-04-10T17:15:00.000Z
+ws_XBSBXOrO7P,ACC-11659,Wrenbury Machine Learning,Machine Learning,active,2022-07-16T16:23:00.000Z
+ws_1SCwrs1xPb,ACC-11188,Stanwick Security,Security,active,2025-09-15T13:46:00.000Z
+ws_egBJW5mifk,ACC-11188,Stanwick Customer Data,Customer Data,active,2025-11-11T18:28:00.000Z
+ws_ireuNYbyCi,ACC-11188,Stanwick Analytics,Analytics,active,2025-10-10T07:55:00.000Z
+ws_BkDvoFR4WT,ACC-11188,Stanwick Engineering,Engineering,active,2026-01-04T15:44:00.000Z
+ws_Sh9YDPTq01,ACC-11698,Gantley Finance Systems,Finance Systems,active,2023-03-05T07:19:00.000Z
+ws_F6a4IKLIW9,ACC-10823,Kestonby Finance Systems,Finance Systems,active,2025-03-26T15:59:00.000Z
+ws_wYWHgBqs9Z,ACC-10419,Wetherden Risk,Risk,active,2025-04-05T18:15:00.000Z
+ws_r3YVwuLe2h,ACC-10419,Wetherden Engineering,Engineering,active,2024-10-12T14:02:00.000Z
+ws_l3wmiBHgfO,ACC-10419,Wetherden Finance Systems,Finance Systems,active,2024-10-31T14:16:00.000Z
+ws_91HTZFahxj,ACC-10419,Wetherden Data Platform,Data Platform,active,2024-08-14T13:57:00.000Z
+ws_BdzTMoolRt,ACC-11800,Wrenbury Product,Product,active,2023-11-10T07:57:00.000Z
+ws_s2D09gAnd3,ACC-11800,Wrenbury Integrations,Integrations,active,2023-09-05T14:19:00.000Z
+ws_wGKRDPgRtg,ACC-10537,Nethercote Billing,Billing,active,2023-01-24T08:33:00.000Z
+ws_lPyn8mOAly,ACC-10537,Nethercote Analytics,Analytics,active,2022-10-03T12:19:00.000Z
+ws_nq7GZD8DZ7,ACC-10537,Nethercote Platform,Platform,active,2022-11-09T10:53:00.000Z
+ws_6xpjGThL91,ACC-10847,Eskerby Growth,Growth,active,2025-06-07T17:04:00.000Z
+ws_eqhIoeSBQR,ACC-10847,Eskerby Operations,Operations,active,2025-05-03T10:04:00.000Z
+ws_Yn0mzxYue9,ACC-10847,Eskerby Risk,Risk,active,2024-10-23T17:23:00.000Z
+ws_hgRqnAJ4in,ACC-10847,Eskerby Security,Security,active,2024-09-14T14:44:00.000Z
+ws_SIiPzihmJk,ACC-10847,Eskerby Machine Learning,Machine Learning,active,2025-03-30T17:12:00.000Z
+ws_kxx9VofBfw,ACC-11078,Kilnsea Growth,Growth,active,2024-10-31T10:16:00.000Z
+ws_giRuvgdEwN,ACC-11275,Glasmere Engineering,Engineering,active,2023-11-20T07:42:00.000Z
+ws_yTrhKv0x0P,ACC-11275,Glasmere Machine Learning,Machine Learning,active,2023-12-14T13:08:00.000Z
+ws_a86XrvIhXl,ACC-11275,Glasmere Customer Data,Customer Data,active,2024-02-15T10:26:00.000Z
+ws_7EzBZOeZ7f,ACC-11275,Glasmere Product,Product,active,2023-10-23T16:22:00.000Z
+ws_d7lqul4z9A,ACC-11275,Glasmere Growth,Growth,active,2024-01-23T11:22:00.000Z
+ws_lTpDKJ8bN2,ACC-10637,Marlpit Billing,Billing,active,2023-05-20T18:23:00.000Z
+ws_s0Fi4f4yjD,ACC-11374,Wrenbury Finance Systems,Finance Systems,active,2024-05-31T07:37:00.000Z
+ws_KVkXlhKXUF,ACC-11374,Wrenbury Engineering,Engineering,active,2024-06-14T13:18:00.000Z
+ws_X00hjpWZ2K,ACC-11441,Yarrowfield Finance Systems,Finance Systems,active,2022-11-04T17:30:00.000Z
+ws_GULmGFNxfw,ACC-11441,Yarrowfield Customer Data,Customer Data,active,2022-08-16T16:29:00.000Z
+ws_MXU6852jx0,ACC-10119,Arkenby Data Platform,Data Platform,active,2023-09-14T08:46:00.000Z
+ws_5TnYyJwhI7,ACC-10119,Arkenby Finance Systems,Finance Systems,active,2023-10-28T07:06:00.000Z
+ws_rd2E8zcS0x,ACC-11815,Caldbeck Data Platform,Data Platform,active,2023-05-31T17:00:00.000Z
+ws_NUhgw5zi83,ACC-11815,Caldbeck Growth,Growth,active,2023-09-11T10:11:00.000Z
+ws_20SizGNnOe,ACC-11758,Ardmillan Platform,Platform,active,2026-03-11T14:15:00.000Z
+ws_sfpW33Hzgf,ACC-10150,Ardmillan Machine Learning,Machine Learning,active,2025-12-16T09:17:00.000Z
+ws_WcZWmsIIFk,ACC-10150,Ardmillan Integrations,Integrations,active,2026-01-15T11:18:00.000Z
+ws_JLwfpnTL4x,ACC-11413,Marlpit Security,Security,active,2025-12-28T13:26:00.000Z
+ws_uusxM37Vwe,ACC-11413,Marlpit Data Platform,Data Platform,active,2025-12-22T12:51:00.000Z
+ws_Uf7r6elia6,ACC-10277,Hollowick Data Platform,Data Platform,active,2023-10-22T09:35:00.000Z
+ws_EnXCVGfFUf,ACC-10277,Hollowick Finance Systems,Finance Systems,active,2023-05-09T14:48:00.000Z
+ws_darN1SzIej,ACC-11186,Pallister Analytics,Analytics,active,2024-04-17T10:14:00.000Z
+ws_oxA7ZzvFiD,ACC-11186,Pallister Billing,Billing,active,2024-08-23T14:23:00.000Z
+ws_XZuLdFdDUK,ACC-11186,Pallister Finance Systems,Finance Systems,active,2024-03-30T09:12:00.000Z
+ws_btj6QrlxJE,ACC-11423,Corvane Platform,Platform,active,2024-02-05T18:52:00.000Z
+ws_arKFyFW0Se,ACC-11423,Corvane Billing,Billing,active,2023-10-10T07:08:00.000Z
+ws_bTLu6kbMTg,ACC-11484,Ashcombe Machine Learning,Machine Learning,active,2025-08-13T11:27:00.000Z
+ws_Ztas7O8Nxs,ACC-11484,Ashcombe Billing,Billing,active,2025-12-03T17:05:00.000Z
+ws_uLpixhTbea,ACC-10648,Penwarne Integrations,Integrations,active,2025-02-27T12:08:00.000Z
+ws_O09REq93yP,ACC-11051,Hollowick Risk,Risk,active,2022-11-23T07:35:00.000Z
+ws_8E3q9xf5ng,ACC-11051,Hollowick Customer Data,Customer Data,active,2023-01-24T10:15:00.000Z
+ws_nVsw73weLt,ACC-11051,Hollowick Machine Learning,Machine Learning,active,2022-12-16T09:07:00.000Z
+ws_yAOdSAPJDt,ACC-11051,Hollowick Analytics,Analytics,active,2023-07-08T18:17:00.000Z
+ws_lAJz3WEXDG,ACC-11051,Hollowick Operations,Operations,active,2023-01-18T09:42:00.000Z
+ws_HWa6XVjb8z,ACC-10969,Glasmere Customer Data,Customer Data,active,2026-03-23T14:18:00.000Z
+ws_czQYLv35EL,ACC-10969,Glasmere Machine Learning,Machine Learning,active,2026-02-19T16:41:00.000Z
+ws_qqpYac4MD1,ACC-10969,Glasmere Integrations,Integrations,active,2025-08-24T12:23:00.000Z
+ws_ruh6dGB7TV,ACC-10423,Jorvane Product,Product,active,2023-08-24T09:49:00.000Z
+ws_2Ys5VEXLmk,ACC-10423,Jorvane Finance Systems,Finance Systems,active,2023-06-23T12:56:00.000Z
+ws_qLR5FSF279,ACC-10423,Jorvane Integrations,Integrations,active,2023-03-21T08:58:00.000Z
+ws_UZpE4gpcVy,ACC-11525,Iverstone Data Platform,Data Platform,active,2023-10-11T09:48:00.000Z
+ws_lDH4TYTJZ7,ACC-10368,Orlowick Product,Product,active,2025-09-23T09:26:00.000Z
+ws_pzM5XXtzcT,ACC-10368,Orlowick Risk,Risk,active,2025-03-28T13:32:00.000Z
+ws_9JErcDXJ5O,ACC-10943,Marlpit Analytics,Analytics,active,2025-06-06T13:17:00.000Z
+ws_n441hKPxXa,ACC-10392,Merrivale Analytics,Analytics,active,2025-09-07T17:08:00.000Z
+ws_OvoQpC8vTN,ACC-11701,Brindlow Reporting,Reporting,active,2024-05-30T16:48:00.000Z
+ws_prDG6LIY7n,ACC-11701,Brindlow Machine Learning,Machine Learning,active,2024-10-30T07:49:00.000Z
+ws_AkLHRcIJxC,ACC-10410,Wrenbury Reporting,Reporting,active,2026-06-22T14:51:00.000Z
+ws_FwM4Vjastb,ACC-10410,Wrenbury Integrations,Integrations,active,2026-02-21T07:13:00.000Z
+ws_lTK7Oq210b,ACC-10410,Wrenbury Growth,Growth,active,2025-12-26T18:51:00.000Z
+ws_gZG0K4OqXN,ACC-10159,Pallister Risk,Risk,active,2024-10-09T12:58:00.000Z
+ws_rrkmcJLSMF,ACC-10159,Pallister Finance Systems,Finance Systems,active,2024-09-24T09:43:00.000Z
+ws_IqiQMfMB93,ACC-11356,Orlowick Growth,Growth,active,2024-02-29T12:29:00.000Z
+ws_bskkwzbA4C,ACC-11356,Orlowick Reporting,Reporting,active,2024-04-28T18:26:00.000Z
+ws_u7WsKTe0qz,ACC-11356,Orlowick Billing,Billing,active,2024-04-26T11:05:00.000Z
+ws_srvpjliSOh,ACC-11356,Orlowick Engineering,Engineering,active,2023-12-26T08:50:00.000Z
+ws_YYLqFlQozF,ACC-11249,Merrivale Data Platform,Data Platform,active,2026-06-12T12:13:00.000Z
+ws_lElyQFjzyg,ACC-11249,Merrivale Machine Learning,Machine Learning,active,2025-11-04T17:16:00.000Z
+ws_tDHV6PUd27,ACC-11144,Inchbrook Operations,Operations,active,2024-09-08T18:20:00.000Z
+ws_JdbmpZ82Vb,ACC-11144,Inchbrook Billing,Billing,active,2025-03-30T15:35:00.000Z
+ws_zSPENGFBUJ,ACC-10501,Arkenby Analytics,Analytics,active,2022-05-20T17:38:00.000Z
+ws_hMepaABirW,ACC-10712,Jessamy Customer Data,Customer Data,active,2025-04-02T11:42:00.000Z
+ws_mjcwYiDbmu,ACC-10712,Jessamy Data Platform,Data Platform,active,2024-11-26T16:08:00.000Z
+ws_TXnqsgS5ji,ACC-11463,Blackthorn Reporting,Reporting,active,2023-05-16T10:04:00.000Z
+ws_IR0D8IsNwF,ACC-11197,Penwarne Growth,Growth,active,2026-04-08T08:07:00.000Z
+ws_KBYPGL9Fmu,ACC-11197,Penwarne Billing,Billing,active,2026-04-04T15:37:00.000Z
+ws_PxHYcOIoJ3,ACC-11197,Penwarne Analytics,Analytics,active,2025-09-25T15:22:00.000Z
+ws_LReX8rOvvT,ACC-11197,Penwarne Risk,Risk,active,2026-01-14T17:23:00.000Z
+ws_CjgAnkjhWb,ACC-11197,Penwarne Data Platform,Data Platform,active,2025-08-18T13:19:00.000Z
+ws_hLRFeQMDub,ACC-11694,Glasmere Platform,Platform,active,2022-03-22T17:41:00.000Z
+ws_VBGqb7Efr9,ACC-10249,Barrowleigh Customer Data,Customer Data,active,2025-02-18T15:40:00.000Z
+ws_brxuJWdLMC,ACC-11483,Merrivale Billing,Billing,active,2025-09-25T16:18:00.000Z
+ws_D3xl8E7eP6,ACC-11521,Vexley Reporting,Reporting,active,2022-06-11T16:53:00.000Z
+ws_IBAib46zoC,ACC-11521,Vexley Growth,Growth,active,2022-07-22T18:54:00.000Z
+ws_FHy1HOmkw2,ACC-11521,Vexley Product,Product,active,2022-06-25T18:03:00.000Z
+ws_B9UcTxmN1O,ACC-11521,Vexley Risk,Risk,active,2022-08-19T10:50:00.000Z
+ws_PdVKvXwDD6,ACC-11521,Vexley Customer Data,Customer Data,active,2022-09-06T17:00:00.000Z
+ws_SMzNgjQ4z2,ACC-11521,Vexley Machine Learning,Machine Learning,active,2022-08-31T16:09:00.000Z
+ws_8tyB6l0VUH,ACC-11521,Vexley Operations,Operations,active,2023-02-13T14:05:00.000Z
+ws_SwbXb4ccQs,ACC-11741,Underley Customer Data,Customer Data,active,2025-06-06T07:43:00.000Z
+ws_WAqbTQVdq0,ACC-11741,Underley Platform,Platform,active,2025-01-08T10:45:00.000Z
+ws_aeIttNYak5,ACC-11741,Underley Finance Systems,Finance Systems,active,2024-12-22T18:44:00.000Z
+ws_JgRVs2m285,ACC-11741,Underley Product,Product,active,2024-12-19T11:34:00.000Z
+ws_rMWIaJPuBm,ACC-11563,Larkmoor Engineering,Engineering,active,2022-05-20T07:58:00.000Z
+ws_XytRA0dT6u,ACC-11563,Larkmoor Finance Systems,Finance Systems,active,2022-08-07T13:37:00.000Z
+ws_NliaBwrrzL,ACC-10276,Kilnsea Data Platform,Data Platform,active,2022-08-07T08:16:00.000Z
+ws_0bzYECPQwV,ACC-10135,Wolsingham Finance Systems,Finance Systems,active,2022-12-06T15:17:00.000Z
+ws_XJtikdimYE,ACC-10135,Wolsingham Growth,Growth,active,2022-09-13T08:01:00.000Z
+ws_upCskDvgD0,ACC-10135,Wolsingham Analytics,Analytics,active,2022-10-23T17:51:00.000Z
+ws_XLgt38BVOY,ACC-10135,Wolsingham Product,Product,active,2022-07-14T17:47:00.000Z
+ws_097a19fuva,ACC-11138,Ardmillan Customer Data,Customer Data,active,2022-04-25T18:30:00.000Z
+ws_r0lirJyoWo,ACC-11138,Ardmillan Product,Product,active,2022-11-03T14:20:00.000Z
+ws_lVI40kHbJA,ACC-11138,Ardmillan Operations,Operations,active,2022-07-10T08:52:00.000Z
+ws_aD2UVIWCIL,ACC-11138,Ardmillan Billing,Billing,active,2022-11-02T17:04:00.000Z
+ws_AfDSpmwEuc,ACC-10629,Inchbrook Data Platform,Data Platform,active,2024-11-30T08:00:00.000Z
+ws_uGeBTsEGsd,ACC-10383,Dunholt Product,Product,active,2024-02-04T13:24:00.000Z
+ws_sxDmcpLX5C,ACC-10383,Dunholt Risk,Risk,active,2023-10-30T12:48:00.000Z
+ws_x4Pe3yJnsv,ACC-10479,Caldbeck Finance Systems,Finance Systems,active,2023-10-11T12:17:00.000Z
+ws_XGXKxGOPFz,ACC-10479,Caldbeck Risk,Risk,active,2023-10-05T08:28:00.000Z
+ws_LUm7VkBPaV,ACC-11385,Wetherden Billing,Billing,active,2023-08-20T18:29:00.000Z
+ws_HSkCQ2Z8F3,ACC-11385,Wetherden Product,Product,active,2023-12-04T14:58:00.000Z
+ws_5cFUyNn6OX,ACC-11728,Sallowfield Reporting,Reporting,active,2023-10-12T13:20:00.000Z

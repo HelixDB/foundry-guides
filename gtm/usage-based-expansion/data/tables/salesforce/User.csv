@@ -1,0 +1,18 @@
+Id,Name,Email,Title,Region__c,IsActive
+005bIemmUwS2kutqnU,Joanna Feld,joanna.feld@kelpwire.example,Account Executive,EMEA,true
+005ahpRXzm3cb28hPq,Elif Demir,elif.demir@kelpwire.example,Account Executive,EMEA,true
+005ZKVn2TwYvOUcVWY,Marcus Oyelaran,marcus.oyelaran@kelpwire.example,Account Executive,North America,true
+005KT7h19btKqKVSgu,Dan Whitcombe,dan.whitcombe@kelpwire.example,Account Executive,North America,true
+005CJjRKEWHQ72f4bf,Priyanka Sood,priyanka.sood@kelpwire.example,Account Executive,APAC,true
+005Jx6NXNT5RSxdjsg,Hannah Brandt,hannah.brandt@kelpwire.example,Customer Success Manager,EMEA,true
+005naRY7qKVgJMORav,Sunil Menon,sunil.menon@kelpwire.example,Customer Success Manager,North America,true
+0059IFzVVd5Yaq4EnY,Aoife Geraghty,aoife.geraghty@kelpwire.example,Customer Success Manager,APAC,true
+005yFtkZgnrTEsmMWc,Cormac Reilly,cormac.reilly@kelpwire.example,Renewals Manager,Global,true
+005fcq6pItPkssFZSd,Mira Castellan,mira.castellan@kelpwire.example,RevOps Lead,Global,true
+005rHVS1LYA3NkzXMB,Theo Lund,theo.lund@kelpwire.example,VP Sales,Global,true
+005wo32ZkgXozUIpja,Beatriz Nunes,beatriz.nunes@kelpwire.example,Deal Desk,Global,true
+005nCr3LCFiYNsVix8,Owen Pritchard,owen.pritchard@kelpwire.example,Collections,Global,true
+005M5LZiTKe4ChUAoy,Marisol Vega,marisol.vega@kelpwire.example,Support Engineer,EMEA,true
+005Is47QqONBKCAB9v,Tobias Wren,tobias.wren@kelpwire.example,Support Engineer,North America,true
+005vflavjDlcyGPXDm,Keiko Aldana,keiko.aldana@kelpwire.example,Support Engineer,APAC,true
+005bEfnEqAcmMrg4TH,Ravi Nair,ravi.nair@kelpwire.example,Support Lead,Global,true

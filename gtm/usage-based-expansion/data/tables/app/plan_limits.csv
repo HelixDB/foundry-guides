@@ -1,0 +1,9 @@
+plan_code,plan_name,monthly_included_gb,weekly_allowance_gb,list_usd_per_gb,overage_usd_per_gb,seat_limit,workspace_limit,pipeline_limit
+STARTER-500,Starter 500,500,115,1.8,2.4,10,2,5
+GROWTH-2K,Growth 2K,2000,462,1.4,1.9,25,5,20
+GROWTH-5K,Growth 5K,5000,1154,1.2,1.6,40,8,40
+SCALE-10K,Scale 10K,10000,2308,0.95,1.3,75,15,80
+SCALE-25K,Scale 25K,25000,5769,0.8,1.1,120,25,150
+SCALE-50K,Scale 50K,50000,11538,0.7,0.95,200,40,300
+ENT-100K,Enterprise 100K,100000,23077,0.58,0.8,400,80,600
+ENT-250K,Enterprise 250K,250000,57692,0.46,0.65,800,150,1200

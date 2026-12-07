@@ -1,0 +1,35 @@
+# The playbook's rules, for a draft that missed them. The goal asks the agent to
+# write these, so check your draft first and add only what it missed, one item at a
+# time, in the Edit tab. A rule's names are the draft's own: rename the types, links
+# and properties below to match yours.
+
+[rules.product_qualified]
+description = "Playbook 2: at least 4 of the last 6 weeks at 85% of the allowance, at least 3 teams active in 28 days, at least 1 owner or admin active in 14 days."
+datalog = 'product_qualified(a) :- Account(a), a.weeks_over_85pct_of_last_6 >= 4, a.active_teams_28d >= 3, a.admins_active_14d >= 1.'
+
+[rules.open_sev1]
+description = "Playbook 3.1: a Linear issue with Urgent priority, linked to the account, neither completed nor canceled."
+datalog = 'open_sev1(a) :- linked_issue(a, i), i.priority = 1, i.completed_at = null, i.canceled_at = null.'
+
+[rules.collections_hold]
+description = "Playbook 3.2: the account's Stripe subscription is past_due or unpaid."
+datalog = '''
+collections_hold(a) :- subscription_of(s, a), s.status = "past_due".
+collections_hold(a) :- subscription_of(s, a), s.status = "unpaid".
+'''
+
+[rules.fee_capped]
+description = "Playbook 3.3: the order form sets an annual fee cap, so more volume brings no more revenue."
+datalog = 'fee_capped(a) :- Account(a), a.annual_fee_cap_usd != null.'
+
+[rules.disqualified]
+description = "Playbook 3: the disqualifiers a table or an order form can decide. What people have said (3.4, 3.6) is read from the text when a question is asked. The renewal window (3.5) is tested by date in the question, since no rule may use today."
+datalog = '''
+disqualified(a) :- open_sev1(a).
+disqualified(a) :- collections_hold(a).
+disqualified(a) :- fee_capped(a).
+'''
+
+[rules.expansion_ready]
+description = "Playbook 2 and 3: product qualified, with no disqualifier. A starting list, which the reading then overturns."
+datalog = 'expansion_ready(a) :- product_qualified(a), not disqualified(a).'

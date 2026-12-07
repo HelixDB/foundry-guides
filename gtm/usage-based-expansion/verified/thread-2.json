@@ -1,0 +1,785 @@
+[
+  {
+    "id": "01M84M5SS7HZAME4W4ENR4NCNR",
+    "thread_id": "01M84M5SS7HZAME4W4ENR4NCNR",
+    "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+    "status": "answered",
+    "seconds": 99,
+    "usd": 0.4,
+    "answer": "Reading: I applied the usage expansion playbook (v3.2) to the product-qualified accounts, then checked the latest calls. Call one account this week, Tallowbrook Payments. Quillhaven Health Data is a lower-priority second. I read the Playbooks set whole. I read only the Gong calls that name these four accounts, so Slack, Zendesk, emails and Salesforce notes are not fully read. I did not search for other accounts where a buyer said money is approved, which the playbook says goes to the top of the list, so one could be missing. Budget owner and champion are stated only by documents, and the graph holds none for these accounts.\n\nFour accounts pass the rules for being product-qualified and not held back, and none is with the renewals desk [c1]. The playbook's other conditions leave two of them out.\n\n- Marrowgate Freight is out. At its 21 October call the contact said everything on the vendor list goes to tender in Q1 and nothing new gets signed until then, so \"don't send me anything\". That is a stated spend freeze, and overage carries on [c2]. Joanna Feld agreed to check in in the new year.\n- Ostlers Cold Chain is out. Its overage comes from a one-off broker-migration backfill, which the customer said finishes on 6 November and then drops back to about 40% of allowance [c3]. The playbook takes a one-off out of the list until two complete weeks after it ends. That window has now passed, but the usage that qualified it was a one-off, so I wouldn't pitch more volume. Recheck its usage after the backfill.\n\nTallowbrook Payments (ACC-10988) is the one to call.\n\n- Why: it was over its allowance for the last 7 weeks shown, from 106% in the week of 14 September to 137% in the week of 26 October [c4]. It was near its allowance in 6 of the recent weeks and has 5 active teams and 3 active admins [c5]. Nothing holds it back under the rules [c1].\n- What they asked for: on 5 October Renata Carvalho asked for a written proposal for 50,000 GB a month, showing what it saves against her current overage. Elif Demir promised it that week [c7]. The CRM next step is the same: send the 50K proposal to Renata [c5].\n- Who to ask for: Renata Carvalho, Director of Data Engineering. She is the person who asked for the proposal, and the playbook says to ask for the person who said it. She is also the primary contact on the Tallowbrook opportunities and signed the order form [c8]. The graph shows nothing saying she has left. Copy Yusuf from procurement on the paperwork [c9].\n- Who calls: the account executive, Elif Demir [c10]. The CSM gets a day's notice and does not pitch.\n- What to pitch: a larger commit, 50,000 GB a month, against the order form's current 25,000 GB [c11] with overage at $1.10 per GB [c12]. Elif noted the ramp already takes them to 35,000 in January, but at the current run rate they are through that by February [c13]. Bring the cost at overage against the cost on a commit. The order form document carries a held-back claim, marked unsure, on this account's terms, so confirm them against the signed form first.\n\nQuillhaven Health Data (ACC-11203) is a lower-priority second. It is at about 95% of allowance with no overage yet, and growth is 48% over the quarter [c1]. Its September SEV-1 (INC-1377) is completed, so it is not blocking [c14]. On 7 October the customers said they know they will go over at some point and want to see the number before it happens, but \"not urgent today\" [c15]. If you call, show them the cost of a commit. Their order form commits 10,000 GB a month with overage at $1.30 per GB [c16]. I did not find who to ask for there.\n\nAnother reading you might want: a ranking by the usage report's own score, which puts Marrowgate and Ostlers first but ignores the freeze and the one-off.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "result": {
+            "evidence_id": "e2"
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6QCYHVPA3JCRVQPRGFF3",
+            "end": 1054,
+            "section": 8,
+            "start": 0
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6ANTEKMRS7CHWY5FEMMH",
+            "end": 885,
+            "section": 7,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "result": {
+            "evidence_id": "e26"
+          }
+        },
+        "evidence_id": "e26"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "entity": {
+            "id": "sACC-10988",
+            "type": "Account"
+          }
+        },
+        "evidence_id": "e17"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6989VSYXR5TCMBP8YDQ1",
+            "end": 182,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "entity": {
+            "id": "srenata.carvalho@tallowbrookpayments.example",
+            "type": "Person"
+          }
+        },
+        "evidence_id": "e30"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6989VSYXR5TCMBP8YDQ1",
+            "end": 294,
+            "section": 4,
+            "start": 0
+          }
+        },
+        "evidence_id": "e22"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "entity": {
+            "id": "selif.demir@kelpwire.example",
+            "type": "Person"
+          }
+        },
+        "evidence_id": "e23"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "version": {
+            "at": "2026-11-23T16:14:10.292Z",
+            "of": {
+              "prop": {
+                "entity": {
+                  "id": "s800sPP6ACcNLRP0vR8",
+                  "type": "OrderForm"
+                },
+                "prop": "committed_gb_month"
+              }
+            },
+            "tx": "01M84JZCAR6D9452GZY52XZ759",
+            "valid": {
+              "from": "2026-11-09T14:11:22.719715Z"
+            }
+          }
+        },
+        "evidence_id": "e31"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "version": {
+            "at": "2026-11-23T16:14:10.292Z",
+            "of": {
+              "prop": {
+                "entity": {
+                  "id": "s800sPP6ACcNLRP0vR8",
+                  "type": "OrderForm"
+                },
+                "prop": "overage_rate"
+              }
+            },
+            "tx": "01M84JZCAR6D9452GZY52XZ759",
+            "valid": {
+              "day": "2023-09-14",
+              "from": "2023-09-15T00:00:00Z"
+            }
+          }
+        },
+        "evidence_id": "e31"
+      },
+      {
+        "marker": "c13",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6989VSYXR5TCMBP8YDQ1",
+            "end": 711,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e21"
+      },
+      {
+        "marker": "c14",
+        "target": {
+          "entity": {
+            "id": "sINC-1377",
+            "type": "Issue"
+          }
+        },
+        "evidence_id": "e28"
+      },
+      {
+        "marker": "c15",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6C1M6J3MDZPM1EHHJ6X6",
+            "end": 439,
+            "section": 5,
+            "start": 0
+          }
+        },
+        "evidence_id": "e29"
+      },
+      {
+        "marker": "c16",
+        "target": {
+          "version": {
+            "at": "2026-11-23T16:14:10.292Z",
+            "of": {
+              "prop": {
+                "entity": {
+                  "id": "s800Q4mWeVC6JpDQsdQ",
+                  "type": "OrderForm"
+                },
+                "prop": "committed_gb_month"
+              }
+            },
+            "tx": "01M84JZCAR6D9452GZY52XZ759",
+            "valid": {
+              "day": "2024-02-02",
+              "from": "2024-02-03T00:00:00Z"
+            }
+          }
+        },
+        "evidence_id": "e32"
+      }
+    ]
+  },
+  {
+    "id": "01M84MA7STDKA3F03GASHNNPCT",
+    "thread_id": "01M84M5SS7HZAME4W4ENR4NCNR",
+    "question": "One account is a thin list for a Monday. You said you didn't look for customers who've told us the money is approved or a rollout is coming, and you didn't read the emails, Slack, Zendesk tickets or Salesforce notes in full. Do that now: has anyone told us they have budget, or more teams or sites coming? And for Quillhaven, who do we ask for?",
+    "status": "answered",
+    "seconds": 69,
+    "usd": 0.3,
+    "answer": "Yes, two customers have told us in writing that money is approved and more is coming: Quillhaven Health Data and Thornmere Foods. The playbook says a named buyer saying a rollout is decided or money is approved puts the account at the top of the list, whatever its usage rank [c1]. Both are therefore better calls than my earlier pick, and Quillhaven moves up from \"second\".\n\n- Quillhaven Health Data (ACC-11203): on 20 October Ngozi Adeyemi, VP Data, emailed Marcus Oyelaran. She said Sofia's team in Berlin goes live on Kelpwire in January and legal won't let Berlin data leave the EU, so they need processing in Frankfurt before then. She wrote \"Budget's mine and it's there\". She asked what the add-on costs and whether it fits the existing order form or needs new paper [c2]. That is a new team and region, and a named buyer saying the budget exists. Nothing blocks it under the rules: no open urgent incident, no collections hold, and not in the renewals window [c3]. The order form's processing region is US East (Virginia), so Frankfurt would be a change [c4]. Its renewal date (31 December 2028) and notice period carry held-back claims from the order form document, marked unsure, so confirm them against the signed form [c4].\n- Thornmere Foods (ACC-11308): on 27 October Priya Raman, VP Data, wrote in a support ticket that she joined two weeks earlier. She said they are moving the other eight plants onto Kelpwire in Q1, with the first cutover on 11 January, and that the board signed off the budget in September. She asked for SAML mapping across all nine sites, and who their account manager is, since nobody has been in touch [c5]. The rules show no blockers [c3]. Usage doesn't show it: about 56% of allowance and 2 active teams, so it would never have appeared on the usage list [c6]. The account executive is Elif Demir [c6].\n- Tallowbrook Payments, my earlier first pick, now has something against it. A Salesforce note of 16 October says finance has frozen all new vendor commits until the FY27 plan is signed, February at the earliest, though overage is fine [c7]. Treat it as a spend freeze and check it against the 50,000 GB proposal before calling.\n- Others: Marrowgate Freight is reviewing vendor costs ahead of next year's budget, which is the opposite signal [c8]. Sorrel Bay Foods' Alice Mbeki asked for options with more volume, which is an ask rather than approved money [c9].\n\nFor Quillhaven, ask for Ngozi Adeyemi, VP Data. She is the primary contact on its opportunity and has a seat in the app [c10]. She says the budget is hers [c2]. Copy Callum Reid, who was on the 7 October call and cc'd on her email [c2]. The account executive is Marcus Oyelaran, who owns the account in the Salesforce activity history; the graph also records him as the executive [c11][c12]. The CSM is Sunil Menon, from the same note. The graph holds no budget-owner or champion link for her, because only documents state those. The email is where she says the budget is hers.\n\nWhat to pitch at Quillhaven: a Frankfurt (EU) processing add-on, priced and papered, with a note on whether it goes on the existing order form. The 2026 rate card wasn't read this round, so I haven't priced it. Also pitch a higher commit: usage is about 95% of allowance with 48% quarterly growth [c13]. She also knows they will cross the allowance soon [c14].\n\nWhat I searched: I ran one keyword search across all document sets, and it read every section. Then I searched each of the Gong, emails, Slack, Salesforce notes and Zendesk sets for budget, teams, sites, expand, go live and similar words. All of these searches read whole. I read in full only the hits that bore on the question. Those searches are keyword matches, so a customer who put it in other words could be missed. The Order forms set was not searched this round, and I did not re-read the other earlier candidates.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC9TB9TQKEC4HJ1JPQXPZ",
+            "end": 1248,
+            "section": 2,
+            "start": 1008
+          }
+        },
+        "evidence_id": "e3"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M70ABCH27FK41GV0WJ4DD8AK",
+            "end": 511,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "result": {
+            "evidence_id": "e23"
+          }
+        },
+        "evidence_id": "e23"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "entity": {
+            "id": "s800Q4mWeVC6JpDQsdQ",
+            "type": "OrderForm"
+          }
+        },
+        "evidence_id": "e27"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A8GSZVQN46T8BQHJ3020J",
+            "end": 418,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e11"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "entity": {
+            "id": "sACC-11308",
+            "type": "Account"
+          }
+        },
+        "evidence_id": "e20"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAH042DMPNGNEWR5T85XH",
+            "end": 395,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e15"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6V7FE1H62EX8P69CD04Q",
+            "end": 275,
+            "section": 3,
+            "start": 35
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AB79XYQEMP87YHS1CDSHZ",
+            "end": 237,
+            "section": 1,
+            "start": 77
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "entity": {
+            "id": "sngozi.adeyemi@quillhavenhealth.example",
+            "type": "Person"
+          }
+        },
+        "evidence_id": "e21"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAFS1S2ZGNEB5X1ME9BNZ",
+            "end": 180,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "result": {
+            "evidence_id": "e26"
+          }
+        },
+        "evidence_id": "e26"
+      },
+      {
+        "marker": "c13",
+        "target": {
+          "entity": {
+            "id": "sACC-11203",
+            "type": "Account"
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c14",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAFS1S2ZGNEB5X1ME9BNZ",
+            "end": 218,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e13"
+      }
+    ]
+  },
+  {
+    "id": "01M84MDEVRRK8XR15W796PH0T2",
+    "thread_id": "01M84M5SS7HZAME4W4ENR4NCNR",
+    "question": "That Tallowbrook freeze changes things. Renata asked us for the 50K proposal on 5 Oct, and then a Salesforce note on 16 Oct says finance froze new vendor commits until February. Who said that, and does it stop a bigger commit that replaces overage they're already paying? And for Marrowgate, who said \"don't send me anything\" about the Q1 tender, and is that the person who signs now Priya Raman has left?",
+    "status": "answered",
+    "seconds": 59,
+    "usd": 0.25,
+    "answer": "Short answers: Tallowbrook's freeze is logged by Hannah Brandt, and it very likely covers a bigger commit. Tomasz Wieczorek said \"don't send me anything\" at Marrowgate, but nothing I read shows he is the one who signs.\n\nTallowbrook, who said it: Hannah Brandt, the CSM, wrote the 16 Oct Salesforce note logging the call that closed the audit-log escalation, with Dev Mehta and Renata Carvalho as contacts. [c1] The note says: \"In passing: finance has frozen all new vendor commits until the FY27 plan is signed, February at the earliest. Overage is fine, that's run budget.\" [c1] It doesn't say which person at Tallowbrook said it. Renata only \"joined for the end\", so I can't tell whether it came from her or was relayed by Hannah.\n\nDoes it stop a bigger commit that replaces overage? As written, probably yes. The freeze is on all new vendor commits, and a 50,000 GB commit is a new commit. Only overage is called fine, because it counts as run budget. [c1] The note doesn't say whether a larger commit that displaces the overage is treated the same way, so that is my reading, not the note's. The rules won't flag it, because the graph holds no spend-freeze date for any account. [c2] Renata's 5 Oct ask predates the freeze. Ask her whether finance would accept the proposal now for signing after February.\n\nMarrowgate, who said it: Tomasz Wieczorek, Head of Platform Engineering. [c3] He said it on the 21 Oct Gong call with Lena Hofmann, Joanna Feld and Hannah Brandt. [c4] Joanna asked to send the 75,000 GB a month commit. He said everything on the vendor list goes to tender in Q1, \"that's from our CFO\", nothing new gets signed until then, and \"Don't send me anything for now\". He added it's not a good time for a bigger number and that overage carries on. [c5]\n\nIs he the signer now that Priya Raman has left? Not confirmed. Hannah Brandt's 12 Oct Slack message says Priya left Marrowgate, her last day was 2 Oct, and she is now VP Data at Thornmere Foods. The same thread says nobody has said who picks it up, \"prob tomasz\", which is a guess. [c6] Tomasz never said he signs, and he pointed to the CFO as the source of the tender freeze. [c5] Joanna emailed him the order form on 22 Oct, but that email says nothing about signing authority. [c7] The graph holds no signer or budget owner for Marrowgate; only documents state those links. [c8] It also still lists Priya as primary contact on both Marrowgate opportunities. [c9] Ask Tomasz directly who signs the Q1 tender outcome. The CFO is the likelier decision-maker.\n\nWhat I read: the Salesforce notes set whole, and Customer emails whole for Marrowgate names. The Slack and Gong hits came from searches on the Marrowgate account and its people, so other documents may say more. I did not re-check the other candidates from the earlier answers.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAH042DMPNGNEWR5T85XH",
+            "end": 395,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e9"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "entity": {
+            "id": "sACC-10427",
+            "type": "Account"
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "entity": {
+            "id": "stomasz.wieczorek@marrowgatefreight.example",
+            "type": "Person"
+          }
+        },
+        "evidence_id": "e16"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6QCYHVPA3JCRVQPRGFF3",
+            "end": 357,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6QCYHVPA3JCRVQPRGFF3",
+            "end": 1054,
+            "section": 8,
+            "start": 0
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A8WJ1K60575R13X42E5AF",
+            "end": 2201,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e19"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "doc_id": "01M70ABEBX9TG7TCYGFAKPPFCN",
+            "end": 308,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e20"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "result": {
+            "evidence_id": "e14"
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "entity": {
+            "id": "spriya.raman@marrowgatefreight.example",
+            "type": "Person"
+          }
+        },
+        "evidence_id": "e15"
+      }
+    ]
+  },
+  {
+    "id": "01M84MGD3Y7NMEHWASQX1T39Z7",
+    "thread_id": "01M84M5SS7HZAME4W4ENR4NCNR",
+    "question": "Right. So with the Tallowbrook freeze and the Marrowgate tender, give me the list I send the AEs this week, in order: account, who calls, who they ask for, what they pitch and at what size. Say which ones are a real expansion ask now and which are just keeping warm for after the freeze.",
+    "status": "answered",
+    "seconds": 115,
+    "usd": 0.41,
+    "answer": "Here is this week's list, in call order. I applied the usage expansion playbook (v3.2) to the rule-based candidates and to what customers have told us in writing. Two are a real ask now: Quillhaven and Thornmere. Three are keep-warm: Tallowbrook, Marrowgate and Ostlers. One, Sorrel Bay, goes to the renewals desk.\n\nReal asks now\n\n- 1. Quillhaven Health Data (ACC-11203). Marcus Oyelaran, the account executive, calls [c1]. Ask for Ngozi Adeyemi, VP Data. She wrote that Berlin goes live in January, that legal needs Frankfurt processing, and \"Budget's mine and it's there\". She asked what the add-on costs and whether it fits the existing order form [c2]. Pitch the EU (Frankfurt) region add-on at $2,400 a month on 30 days' notice. The order form also allows extra volume at the $0.91 unit rate by signed amendment [c3]. Size the volume as the last six weeks' run rate plus what they say is coming, rounded up to the next 5,000 GB [c4]. They are at about 95% of a 10,000 GB commit and grew 48% in the quarter [c5]. Berlin's volume isn't stated anywhere I read, so ask her for it. Bring the overage-versus-commit numbers. Nothing blocks the account under the rules [c6]. The order form's renewal date carries a held-back claim marked unsure, so check it against the signed form [c3].\n- 2. Thornmere Foods (ACC-11308). Elif Demir, the account executive, calls [c7]. Ask for Priya Raman, VP Data. She joined about two weeks before her ticket and wrote that the other eight plants move onto Kelpwire in Q1, first cutover 11 January, with the board having signed off the budget in September. She also asked about SAML mapping for all nine sites [c8]. Don't ask for Dave Olsen, the IT manager who signed the order form [c9]. His March call said no appetite for other plants and \"low priority\" [c10]. Priya's October ticket is newer and says otherwise. Pitch additional volume on the existing Scale 10K form, in increments of 5,000 GB a month at the $0.95 unit rate, co-termed with the August 2027 renewal [c9]. Her volumes per plant aren't stated, so I can't give a firm size. Ask her for them. The account is only about 56% of allowance today, so usage alone wouldn't have flagged it, and nobody has been in touch with her [c8].\n\nKeep warm until the freeze or tender ends\n\n- 3. Tallowbrook Payments (ACC-10988). Elif Demir calls; Hannah Brandt is the CSM [c11]. Ask for Renata Carvalho, Director of Data Engineering, who signed the order form [c12]. She asked for a 50,000 GB proposal on 5 October [c13]. But Hannah's 16 October note says finance has frozen all new vendor commits until the FY27 plan is signed, February at the earliest, and that overage is fine [c14]. The playbook says not to send a proposal before the date the buyer gave [c15]. Hold the 50K proposal until February. The one live question for Renata is whether finance counts a notice under the order form's early-ramp clause as a new commit. That clause lets her bring the 35,000 GB January step forward to the first of any month on 15 days' notice, at the same $0.78 rate [c12]. That would end overage at $1.10 a GB, but it is my reading that it falls outside the freeze, so test it with her. After the freeze, the 50K pitch applies. The rate card lists Scale 50K at $0.70 a GB list, below the $0.78 unit rate, so compare the two [c16].\n- 4. Marrowgate Freight (ACC-10427). Joanna Feld, the account owner, checks back; Hannah Brandt is the CSM [c17]. On the 21 October call Tomasz Wieczorek said everything on the vendor list goes to tender in Q1, that this is from the CFO, and \"Don't send me anything for now\" [c18]. Don't send the 75,000 GB proposal; the playbook treats a tender as a not-now [c15]. Overage carries on. Priya Raman, whom Joanna's forecast still counted as champion and signer, left on 2 October [c19]. Nothing I read confirms Tomasz signs, so ask him who handles the tender outcome. Their order form commits 50,000 GB with renewal on 31 August 2027 [c20].\n- 5. Ostlers Cold Chain (ACC-11318). Elif Demir calls; Hannah Brandt is the CSM [c11]. The contact is Bram Visser, Head of IT, who signed the order form [c21]. The overage comes from a one-off broker migration backfill. Kavita Rao said it finished on 6 November and usage drops to about forty percent [c22]. Two weeks after that date have now passed, so the playbook's one-off hold has lapsed. But a drop to about 40% of a 10,000 GB commit leaves no case for more volume. There is an open task for a 25K proposal that Deal Desk is holding [c23]. Don't send it. Recheck usage in the next report.\n\nNot on the list: Sorrel Bay Foods' order form renews on 31 December 2026, inside the 90-day window, so the renewals desk owns it. The order form text agrees, though the load holds an unsure claim from that document on the form's terms [c24]. Any extra volume Alice Mbeki wants goes into the renewal quote [c15].\n\nWhat this doesn't cover: the latest usage report in the load is the week of 26 October, not a newer one [c5]. The graph holds no spend-freeze or one-off dates for any account, so the rules did not catch the freeze, the tender or the backfill. I took those from documents [c1]. Only documents state budget-owner and champion links. I read the Playbooks set whole. The Gong, Customer emails, Zendesk, Slack and Order forms sets were searched whole by keyword, so a customer who put it in other words could be missed. I read the Salesforce notes for these accounts only. I did not read the renewals desk charter. The 2026 rate card was read for the plan table only.",
+    "citations": [
+      {
+        "marker": "c1",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAFS1S2ZGNEB5X1ME9BNZ",
+            "end": 180,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c2",
+        "target": {
+          "quote": {
+            "doc_id": "01M70ABCH27FK41GV0WJ4DD8AK",
+            "end": 394,
+            "section": 1,
+            "start": 154
+          }
+        },
+        "evidence_id": "e21"
+      },
+      {
+        "marker": "c3",
+        "target": {
+          "quote": {
+            "doc_id": "01M70ABZC5P73FWDPMQEE17Y34",
+            "end": 2312,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e15"
+      },
+      {
+        "marker": "c4",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC9TB9TQKEC4HJ1JPQXPZ",
+            "end": 997,
+            "section": 5,
+            "start": 0
+          }
+        },
+        "evidence_id": "e5"
+      },
+      {
+        "marker": "c5",
+        "target": {
+          "entity": {
+            "id": "sACC-11203",
+            "type": "Account"
+          }
+        },
+        "evidence_id": "e10"
+      },
+      {
+        "marker": "c6",
+        "target": {
+          "result": {
+            "evidence_id": "e2"
+          }
+        },
+        "evidence_id": "e2"
+      },
+      {
+        "marker": "c7",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAJ5NQH46D25S4MQBNP9S",
+            "end": 180,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c8",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A8GSZVQN46T8BQHJ3020J",
+            "end": 273,
+            "section": 1,
+            "start": 33
+          }
+        },
+        "evidence_id": "e22"
+      },
+      {
+        "marker": "c9",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC3TN3CXDMGCY05NHTNSG",
+            "end": 2800,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e16"
+      },
+      {
+        "marker": "c10",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAJ5NQH46D25S4MQBNP9S",
+            "end": 281,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e18"
+      },
+      {
+        "marker": "c11",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAH042DMPNGNEWR5T85XH",
+            "end": 180,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c12",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC2ATBS61YVCH7SS2HXG8",
+            "end": 3116,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e14"
+      },
+      {
+        "marker": "c13",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAH042DMPNGNEWR5T85XH",
+            "end": 433,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e25"
+      },
+      {
+        "marker": "c14",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAH042DMPNGNEWR5T85XH",
+            "end": 395,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e24"
+      },
+      {
+        "marker": "c15",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC9TB9TQKEC4HJ1JPQXPZ",
+            "end": 1781,
+            "section": 3,
+            "start": 0
+          }
+        },
+        "evidence_id": "e4"
+      },
+      {
+        "marker": "c16",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC783F2K7QRYYFD79C7CM",
+            "end": 448,
+            "section": 2,
+            "start": 0
+          }
+        },
+        "evidence_id": "e6"
+      },
+      {
+        "marker": "c17",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAAGKXGTNVJWVAHQGC26D",
+            "end": 180,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e7"
+      },
+      {
+        "marker": "c18",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6QCYHVPA3JCRVQPRGFF3",
+            "end": 436,
+            "section": 8,
+            "start": 196
+          }
+        },
+        "evidence_id": "e20"
+      },
+      {
+        "marker": "c19",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A8WJ1K60575R13X42E5AF",
+            "end": 406,
+            "section": 0,
+            "start": 166
+          }
+        },
+        "evidence_id": "e23"
+      },
+      {
+        "marker": "c20",
+        "target": {
+          "fact": {
+            "link": "order_form_for",
+            "object": {
+              "id": "sACC-10427",
+              "type": "Account"
+            },
+            "subject": {
+              "id": "s800XC2J1SMov8hCkU5",
+              "type": "OrderForm"
+            }
+          }
+        },
+        "evidence_id": "e12"
+      },
+      {
+        "marker": "c21",
+        "target": {
+          "quote": {
+            "doc_id": "01M70ABWD6KAHBV20XF8Z39TNA",
+            "end": 2097,
+            "section": 0,
+            "start": 0
+          }
+        },
+        "evidence_id": "e17"
+      },
+      {
+        "marker": "c22",
+        "target": {
+          "quote": {
+            "doc_id": "01M70A6ANTEKMRS7CHWY5FEMMH",
+            "end": 420,
+            "section": 7,
+            "start": 180
+          }
+        },
+        "evidence_id": "e20"
+      },
+      {
+        "marker": "c23",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AAC10VKCGBVDXHC0RHWHZ",
+            "end": 178,
+            "section": 1,
+            "start": 0
+          }
+        },
+        "evidence_id": "e19"
+      },
+      {
+        "marker": "c24",
+        "target": {
+          "quote": {
+            "doc_id": "01M70AC0TJB56MCANV9TT5BRRD",
+            "end": 291,
+            "section": 0,
+            "start": 51
+          }
+        },
+        "evidence_id": "e13"
+      }
+    ]
+  }
+]

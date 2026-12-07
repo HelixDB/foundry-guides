@@ -1,0 +1,94 @@
+{
+  "stamp": "dev.foundry.helix-db.com",
+  "date": "2026-11-23",
+  "engine": "60686cc",
+  "contract": "4.30.0",
+  "how": "The user's agent (Claude Code) with the Helix MCP and the current helix-foundry-onboarding skill set it up from the brief, on a new ontology and a new database. The files were already in the workspace from earlier runs, in 12 sets named as in guide.json; the live document had been moved into a holding set first, so the draft and the load never saw it. The person asking hadn't read the data.",
+  "workspace": "Kelpwire",
+  "workspace_id": "01M70A5GYA1GDNC7CAWXR9TSP7",
+  "ontology": "Kelpwire revenue",
+  "ontology_id": "01M84C7W0QH5ZJKFZMXY2ERWVB",
+  "database": "Kelpwire revenue (kelpwire-revenue), a new database in the Kelpwire project",
+  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.",
+  "goal_characters": 1990,
+  "generation": {
+    "id": "01M84CCA9PV8M1YMCS0EJPGJHD",
+    "title": "Weekly expansion targets and usage overage review",
+    "created_at": "2026-11-23T14:18:54Z",
+    "finished_at": "2026-11-23T16:07:29Z",
+    "seconds": 1050,
+    "queued_seconds": 5465,
+    "queued_behind_another_draft": true,
+    "usd": 4.95,
+    "version_id": "01M84JK51SDJZYZHXDNMTCSB8R",
+    "types": [
+      "Account",
+      "Invoice",
+      "Issue",
+      "Opportunity",
+      "OrderForm",
+      "Person",
+      "Plan",
+      "Seat",
+      "Subscription",
+      "Ticket",
+      "WeeklyUsage"
+    ],
+    "links": 18,
+    "rules": [
+      "product_qualified",
+      "expansion_blockers (open_urgent_incident, collections_hold, fee_capped, spend_on_hold)",
+      "renewals_desk (renewals_desk_owns)",
+      "expansion_candidate"
+    ],
+    "constraints": [],
+    "routes": [
+      "conversations: Gong, Zendesk, Slack, Salesforce notes and customer emails fill eight stated values on Account (expected volume, approval date, approved budget, spend freeze date, one-off volume end, requested region, security and procurement review status), a person's title, employment status and left-on date, an invoice's dispute status, and works_at, budget_owner_at and champion_at",
+      "signed_terms: order forms fill each order form's commit, rates, term, dates, notice, fee cap, region and signer",
+      "tickets: Zendesk and Slack create Ticket, linked to its account and requester",
+      "three probe routes: Salesforce notes, customer emails and order forms fill an AE, CSM, last activity, a title and a plan"
+    ],
+    "unread_sets": ["Playbooks: how Kelpwire decides, owns and prices, encoded as rules"],
+    "open_questions": [
+      "test and internal accounts: none is marked, so every account is loaded",
+      "a duplicated order form number: order forms keyed by contract record",
+      "stated intent and blockers: the previewed documents filled none of the eight stated values; all eight kept"
+    ],
+    "defaults_used": true,
+    "generation_questions": 0
+  },
+  "load": {
+    "id": "01M84JN966D79RA6AW9N5DNYCA",
+    "created_at": "2026-11-23T16:08:39Z",
+    "finished_at": "2026-11-23T16:25:48Z",
+    "seconds": 1029,
+    "queued_seconds": 96,
+    "usd": 2.44,
+    "documents_read": 145,
+    "documents_not_read_by_version": 3,
+    "facts_written": 233,
+    "values_written": 358,
+    "left_for_review": 506,
+    "names_unresolved": 135,
+    "stated_values_written": 0
+  },
+  "live": {
+    "document": "Email 2026-11-03 Tallowbrook Payments budget.md",
+    "set": "Customer emails",
+    "uploaded_by": "moved from the holding set into Customer emails by the person running the session",
+    "moved_at": "2026-11-23T16:43:54Z",
+    "read_within_seconds": 43,
+    "extract_job": "01M84MP1TGPA8MF5KQAR8PDKK5",
+    "extract_usd": 0.01,
+    "question_ids": ["01M84MQZJ2NJHZR6NAC2W2DZ4S", "01M84MSFC6PWT4JKFW0NFN13HT"]
+  },
+  "threads": {
+    "thread-1.json": "01M84KPA2SY61XNM5KF5R60FCN: the opening question, four follow-ups, then the two live questions",
+    "thread-2.json": "01M84M5SS7HZAME4W4ENR4NCNR: the opening question again, in a new thread, and three follow-ups",
+    "questions.json": "the keep-asking questions, each in its own thread, from 9 November; this session asked none"
+  },
+  "questions": {
+    "asked": 11,
+    "usd": 2.92
+  }
+}

@@ -1,0 +1,23 @@
+# Kelpwire's made-up application database, on Foundry's Docker network. It
+# publishes no port. In Foundry its host is gtm-app, its database app.
+name: guide-usage-based-expansion
+
+services:
+  gtm-app:
+    image: postgres:17.11-alpine@sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b
+    environment:
+      POSTGRES_DB: app
+      POSTGRES_USER: kelpwire
+      POSTGRES_PASSWORD: kelpwire-owner-made-up
+    volumes: ["./seed.sql:/docker-entrypoint-initdb.d/seed.sql:ro"]
+    tmpfs: ["/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U kelpwire -d app"]
+      interval: 2s
+      retries: 60
+    networks: [foundry]
+
+networks:
+  foundry:
+    name: ${FOUNDRY_NETWORK:-helix-foundry_default}
+    external: true

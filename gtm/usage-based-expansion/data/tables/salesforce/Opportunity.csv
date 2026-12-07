@@ -1,0 +1,210 @@
+Id,AccountId,Name,Type,StageName,Amount,CloseDate,ForecastCategory,Primary_Contact_Email__c,Next_Step__c,LastModifiedDate
+006KHtN1M1EQkPnH6E,001QVy7oVVdw3HrqlX,Marrowgate Freight - New business,New Business,Closed Won,359597,2023-03-14,Closed,priya.raman@marrowgatefreight.example,,2023-04-07
+0066xWuDe5UzKRtZhP,001QVy7oVVdw3HrqlX,Marrowgate Freight - Commit uplift to 75K,Expansion,Proposal,204000,2026-11-30,Commit,priya.raman@marrowgatefreight.example,Priya taking uplift to finance w/c 5 Oct,2026-09-29
+006Mlis44Ob35M12Sv,001GCze9CvCLCrhoW9,Thornmere Foods - New business,New Business,Closed Won,84796,2024-09-03,Closed,dave.olsen@thornmerefoods.example,,2024-09-23
+006EHAXP8MWsAAS6vB,001oDpPm2CMxvFKrPK,Quillhaven Health Data - New business,New Business,Closed Won,80466,2024-02-05,Closed,ngozi.adeyemi@quillhavenhealth.example,,2024-02-19
+006Vz26Er72mZZVOw8,001MS5IBzkX4jFHF4d,Tallowbrook Payments - New business,New Business,Closed Won,169969,2023-09-18,Closed,renata.carvalho@tallowbrookpayments.example,,2023-09-23
+006tDPlXeKQub5H6QZ,001MS5IBzkX4jFHF4d,Tallowbrook Payments - Commit uplift to 50K,Expansion,Negotiation,234000,2026-12-15,Commit,renata.carvalho@tallowbrookpayments.example,Send 50K proposal to Renata,2026-10-05
+006lbqiDhLjhxPDhTp,0014AAdpkQ7NlS9SN8,Vellacott Retail Systems - New business,New Business,Closed Won,118412,2024-06-11,Closed,anneke.devries@vellacottretail.example,,2024-06-12
+0064Uk8WdbkWLLi1pb,0014AAdpkQ7NlS9SN8,Vellacott Retail Systems - Commit uplift to 50K,Expansion,Discovery,237000,2027-01-29,Pipeline,anneke.devries@vellacottretail.example,Volume conversation with Anneke,2026-10-19
+006aknH14suBugFhGL,001iipr8yKttp72EHR,Harrowmere Energy - New business,New Business,Closed Won,528065,2022-11-02,Closed,siobhan.keane@harrowmereenergy.example,,2022-11-11
+006CpOf6OAWQ6YPgtJ,001iipr8yKttp72EHR,Harrowmere Energy - Expansion,Expansion,Qualification,,2027-03-31,Pipeline,siobhan.keane@harrowmereenergy.example,Raise expansion at next check-in,2026-09-16
+006VyouJRdHKofIndj,001SoY5kJwgWnJXF1L,Pellbrook Media - New business,New Business,Closed Won,82281,2023-07-22,Closed,imogen.hart@pellbrookmedia.example,,2023-08-10
+006au1tPX2Btz7vm6K,001SoY5kJwgWnJXF1L,Pellbrook Media - Commit uplift to 25K,Expansion,Discovery,167400,2026-12-18,Best Case,imogen.hart@pellbrookmedia.example,Follow up on bigger commit,2026-10-09
+006XIJzC7xFcYbJcp7,001FnNus4qWpUnTf9k,Ostlers Cold Chain - New business,New Business,Closed Won,94669,2024-10-09,Closed,bram.visser@ostlerscoldchain.example,,2024-11-06
+006WgH4BeTkoqWUWsW,001FnNus4qWpUnTf9k,Ostlers Cold Chain - Commit uplift to 25K,Expansion,Qualification,165600,2026-12-31,Best Case,bram.visser@ostlerscoldchain.example,Proposal for 25K,2026-10-27
+006AsJfB3PjA6P0bZ8,00178KBkti89X5oEIC,Cadwick Insurance - New business,New Business,Closed Won,114120,2023-12-01,Closed,holly.renshaw@cadwickinsurance.example,,2023-12-07
+006ZR5WhNhuVPcDZRX,00178KBkti89X5oEIC,Cadwick Insurance - Seat and volume expansion,Expansion,Discovery,96000,2027-02-26,Pipeline,holly.renshaw@cadwickinsurance.example,Seat expansion,2026-10-13
+0064E3Yoz3CnsTknrJ,001JKI6XxcPSGWF8au,Ekmarsh Robotics - New business,New Business,Closed Won,273427,2024-01-16,Closed,jonas.ek@ekmarshrobotics.example,,2024-01-27
+006HfTEeBjYl0vMRam,001JKI6XxcPSGWF8au,Ekmarsh Robotics - Plan upgrade,Expansion,Discovery,102490,2027-01-21,Pipeline,jonas.ek@ekmarshrobotics.example,,2026-08-27
+006dXWewVz4JeW9ceU,0013kuPXznBeOyWRUI,Sorrel Bay Foods - New business,New Business,Closed Won,56412,2023-01-09,Closed,alice.mbeki@sorrelbayfoods.example,,2023-01-17
+006p33wNM1OCOZEDim,0013kuPXznBeOyWRUI,Sorrel Bay Foods - Renewal 2027,Renewal,Qualification,112800,2026-12-31,Pipeline,alice.mbeki@sorrelbayfoods.example,Cormac to open renewal,2026-10-05
+006uVUsZvwoxOV9tK2,001sKLPh116KU0wjew,Alderquay Insurance - New business,New Business,Closed Won,58574,2024-04-17,Closed,ruth.ansah@alderquayinsurance.example,,2024-05-11
+006OTtXV0xd5KcovtB,0014l2jSqN1OO3eLzd,Brackenhurst Payments - New business,New Business,Closed Won,55559,2025-02-20,Closed,leo.marchetti@brackenhurstpayments.example,,2025-03-07
+00636HDy0F6gaM8hOS,0014l2jSqN1OO3eLzd,Brackenhurst Payments - Plan upgrade,Expansion,Closed Lost,35519,2026-05-17,Closed,leo.marchetti@brackenhurstpayments.example,,2026-08-11
+006B7D8qWAd0NdrrLD,001zb5mDpY9JlCLBYJ,Dunmere Analytics - New business,New Business,Closed Won,26273,2024-08-30,Closed,tessa.oduya@dunmereanalytics.example,,2024-09-25
+006bSO3HWz1Z8vZRw5,001HVg0td6Zik9MBO2,Greyfriars Logistics - New business,New Business,Closed Won,31280,2025-05-06,Closed,hamid.farahani@greyfriarslogistics.example,,2025-05-31
+006XKwpxAAts4Mhpsv,001HVg0td6Zik9MBO2,Greyfriars Logistics - Renewal,Expansion,Qualification,31401,2027-02-02,Pipeline,hamid.farahani@greyfriarslogistics.example,Follow up,2026-10-18
+006zn24pqgoLk92LCs,001L2wzTG3iRvleGRj,Ketterby Retail - New business,New Business,Closed Won,30484,2022-08-15,Closed,pete.sandoval@ketterbyretail.example,,2022-09-06
+006EbuHJVHYu22KBk9,001L2wzTG3iRvleGRj,Ketterby Retail - Commit uplift,Expansion,Proposal,16561,2027-01-03,Best Case,pete.sandoval@ketterbyretail.example,Send proposal,2026-05-11
+006lZxu4XdNcQmB9wj,001uZuhhbT5ScVr6zi,Oakhanger Robotics - New business,New Business,Closed Won,52393,2024-07-03,Closed,mei.tan@oakhangerrobotics.example,,2024-07-22
+006S1hI476ULuzbZTc,001QKqfAMo8I6d5g4R,Wexcombe Media - New business,New Business,Closed Won,21182,2025-03-12,Closed,callie.dross@wexcombemedia.example,,2025-04-09
+006NsP8qMunUj21gII,001BoydtOZvuln860L,Harlowe Logistics - New business,New Business,Closed Won,24098,2023-12-18,Closed,olu.vasile@harlowelogistics.example,,2024-01-07
+006WnQl3Su2RaaZwkr,0017bbXTpz9PHUr3tv,Kilnsea Systems - New business,New Business,Closed Won,13453,2023-06-07,Closed,chiara.lombardi@kilnseasystems.example,,2023-06-20
+006ekTRJOq22BzXAPQ,001qxqXItQo7iBuUwp,Ravensden Studios - New business,New Business,Closed Won,64421,2024-03-08,Closed,chiara.navarro@ravensdenstudios.example,,2024-04-03
+006kXxC55W5CoIEyBE,001tixVQAEz7Lu6cfW,Greywell Retail - New business,New Business,Closed Won,54765,2022-07-25,Closed,gael.hellstrom@greywellretail.example,,2022-08-16
+006pDWZF5mFDCG9EAk,001L59VyApz1a7r5SY,Yewdale Care - New business,New Business,Closed Won,26312,2025-07-04,Closed,wen.bellamy@yewdalecare.example,,2025-07-07
+006HdFsjF3yOqihHgS,0011NBFyfkn0bzFiuj,Vexley Retail - New business,New Business,Closed Won,61776,2024-06-04,Closed,uma.lombardi@vexleyretail.example,,2024-06-09
+0065JdQcLZz7sLHEGR,0013BxaYKY8qBvFZn4,Iverstone Retail - New business,New Business,Closed Won,9012,2025-02-06,Closed,deepa.kapoor@iverstoneretail.example,,2025-02-22
+00642QtpG9ymjULz2R,001JzuTN1KZI7HujzC,Merrivale Commerce - New business,New Business,Closed Won,568175,2024-03-06,Closed,malik.mbatha@merrivalecommerce.example,,2024-03-28
+006ZxeASuXdqLTmEvi,001GQPQxARW7k7z0ro,Tamblyn Studios - New business,New Business,Closed Won,345474,2025-04-30,Closed,abena.achterberg@tamblynstudios.example,,2025-05-29
+006LIElw46RLlVUGFE,001JdBNW5gw7mvYSw3,Nutbourne Pay - New business,New Business,Closed Won,23803,2023-07-21,Closed,fergus.stroud@nutbournepay.example,,2023-08-11
+006aup61xoPeHmbdBq,001Sole28FjnkF4NLB,Pendrith Rail - New business,New Business,Closed Won,15035,2024-02-09,Closed,bao.danso@pendrithrail.example,,2024-02-13
+006MGA9omx8wxZZHkK,001s11MR8wrGjYWnRk,Wetherden Energy - New business,New Business,Closed Won,62870,2022-02-13,Closed,tara.dressler@wetherdenenergy.example,,2022-03-15
+006HUrghW6GXUfSbBK,001s11MR8wrGjYWnRk,Wetherden Energy - Renewal,Expansion,Negotiation,22370,2026-11-17,Pipeline,tara.dressler@wetherdenenergy.example,Follow up,2026-08-03
+006BhLNlro1hwWVyja,001At8sRBBfoFeItZJ,Fenwold Logistics - New business,New Business,Closed Won,7016,2022-12-30,Closed,hector.petrov@fenwoldlogistics.example,,2023-01-20
+006DVYKhtZnurfPThi,001Xqj8hInfVSDAGvk,Arkenby Care - New business,New Business,Closed Won,14402,2022-01-15,Closed,greta.dalgaard@arkenbycare.example,,2022-01-31
+006ei1yEQ9pm24PoKZ,001XKaajYYy8RkPU65,Iverstone Payments - New business,New Business,Closed Won,18828,2025-06-24,Closed,tara.nyberg@iverstonepayments.example,,2025-07-12
+006FKuhsvpv5kAR57Z,001Nn4GPShEQne5nTn,Stanwick Logistics - New business,New Business,Closed Won,39111,2023-06-11,Closed,odile.nyberg@stanwicklogistics.example,,2023-06-30
+0060hbZHuioUSKo7x4,001bzwvWzPNOnNvaF9,Kilnsea Stores - New business,New Business,Closed Won,7453,2024-02-01,Closed,alba.dressler@kilnseastores.example,,2024-02-10
+006fXuZ8KfmBR2GXTI,001TLPDCKQRSlNTCeF,Nutbourne Travel - New business,New Business,Closed Won,6581,2023-10-29,Closed,zeke.kapoor@nutbournetravel.example,,2023-10-31
+006UcQzeBraGfZFR7p,001d3BmIWRc1d1tMoA,Daneswick Payments - New business,New Business,Closed Won,4549,2024-10-23,Closed,xavier.brandvold@daneswickpayments.example,,2024-11-06
+006lWEJmMUQtffmqWF,001AOCDA0iHWpbvzdM,Greywell Medical - New business,New Business,Closed Won,23210,2023-09-14,Closed,soren.lemaire@greywellmedical.example,,2023-09-17
+006iTlqOTxmqXHkOSP,001yk5YWE23gQ8Yugd,Underley Energy - New business,New Business,Closed Won,525146,2024-10-05,Closed,silas.ebner@underleyenergy.example,,2024-11-03
+006O3LM913PWwuuA4p,001bOTZ48CwOFDiFb2,Harlowe Insurance - New business,New Business,Closed Won,15113,2023-10-08,Closed,petra.ebner@harloweinsurance.example,,2023-10-17
+006Z5pgUbIDXWHQxMP,001l7b39rbelu0AJSs,Orlowick Rail - New business,New Business,Closed Won,35732,2025-04-11,Closed,edith.santoro@orlowickrail.example,,2025-04-25
+006GgRjrzpley5vB5T,0019EI2k5TQCI0p698,Wetherden Assurance - New business,New Business,Closed Won,15995,2024-01-11,Closed,lars.castano@wetherdenassurance.example,,2024-02-10
+006KwUd0cmHUJcUXJh,0018RNOtEuEH9QHGoN,Nethercote Medical - New business,New Business,Closed Won,23195,2022-03-25,Closed,paolo.hoang@nethercotemedical.example,,2022-03-27
+006YU9Gr7nQJ1glp4e,0018RNOtEuEH9QHGoN,Nethercote Medical - Renewal,Expansion,Proposal,6481,2027-01-16,Best Case,paolo.hoang@nethercotemedical.example,Waiting on them,2026-06-29
+00679uSNXQ197Yvdu1,0018ViYCfkjFvfnPci,Jorvane Robotics - New business,New Business,Closed Won,5456,2023-08-20,Closed,malik.ibarra@jorvanerobotics.example,,2023-09-16
+006qatRFGtzGljDgA2,001b0ynKYQMSZcYRfW,Corvane Automation - New business,New Business,Closed Won,89914,2022-02-25,Closed,gael.lemaire@corvaneautomation.example,,2022-03-04
+006fWAiJuD7r5NRrNi,001b0ynKYQMSZcYRfW,Corvane Automation - Multi-year,Expansion,Proposal,41641,2026-11-18,Pipeline,gael.lemaire@corvaneautomation.example,Chase,2026-05-01
+006Kzzep9Y5C4LrhaL,001znmLLPajJ7rkrjK,Kellaway Retail - New business,New Business,Closed Won,19903,2025-05-25,Closed,jonah.fontaine@kellawayretail.example,,2025-06-24
+006gRQM4vv9OLNlaz6,001znmLLPajJ7rkrjK,Kellaway Retail - Commit uplift,Expansion,Discovery,9119,2026-12-15,Pipeline,jonah.fontaine@kellawayretail.example,Chase,2026-10-05
+006S0euiCvv4H7XW7O,001qi5U7Lv3BSMiBFm,Larkmoor Foods - New business,New Business,Closed Won,64608,2023-02-19,Closed,bao.pereira@larkmoorfoods.example,,2023-03-08
+0066lvHdHArcAPs8pT,001lF9fSvjZUgFUOIx,Penwarne Automation - New business,New Business,Closed Won,8523,2024-08-06,Closed,maeve.schroeder@penwarneautomation.example,,2024-08-31
+006ywxzR312CXFuNUv,001akUmCnDa0dJoOGT,Stanwick Rail - New business,New Business,Closed Won,367774,2024-10-25,Closed,abena.bellamy@stanwickrail.example,,2024-11-02
+006rAKql2tEWcSOfnd,001Cm0HdVn7IqOLmJR,Jorvane Travel - New business,New Business,Closed Won,47358,2024-03-13,Closed,nils.ueda@jorvanetravel.example,,2024-04-06
+006r2TMwy2zPHHhZNp,001fqlOxImHgmquPVi,Jorvane Retail - New business,New Business,Closed Won,22023,2024-07-23,Closed,gael.baptiste@jorvaneretail.example,,2024-08-03
+006kHtiywzbo0GSPHd,001ObbTlSEBfvgqEGB,Larkmoor Assurance - New business,New Business,Closed Won,7268,2022-08-13,Closed,wen.rinaldi@larkmoorassurance.example,,2022-08-21
+006nX2ZpBmE7EXoAEW,001kxCV5JCMENzmTpC,Lowdham Broadcasting - New business,New Business,Closed Won,76153,2024-11-05,Closed,dara.aston@lowdhambroadcasting.example,,2024-12-02
+006ud7rIqQLiqt5Ith,001kxCV5JCMENzmTpC,Lowdham Broadcasting - Add region,Expansion,Discovery,55035,2026-11-12,Commit,dara.aston@lowdhambroadcasting.example,Waiting on them,2026-10-11
+006ujoj3SXOtpkwQvs,001XjVDbnhoOsNJwYm,Ashcombe Automation - New business,New Business,Closed Won,16281,2024-07-11,Closed,wen.kovacs@ashcombeautomation.example,,2024-08-09
+006qpBXZ8x7bPmQwyk,001WLYfQxBmplifGxB,Faircroft Freight - New business,New Business,Closed Won,8318,2023-11-06,Closed,nadia.lombardi@faircroftfreight.example,,2023-12-02
+006aHRLs0oYevkWdw2,001sCi96flyNNhtW3Z,Nutbourne Health - New business,New Business,Closed Won,72783,2024-10-20,Closed,chiara.sorensen@nutbournehealth.example,,2024-10-21
+006rsNXIWiphLQksQO,001PY9ezq50Yyu7ZR4,Inchbrook Assurance - New business,New Business,Closed Won,19104,2023-07-07,Closed,qing.bellamy@inchbrookassurance.example,,2023-07-21
+006fV67y23ciz7rus0,001KdNYBZswZKkkVGU,Marlpit Dairies - New business,New Business,Closed Won,47261,2024-02-07,Closed,bjorn.abara@marlpitdairies.example,,2024-03-08
+006OtVVXF4tTkWDBKs,0010v5ywlbxL3snVpl,Barrowleigh Utilities - New business,New Business,Closed Won,150228,2023-06-18,Closed,thandi.ahlgren@barrowleighutilities.example,,2023-06-22
+006Etle4fUuH2uAvAY,001B2ONDBKSwFJt265,Stanwick Broadcasting - New business,New Business,Closed Won,51209,2022-11-19,Closed,idris.kamara@stanwickbroadcasting.example,,2022-12-16
+006c7DU77Ag55jxrkC,001EQI6D7su09QXsqX,Wolsingham Robotics - New business,New Business,Closed Won,203298,2024-09-15,Closed,tara.danso@wolsinghamrobotics.example,,2024-09-21
+006gkgeoLayjkFqOLv,001EQI6D7su09QXsqX,Wolsingham Robotics - Commit uplift,Expansion,Closed Lost,49310,2026-02-15,Closed,tara.danso@wolsinghamrobotics.example,,2026-09-13
+006fmI3vBuMCiJ3jD8,001lfKUeyWasWR5mrh,Eastwold Payments - New business,New Business,Closed Won,22202,2024-04-24,Closed,bjorn.cieslak@eastwoldpayments.example,,2024-05-03
+00628o0szhE2uf5DH1,001waJQf5SVDl5nWOW,Fenwold Media - New business,New Business,Closed Won,25647,2025-03-31,Closed,zeke.stroud@fenwoldmedia.example,,2025-04-15
+006KdCcwM1ZEzHdArL,001AYQXPYUvKKNGyy4,Sallowfield Air - New business,New Business,Closed Won,22294,2025-07-13,Closed,bea.olsen@sallowfieldair.example,,2025-08-09
+006oX1yON5jUNhQMed,001aflF3cESg4KlVOv,Lanyon Air - New business,New Business,Closed Won,55544,2024-11-24,Closed,ivo.dimitrov@lanyonair.example,,2024-12-12
+006NDKehvUM5s7md8W,001gzPeLj2MqKUKHoz,Pendrith Commerce - New business,New Business,Closed Won,213387,2025-07-30,Closed,nadia.valdez@pendrithcommerce.example,,2025-08-15
+006p398cNLvvIZLt46,001ASQArou6oIuIzSU,Penwarne Insurance - New business,New Business,Closed Won,74453,2025-07-16,Closed,leila.lombardi@penwarneinsurance.example,,2025-08-07
+006kqlZB9EMNIOo5X4,001yBoIu1xpOzLppEA,Ulverby Travel - New business,New Business,Closed Won,20025,2025-09-30,Closed,efua.abara@ulverbytravel.example,,2025-10-10
+006DyKQiawhHy6Lkzz,001yBoIu1xpOzLppEA,Ulverby Travel - Commit uplift,Expansion,Closed Won,,2026-08-31,Closed,efua.abara@ulverbytravel.example,,2026-06-08
+006TZVHYZPsyPv8w9Y,001v2f8fEx7KXgpGhL,Wrenbury Logistics - New business,New Business,Closed Won,6774,2025-05-14,Closed,ania.mbatha@wrenburylogistics.example,,2025-06-08
+006xBRV6AJ8cE8LF0G,001NvHksmrAWplS6Fa,Brindlow Automation - New business,New Business,Closed Won,56001,2025-10-29,Closed,odile.andreou@brindlowautomation.example,,2025-10-30
+006zvgi2Yd9kKyv72f,001NvHksmrAWplS6Fa,Brindlow Automation - Add region,Expansion,Closed Lost,6879,2026-03-31,Closed,odile.andreou@brindlowautomation.example,,2026-05-26
+006Tr5V5AOQ3w29WYr,001FLf8u7qIEmqwMaM,Tamblyn Brewing - New business,New Business,Closed Won,88980,2025-07-15,Closed,qing.calloway@tamblynbrewing.example,,2025-08-06
+006AR305PwbkUmKmx4,001FLf8u7qIEmqwMaM,Tamblyn Brewing - Commit uplift,Expansion,Qualification,44199,2027-02-14,Best Case,qing.calloway@tamblynbrewing.example,Call after QBR,2026-05-07
+006gKNNSX7vvkff52d,001hEYN0AjljUG5DQk,Wetherden Pay - New business,New Business,Closed Won,37908,2022-07-28,Closed,dara.thorne@wetherdenpay.example,,2022-08-24
+0069HkSP9NYkwvBd6j,001UuvFYQJ62Vwyj8d,Varnley Interactive - New business,New Business,Closed Won,5658,2023-01-08,Closed,xavier.andreou@varnleyinteractive.example,,2023-01-28
+006P4zsbq1j37fWh88,001UuvFYQJ62Vwyj8d,Varnley Interactive - Multi-year,Expansion,Discovery,3990,2026-11-16,Best Case,xavier.andreou@varnleyinteractive.example,Waiting on them,2026-06-07
+0062h9Vl2GAao5VRcz,001ZwmmhsVw9iNSJrb,Fenwold Software - New business,New Business,Closed Won,47712,2022-12-21,Closed,yuki.yilmaz@fenwoldsoftware.example,,2022-12-30
+006KcDyGA6OmZCnRTK,001GrqkN0Fm6zuGI1R,Pendrith Medical - New business,New Business,Closed Won,25500,2022-06-14,Closed,emil.danso@pendrithmedical.example,,2022-07-05
+006XYJAnOcGFG581O5,001WpM2fJy6iJPAo73,Harlowe Freight - New business,New Business,Closed Won,52893,2024-08-08,Closed,nadia.pereira@harlowefreight.example,,2024-09-04
+006PdLUhjVBk5I6XFe,001WpM2fJy6iJPAo73,Harlowe Freight - Commit uplift,Expansion,Closed Won,31169,2026-02-06,Closed,nadia.pereira@harlowefreight.example,,2026-05-03
+006DuWFp410l2Z3VOV,001LHYTc1VabgLWIr7,Harlowe Pay - New business,New Business,Closed Won,321146,2025-05-24,Closed,gael.rahman@harlowepay.example,,2025-06-08
+0064kk9avSqoZT1fyG,001BFMVgrDs9Uhihmj,Elmsgrove Foods - New business,New Business,Closed Won,43778,2023-01-13,Closed,cedric.valdez@elmsgrovefoods.example,,2023-01-24
+006C5aFOSAnc8n3x9x,001goiMnNgP7GMolK5,Rookhope Pay - New business,New Business,Closed Won,17301,2022-03-10,Closed,asha.alvarado@rookhopepay.example,,2022-03-15
+006zeeq7gJFsLZAZnu,0012sOzJ9kTRhVUuPQ,Ardmillan Power - New business,New Business,Closed Won,22715,2024-04-10,Closed,adil.santoro@ardmillanpower.example,,2024-05-07
+006lUp1I22aaY3rG4G,001fYNJX6E5n7fv5ij,Underley Software - New business,New Business,Closed Won,55001,2022-05-02,Closed,olu.delacroix@underleysoftware.example,,2022-05-16
+006Z72Jmjg20PIttZM,001fYNJX6E5n7fv5ij,Underley Software - Commit uplift,Expansion,Closed Lost,28660,2026-02-14,Closed,olu.delacroix@underleysoftware.example,,2026-04-26
+006ojijZaxKFScCY7x,001ZisUSqzLDWasdMN,Blackthorn Air - New business,New Business,Closed Won,50234,2025-10-05,Closed,bjorn.benali@blackthornair.example,,2025-10-28
+006l1m17VZnLtiteOf,001FXAkkMGZO1hVoYg,Varnley Assurance - New business,New Business,Closed Won,19197,2024-10-08,Closed,ivo.ueda@varnleyassurance.example,,2024-10-09
+006dKtkFUdCivt75kI,001FXAkkMGZO1hVoYg,Varnley Assurance - Plan upgrade,Expansion,Negotiation,12556,2026-12-16,Pipeline,ivo.ueda@varnleyassurance.example,Follow up,2026-07-09
+006iRQ9bHFqfO3mqy1,001i2m9vX6DB9qWNj2,Glasmere Studios - New business,New Business,Closed Won,5011,2024-11-11,Closed,dara.dalgaard@glasmerestudios.example,,2024-12-07
+006UQrOulijs3tXEZJ,001i2m9vX6DB9qWNj2,Glasmere Studios - Plan upgrade,Expansion,Negotiation,2440,2027-01-19,Commit,dara.dalgaard@glasmerestudios.example,Follow up,2026-08-05
+006tbwHxttN3mI2qty,001PQcZ3tybKjTRLHN,Dunholt Software - New business,New Business,Closed Won,5805,2022-03-17,Closed,hector.vogel@dunholtsoftware.example,,2022-03-29
+006pFleQ81XSfvjtqA,001LYMdercpdTYXx2t,Faircroft Logistics - New business,New Business,Closed Won,162424,2024-06-05,Closed,hector.sorensen@faircroftlogistics.example,,2024-06-24
+006Gdkdk0ZvEBcQGoi,001X61Xfo7rwLyjAhJ,Mossgarth Travel - New business,New Business,Closed Won,59710,2022-04-21,Closed,andrei.bergstrom@mossgarthtravel.example,,2022-04-27
+0067RuVucL1RRQ6E6P,001X61Xfo7rwLyjAhJ,Mossgarth Travel - Multi-year,Expansion,Qualification,18760,2026-12-13,Commit,andrei.bergstrom@mossgarthtravel.example,Call after QBR,2026-05-25
+006B2gQXg2azBCdXIv,001LltI5GDa5Lw6tm8,Zennor Assurance - New business,New Business,Closed Won,157197,2025-01-04,Closed,agnes.obi@zennorassurance.example,,2025-01-05
+006hlbD1oyuWBfKbug,001IJczGxVijRDMGNE,Barrowleigh Software - New business,New Business,Closed Won,43908,2022-05-31,Closed,farah.ferrante@barrowleighsoftware.example,,2022-06-22
+006hDVV4pyvyhWE9DG,001IJczGxVijRDMGNE,Barrowleigh Software - Commit uplift,Expansion,Proposal,31079,2026-12-20,Pipeline,farah.ferrante@barrowleighsoftware.example,Follow up,2026-04-30
+006hAFBP6UBe34PjoT,001z8kyDEtlojL8OxG,Yewdale Payments - New business,New Business,Closed Won,46555,2024-11-25,Closed,asha.mbatha@yewdalepayments.example,,2024-12-25
+0064HrT7rWCTDQIn5x,001cNZCcbYuoWOE9Q4,Drennick Brewing - New business,New Business,Closed Won,60619,2023-06-25,Closed,bea.jarvis@drennickbrewing.example,,2023-06-30
+006FcbeDZYSxchoz26,001cNZCcbYuoWOE9Q4,Drennick Brewing - Add region,Expansion,Qualification,33536,2026-12-10,Pipeline,bea.jarvis@drennickbrewing.example,Waiting on them,2026-08-13
+0065OPmtCvIIAoD5rD,001U7IvyYto4Opqsww,Iverstone Freight - New business,New Business,Closed Won,75038,2024-05-13,Closed,dara.kessler@iverstonefreight.example,,2024-05-22
+006xJvzJqsnEwk2JmV,001U7IvyYto4Opqsww,Iverstone Freight - Add region,Expansion,Discovery,9642,2027-01-11,Commit,dara.kessler@iverstonefreight.example,,2026-10-29
+006CRtnfJ7gXrwQ15a,0014mAWr4Qg8lUGEpX,Quenby Stores - New business,New Business,Closed Won,117859,2025-04-20,Closed,rhea.obi@quenbystores.example,,2025-05-02
+006HlDKDUz9CQeP3LR,001zON62nt95s4t4o0,Hartsop Utilities - New business,New Business,Closed Won,5181,2022-03-14,Closed,kai.okoye@hartsoputilities.example,,2022-03-20
+006nVQw8q34tobV5CL,001NQMpou8e5EGI3H7,Harlowe Broadcasting - New business,New Business,Closed Won,207828,2023-07-12,Closed,emil.hellstrom@harlowebroadcasting.example,,2023-07-24
+006QzvDivuhelNUnby,001e2wwi4bDOBawAbE,Jessamy Games - New business,New Business,Closed Won,5544,2023-08-11,Closed,ivo.laurent@jessamygames.example,,2023-09-09
+006UTWIm12tMuszfhs,001e2wwi4bDOBawAbE,Jessamy Games - Multi-year,Expansion,Closed Lost,4736,2026-06-08,Closed,ivo.laurent@jessamygames.example,,2026-10-14
+006wp76F0A7HjCTP5I,001EIF75zMIJ8p2Rbo,Wrenbury Assurance - New business,New Business,Closed Won,31912,2023-07-10,Closed,dmitri.jankowski@wrenburyassurance.example,,2023-08-02
+006brKsrlp0Bfvhs2z,001EIF75zMIJ8p2Rbo,Wrenbury Assurance - Add region,Expansion,Discovery,,2027-01-17,Commit,dmitri.jankowski@wrenburyassurance.example,Call after QBR,2026-08-16
+006GIZjVn7FEWIvV0B,001yaub1vESMs2ZgOM,Underley Automation - New business,New Business,Closed Won,6632,2023-06-16,Closed,karim.egan@underleyautomation.example,,2023-07-12
+0060BIF72UBr3k5QDb,001qGjD0SscpHqvOco,Ulverby Assurance - New business,New Business,Closed Won,150768,2025-01-08,Closed,malik.ebner@ulverbyassurance.example,,2025-01-18
+006YAU3Dtjyf6e32RB,001qGjD0SscpHqvOco,Ulverby Assurance - Add region,Expansion,Proposal,48059,2026-12-21,Commit,malik.ebner@ulverbyassurance.example,Send proposal,2026-09-26
+006BmL5eJjMvPp7pjP,001V2sJA4oHo4wkZ7S,Quenby Travel - New business,New Business,Closed Won,7138,2024-02-20,Closed,amara.rinaldi@quenbytravel.example,,2024-02-26
+006DesaDLmnRrRrAag,001V2sJA4oHo4wkZ7S,Quenby Travel - Add region,Expansion,Proposal,2192,2027-02-12,Pipeline,amara.rinaldi@quenbytravel.example,Call after QBR,2026-10-24
+0068Xnl1RySSkSu44E,00110hFbBVYeYw9zBm,Larkmoor Software - New business,New Business,Closed Won,73431,2025-10-13,Closed,alba.lombardi@larkmoorsoftware.example,,2025-10-18
+006oZdpCcib2nOs4Eh,00110hFbBVYeYw9zBm,Larkmoor Software - Add region,Expansion,Closed Won,,2026-05-29,Closed,alba.lombardi@larkmoorsoftware.example,,2026-04-21
+006sbwQfsXvPBGvMez,0010uHVSPO13ZSbvJQ,Kellaway Insurance - New business,New Business,Closed Won,55058,2022-12-19,Closed,farah.santoro@kellawayinsurance.example,,2023-01-16
+006pWnfRHG3oGy4xlN,0010uHVSPO13ZSbvJQ,Kellaway Insurance - Commit uplift,Expansion,Closed Lost,47228,2026-06-03,Closed,farah.santoro@kellawayinsurance.example,,2026-06-11
+006F1mIeIBngDKLXnP,001dqCZkiDMViSkC9e,Corvane Interactive - New business,New Business,Closed Won,9265,2025-10-07,Closed,yuki.grimaldi@corvaneinteractive.example,,2025-10-27
+006rDV9XKC83aFSQcB,001V7dvtZoE5O7dEPl,Varnley Games - New business,New Business,Closed Won,8928,2024-11-14,Closed,idris.navarro@varnleygames.example,,2024-12-03
+006aE0YiNdCTqKKB7h,001VjStDBmRIA47Kdy,Barrowleigh Payments - New business,New Business,Closed Won,25240,2025-04-17,Closed,paolo.jarvis@barrowleighpayments.example,,2025-05-08
+0066ALsHOay3yZk4dd,001ia1FmomlISFVEOV,Ulverby Brewing - New business,New Business,Closed Won,78726,2022-03-09,Closed,aiko.rahman@ulverbybrewing.example,,2022-04-08
+006uC9CWNP7BQhBFec,001MEjQsf1v3Un3e18,Norbreck Dairies - New business,New Business,Closed Won,76835,2024-04-13,Closed,wen.delacroix@norbreckdairies.example,,2024-05-09
+0065VtRxN5yABVy2Fg,001kXEj7sRQOe4LENF,Rookhope Studios - New business,New Business,Closed Won,22954,2023-01-24,Closed,petra.stroud@rookhopestudios.example,,2023-01-25
+006MFEfYtbe1i3JG3B,001aIUy6GWJncbBbzf,Wrenbury Stores - New business,New Business,Closed Won,13696,2022-01-21,Closed,fergus.pereira@wrenburystores.example,,2022-01-23
+006CXGHR8MhqMLaFhW,001aIUy6GWJncbBbzf,Wrenbury Stores - Renewal,Expansion,Proposal,15138,2026-12-18,Pipeline,fergus.pereira@wrenburystores.example,Waiting on them,2026-05-31
+00636o0mNJikipkLiC,001y7vf7wmOWZjt75Z,Stanwick Brewing - New business,New Business,Closed Won,46656,2025-07-24,Closed,ania.ebner@stanwickbrewing.example,,2025-08-04
+0069u7P0fm4VgIgrc2,001oCgXOwJVMDhEr1V,Gantley Medical - New business,New Business,Closed Won,28611,2022-07-30,Closed,hector.abara@gantleymedical.example,,2022-08-20
+006hQgBTDbXyLSwns5,001EbZN4aCkPQ3rO5F,Kestonby Travel - New business,New Business,Closed Won,7631,2024-09-05,Closed,dmitri.castano@kestonbytravel.example,,2024-09-10
+006NqJ7mpyfOBnS9H5,001KOk4u5RoB7NUoHd,Wetherden Utilities - New business,New Business,Closed Won,38437,2024-08-11,Closed,agnes.bergstrom@wetherdenutilities.example,,2024-09-01
+006JAz9MeOHjpFmjcB,001dJ89UvAOryksyki,Wrenbury Robotics - New business,New Business,Closed Won,4374,2023-05-28,Closed,wen.aston@wrenburyrobotics.example,,2023-06-16
+006U4rgrTGjfUhMVOu,0017ZJ4Mw0kwofWwCR,Nethercote Labs - New business,New Business,Closed Won,95706,2022-06-27,Closed,olu.fontaine@nethercotelabs.example,,2022-07-01
+006JBgbJRIcEr2tKOo,001L9LPBhNropWWBp5,Eskerby Games - New business,New Business,Closed Won,47265,2024-09-04,Closed,abena.alvarado@eskerbygames.example,,2024-09-19
+006ZvXF8D2pJePJ2GD,001bNctwPGnm6NRTNW,Kilnsea Insurance - New business,New Business,Closed Won,35171,2024-05-18,Closed,ines.abara@kilnseainsurance.example,,2024-06-04
+006lEGgLweJgKcaJpx,001ZT0FLZa7Wk10MBo,Glasmere Media - New business,New Business,Closed Won,58073,2023-05-02,Closed,selin.machado@glasmeremedia.example,,2023-05-06
+006JPobzioE86fnpJ6,001QVULHwc8rwFP7oU,Marlpit Air - New business,New Business,Closed Won,24673,2022-08-21,Closed,deepa.eriksen@marlpitair.example,,2022-09-20
+006UqVomO6nKJ886xN,001jF115JNTOqy3N8V,Wrenbury Travel - New business,New Business,Closed Won,8895,2024-01-07,Closed,xavier.takacs@wrenburytravel.example,,2024-01-14
+006AKTJNGrJHN0A17H,001Gds0X0H1OfrfBYr,Yarrowfield Media - New business,New Business,Closed Won,41679,2022-04-22,Closed,hana.ueda@yarrowfieldmedia.example,,2022-05-16
+006oQyhHaY1BrRFBmB,001evsqZ2tsDvofe38,Arkenby Dairies - New business,New Business,Closed Won,5760,2023-02-18,Closed,vera.ueda@arkenbydairies.example,,2023-02-25
+006VgZfwCnX1EjEF03,001k94wkDJ7zRIMkP0,Caldbeck Interactive - New business,New Business,Closed Won,20963,2023-02-20,Closed,dmitri.jarvis@caldbeckinteractive.example,,2023-02-26
+006E30r3AMIgOoRbx9,001mga9PNKZa8gReTx,Ardmillan Commerce - New business,New Business,Closed Won,6924,2025-10-11,Closed,karim.castano@ardmillancommerce.example,,2025-11-06
+006lbhGpzw7H64jnre,001IghaGnlnhpd9HjJ,Ardmillan Labs - New business,New Business,Closed Won,44384,2025-10-24,Closed,cedric.grimaldi@ardmillanlabs.example,,2025-10-31
+006brpwtGExGYvX8MD,001IghaGnlnhpd9HjJ,Ardmillan Labs - Add region,Expansion,Closed Lost,21376,2026-04-02,Closed,cedric.grimaldi@ardmillanlabs.example,,2026-08-23
+006clPxBN1NIj4UetZ,001iGT3h4Lct74nlZJ,Marlpit Retail - New business,New Business,Closed Won,7352,2025-03-20,Closed,jonah.lemaire@marlpitretail.example,,2025-04-19
+006Y1DHK1d1PcHXSYJ,001BXwhyxh8VjFQKan,Hollowick Pay - New business,New Business,Closed Won,23123,2023-02-12,Closed,silas.kapoor@hollowickpay.example,,2023-02-27
+006a4WQJ1qqw01e4pD,001MB9kEsyRtMshBoN,Pallister Brewing - New business,New Business,Closed Won,61994,2023-11-22,Closed,alba.pereira@pallisterbrewing.example,,2023-12-14
+006OOieGFOqkyXmPQc,001hGOXcTBxsy53l9h,Corvane Assurance - New business,New Business,Closed Won,8009,2023-07-08,Closed,noor.bellamy@corvaneassurance.example,,2023-07-19
+006kIZKrVuzvVowObP,0019LGXkY7IxzqH5NN,Ashcombe Travel - New business,New Business,Closed Won,30105,2025-08-11,Closed,andrei.schroeder@ashcombetravel.example,,2025-09-07
+0069FtyK6V65vPtYjy,0019LGXkY7IxzqH5NN,Ashcombe Travel - Multi-year,Expansion,Negotiation,11517,2027-02-12,Commit,andrei.schroeder@ashcombetravel.example,Waiting on them,2026-08-02
+006OjRJRKHlkR4LLiZ,0011QVQgdZFG5VN32G,Penwarne Retail - New business,New Business,Closed Won,53020,2025-01-16,Closed,cedric.yilmaz@penwarneretail.example,,2025-01-29
+006OsxjMDGJTAatOR1,001cZnKeLbrcV952PT,Hollowick Freight - New business,New Business,Closed Won,52303,2022-10-17,Closed,agnes.danso@hollowickfreight.example,,2022-11-02
+006x6tQNexzFBalr7X,001cZnKeLbrcV952PT,Hollowick Freight - Multi-year,Expansion,Negotiation,,2027-01-15,Commit,agnes.danso@hollowickfreight.example,Follow up,2026-07-12
+0069Pz5XoxyOXtE90i,001pxaMlAKvzDYEIpP,Glasmere Automation - New business,New Business,Closed Won,60009,2025-06-15,Closed,diego.hoang@glasmereautomation.example,,2025-06-24
+006Vos1CTN6fLvhehs,001NuuZlgeW6spTuOi,Jorvane Automation - New business,New Business,Closed Won,63955,2022-11-28,Closed,tara.arslan@jorvaneautomation.example,,2022-12-11
+006muUiLbM4lEYCz9K,001NuuZlgeW6spTuOi,Jorvane Automation - Plan upgrade,Expansion,Negotiation,34082,2026-12-23,Best Case,tara.arslan@jorvaneautomation.example,Chase,2026-08-28
+0061GD6Mh4IDr2Ki7l,001NhkWEOgBVqhxOHA,Iverstone Media - New business,New Business,Closed Won,7540,2023-06-14,Closed,hector.ueda@iverstonemedia.example,,2023-06-21
+006Vl0Jpf8B3dXdb2v,001VyCbr79ofyhwZoe,Orlowick Robotics - New business,New Business,Closed Won,54712,2025-02-02,Closed,emil.okoye@orlowickrobotics.example,,2025-02-28
+006cHD5ESa4Lehl9lm,001VyCbr79ofyhwZoe,Orlowick Robotics - Multi-year,Expansion,Closed Lost,30397,2026-09-27,Closed,emil.okoye@orlowickrobotics.example,,2026-10-14
+006O2gofSgVuNXBVol,001ORN3VNmLljsP35N,Marlpit Energy - New business,New Business,Closed Won,19533,2025-05-30,Closed,rhea.wallin@marlpitenergy.example,,2025-06-22
+006OUcyZwgeRFdcsYF,00197wYbTTeJoKVeVx,Merrivale Interactive - New business,New Business,Closed Won,64329,2025-04-04,Closed,idris.amsel@merrivaleinteractive.example,,2025-04-07
+006kKzNjpLnw6HXz9P,001lWU1bRQwEyfv9iY,Brindlow Health - New business,New Business,Closed Won,23454,2024-05-18,Closed,isla.aston@brindlowhealth.example,,2024-06-09
+006suZNcHo25Omtkso,001z7crAtWvchfsraG,Wrenbury Insurance - New business,New Business,Closed Won,53914,2025-08-26,Closed,alba.goh@wrenburyinsurance.example,,2025-09-08
+006eyxmnoghcRdu1CL,001DBBLZQl8aMNuxMX,Pallister Assurance - New business,New Business,Closed Won,17142,2024-07-05,Closed,wen.lemaire@pallisterassurance.example,,2024-07-30
+0067ODQV9SVrQKQT0Y,001DBBLZQl8aMNuxMX,Pallister Assurance - Renewal,Expansion,Closed Lost,2840,2026-06-25,Closed,wen.lemaire@pallisterassurance.example,,2026-04-22
+006cAo36yPgIeG3FgF,001shdK3VRJ9lrBBMn,Orlowick Medical - New business,New Business,Closed Won,114087,2023-11-26,Closed,gael.egan@orlowickmedical.example,,2023-12-04
+006BMOVNX54IbBiarg,001shdK3VRJ9lrBBMn,Orlowick Medical - Add region,Expansion,Discovery,67584,2027-02-07,Commit,gael.egan@orlowickmedical.example,Waiting on them,2026-10-20
+006pGypEKWwB5Ev69E,00194CHavu5ugB1rHl,Merrivale Care - New business,New Business,Closed Won,27929,2025-09-24,Closed,wen.castano@merrivalecare.example,,2025-10-14
+006F4SK6DtrE7H6w4J,0016XsHWlAAmjiwURy,Inchbrook Foods - New business,New Business,Closed Won,26679,2024-07-29,Closed,noor.zielinski@inchbrookfoods.example,,2024-08-08
+006yWrmtQSLgIBTFRD,001IaiMJfeNJsHFCbV,Arkenby Health - New business,New Business,Closed Won,24122,2022-02-04,Closed,leila.bellamy@arkenbyhealth.example,,2022-02-20
+006CSVF3BrsJjOr4pR,001boGE9pbw1S988nP,Jessamy Freight - New business,New Business,Closed Won,9632,2024-10-07,Closed,qing.arslan@jessamyfreight.example,,2024-11-05
+0060c7mgpEK00SKXLP,001WJYbq6mK9rDL0sk,Blackthorn Labs - New business,New Business,Closed Won,28699,2022-09-17,Closed,lars.egan@blackthornlabs.example,,2022-09-23
+006GIJ9Ojhzzs4T3vp,001hGIsEHLyaIzAWrt,Penwarne Cloud - New business,New Business,Closed Won,34962,2025-08-01,Closed,asha.okoye@penwarnecloud.example,,2025-08-04
+006Kz2D8us9F9I9qkZ,001keZgO1z0nv7DRlu,Glasmere Interactive - New business,New Business,Closed Won,4983,2022-03-17,Closed,andrei.andreou@glasmereinteractive.example,,2022-03-18
+006sH5O5H2nEV3SGYl,0013of5OZmjXphmou8,Barrowleigh Health - New business,New Business,Closed Won,17820,2024-07-12,Closed,agnes.bergstrom@barrowleighhealth.example,,2024-08-06
+0069lnHYy3kPzJgosO,001vv1QjlQtCNMNisW,Merrivale Haulage - New business,New Business,Closed Won,22044,2025-03-18,Closed,luka.hoang@merrivalehaulage.example,,2025-03-29
+006UZ2YdxUkQbg58se,001lCfz6rHMhUXuxaJ,Vexley Broadcasting - New business,New Business,Closed Won,282396,2022-04-24,Closed,alba.hoang@vexleybroadcasting.example,,2022-05-03
+006UJdBWXj0tJD1oYi,001lCfz6rHMhUXuxaJ,Vexley Broadcasting - Commit uplift,Expansion,Proposal,126997,2027-01-24,Commit,alba.hoang@vexleybroadcasting.example,Chase,2026-09-13
+006zO5ytjnxiTLq9NM,001Ex0Ys1tpmsoxeJy,Underley Rail - New business,New Business,Closed Won,59620,2024-11-30,Closed,yara.ueda@underleyrail.example,,2024-12-08
+006zzMZAJBhm2QZHn8,001o34hK0nXRe93ijG,Larkmoor Media - New business,New Business,Closed Won,9665,2022-01-22,Closed,leila.schroeder@larkmoormedia.example,,2022-02-14
+006I8zdKCA20OqiM2k,001ZjuzAd8D8yRZWid,Kilnsea Automation - New business,New Business,Closed Won,6991,2022-03-06,Closed,selin.babic@kilnseaautomation.example,,2022-03-17
+006wOOnBtE91E9Tudl,001Hs2nyFAUh21zC41,Wolsingham Pay - New business,New Business,Closed Won,56478,2022-05-30,Closed,freya.lombardi@wolsinghampay.example,,2022-06-03
+006uxiWrUgpIjU6g6N,001Hs2nyFAUh21zC41,Wolsingham Pay - Add region,Expansion,Proposal,13388,2026-11-23,Pipeline,freya.lombardi@wolsinghampay.example,Waiting on them,2026-09-01
+0069AT8xoMMbKnkm4b,001XVjFCa6T8DHpd6U,Ardmillan Assurance - New business,New Business,Closed Won,18466,2022-02-14,Closed,thandi.ueda@ardmillanassurance.example,,2022-02-28
+0067azanXkW4p7SDoO,001liCdBO9geKBcAxw,Inchbrook Retail - New business,New Business,Closed Won,30061,2024-05-24,Closed,zara.kovacs@inchbrookretail.example,,2024-06-13
+006YzatfgVccU91Hvy,001liCdBO9geKBcAxw,Inchbrook Retail - Add region,Expansion,Discovery,16111,2026-12-10,Pipeline,zara.kovacs@inchbrookretail.example,Call after QBR,2026-08-10
+006MwyVDYpDgsJBAwb,001W49oHAyHU6HmqrN,Dunholt Travel - New business,New Business,Closed Won,41563,2023-09-13,Closed,cleo.lemaire@dunholttravel.example,,2023-10-08
+006dn9lJMhscn6eBCO,001yYjJoNqviAIt9up,Caldbeck Robotics - New business,New Business,Closed Won,57230,2023-05-22,Closed,silas.castano@caldbeckrobotics.example,,2023-06-08
+006toEL68Gz1Fecqcg,001VY2xgaN5gzkfOIz,Wetherden Software - New business,New Business,Closed Won,22029,2023-03-26,Closed,isla.machado@wetherdensoftware.example,,2023-04-20
+006GzEfVQv74Rn6HDS,001A1TJdZyB2UShZf1,Sallowfield Foods - New business,New Business,Closed Won,9677,2023-08-04,Closed,nadia.chaudry@sallowfieldfoods.example,,2023-08-21
