@@ -1,45 +1,47 @@
 # Showing it to an airline
 
-For a chief pilot, a head of crew planning or a duty controller, with their data lead. There's no script: set it up, then let them ask what they'd ask at 07:10 on a morning a captain has gone sick.
+For a head of crew control, a chief pilot or a duty controller, with their data lead. There's no script: set it up, then let them ask what they'd ask at 07:10 on a morning a captain has gone sick.
 
 ## Before the call
 
-- **Set it up the day before**, as the README's steps 1 to 3 say: upload the folders, tell your agent about the desk, and let it build and load the ontology. About an hour of work and waiting, most of it dev's queue: ours waited about 40 minutes before the draft started.
-- **Keep `data/live/G-FWEC tech at Aberdeen.md` back.** It's Maintenance Control's email at 07:40. If it's already in the workspace, move it into a set of its own before your agent drafts, as we did, so the draft and the load never see it. If a load has already read it, delete it from **Flight ops email** and load again.
-- **Try it yourself once.** Ask a few things a controller would, so you know how long answers take (half a minute to two) and what this data holds. Read what each answer says about the pilots it names against their documents: the first answer works from the matrix.
-- **Keep the agent's conversation open** in a tab: your brief, the goal it wrote and its summary of what it built.
+- **Set it up the day before,** as the README's steps 1 and 2 say: upload the sets, give your agent the brief, and let it draft and load. Our draft waited 65 minutes in a queue before it started, so don't leave it to the morning.
+- **Keep `data/live/G-FWEC tech at Aberdeen.md` back.** It's maintenance's email at 07:40. If a load has already read it, delete it from **Flight ops email** and load again.
+- **Keep the agent's conversation open:** the brief, the goal it wrote, and its summary of what it built and left out.
+- **Ask the opening question once yourself,** so you know what this data holds and how an answer reads.
 
 ## On the call
 
-**Show how it got there.** The agent's conversation: what you told it about the desk, the goal it wrote from that, and what it built. Nobody mapped a field or wrote a rule.
+**Show how it got there.** Show the brief, then the goal the agent wrote from it: it decided that cover is ranked by Part A 7.13, that the matrix can lag the training events and check forms, and that "a checker's remarks may restrict a pilot even when Training Records didn't act on them". Nobody mapped a field or wrote a rule.
 
-**Hand them the question.** Let them say which captain has gone sick, or type it themselves, with the date and the time: the roster is Tuesday 3 November 2026. Whatever they ask, the first answer comes from the roster and the matrix. In every session so far it named a captain rostered off that day.
+**Let them ask.** Fraser Mackie called in sick at 07:05Z on Tuesday 3 November 2026 for YF417 Aberdeen to London City and the rest of that day's rotation. Let them ask who to allocate in their own words, or type for them. Say the date and time in the question.
 
-**Follow what it flags.** The answers say what they're unsure of and what they didn't read. Let them pick at that, in their own words, and say the date again when they do. In this data, the threads worth pulling are:
+**Follow what the answers flag.** Each answer says what it read only in part and what it didn't check. Let them pick at that. The threads worth pulling in this data:
 
-- Aberdeen's own standby, whom the matrix shows current and an email about simulator slots takes off London City;
-- a line check that passed, whose remarks keep Edinburgh's standby off London City, and which call her by her first name;
-- a London City suspension at the end of August that the matrix never showed, lifted in September;
-- what Part A says about days off (7.10), the order of choice (7.13, read to its end) and what a standby may be given (7.8). Our session quoted the first two, and never 7.8;
-- a captain already rostered elsewhere whose own flights a standby could take. That is the data's best allocation, and no session has reached it on its own. If nobody gets there, it's the thread to raise yourself.
+- **The cover search's order.** Its first four options are each out for a different reason in a different source: an email thread about simulator slots, the matrix's own last-landing date against Part C, a crew notice about the SA-2 standard, and the remarks on a line check that passed. Ask why each is out.
+- **The swap's other end.** Ask who takes Kinnear's own flights, and whether Drummond's restriction stops her. It doesn't: they go to Belfast City. Two of our six answers didn't say so.
+- **The next morning.** Ask whether Kinnear is legal for everything on her roster after the duty. Her 06:00Z standby on 4 November has to move. No first answer of ours raised it; one thread did when asked.
+- **The FDP table.** Ask whether positioning counts as a sector. It doesn't (Part A 7.7), so the limit is 12:00 and the duty runs 11:15.
+- **Where the lines sit.** Ruth Ogilvie's line is under a newer reply about booking the slots, and Drummond's remarks are under a result that says SATISFACTORY.
 
-**Open the citations.** Every claim opens the row, or the sentence in the document. Open the ones that changed the answer, and let them read the line in its place: Ruth Ogilvie's message sits under a newer one from Alasdair Moir about booking the slots, which is why one answer named the wrong sender, and the remarks sit under a result that says SATISFACTORY.
+**Open the citations.** Claims cite a query result, a record or the sentence in its document; some inferences cite nothing. Open the ones that changed the answer, the email and the form first, and let them read the line in place.
 
-**Drop in the email.** Upload `G-FWEC tech at Aberdeen.md` to **Flight ops email**. The load reads it with nobody starting anything: 26 seconds on a quiet day, nearly 7 minutes on a busy one. Let them ask whether it changes the allocation. Asked cold, a minute after it was read, our answer didn't find it; asked again naming the email, it read it and dropped the SA-2 condition. It kept its pick, and set Priya Nair aside as rostered to fly, where the data's answer moves her and gives her Dublin pair to Aberdeen's standby.
+**Drop in the email.** Upload it into **Flight ops email** and wait until it has been read (41 seconds for us). Then, in the same thread, name it and ask whether it changes the allocation. Ours moved to Priya Nair with Geddes taking her own flights, and said it hadn't checked where those flights go: Dublin, so he can.
 
 ## What to be straight about
 
-- **The first answer goes with the tables.** It gets to the remarks and the email when someone follows up, as a person would with a new controller.
-- **No session has reached the data's best allocation.** Both threads ended on a captain asked in from a day off. The facts it cites held: who is off London City and why, Imlach's suspension lifted, who is out of recency, which positioning breaks the duty limit.
-- **It took its own pick back, and came back to it.** Shown the day-off rule, it said "My earlier answer put her first. That was wrong under this rule, so treat her as the fallback", then fell back to her when it found nothing else. That's why a controller reads the citations before acting on one.
-- **It takes "today" as the day you ask** unless the question says the date. Saying it again fixed it.
-- **A new document may not be found when asked cold.** Naming it in the question got it read.
-- **It says when it hasn't read something.** Ask it to.
+- **Our answers came through the Helix MCP.** Founder asks the same questions for you, but its wording will differ.
+- **The cover search did the arithmetic.** It is the crew system's own log, with each option's FDP, limit and what it leaves open; Kinnear is its fifth option. What Foundry added is ruling out the four above her from the documents, in 6 of 6 answers.
+- **It got the pick and missed the knock-on.** Only 4 of 6 gave Kinnear's flights to Drummond, 3 of 6 quoted Drummond's remarks rather than the load's restriction, and none raised the 4 November standby unasked.
+- **The cold re-ask missed the email.** Its read wrote no fact, so the roster still says G-FWEC; asked the original question in a new thread, it kept Kinnear. Named in a follow-up, the email moved it to Nair.
+- **It slips.** Two answers called Sheena Laidlaw "he". One thread, told the rotation "runs beyond today", planned cover for days other captains already fly.
+- **Costs ran close to Helix Cloud's caps.** The draft took $4.88 and about 19 minutes in one attempt, against $5 and 20 minutes there; two answers cost 55 and 56 cents against a $0.50 cap. Ours ran on Helix's test environment, whose caps are higher.
+- **Documents wrote little to the graph:** 2 facts against 147 reviews. Answers still quote the documents, because a question searches their text.
+- **The data was changed before this run.** Two earlier runs, before the crew system's search offered swaps, never reached Kinnear.
 
 ## The three objections
 
-**"My crew system already does legality."** It should, and keep it for that. The duty periods and the swaps here come from the crew system's own cover search, which the Analyst reads and doesn't work out. What your crew system doesn't hold is what your training captain said on Friday, or the remarks on a form that passed.
+**"My crew system already does legality."** It should, and keep it for that. The FDPs and the swaps here come from the crew system's own cover search, which Foundry reads and doesn't work out. What your crew system doesn't hold is what your chief pilot said on Friday, or the remarks on a form that passed. Those, a notice and a manual rule the matrix's status ignores turned the four options above the answer.
 
-**"I can't let AI make an FTL decision."** You shouldn't, and it doesn't. It makes a recommendation with every step and citation showing, and the allocation stays with your duty controller and approved scheme, as Fulmar's own Part A 7.13 says: "Crew Control's advice, however it was prepared, does not replace that decision". On dev its picks varied between sessions, and one answer said of its own: "My earlier answer put her first. That was wrong under this rule". Foundry doesn't make anything compliant.
+**"I can't let AI make an FTL decision."** You shouldn't, and it doesn't. It makes a recommendation with every step and citation showing, and the allocation stays with your duty controller and approved scheme, as Fulmar's Part A 7.13 says: "Crew Control's advice, however it was prepared, does not replace that decision". In our run every first answer missed the next morning's standby, which is why a controller checks the roster before ringing anyone.
 
-**"Our forms are scans and our email is a mess. How much of this really comes through?"** Scans have no text to read: a form needs a text layer. The Analyst searches the documents' text and reads a section whole once it finds it, so the line in a thread about simulator slots was found in every thread. A search finds the words it's given, and the answers say so: "A document that refers to her some other way, such as an initial or a nickname, would not have matched." Email with a heading per message and forms with a heading for remarks work best. Try it on a real disrupted day's documents before you believe this demo.
+**"Our forms are scans, our email is a mess, and sickness is health data."** Scans have no text to read: a form needs a text layer. A search finds the words it's given, and one answer said so: "a message that names her differently, for example by crew code only, could be missed". On Helix Cloud, owners and admins can restrict a member, a team or an agent's key to chosen sources, and a local install keeps everything on your machine. Ask your data protection lead before uploading sickness, medical or fatigue records anywhere. Try it on a real disrupted day's documents before you believe this demo.

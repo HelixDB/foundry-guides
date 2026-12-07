@@ -1,184 +1,200 @@
-# Cover a sick pilot with what your trainers wrote, not last week's matrix
+# Cover a sick captain on a London City rotation with a pilot who can really fly it
 
-Your crew system's qualification matrix is a weekly copy of what Training Records keyed. What a training captain said after a go-around, or wrote in the remarks of a form that passed, sits in email and forms nobody on the desk opens at 07:10. Foundry reads all of it together. When a pilot goes sick, ask who covers, and every line of the answer links to the row or sentence it came from.
+Your crew system ranks cover from the roster and a weekly copy of the qualification matrix. What a training captain said after a go-around, or wrote in the remarks of a form that passed, isn't in either. Foundry reads them all together. Ask who to allocate, and each claim cites its row or sentence.
 
-For anyone who finds cover when a pilot goes sick, and whoever looks after their data.
+For a duty crew controller, and whoever looks after crew control's data.
 
-**About an hour to set up, most of it in a queue. About $4.50 of AI. Questions cost cents.**
+**About 95 minutes to set up on our run, 65 of them in a queue, and $5.75 of AI. Each question cost 5 to 56 cents through the Helix MCP; in Founder, its own turn adds to that.**
 
 ## What you'll see
 
-Fulmar Airways is a made-up regional airline flying E190s around Scotland and the UK. It's 07:10 on Tuesday 3 November. Captain Fraser Mackie has gone sick for YF417, Aberdeen to London City at 13:00, and the rest of his rotation. London City's steep approach needs its own qualification. The obvious call is Aberdeen's standby, Stuart Geddes, and the matrix shows him current for London City.
+Fulmar Airways is a made-up regional airline flying E190s around Scotland and the UK. At 07:05Z on Tuesday 3 November 2026, Captain Fraser Mackie called in sick for YF417, Aberdeen to London City at 13:00Z, and the three sectors after it on G-FWEC. London City needs its own steep approach qualification and a landing there in the last 90 days.
 
-But on a Friday afternoon, in an email thread about booking simulator slots, the chair of the training review board wrote:
+The crew system's cover search ranked its options by Part A 7.13: Stuart Geddes, Aberdeen's standby; Neil Urquhart, on an office day; Priya Nair, swapped off her own flights; Aileen Drummond, Edinburgh's standby. All four are CURRENT for London City. Fifth came Morag Kinnear, an Edinburgh captain positioned on YF312, with Drummond taking her own Belfast City flights.
+
+The first four can't fly it. In a Friday email thread about booking simulator slots, the chair of the training review board wrote:
 
 > Put Stuart Geddes in one of them for a London City refresher. He's off London City until that's done.
 
-She added that the matrix "will go on showing him as it does now".
+The matrix, she added, "will go on showing him as it does now". Urquhart last landed there on 15 July. A crew notice put G-FWEC at a steep approach standard, SA-2, that Nair hasn't trained for. Drummond's line check passed on 26 October, with this in its remarks: "I've told her I don't want her back into London City until she has flown a supervised sector with me."
 
-We asked Foundry which captain to allocate. The first answer took 94 seconds and cost 58 cents:
+We asked Foundry the duty controller's question six times, each in a new thread. All six allocated Kinnear on YF312: report 10:10Z, FDP 11:15 against 12:00. The second took 198 seconds, waiting included, and cost 48 cents:
 
-> Allocate Deirdre Calder (staff no. 32205), an Aberdeen-based E190 captain who is off duty today, so she needs no positioning.
+> Allocate Morag Kinnear (staff 52084) as captain, the SWAP option, and position her from Edinburgh on YF312. …
 >
-> A crew notice dated 29 Oct puts G-FWEC at standard SA-2 [c2]. A commander needs the E190-SA2 differences course to fly an SA-2 tail into London City [c3].
+> - Stuart Geddes (standby, option 1, Aberdeen, no positioning needed). Legal on the figures: FDP 565 of 720 minutes. Ruled out by Ruth Ogilvie's email of 30 Oct: he is off London City until a refresher is done. Nothing has gone to Karen Whyte on paper, so the matrix still shows him CURRENT [c3][c4].
 >
-> Stuart Geddes is the Aberdeen standby (06:00–14:00Z) and the obvious first call [c9]. He is barred from London City in the load [c10].
+> …
+>
+> What this leaves open is her own EDI-E2 rotation, which flies to Belfast City and then Edinburgh from 14:20Z [c17]. The search backfills it with Aileen Drummond, who is based at Edinburgh [c16]. That rotation doesn't go into London City, so Drummond's restriction doesn't affect it.
 
-Each `[c…]` opens its source. Nobody pointed it at the email. Across two sessions, it caught what the records get wrong:
+Each `[c…]` opens its source. Nobody pointed it at the email, the notice or the form. Across the six:
 
-| The records say                                     | What Foundry found                                                    | Where it found it                   |
-| --------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------- |
-| Stuart Geddes, Aberdeen's standby, is current there | He's off London City until a refresher                                | An email about simulator slots      |
-| Aileen Drummond, Edinburgh's standby, passed        | The checker kept her off London City, in the remarks                  | Her line check form                 |
-| Neil Urquhart is current for London City            | His last landing there was 15 July, outside the 90 days               | An email, and the operations manual |
-| G-FWEC is an active E190                            | It went to standard SA-2 on 29 October, so its captain needs a course | A crew notice                       |
+| The records say | What Foundry found | Where | First answers |
+| --- | --- | --- | --- |
+| Option 1, Geddes, is CURRENT | "He's off London City until that's done" | An email about simulator slots | 6 of 6 |
+| Option 2, Urquhart, is CURRENT | Last landed there 15 July; Part C allows 90 days | The matrix's landing date, against Part C | 6 of 6 |
+| Option 3, Nair, needs no positioning | G-FWEC is SA-2, and she lacks the differences | Crew notice CN-2026/111 | 6 of 6 |
+| Option 4, Drummond, passed her line check | The checker keeps her out of London City | Her form's remarks | 6 of 6 keep her off; 3 quote them |
+| Option 5 gives Kinnear's flights to Drummond | They go to Belfast City, so she can take them | The flights | 4 of 6 |
+| Kinnear is on standby from 06:00Z on 4 November | Released at 21:55Z, her rest runs past it | The roster and Part A 7.10 | 0 of 6 |
 
-Calder was on a rostered day off, which the manual allows only as a last resort. More on that below.
+**Then new information arrived.** At 07:40Z maintenance emailed: G-FWEC has a hydraulic leak, and G-FWEF takes all her flying. "She's still SA-1, no mod until January." We uploaded it into Flight ops email; Foundry read it 41 seconds later, for 3 cents. Asked about it by name in a follow-up: 60 seconds, 22 cents:
 
-**Then new information arrived.** At 07:40, maintenance emailed: G-FWEC has gone tech in the hangar at Aberdeen, and G-FWEF takes her flying. We dropped the email into Foundry, and 26 seconds later it had read it on its own, with nobody reloading anything. Asked about a minute later, it missed it: "I couldn't find Tom Baxter's 07:40 email in the documents I searched." Asked again, naming the email, in 60 seconds, for 21 cents:
+> Yes, it changes who you should allocate. Priya Nair now becomes the best option for 3 November, and Morag Kinnear drops to second.
 
-> Moving to G-FWEF adds three Aberdeen captains who weren't eligible for an SA-2 tail.
+That's the data's answer: Nair needs no positioning, and Geddes takes her own flights. It didn't check where those go ("which I didn't check"); they go to Dublin, so he can. The read wrote no fact, and the roster still says G-FWEC: asked the original question cold, in a new thread, it missed the email and kept Kinnear.
 
-G-FWEF is still at the old standard, so captains without the differences course can fly it into London City.
+**It's not perfect.**
 
-**It's not perfect.** Both sessions started with Calder, on her day off. Asked whether that was allowed, it quoted the manual: "A crew member on a day off may volunteer to work only once the 7.13 options are exhausted." One session took its pick back: "My earlier answer put her first. That was wrong under this rule, so treat her as the fallback." But neither found the data's answer. Morag Kinnear, an Edinburgh captain rostered to Belfast City that afternoon, positions to Aberdeen on YF312, and Drummond, Edinburgh's standby, takes her Belfast flights, so nobody comes in on a day off. Neither session thought to free up a captain who was already rostered. Open the citations your decision rests on.
+- **The next morning came only when pushed.** No first answer saw that Kinnear's 4 November standby has to move. One thread found it when asked to check her rest: "Morag's 4 November standby has to go."
+- **Two of six didn't give Kinnear's own flights to Drummond.** One said the option "does not name a backfill" and offered Callum Reith as leaving "1 sector open" (the search says 2).
+- **Half kept Drummond off without reading why:** "I did not read the document behind that restriction."
+- **It slips.** Two answers called the checker, Sheena Laidlaw, "he". One thread, told Mackie's rotation "runs beyond today", planned cover for days other captains already fly.
+- **Two answers cost 55 and 56 cents,** over Helix Cloud's $0.50 cap, where they'd have been cut short.
+- **It needs the swap in a table.** Two earlier runs, before the crew system's search offered swaps, never reached Kinnear.
+
+Open the citations your decision rests on.
 
 ## What you'll build
 
 ```mermaid
 flowchart LR
-  R["Crew system: roster, flights,<br/>duty counters, the matrix"] --> F
+  R["Crew ERP: roster, flights, loads,<br/>cover search, counters, the matrix"] --> F
   T["Training records"] --> F
-  D["Email, Slack, crew notices,<br/>line checks, minutes, manuals"] --> F
-  F["Foundry: one graph,<br/>every fact sourced"] --> A["Cited answers,<br/>for you or your agent"]
+  D["Email, Slack, crew notices,<br/>line checks, minutes, the manual"] --> F
+  F["Foundry: one graph,<br/>every fact sourced"] --> A["Cited answers,<br/>in Founder or your agent"]
 ```
 
-You don't map fields or write rules. Tell your own AI agent a few sentences about your desk, and it sets Foundry up.
+You don't map fields or write rules to get a first answer. You tell your own AI agent about your desk, and it writes the goal, drafts the ontology and loads it.
 
 ## Before you start
 
-- **A Foundry workspace** on [Helix Cloud](https://foundry.helix-db.com). [Setup](../../_shared/setup.md) has the details, including running it on your own computer.
-- **An AI agent with the Helix MCP and skills.** For Claude Code:
-
-  ```sh
-  claude mcp add --transport http helix https://mcp.helix-db.com/mcp   # then /mcp to sign in
-  npx skills add HelixDB/skills
-  ```
-
-- **This folder.**
+- **Foundry,** on Helix Cloud or your own computer, as [Setup](../../_shared/setup.md) shows.
+- **Your AI agent with Foundry's MCP:** the Helix MCP, or a local install's own, which we haven't run this guide through.
+- **This folder.** Paths below are relative to it.
 
 ## 1. Add your data
 
-Connect the systems your crew control desk already uses. In Foundry, open **Data** and press **Add data**.
+In **Connectors**, make one set per row, paste its description and upload its folder, as [Setup](../../_shared/setup.md#bring-in-documents) shows. Upload the **Upload last** files last, in that order: a draft shows the agent each set's five newest text documents. Keep `data/live/` back for step 4.
 
-| What you have                                 | Connect it with                                                          |
-| --------------------------------------------- | ------------------------------------------------------------------------ |
-| Roster, duties, flights and duty counters     | PostgreSQL or MySQL, on a read replica of your crew system, or Amazon S3 |
-| Training records and the qualification matrix | PostgreSQL, MySQL or Amazon S3, wherever your training system puts them  |
-| Passenger loads, from reservations            | PostgreSQL, MySQL or Amazon S3                                           |
-| Ops channels                                  | Slack                                                                    |
-| Crew notices and memos                        | Notion or Google Workspace                                               |
-| Ops calls and planning meetings               | Granola                                                                  |
+| Set name | Folder | Description to paste | Upload last |
+| --- | --- | --- | --- |
+| Operations manual | `data/documents/operations-manual` | Fulmar Airways' Operations Manual as PDFs: Part A chapters on crew qualification and flight time limitations, the Part B E190 chapter on steep approach, and Part C aerodrome briefs. Aerodromes go by ICAO code and aircraft by registration. | 1. `OM-A Chapter 5 Crew qualification.pdf` 2. `OM-B E190 Chapter 4 Steep approach.pdf` 3. `OM-A Chapter 7 Flight time limitations.pdf` 4. `OM-C EGLC London City.pdf` |
+| Regulations | `data/documents/regulations` | UK Regulation (EU) No 965/2012 as published: Subpart FTL, Subpart FC and the performance class A rules. The law the manual quotes. It names no Fulmar pilot or aircraft. | |
+| Safety library | `data/documents/safety-library` | Air Accidents Investigation Branch reports the safety department keeps on London City and the E190 family. Other operators' aircraft and events: none of them concerns Fulmar. | |
+| Flight ops email | `data/documents/flight-ops-email` | Email threads from the flight operations, crew control, rostering, training and engineering mailboxes, one thread a file, newest message first. Mostly routine, about anything at all. People go by name. | 1. `Line check backlog November.md` 2. `Neil Urquhart recency.md` 3. `Morag Kinnear LTC course nomination.md` 4. `RE December FSTD slots at Manchester.md` 5. `FW G-FWEC back from Prestwick.md` |
+| Ops Slack | `data/documents/ops-slack` | Slack exports, one channel a day: #ops-control, #e190-fleet and #crew-room. Short messages between controllers, movement control, engineers and crew. People go by name, flights by number and aircraft by registration or the last two letters. | 1. `e190-fleet 2026-10-29.md` 2. `ops-control 2026-10-28.md` 3. `ops-control 2026-11-02.md` 4. `ops-control 2026-11-03.md` |
+| Minutes and transcripts | `data/documents/meetings` | Minutes of the safety, fatigue and training groups, notes of the morning ops call and auto-transcripts of the weekly crew planning call, with their filler. People go by name. | 1. `Training review board 2026-10.md` 2. `Crew planning call transcript 2026-10-27.md` |
+| Crew notices | `data/documents/crew-notices` | Crew notices from Flight Operations and other departments, one a file. Most are routine. Aircraft go by registration. | 1. `CN-2026-095 Part C EGLC issue 9.md` 2. `CN-2026-111 E190 fleet update.md` |
+| Line checks and training forms | `data/documents/line-checks` | Completed line check and training forms as Training Records files them, one a file: the pilot with a staff number, grades, the result, and the checker's remarks. Training Records keys the result and validity date and doesn't act on the remarks. | 1. `LC-2026-0488 Imlach.md` 2. `TR-2026-0231 Imlach.md` 3. `LC-2026-0612 Drummond.md` |
+| Training records | `data/tables/training` (table files) | The training system's export as table files: training_events, the history of courses and checks by staff_no, including what's booked; course_catalogue, the courses and how long each lasts. | |
+| Crew ERP tables | `data/tables/erp` (table files) | The crew ERP's tables, as of 2026-11-03T07:10:00Z: stations by ICAO code, with the short name crews use; aircraft by registration; pilots by staff_no; the timetable; flights by flight_id, with tail, rotation_ref, UTC times and both pilots' staff numbers; flight_loads by flight_id; duties, one per pilot per day, with duty_code (FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK) and report and release times; positioning_bookings; cover_search, the crew system's cover searches for open rotations: a row per option and way there (a standby, reserve or office day called in, or a rostered pilot moved across, their base's standby taking their rotation (SWAP) or not (REASSIGN)), with report time, FDP and limit, what is left open, who moves, and its Part A 7.13 order; duty_counters by staff_no; qualification_matrix by staff_no, the training system's weekly copy, with sync time; crew_absences; fdp_limits, max FDP by report time and sectors (ORO.FTL.205(b)(1)); staff, the office staff. | |
 
-Then top up with documents. Anything no connector reaches, such as exported email, signed line check forms or the operations manual as PDFs, goes in with **Upload documents**. Notes that name pilots by full name or staff number, and flights and aircraft by number and registration, are the ones that get found.
-
-**Need a connector we don't have?** [Book a quick chat](https://cal.com/team/helixdb/quick-chat) or email [founders@helix-db.com](mailto:founders@helix-db.com).
-
-**Trying it with our made-up data?** Add the sources under [Where the data comes from](#where-the-data-comes-from), and keep `data/live` back for step 4.
+**On your computer, the crew ERP can replace the Crew ERP tables set.** Start it and connect it as [Setup](../../_shared/setup.md#connect-a-guides-database) shows, as a MySQL connection named Crew ERP: host `airline-erp`, port `3306`, database `erp`, user `foundry_reader`, password `fulmar-readonly-demo`, **Encryption** **No TLS**, all fourteen tables. We haven't tested this route on the current data. To load `data/db/seed.sql` where Helix Cloud can reach it, change that password first.
 
 ## 2. Ask your agent to set it up
 
-Tell it who you are, what you decide and what you connected, in your own words. We said:
+Tell it who you are, what you decide and what you added, in your own words. We said:
 
-> Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. I choose the cover by the order in our Part A 7.13, which counts swaps: moving a rostered pilot across and giving their own flights to a standby. Someone on a day off only comes in once those options are gone. Our crew ERP tables, as of 07:10Z on 3 November 2026, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace.
+> Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. Our crew ERP tables, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace.
 
-It writes the goal, drafts the ontology, loads it and hands you the links, asking before anything that spends. Ours took 52 minutes and $4.10 to draft, about 40 of them in a queue behind other workspaces' drafts, then 9 minutes and $0.39 to load.
+Our agent had only that brief, the Helix MCP and the Foundry onboarding skill. It wrote the goal below, left the draft's two open questions at their defaults, made it current and loaded it.
+
+The draft took 84 minutes and $4.88 in one attempt: 65 minutes queued, about 19 running, on Helix's test environment, whose caps are higher than Helix Cloud's. Helix Cloud stops an attempt at $5 and 20 minutes, so ours came close to both. The load took 10 minutes 43 seconds and $0.87, and read 99 of the 109 documents, leaving out Regulations and the Safety library as law and other operators' reports.
+
+Without an agent, press **Set up here** and paste `goal.txt`.
 
 <details>
 <summary>The goal it wrote</summary>
 
 ```text
-For Fulmar Airways' duty crew controllers, to replace a pilot who goes sick at short notice: find a captain or first officer who is qualified, current and legal for every flight left in the rotation, London City's steep approach included, and get them to the aircraft with the least disruption.
+For Fulmar Airways' duty crew controllers: when a pilot goes sick, find a replacement qualified, current and legal for the rotation (London City's steep approach included) and get them to the aircraft with the least disruption.
 
-A pilot has gone sick for a flight and the rest of their rotation: who should I allocate, and how do I get them there?
-Who is qualified and current for London City's steep approach today, who isn't, and why?
-Would this duty, with positioning, keep them inside FDP, rest and cumulative duty limits?
-Who is on standby or reserve, at which base, and what does using them knock on?
-How do I position a pilot to the aircraft: which flights or seats, and when do they get there?
-Whose recency, line check, LPC/OPC, medical or training runs out before the duty ends?
-Which crew notices, emails, Slack messages or meeting notes restrict or clear a pilot, an aircraft or an airport?
+Who can cover this rotation today, in Part A 7.13 order, and what does each option leave open?
+Which standby, reserve or office-day pilots are qualified, current and legal for these flights?
+Is this pilot current for London City: steep approach qualification, recency, LPC/OPC and line check valid on the day?
+Would calling this pilot in break max FDP, rest or duty counters?
+How do we get the replacement to the aircraft: positioning bookings or a flight with a spare seat?
+Whose checks, medicals or qualifications lapse soon, or whose booked training clashes with a duty?
+What do recent emails, Slack, minutes, notices and check forms say about a pilot's restrictions, recency or a station?
 
-Match pilots across the ERP tables, training records, forms, emails, Slack and minutes by staff number where given, else by name. Flights by flight number and date (e.g. YF417); airports by ICAO code, IATA code or name (EGLC, LCY, London City); aircraft by registration. Times are UTC.
-Positioning counts as duty. Legal means within the OM-A Chapter 7 and UK FTL limits from report to the end of the last sector, with the required rest before.
-A line check, training form, crew notice, email or Slack message can restrict, suspend or clear a pilot or an aircraft before the ERP tables show it: say which source each status comes from and its date.
-The regulations, operations manual and AAIB reports explain the rules; they are not crew records.
-Leave out office chatter: crew room moves, coffee, uniforms, expenses and out-of-office replies.
+Pilots are keyed by staff_no across the ERP, the qualification matrix, training events and line check forms; email, Slack and minutes name people: match them to pilots or office staff by name.
+Stations go by ICAO code or short name; aircraft by registration (Slack: last two letters); flights by number and flight_id.
+Duty codes: FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK sick. Cover comes from SBY, RES or GND days, or moving a rostered pilot (SWAP or REASSIGN).
+Max FDP comes from fdp_limits by report time and sectors.
+London City needs the steep approach qualification (OM-B chapter 4, OM-C EGLC).
+The qualification matrix is a weekly copy and can lag training events and check forms: the newer record wins; flag where they disagree. A checker's remarks may restrict a pilot even when Training Records didn't act on them.
+The manual and regulations are rules, not facts about pilots. The AAIB reports concern other operators: never facts about Fulmar crew or aircraft.
+Leave out routine chatter unless it changes who can fly.
 ```
 
 </details>
 
 ## 3. See what it built
 
-Open the ontology. Ours had 11 types, such as pilots, duties, flights, rotations, positioning options, aircraft and airports, joined by 20 links, all drafted from the files. It also drafted a rule and three checks of its own, such as no flight commanded by a pilot barred from where it's going.
+Open the ontology under **Ontologies**. Ours had 13 types and 26 links over 15 of the 16 table files (the timetable repeats the flights). `CoverOption` holds each option of the cover search, linked to the pilot it proposes, the flight it positions on and who takes their flights. `Aircraft` has a `steep_approach_standard`, `Pilot` an `sa2_differences_on`, and the documents give `restricted_from` (a pilot kept off a station). Its one rule, `matrix_behind`, flagged no one in its test.
+
+Check what it left out:
+
+- **Three checks timed out in testing and were dropped:** training clashing with flying, a cover option into a station its pilot is restricted from, and a duty over its maximum FDP. [`rules.toml`](rules.toml) has three rules on table data, untested on our draft: rename `synced_on` to your draft's (ours: `qualifications_synced_on`). Add each in the version's **Edit** tab with **Add rule**, then **Preview edits** and **Create version**, then make it current and load it.
+- **No flag for the SA-2 differences:** the agent's rule named London City's code and was refused. Answers compare the tail's standard with the pilot's date themselves.
+- **Documents wrote little to the graph:** 2 facts, Geddes's and Drummond's London City restrictions, and 103 values against 147 reviews. Pilots match by staff number and email, so 87 names in email, Slack and minutes resolved to no one. Answers still quote them: a question searches documents' text too.
 
 ## 4. Ask it
 
-Open **Analyst** and ask what you'd ask on the desk. Say the date and time in every question: the roster is the morning of Tuesday 3 November 2026, at 07:10Z. Try the case above: Fraser Mackie, sick for YF417 Aberdeen to London City at 13:00Z, and the rest of his rotation.
+Open **Founder**, or ask through your agent. Say the date and time: the roster is 07:10Z on Tuesday 3 November 2026. We asked through the Helix MCP, so Founder's wording will differ:
 
-- **Its first answer leans on the tables,** with what the load already drew from the documents, and says what it hasn't read.
-- **It reads when you push.** Ask whether it has been through the email, the forms or the manual, and it searches them and quotes what it finds.
-- **Every claim links to its source.** Click one to see the row, or the sentence in its document.
-- **It says what it didn't check:** "I did not rerun those searches." That's usually the next thing to ask.
+```text
+Fraser Mackie has just gone sick for YF417 Aberdeen to London City, 13:00Z today, Tuesday 3 November 2026, and the rest of his rotation. It's 07:10Z. Which captain should I allocate, and how do I get them there with the least disruption?
+```
 
-Then upload the file in `data/live` to **Flight ops email**, wait a minute, and ask whether it changes who you allocate. If it doesn't find the email, name it.
+Across the six first answers:
+
+- **Each walks the cover search's options,** saying why each one ahead of its pick is out.
+- **Each says what it didn't read,** such as "I searched the email, Slack, minutes, notices and check-form sets by name, not read them in full".
+- **Claims cite** a query result, a record or a sentence in a document. Some inferences cite nothing, such as "That leaves about 80 minutes before the 13:00Z YF417 departure."
+- **They took 68 to 329 seconds** from asking, waiting included (all six asked at once, two run at a time), **and 28 to 56 cents.** Two went over Helix Cloud's $0.50 cap ([Limits](../../_shared/limits.md)).
+
+Then upload `data/live/G-FWEC tech at Aberdeen.md` into **Flight ops email**, wait until the ontology has read it (41 seconds for us; minutes on a busy day), and ask in the same thread:
+
+```text
+Tom Baxter in maintenance control has just emailed (07:40Z, Tuesday 3 November 2026) that G-FWEC is tech at Aberdeen and her flying moves to another tail. Does that change who I should allocate to YF417 and the rest of Fraser's ABZ-E4 rotation today?
+```
+
+Ask about new information by name: asked cold, ours missed it.
 
 ## 5. Keep asking
 
-Things we asked on an earlier draft, on 10 November:
+What our two threads asked next, and got:
 
-- **Where is Morag Kinnear based, and when does her London City qualification run out?** Edinburgh, and 17 March 2027 on the matrix, in 16 seconds. Asked to check the recency rule: "Her London City recency runs out on 27 January 2027."
-- **Which captains does the matrix show current for London City but out of recency?** Blair Brodie and Neil Urquhart, in 12 seconds.
-- **Can Ross Imlach fly to London City?** "Yes, on what the load holds. The suspension is no longer in force." In 23 seconds, citing the form, an email and the minutes.
-- **Which commanders rostered into London City from 4 to 6 November shouldn't be?** Geddes and Priya Nair, in 76 seconds. It missed Drummond until asked whether it had read the line check forms.
-- **Will the weather let YF417 land on time?** It said the load holds no forecast, in 6 seconds.
+- **"… where does YF312 actually land … Does EDI-E2-20261103 touch London City …?"** Aberdeen; Kinnear's own flights go to Belfast City and back, so Drummond's restriction "doesn't block her". Right. 21 seconds, 5 cents.
+- **"… Go and check them properly for anything on Morag Kinnear …"** Four mentions, nothing against her, and legal for the whole rotation, without checking rest before her next standby. Half right. 60 seconds, 27 cents.
+- **"… does Fulmar count positioning before an operating sector as a sector for the FDP table …?"** "Positioning before an operating sector counts as FDP but not as a sector" (Part A 7.7), so 12:00 stands. Right. 31 seconds, 14 cents.
+- **"… tell me the actual minimum rest rule …"** The preceding duty or 12 hours, whichever is greater (Part A 7.10): "Morag's 4 November standby has to go." Right. 52 seconds, 15 cents.
+- **"… If it's not SA-2, does that change who I can use, e.g. Priya Nair?"** Before the 07:40 email: "she could be reconsidered" if G-FWEC weren't SA-2. Right. 47 seconds, 19 cents.
 
 ## 6. Use your own data
 
-Once your own systems are connected (step 1), tell your agent about your desk, as in step 2. Before you rely on it:
+Connect your crew system, training system and loads in **Connectors** (PostgreSQL, MySQL or Amazon S3), and your notices, ops chat, email, line check forms and manual as document sets. Tell your agent about your desk, as in step 2. It reached the swap because the crew system's cover search lists swaps: if yours offers only standbys, so will the answers.
 
-- **Ask on the calls that merit it.** A workspace gets 30 questions an hour and $30 of AI a month.
-- **Treat answers as advice, never as actions.** The allocation stays with the duty controller and your approved scheme.
-- **It isn't live crew tracking.** A new document joins the current load by itself, but tables change only with a new load, so your crew system stays the source of what's happening now.
-- **Keep a workspace to people who may read all of it.** Everyone in a workspace can read everything in it.
+- **Advice, never allocations.** As Fulmar's Part A 7.13 says, "Crew Control's advice, however it was prepared, does not replace that decision". Check legality in your crew system.
+- **Not live crew tracking.** A new document joins the current load by itself; tables change only when you load again.
+- **Who can read it.** Sickness, medicals and fatigue reports are health data: ask your data protection lead first. On Helix Cloud every member reads everything by default; owners and admins can restrict a member, a team or an agent's key to chosen sources.
+- **Limits.** Forms need a text layer, and a workspace gets 30 questions an hour and $15 of questions a month.
 
 ## Troubleshooting
 
-- **The first answer picks someone on a day off.** Ask whether your rules allow it. Both sessions then quoted the manual's order of choice.
-- **It doesn't look at captains already rostered.** Ask whether a standby could take a rostered captain's own flights, so that captain can cover. That's where the data's answer is.
-- **It treats a restriction as wider than it is.** Geddes and Drummond are off London City only, and the manual says a restriction on one airport doesn't stop them flying to another. Ask what else they can fly.
-- **A follow-up treats today as the date.** Say the date again: Tuesday 3 November 2026, 07:10Z.
-- **It doesn't find a new document when asked cold.** Name the document, and it reads it.
-- **The draft is taking a while.** At busy times drafts queue before they start.
+- **It allocates the search's first option.** Ask what the email, notices and check forms say about that pilot.
+- **It leaves the swapped pilot's flights open.** Ask who takes them, and whether they go into London City.
+- **It stops at today.** Ask whether the duty breaks rest before the next thing on their roster.
+- **It plans days the sick pilot isn't rostered.** Say which duty they called in sick for.
+- **It treats today as the date.** Say the date again: Tuesday 3 November 2026, 07:10Z.
+- **It misses the 07:40 email.** Name it.
 
 ## Where the data comes from
 
-Fulmar Airways, its people and everything they wrote are made up. The real layer is UK Regulation (EU) No 965/2012 at its true length, seven AAIB reports, airport data from OurAirports, and facts about London City from the UK AIP, in our own words. The manual's rules, such as the 90-day recency, are this invented airline's, modelled on real practice. [data/SOURCES.md](data/SOURCES.md) lists every file's origin and licence.
+Fulmar Airways, its people and everything they wrote are made up. The real layer is three parts of UK Regulation (EU) No 965/2012 in full (Annex III Subparts FTL and FC, Annex IV's performance class A rules), seven AAIB reports, OurAirports data, and London City facts from the UK AIP in our own words. The manual's rules, such as the 90-day recency, are this invented airline's. [data/SOURCES.md](data/SOURCES.md) lists every file's origin and licence.
 
-To try it, add these in **Data**, one set per folder. Keep `data/live` back: it's the email that arrives in step 4.
+To show it to someone, use [DEMO.md](DEMO.md). This is a demonstration, never operational, legal or regulatory advice: a real allocation stays with the duty controller and the airline's approved scheme.
 
-| Source                         | What it holds                                                                                       | Add it                                             |
-| ------------------------------ | --------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| Crew ERP                       | Pilots, duties, flights, aircraft, passenger loads, cover searches, duty counters, the matrix | Connect MySQL (below), or upload `data/tables/erp` |
-| Training records               | Courses and checks, including what's booked                                                         | Upload `data/tables/training`                      |
-| Operations manual              | Parts A, B and C, as PDFs                                                                           | Upload `data/documents/operations-manual`          |
-| Regulations                    | The UK law the manual quotes                                                                        | Upload `data/documents/regulations`                |
-| Safety library                 | AAIB reports on London City and the E190 family                                                     | Upload `data/documents/safety-library`             |
-| Flight ops email               | Email threads from flight ops, crew control, rostering, training and engineering                    | Upload `data/documents/flight-ops-email`           |
-| Ops Slack                      | Days of three Slack channels                                                                        | Upload `data/documents/ops-slack`                  |
-| Minutes and transcripts        | Safety, fatigue and training groups, ops calls, the crew planning call                              | Upload `data/documents/meetings`                   |
-| Crew notices                   | Notices from Flight Operations and other departments                                                | Upload `data/documents/crew-notices`               |
-| Line checks and training forms | Completed forms, with the checkers' remarks                                                         | Upload `data/documents/line-checks`                |
-
-To connect the crew ERP, run Foundry on your own computer ([setup](../../_shared/setup.md)) and start it from this folder with `docker compose -f data/db/compose.yaml up -d --wait`. Then add a MySQL connection: host `airline-erp`, port `3306`, database `erp`, user `foundry_reader`, password `fulmar-readonly-demo`, and **Encryption** set to **No TLS**. A local install has no Helix MCP, so set it up in the app instead: **New ontology**, choose the connection and the sets, and paste the goal from step 2. Helix Cloud can't reach your computer, so there, run `data/db/seed.sql` on a MySQL database it can reach, or upload the table files. Our 23 November run used the uploaded files. We last tested the database connection on an earlier version of this data.
-
-To show it to someone, use [DEMO.md](DEMO.md). This is a demo, never operational, legal or regulatory advice: a real allocation stays with the duty controller and the airline's approved scheme.
