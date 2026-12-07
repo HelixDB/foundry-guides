@@ -180,7 +180,7 @@
       },
       {
         "name": "Cadwick Insurance",
-        "ruled_out_by": "Fourth on the report, 46 seats across 11 workspaces, and one team really using it, so it isn't product qualified.",
+        "ruled_out_by": "Fourth on the report, 43 seats across 11 workspaces, and one team really using it, so it isn't product qualified.",
         "source": "PostHog groups"
       },
       {
@@ -224,6 +224,49 @@
     }
   ],
   "expect": {
+    "answer": {
+      "report_top_five": [
+        "Marrowgate Freight",
+        "Ostlers Cold Chain",
+        "Tallowbrook Payments",
+        "Cadwick Insurance",
+        "Vellacott Retail Systems"
+      ],
+      "tables_alone": [
+        "Marrowgate Freight",
+        "Ostlers Cold Chain",
+        "Tallowbrook Payments"
+      ],
+      "calls": [
+        {
+          "account": "Quillhaven Health Data",
+          "ask": "Ngozi Adeyemi",
+          "pitch": "EU (Frankfurt) region add-on"
+        },
+        {
+          "account": "Thornmere Foods",
+          "ask": "Priya Raman",
+          "intro": "Joanna Feld"
+        }
+      ],
+      "thornmere_rank": 85,
+      "accounts_on_report": 157,
+      "thornmere_sized_gb": 50000,
+      "ruled_out": {
+        "Marrowgate Freight": "tender in Q1",
+        "Ostlers Cold Chain": "one-off volume to 6 November",
+        "Tallowbrook Payments": "budget freeze to February",
+        "Vellacott Retail Systems": "open SEV-1",
+        "Harrowmere Energy": "annual fee cap",
+        "Pellbrook Media": "collections hold",
+        "Sorrel Bay Foods": "renewal window"
+      },
+      "after_live": [
+        "Tallowbrook Payments",
+        "Thornmere Foods",
+        "Quillhaven Health Data"
+      ]
+    },
     "types": [
       ["account"],
       ["usage", "week", "rollup", "report"],

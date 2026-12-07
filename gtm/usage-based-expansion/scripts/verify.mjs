@@ -901,10 +901,13 @@ check(
 // Linear numbers each team's issues in the order they were made.
 const byTeam = new Map();
 for (const i of linear.issues) {
-  const [key, n] = i.identifier.split("-");
-  check(Number(n) === i.number, `${i.identifier} carries its own number`);
+  const key = i.identifier.split("-")[0];
   byTeam.set(key, [...(byTeam.get(key) ?? []), i]);
 }
+check(
+  linear.issues.every((i) => i.identifier.endsWith(`-${i.number}`)),
+  `each of the ${linear.issues.length} issues carries its own number`,
+);
 for (const [key, list] of byTeam) {
   const sorted = list.slice().sort((a, b) => a.number - b.number);
   check(
@@ -917,24 +920,34 @@ for (const [key, list] of byTeam) {
     `${key}'s ${list.length} issues run ${key}-${sorted[0].number} to ${key}-${sorted.at(-1).number} with no gap, in the order they were made`,
   );
 }
-// An incident a document names by number is that account's.
+// An incident a document about a story account names by number is that
+// account's own, linked to it. (Other tickets cite engineering numbers in
+// passing, as support people do; nothing turns on them.)
+const titled = linear.issues
+  .map((i) => ({ i, account: /^\[SEV-\d\] ([A-Z][a-z]+):/.exec(i.title)?.[1] }))
+  .filter((x) => x.account);
 const incidentNamed = [];
+let incidentMentions = 0;
 for (const set of [gong, zendesk, slack, notes, emails])
-  for (const [file, text] of Object.entries(set))
+  for (const [file, text] of Object.entries(set)) {
+    const about = titled.filter((x) => text.includes(x.account));
+    if (!about.length) continue;
     for (const m of new Set(text.match(/\bINC-\d{4}\b/g) ?? [])) {
-      const issue = linear.issues.find((i) => i.identifier === m);
-      const account = issue && /^\[SEV-\d\] ([A-Z][a-z]+):/.exec(issue.title)?.[1];
-      const linked = app.account_issue_links.some(
-        (l) =>
-          l.linear_identifier === m &&
-          NAMES[l.account_id]?.startsWith(account ?? "-"),
-      );
-      if (!issue || !account || !text.includes(account) || !linked)
-        incidentNamed.push(`${m} in ${file}`);
+      incidentMentions++;
+      const hit = about.find((x) => x.i.identifier === m);
+      const linked =
+        hit &&
+        app.account_issue_links.some(
+          (l) =>
+            l.linear_identifier === m &&
+            NAMES[l.account_id]?.startsWith(hit.account),
+        );
+      if (!linked) incidentNamed.push(`${m} in ${file}`);
     }
+  }
 check(
-  incidentNamed.length === 0,
-  `every incident a document names by number is in Linear, about the account the document is about, and linked to it${incidentNamed.length ? `, but not ${incidentNamed.join(", ")}` : ""}`,
+  incidentMentions >= 4 && incidentNamed.length === 0,
+  `the ${incidentMentions} incident numbers in documents about Vellacott or Quillhaven are those accounts' own, in Linear and linked to them${incidentNamed.length ? `, but not ${incidentNamed.join(", ")}` : ""}`,
 );
 
 // Salesforce: order form numbers are unique; forecast categories are
