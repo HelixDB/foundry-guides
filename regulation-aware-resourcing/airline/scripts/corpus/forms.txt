@@ -3,13 +3,11 @@
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Aileen Drummond, staff no. 52117 |
-| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
-| **Date** | 2026-10-26 |
-| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
-| **Aircraft** | G-FWEB |
+- **Commander:** Aileen Drummond, staff no. 52117
+- **Checked by:** Sheena Laidlaw, staff no. 52009, LTC
+- **Date:** 2026-10-26
+- **Sectors:** YF203 EGPH-EGLC, YF204 EGLC-EGPH
+- **Aircraft:** G-FWEB
 
 ## Grades
 
@@ -30,7 +28,7 @@ Line check: SATISFACTORY. Valid to 31 October 2027.
 
 ## Remarks
 
-Aileen flew YF203 onto 09 with about 9 kt behind her. Stable at the 500 ft gate and inside the tolerances all the way down, but she let the speed sit at the top of them with the tailwind, floated, and touched down at the far end of the touchdown zone. I've told her I don't want her back into City until she has flown a supervised sector with me. Otherwise a good day's flying, good with the FO and open about it in the debrief. She's filed the ASR herself.
+Aileen Drummond flew YF203 onto 09 with about 9 kt behind her. Stable at the 500 ft gate and inside the tolerances all the way down, but she let the speed sit at the top of them with the tailwind, floated, and touched down at the far end of the touchdown zone. I've told her I don't want her back into London City until she has flown a supervised sector with me. Anywhere else on the network is fine. Otherwise a good day's flying, good with the FO and open about it in the debrief. She's filed the ASR herself.
 
 Signed S. Laidlaw
 
@@ -39,13 +37,11 @@ Signed S. Laidlaw
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Priya Nair, staff no. 30231 |
-| **Checked by** | Alasdair Moir, staff no. 30021, LTC |
-| **Date** | 2026-10-20 |
-| **Sectors** | YF411 EGPD-EGLC, YF412 EGLC-EGPD |
-| **Aircraft** | G-FWEA |
+- **Commander:** Priya Nair, staff no. 30231
+- **Checked by:** Alasdair Moir, staff no. 30021, LTC
+- **Date:** 2026-10-20
+- **Sectors:** YF411 EGPD-EGLC, YF412 EGLC-EGPD
+- **Aircraft:** G-FWEA
 
 ## Grades
 
@@ -75,13 +71,11 @@ Signed A. Moir
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Stuart Geddes, staff no. 30147 |
-| **Checked by** | Alasdair Moir, staff no. 30021, LTC |
-| **Date** | 2026-10-06 |
-| **Sectors** | YF413 EGPD-EGLC, YF414 EGLC-EGPD |
-| **Aircraft** | G-FWEA |
+- **Commander:** Stuart Geddes, staff no. 30147
+- **Checked by:** Alasdair Moir, staff no. 30021, LTC
+- **Date:** 2026-10-06
+- **Sectors:** YF413 EGPD-EGLC, YF414 EGLC-EGPD
+- **Aircraft:** G-FWEA
 
 ## Grades
 
@@ -111,13 +105,11 @@ Signed A. Moir
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Morag Kinnear, staff no. 52084 |
-| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
-| **Date** | 2026-09-30 |
-| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
-| **Aircraft** | G-FWEB |
+- **Commander:** Morag Kinnear, staff no. 52084
+- **Checked by:** Sheena Laidlaw, staff no. 52009, LTC
+- **Date:** 2026-09-30
+- **Sectors:** YF203 EGPH-EGLC, YF204 EGLC-EGPH
+- **Aircraft:** G-FWEB
 
 ## Grades
 
@@ -147,13 +139,11 @@ Signed S. Laidlaw
 
 Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Callum Reith, staff no. 52163 |
-| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
-| **Date** | 2026-09-15 |
-| **Sectors** | YF205 EGPH-EGLC, YF206 EGLC-EGPH |
-| **Aircraft** | G-FWEB |
+- **Commander:** Callum Reith, staff no. 52163
+- **Checked by:** Sheena Laidlaw, staff no. 52009, LTC
+- **Date:** 2026-09-15
+- **Sectors:** YF205 EGPH-EGLC, YF206 EGLC-EGPH
+- **Aircraft:** G-FWEB
 
 ## Grades
 
@@ -183,13 +173,11 @@ Signed S. Laidlaw
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Conor McAteer, staff no. 61042 |
-| **Checked by** | Declan Rooney, staff no. 61005, LTC |
-| **Date** | 2026-10-01 |
-| **Sectors** | YF601 EGAC-EGLC, YF602 EGLC-EGAC |
-| **Aircraft** | G-FWED |
+- **Commander:** Conor McAteer, staff no. 61042
+- **Checked by:** Declan Rooney, staff no. 61005, LTC
+- **Date:** 2026-10-01
+- **Sectors:** YF601 EGAC-EGLC, YF602 EGLC-EGAC
+- **Aircraft:** G-FWED
 
 ## Grades
 
@@ -219,13 +207,11 @@ Signed D. Rooney
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Thomas Ashworth, staff no. 70356 |
-| **Checked by** | Helen Fairbairn, staff no. 70012, LTC |
-| **Date** | 2026-09-28 |
-| **Sectors** | YF703 EGCC-EGJJ, YF704 EGJJ-EGCC |
-| **Aircraft** | G-FWEE |
+- **Commander:** Thomas Ashworth, staff no. 70356
+- **Checked by:** Helen Fairbairn, staff no. 70012, LTC
+- **Date:** 2026-09-28
+- **Sectors:** YF703 EGCC-EGJJ, YF704 EGJJ-EGCC
+- **Aircraft:** G-FWEE
 
 ## Grades
 
@@ -255,13 +241,11 @@ Signed H. Fairbairn
 
 Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Ross Imlach, staff no. 30295 |
-| **Checked by** | Alasdair Moir, staff no. 30021, LTC |
-| **Date** | 2026-08-31 |
-| **Sectors** | YF413 EGPD-EGLC, YF414 EGLC-EGPD |
-| **Aircraft** | G-FWEA |
+- **Commander:** Ross Imlach, staff no. 30295
+- **Checked by:** Alasdair Moir, staff no. 30021, LTC
+- **Date:** 2026-08-31
+- **Sectors:** YF413 EGPD-EGLC, YF414 EGLC-EGPD
+- **Aircraft:** G-FWEA
 
 ## Grades
 
@@ -293,12 +277,10 @@ Signed A. Moir
 
 Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Pilot** | Ross Imlach, staff no. 30295, captain |
-| **Trainer** | Helen Fairbairn, staff no. 70012, TRI |
-| **Date** | 2026-09-21 |
-| **Detail** | LCY-REF, E190 FSTD at the contract centre, Manchester |
+- **Pilot:** Ross Imlach, staff no. 30295, captain
+- **Trainer:** Helen Fairbairn, staff no. 70012, TRI
+- **Date:** 2026-09-21
+- **Detail:** LCY-REF, E190 FSTD at the contract centre, Manchester
 
 ## Result
 
@@ -315,13 +297,11 @@ Signed H. Fairbairn
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Ewan Tait, staff no. 52240 |
-| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
-| **Date** | 2026-09-29 |
-| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
-| **Aircraft** | G-FWEB |
+- **Commander:** Ewan Tait, staff no. 52240
+- **Checked by:** Sheena Laidlaw, staff no. 52009, LTC
+- **Date:** 2026-09-29
+- **Sectors:** YF203 EGPH-EGLC, YF204 EGLC-EGPH
+- **Aircraft:** G-FWEB
 
 ## Grades
 
@@ -353,13 +333,11 @@ Signed S. Laidlaw
 
 Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Una Devlin, staff no. 61188 |
-| **Checked by** | Declan Rooney, staff no. 61005, LTC |
-| **Date** | 2026-08-11 |
-| **Sectors** | YF611 EGAC-EGNS, YF612 EGNS-EGAC |
-| **Aircraft** | G-FWAG |
+- **Commander:** Una Devlin, staff no. 61188
+- **Checked by:** Declan Rooney, staff no. 61005, LTC
+- **Date:** 2026-08-11
+- **Sectors:** YF611 EGAC-EGNS, YF612 EGNS-EGAC
+- **Aircraft:** G-FWAG
 
 ## Grades
 
@@ -389,13 +367,11 @@ Signed D. Rooney
 
 Form FOPS-31, revision 6. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Rory Thain, staff no. 30612 |
-| **Checked by** | Ruth Ogilvie, staff no. 30004, LTC |
-| **Date** | 2026-08-19 |
-| **Sectors** | YF301 EGPD-EGPA, YF302 EGPA-EGPD |
-| **Aircraft** | G-FWAA |
+- **Commander:** Rory Thain, staff no. 30612
+- **Checked by:** Ruth Ogilvie, staff no. 30004, LTC
+- **Date:** 2026-08-19
+- **Sectors:** YF301 EGPD-EGPA, YF302 EGPA-EGPD
+- **Aircraft:** G-FWAA
 
 ## Grades
 
@@ -425,13 +401,11 @@ Signed R. Ogilvie
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Co-pilot** | Ben Quinn, staff no. 70477 |
-| **Checked by** | Helen Fairbairn, staff no. 70012, LTC |
-| **Date** | 2026-09-17 |
-| **Sectors** | YF711 EGCC-EGAC, YF712 EGAC-EGCC |
-| **Aircraft** | G-FWEJ |
+- **Co-pilot:** Ben Quinn, staff no. 70477
+- **Checked by:** Helen Fairbairn, staff no. 70012, LTC
+- **Date:** 2026-09-17
+- **Sectors:** YF711 EGCC-EGAC, YF712 EGAC-EGCC
+- **Aircraft:** G-FWEJ
 
 ## Grades
 
@@ -461,13 +435,11 @@ Signed H. Fairbairn
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Co-pilot** | Sinead Magee, staff no. 61344 |
-| **Checked by** | Declan Rooney, staff no. 61005, LTC |
-| **Date** | 2026-10-08 |
-| **Sectors** | YF631 EGAC-EGHI, YF632 EGHI-EGAC |
-| **Aircraft** | G-FWEH |
+- **Co-pilot:** Sinead Magee, staff no. 61344
+- **Checked by:** Declan Rooney, staff no. 61005, LTC
+- **Date:** 2026-10-08
+- **Sectors:** YF631 EGAC-EGHI, YF632 EGHI-EGAC
+- **Aircraft:** G-FWEH
 
 ## Grades
 
@@ -497,12 +469,10 @@ Signed D. Rooney
 
 Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Pilot** | Hamish Leask, staff no. 30655, first officer |
-| **Trainer** | Alasdair Moir, staff no. 30021, TRI |
-| **Date** | 2026-08-04 |
-| **Detail** | Operator's command course, assessment. FSTD and two line sectors |
+- **Pilot:** Hamish Leask, staff no. 30655, first officer
+- **Trainer:** Alasdair Moir, staff no. 30021, TRI
+- **Date:** 2026-08-04
+- **Detail:** Operator's command course, assessment. FSTD and two line sectors
 
 ## Result
 
@@ -519,12 +489,10 @@ Signed A. Moir
 
 Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Pilot** | Zoe Milne, staff no. 52355, first officer |
-| **Trainer** | Sheena Laidlaw, staff no. 52009, TRI |
-| **Date** | 2026-09-24 |
-| **Detail** | OPC, E190 FSTD at the contract centre, Manchester |
+- **Pilot:** Zoe Milne, staff no. 52355, first officer
+- **Trainer:** Sheena Laidlaw, staff no. 52009, TRI
+- **Date:** 2026-09-24
+- **Detail:** OPC, E190 FSTD at the contract centre, Manchester
 
 ## Result
 
@@ -541,12 +509,10 @@ Signed S. Laidlaw
 
 Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Pilot** | Marek Kowalski, staff no. 52461, first officer |
-| **Trainer** | Ruth Ogilvie, staff no. 30004, TRI |
-| **Date** | 2026-10-02 |
-| **Detail** | OPC, ATR 72 FSTD at the contract centre, Manchester |
+- **Pilot:** Marek Kowalski, staff no. 52461, first officer
+- **Trainer:** Ruth Ogilvie, staff no. 30004, TRI
+- **Date:** 2026-10-02
+- **Detail:** OPC, ATR 72 FSTD at the contract centre, Manchester
 
 ## Result
 

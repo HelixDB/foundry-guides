@@ -2,13 +2,11 @@
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Thomas Ashworth, staff no. 70356 |
-| **Checked by** | Helen Fairbairn, staff no. 70012, LTC |
-| **Date** | 2026-09-28 |
-| **Sectors** | YF703 EGCC-EGJJ, YF704 EGJJ-EGCC |
-| **Aircraft** | G-FWEE |
+- **Commander:** Thomas Ashworth, staff no. 70356
+- **Checked by:** Helen Fairbairn, staff no. 70012, LTC
+- **Date:** 2026-09-28
+- **Sectors:** YF703 EGCC-EGJJ, YF704 EGJJ-EGCC
+- **Aircraft:** G-FWEE
 
 ## Grades
 

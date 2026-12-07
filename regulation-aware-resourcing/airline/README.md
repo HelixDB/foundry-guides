@@ -12,7 +12,7 @@ Fulmar Airways is a made-up regional airline flying E190s around Scotland and th
 
 But on a Friday afternoon, in an email thread about booking simulator slots, the chair of the training review board wrote:
 
-> Put Stuart Geddes in one of them for a London City refresher. He's off City until that's done.
+> Put Stuart Geddes in one of them for a London City refresher. He's off London City until that's done.
 
 She added that the matrix "will go on showing him as it does now".
 
@@ -90,7 +90,7 @@ Then top up with documents. Anything no connector reaches, such as exported emai
 
 Tell it who you are, what you decide and what you connected, in your own words. We said:
 
-> Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. Our crew ERP tables, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace.
+> Set up Foundry for Fulmar Airways. I'm a duty crew controller at Fulmar Airways, a regional airline flying E190s around Scotland and the UK. When a pilot goes sick, I have to find a replacement who is qualified, current and legal for the flights, London City's steep approach included, and get them to the aircraft with the least disruption. I choose the cover by the order in our Part A 7.13, which counts swaps: moving a rostered pilot across and giving their own flights to a standby. Someone on a day off only comes in once those options are gone. Our crew ERP tables, as of 07:10Z on 3 November 2026, training records, operations manuals, regulations, crew notices, line checks and training forms, flight ops email, ops Slack, meeting minutes and transcripts and our safety library are already uploaded to the Fulmar Airways workspace.
 
 It writes the goal, drafts the ontology, loads it and hands you the links, asking before anything that spends. Ours took 52 minutes and $4.10 to draft, about 40 of them in a queue behind other workspaces' drafts, then 9 minutes and $0.39 to load.
 

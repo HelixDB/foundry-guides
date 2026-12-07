@@ -2,13 +2,11 @@
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Morag Kinnear, staff no. 52084 |
-| **Checked by** | Sheena Laidlaw, staff no. 52009, LTC |
-| **Date** | 2026-09-30 |
-| **Sectors** | YF203 EGPH-EGLC, YF204 EGLC-EGPH |
-| **Aircraft** | G-FWEB |
+- **Commander:** Morag Kinnear, staff no. 52084
+- **Checked by:** Sheena Laidlaw, staff no. 52009, LTC
+- **Date:** 2026-09-30
+- **Sectors:** YF203 EGPH-EGLC, YF204 EGLC-EGPH
+- **Aircraft:** G-FWEB
 
 ## Grades
 

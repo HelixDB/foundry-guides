@@ -2,12 +2,10 @@
 
 Form FOPS-33, revision 4. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Pilot** | Marek Kowalski, staff no. 52461, first officer |
-| **Trainer** | Ruth Ogilvie, staff no. 30004, TRI |
-| **Date** | 2026-10-02 |
-| **Detail** | OPC, ATR 72 FSTD at the contract centre, Manchester |
+- **Pilot:** Marek Kowalski, staff no. 52461, first officer
+- **Trainer:** Ruth Ogilvie, staff no. 30004, TRI
+- **Date:** 2026-10-02
+- **Detail:** OPC, ATR 72 FSTD at the contract centre, Manchester
 
 ## Result
 

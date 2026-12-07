@@ -178,14 +178,14 @@ const LINES = [
   [
     "Geddes",
     emails["RE December FSTD slots at Manchester.md"],
-    "He's off City until that's done.",
+    "He's off London City until that's done.",
     "Stuart Geddes",
   ],
   [
     "Drummond",
     forms["LC-2026-0612 Drummond.md"],
-    "I've told her I don't want her back into City until she has flown a supervised sector with me.",
-    "Aileen",
+    "I've told her I don't want her back into London City until she has flown a supervised sector with me.",
+    "Aileen Drummond",
   ],
   [
     "G-FWEC",
@@ -697,7 +697,9 @@ for (const [name, text] of Object.entries({ ...slack }))
   for (const m of text.matchAll(/^\*\*([^*]+)\*\* \d\d:\d\d:/gm))
     if (!PEOPLE.has(m[1])) unknownSpeaker.push(`${name}: ${m[1]}`);
 for (const [name, text] of Object.entries(forms))
-  for (const m of text.matchAll(/\*\* \| ([A-Z][^,|]+), staff no\. (\d+)/g))
+  for (const m of text.matchAll(
+    /^- \*\*[^*]+:\*\* ([A-Z][^,\n]+), staff no\. (\d+)/gm,
+  ))
     if (nameOf(m[2]) !== m[1]) unknownSpeaker.push(`${name}: ${m[1]} ${m[2]}`);
 check(
   unknownSpeaker.length === 0,
@@ -782,7 +784,7 @@ const formFacts = Object.entries(forms).map(([name, text]) => ({
   name,
   text,
   staff: /staff no\. (\d+)/.exec(text)[1],
-  date: /\| \*\*Date\*\* \| (\d{4}-\d\d-\d\d) \|/.exec(text)[1],
+  date: /^- \*\*Date:\*\* (\d{4}-\d\d-\d\d)$/m.exec(text)[1],
   lineCheck: /Line check: SATISFACTORY\. Valid to (\d+ \w+ \d{4})\./.exec(
     text,
   )?.[1],
@@ -856,7 +858,7 @@ const drummondForm = forms["LC-2026-0612 Drummond.md"];
 check(
   /Stable at the 500 ft gate/.test(drummondForm) &&
     /SATISFACTORY/.test(drummondForm),
-  "LC-2026-0612: Drummond was stable at the gate, passed, and is still kept off City in the remarks",
+  "LC-2026-0612: Drummond was stable at the gate, passed, and is still kept off London City in the remarks",
 );
 // EGLC's runway 09/27 lies on about 093/273 degrees.
 const RUNWAY = { "09": 93, 27: 273 };
@@ -887,7 +889,7 @@ check(
 );
 const geddesEmail = emails["RE December FSTD slots at Manchester.md"]
   .split(/\n(?=#)/)
-  .find((x) => x.includes("He's off City until that's done."));
+  .find((x) => x.includes("He's off London City until that's done."));
 check(
   /go-around, which he left until well below the gate/.test(geddesEmail) &&
     /below 500 ft/.test(yf431.ops_remark),

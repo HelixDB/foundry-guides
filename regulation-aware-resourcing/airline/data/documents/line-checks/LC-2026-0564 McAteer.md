@@ -2,13 +2,11 @@
 
 Form FOPS-31, revision 7. Send the completed form to Training Records. Keep a copy.
 
-| | |
-| --- | --- |
-| **Commander** | Conor McAteer, staff no. 61042 |
-| **Checked by** | Declan Rooney, staff no. 61005, LTC |
-| **Date** | 2026-10-01 |
-| **Sectors** | YF601 EGAC-EGLC, YF602 EGLC-EGAC |
-| **Aircraft** | G-FWED |
+- **Commander:** Conor McAteer, staff no. 61042
+- **Checked by:** Declan Rooney, staff no. 61005, LTC
+- **Date:** 2026-10-01
+- **Sectors:** YF601 EGAC-EGLC, YF602 EGLC-EGAC
+- **Aircraft:** G-FWED
 
 ## Grades
 
