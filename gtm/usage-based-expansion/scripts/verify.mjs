@@ -6,7 +6,7 @@
 // from HTML). What a document says comes only from the exact line a person wrote,
 // and each of those lines is checked for whether Foundry can reach it.
 //
-//   node gtm/usage-based-expansion/scripts/verify.mjs
+//   node scripts/verify.mjs
 
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";

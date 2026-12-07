@@ -1,29 +1,42 @@
-# The playbook's rules, for a draft that missed them. The goal asks the agent to
-# write these, so check your draft first and add only what it missed, one item at a
-# time, in the Edit tab. A rule's names are the draft's own: rename the types, links
-# and properties below to match yours.
+# The playbook's rules that a table or an order form can decide. On 7 December 2026
+# the agent's draft wrote no rules: it wrote the playbook's, they were refused over
+# wording, and it ran out of budget. Add these one item at a time in the version's Edit
+# tab (Add rule, Stage item, then Preview edits and Create version); then make the new
+# version current and load it. We haven't tested them on that draft.
+#
+# They use that draft's names. The report's columns are on UsageSummary, reached by
+# summary_of (weeks_near_allowance is weeks_over_85pct_of_last_6); the PostHog team and
+# admin counts are on Account (teams_active_recently, admins_active_recently); issues
+# reach an account by issue_affects(issue, account); subscriptions reach it through its
+# Stripe customer, billed_as(account, customer) and subscription_of(subscription,
+# customer); the fee cap is on Contract, reached by contract_of(contract, account). The
+# agent chooses its own names and they vary between runs, so rename the types, links
+# and properties to match yours.
+#
+# What people have said (a tender, a freeze, a one-off) is read from the text when a
+# question is asked. No rule here decides the call list.
 
 [rules.product_qualified]
 description = "Playbook 2: at least 4 of the last 6 weeks at 85% of the allowance, at least 3 teams active in 28 days, at least 1 owner or admin active in 14 days."
-datalog = 'product_qualified(a) :- Account(a), a.weeks_over_85pct_of_last_6 >= 4, a.active_teams_28d >= 3, a.admins_active_14d >= 1.'
+datalog = 'product_qualified(a) :- summary_of(u, a), u.weeks_near_allowance >= 4, a.teams_active_recently >= 3, a.admins_active_recently >= 1.'
 
 [rules.open_sev1]
 description = "Playbook 3.1: a Linear issue with Urgent priority, linked to the account, neither completed nor canceled."
-datalog = 'open_sev1(a) :- linked_issue(a, i), i.priority = 1, i.completed_at = null, i.canceled_at = null.'
+datalog = 'open_sev1(a) :- issue_affects(i, a), i.priority = 1, i.completed_at = null, i.canceled_at = null.'
 
 [rules.collections_hold]
 description = "Playbook 3.2: the account's Stripe subscription is past_due or unpaid."
 datalog = '''
-collections_hold(a) :- subscription_of(s, a), s.status = "past_due".
-collections_hold(a) :- subscription_of(s, a), s.status = "unpaid".
+collections_hold(a) :- billed_as(a, c), subscription_of(s, c), s.status = "past_due".
+collections_hold(a) :- billed_as(a, c), subscription_of(s, c), s.status = "unpaid".
 '''
 
 [rules.fee_capped]
 description = "Playbook 3.3: the order form sets an annual fee cap, so more volume brings no more revenue."
-datalog = 'fee_capped(a) :- Account(a), a.annual_fee_cap_usd != null.'
+datalog = 'fee_capped(a) :- contract_of(k, a), k.annual_fee_cap_usd != null.'
 
 [rules.disqualified]
-description = "Playbook 3: the disqualifiers a table or an order form can decide. What people have said (3.4, 3.6) is read from the text when a question is asked. The renewal window (3.5) is tested by date in the question, since no rule may use today."
+description = "Playbook 3: the disqualifiers a table or an order form can decide. What people have said (3.4, 3.6) is read from the text when a question is asked. The renewal window (3.5) is left to the question, which knows the date it is asked for."
 datalog = '''
 disqualified(a) :- open_sev1(a).
 disqualified(a) :- collections_hold(a).

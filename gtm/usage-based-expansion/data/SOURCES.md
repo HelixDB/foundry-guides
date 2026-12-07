@@ -26,7 +26,7 @@ The exports use the connectors' names, so a real connection can replace a file w
 - **Linear:** `issues`, snake_case, with `priority` on Linear's scale, where 1 is Urgent. Linear's URLs are on `linear.example`. The connector doesn't read Linear's customer records, so the join from an account to an issue is `account_issue_links` in the app database, standing in for the row an internal support tool would write.
 - **Slack:** each channel's day is one document, `# #channel, YYYY-MM-DD`, the channel's id, then each message as `**Name** HH:MM: text` and each thread reply under it, as the connector writes it.
 
-Foundry has no connector for a call recorder, a helpdesk or a CRM's notes, so those are uploaded as documents, one file each. Their layouts are this guide's, modelled on what those tools export: a heading per chapter of a call, a heading per comment of a ticket, and a heading per activity of a report. Salesforce's tables are report exports, with custom fields such as `Kelpwire_Account_ID__c` and `Health__c` invented for Kelpwire.
+Foundry has no connector for Gong, Zendesk or Salesforce, so their exports are uploaded: calls, tickets and Salesforce's activity history as documents, one file each, and Salesforce's reports as table files. Their layouts are this guide's, modelled on what those tools export: a heading per chapter of a call, a heading per comment of a ticket, and a heading per activity of a report. Salesforce's tables are report exports, with custom fields such as `Kelpwire_Account_ID__c` and `Health__c` invented for Kelpwire.
 
 ## How the documents are written
 
@@ -62,4 +62,4 @@ On purpose, the documents name a few people the tables don't hold: Kelpwire's en
 
 ## Rebuilding
 
-`node gtm/usage-based-expansion/scripts/build.mjs` rewrites `data/` from seed 20261102 and `scripts/corpus/`, the same on every machine but for the PDFs' creation dates. It needs a headless Chrome for the PDFs: Playwright's Chromium, or any Chrome named by `CHROME_BIN`. `scripts/verify.mjs` works every answer out from `data/` again, without using `build.mjs`, reading the PDFs by their text layer.
+`node scripts/build.mjs`, run from this guide's folder, rewrites `data/` from seed 20261102 and `scripts/corpus/`, the same on every machine but for the PDFs' creation dates. It needs a headless Chrome for the PDFs: Playwright's Chromium, or any Chrome named by `CHROME_BIN`. `scripts/verify.mjs` works every answer out from `data/` again, without using `build.mjs`, reading the PDFs by their text layer.

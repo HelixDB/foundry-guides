@@ -4,7 +4,7 @@
 // its order forms as PDFs. Everything else in data/documents is written by hand
 // in scripts/corpus/ and copied as it is. Everything is made up.
 //
-//   node gtm/usage-based-expansion/scripts/build.mjs
+//   node scripts/build.mjs
 //
 // Seeded, so a run writes the same files, but for the PDFs' creation dates.
 
