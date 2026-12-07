@@ -11,7 +11,7 @@ Alasdair
 
 ## On Fri 30 Oct 2026 at 16:42, Ruth Ogilvie wrote:
 
-Alasdair, the 9th suits if Karen can hold it. Put Stuart Geddes in one of them for a London City refresher. He's off City until that's done. I spoke to him after Wednesday's go-around and he knows. Nothing has gone to Karen on paper yet, so the matrix will go on showing him as it does now; I'll write it up when I'm back from Prestwick.
+Alasdair, the 9th suits if Karen can hold it. Put Stuart Geddes in one of them for a London City refresher. He's off City until that's done. I spoke to him after Wednesday's go-around, which he left until well below the gate and then flew untidily, and he knows. Nothing has gone to Karen on paper yet, so the matrix will go on showing him as it does now; I'll write it up when I'm back from Prestwick.
 
 Otherwise no strong views. Sheena wanted a slot for the LTC standardisation dry run, which seems sensible, and I'd rather not pay for a fourth if we can avoid it.
 

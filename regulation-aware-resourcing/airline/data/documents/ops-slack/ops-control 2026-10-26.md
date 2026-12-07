@@ -4,7 +4,7 @@
 
 **Gregor Sim** 06:02: Sheena's on the jump seat on 201 to 204 for Aileen's line check, so she's out of the LTC pool until 15:00
 **Beth Anderson** 06:05: rgr
-**Gregor Sim** 06:20: wind at City 150/14 this afternoon and light rain. tailwind on 09 if they keep it
+**Gregor Sim** 06:20: wind at City 270/09 this afternoon and light rain. tailwind on 09 if they keep it
 
 ## 16:10
 
