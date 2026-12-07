@@ -8,6 +8,7 @@ Each guide is a folder of realistic data for one kind of team, and one question 
 | --- | --- | --- | --- |
 | [Investigation agents](investigation-agents/README.md) | [Security triage](investigation-agents/security-triage/README.md) | An alert has fired. What did earlier runs find, what should this run do first, and what should it skip? | PostgreSQL alerts, assets and agent runs, CISA's exploited vulnerabilities, MITRE ATT&CK, postmortems, playbooks, Slack, email |
 | [Regulation-aware resourcing](regulation-aware-resourcing/README.md) | [Airline crew cover](regulation-aware-resourcing/airline/README.md) | A captain calls in sick on a London City rotation. Who is legal to fly it, and who can get there with the least disruption? | Crew ERP tables (or MySQL), training records, operations manual, UK Regulation 965/2012, AAIB reports, crew notices, line check forms, email, Slack, minutes |
+| [Go-to-market motions](gtm/README.md) | [Usage-based expansion](gtm/usage-based-expansion/README.md) | The usage report is out. Who do we call this week to expand, who do we ask for, and what do we pitch? | App tables (or PostgreSQL), Salesforce, Stripe, PostHog and Linear exports, order forms, playbooks, Gong calls, Zendesk tickets, Slack, CRM notes, email |
 
 More guides are coming.
 
