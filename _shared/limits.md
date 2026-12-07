@@ -22,7 +22,7 @@ A table file is a table of its own, which a version's mappings name. It never jo
 | What | Limit |
 | --- | --- |
 | A goal | 2,000 characters |
-| Tables read | 50: synced tables and table files together |
+| Tables read | 200: synced tables and table files together |
 | Documents the agent sees per set | The 5 newest text documents. Loads read every document of a set |
 | Generations | 10 an hour for a workspace |
 | One generation | $5 of AI, 150 model calls and 20 minutes an attempt, up to 3 attempts |
