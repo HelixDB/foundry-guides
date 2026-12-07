@@ -1,367 +1,45 @@
 {
-  "note": "Someone who had not read the data asked the hero question, followed up on what the answers said, then asked the two live questions after the 3 November email was read, in one thread. Answers are verbatim; [cN] markers are citations, listed by kind with ids removed.",
+  "note": "An agent playing a head of revenue who had not seen the data asked the hero question, then followed up on what the answers said. Its first answer was right: Thornmere Foods, then Quillhaven Health Data.",
   "questions": [
     {
       "label": "thread-1.1",
       "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
       "status": "answered",
-      "seconds": 107,
-      "usd": 0.58,
-      "answer": "I read this as: which accounts to call, in the playbook's order. Accounts where a buyer has stated intent come first. After them come accounts that pass the product-qualified test and nothing blocks. The list: Thornmere Foods first, then Tallowbrook Payments and Marrowgate Freight (with a caveat), then Ostlers Cold Chain, then Quillhaven Health Data. Four accounts pass the rules as product-qualified with no blocker: Marrowgate, Ostlers, Tallowbrook and Quillhaven [c1]. The rules can't test three blockers because those fields are empty in the load: spend freeze, one-off volume and, for 53 of 54 order forms, the fee cap [c1]. I read the Playbooks, Zendesk tickets and Slack sets in full. Gong calls, Salesforce notes and emails were only partly read, so the absence of a blocker there is unconfirmed. I did not read the rate card's prices.\n\n- 1. Thornmere Foods (AE Elif Demir). Priya Raman, VP Data, wrote in a ticket on 27 Oct that they are moving the other eight plants onto Kelpwire in Q1, with the first cutover on 11 January, and that the board signed off the budget in September [c2]. The playbook puts stated intent with approved money at the top of the list whatever the usage rank [c3]. Their usage is low, at 56% of allowance last week, with no overage [c4]. They are not in the renewals window (renewal 2027-08-31), and the one SEV-1 was canceled [c5][c6]. A SEV-2 is still open, so tell the CSM and open by acknowledging it [c6]. Slack on 12 Oct says nobody has been in touch and there is no CSM [c7]. Ask for Priya, who said it herself [c8]. Pitch: the order form is 10,000 GB a month [c5]. I could not read its clauses, so I can't say which pitch applies. Size it as the last six weeks' run rate plus the eight plants, rounded up to the next 5,000 GB [c9].\n- 2. Tallowbrook Payments (AE Elif Demir). It ran near its allowance for 6 weeks, averaging 127%, with 9,403 GB of overage in the recent weeks [c10]. The commit is 25,000 GB a month at an overage rate of 1.10 against a unit rate of 0.78 [c18]. An open 'Commit uplift to 50K' opportunity is in Negotiation at $234,000 [c12]. On the 5 Oct call Renata Carvalho asked for a written proposal, and Elif was to send one for 50,000 GB a month [c13]. Ask for Renata Carvalho, Director of Data Engineering, the opportunity's primary contact [c12]. Pitch: the 50,000 GB commit, with the saving against overage shown.\n- 3. Marrowgate Freight (AE Joanna Feld). It is the top-ranked account: 141% of allowance last week and 6 near-allowance weeks [c14]. It had 21,691 GB of overage in the recent weeks. The commit is 50,000 GB, with overage at 0.95 against a unit rate of 0.68 [c11]. The open opportunity is 'Commit uplift to 75K', $204,000, at Proposal [c12]. Do not call Priya Raman, the contact on that opportunity. Slack says she left on 2 Oct [c7]. Nobody has said who picks the account up; Slack guesses 'prob tomasz', which is unconfirmed [c7]. Next in the playbook's order is the budget owner most recently named. The graph holds none (only documents state that link), and I found none in the sets I read. After that comes the most active admin [c15]. Joanna should find the new buyer first. Pitch: the 75K commit at the unit rate. Revops says it is in Commit for Q4 [c16].\n- 4. Ostlers Cold Chain (AE Elif Demir). It was near allowance for 5 weeks, averaging 112% [c10]. The commit is 10,000 GB at 1.30 overage against 0.92 [c19]. The open opportunity is 'Commit uplift to 25K', $165,600, still at Qualification, with the next step 'Proposal for 25K' [c12]. On the 6 Oct call Bram Visser was to send PO details, and a question on invoices came up, which I did not resolve [c17]. Ask for Bram Visser, the primary contact [c12]. Pitch: the 25K commit.\n- 5. Quillhaven Health Data (AE Marcus Oyelaran). It qualifies, but it averages 89.5% of allowance with no overage, although growth is 48% a quarter [c10]. The order form is 10,000 GB a month [c20]. Its VP Data, Ngozi Adeyemi, is the contact on its closed-won deal [c12]. It has no open expansion opportunity and I found no document calling for one. Treat it as a lower-priority call, with the next plan up as the pitch.\n\nGaps: Elif Demir owns three of these accounts, so spread her workload. The graph holds no stated budget owners or champions (documents only state those links). Titles are missing for some contacts.\n\nAnother reading: who is over their commit right now, regardless of product-qualification. I can list that if you want it.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "entity",
-          "type": "Account",
-          "key": "ACC-10427"
-        },
-        {
-          "marker": "c2",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c3",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c4",
-          "kind": "entity",
-          "type": "Account",
-          "key": "ACC-11308"
-        },
-        {
-          "marker": "c5",
-          "kind": "entity",
-          "type": "Account",
-          "key": "ACC-11308"
-        },
-        {
-          "marker": "c6",
-          "kind": "entity",
-          "type": "Issue",
-          "key": "INC-1398"
-        },
-        {
-          "marker": "c7",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c8",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c9",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c10",
-          "kind": "entity",
-          "type": "Account",
-          "key": "ACC-10988"
-        },
-        {
-          "marker": "c11",
-          "kind": "entity",
-          "type": "OrderForm",
-          "key": "800XC2J1SMov8hCkU5"
-        },
-        {
-          "marker": "c12",
-          "kind": "entity",
-          "type": "Person",
-          "key": "renata.carvalho@tallowbrookpayments.example"
-        },
-        {
-          "marker": "c13",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c14",
-          "kind": "entity",
-          "type": "Account",
-          "key": "ACC-10427"
-        },
-        {
-          "marker": "c15",
-          "kind": "entity",
-          "type": "Person",
-          "key": "priya.raman@marrowgatefreight.example"
-        },
-        {
-          "marker": "c16",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c17",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c18",
-          "kind": "entity",
-          "type": "OrderForm",
-          "key": "800sPP6ACcNLRP0vR8"
-        },
-        {
-          "marker": "c19",
-          "kind": "entity",
-          "type": "OrderForm",
-          "key": "80012ZtqQEuJvVZw9q"
-        },
-        {
-          "marker": "c20",
-          "kind": "entity",
-          "type": "OrderForm",
-          "key": "800Q4mWeVC6JpDQsdQ"
-        }
-      ]
+      "seconds": 159,
+      "usd": 0.714,
+      "answer": "Reading: the Monday 2 November usage report, ranked by the usage expansion playbook. The playbook puts stated intent first, then accounts that are product-qualified (4 or more of the last 6 weeks at 85% or more, 3 or more active teams, 1 or more active admin). It then takes off any account with an open SEV-1, a collections hold, a fee cap, a one-off, a renewal within 90 days, or a \"not now\" [c1][c2]. Two accounts survive: Thornmere Foods and Quillhaven Health Data.\n\n- 1. Thornmere Foods (ACC-11308). AE Elif Demir. It is not on the report's top list (usage about 56% of allowance), but the playbook puts stated intent at the top whatever the rank [c1]. Ask for Priya Raman, VP Data, who wrote on 27 Oct 2026 that she joined on 14 Oct, that the other eight plants move onto Kelpwire in Q1 with first cutover on 11 Jan 2027, and that the board signed off the budget on 24 Sep [c4]. She is not the Salesforce primary contact, who is Dave Olsen, IT Manager [c5]. The graph shows nobody who has left this account [c6]. She also asked who her account manager is, because nobody has been in touch. Pitch: the order form (KW-OF-2025-0188) has an additional volume clause, so offer a larger commit at the unit rate of $0.95/GB, against an overage rate of $1.30/GB. The current commit is 10,000 GB a month and renewal is 2027-08-31, outside the 90-day window. The form shows no fee cap [c7]. Size: run rate plus the eight plants, rounded up to the next 5,000 GB. No volume for the plants is stated yet, so ask her. One caution: a Salesforce note dated 2 Nov gives the next step as \"Revisit at renewal\". It is not a buyer statement and does not outweigh hers [c8].\n- 2. Quillhaven Health Data (ACC-11203), rank 9 on the report. AE Marcus Oyelaran, CSM Sunil Menon. It is product-qualified: 5 of the last 6 weeks at 85% or more, 4 active teams, 4 active admins [c9]. Usage was 78.8% to 95% of allowance in the last 7 weeks, with no overage [c10]. It also has stated intent: on 20 Oct 2026 Ngozi Adeyemi, VP Data, wrote that the Berlin team goes live in January, that processing is needed in Frankfurt, and that \"Budget's mine and it's there\" [c11]. Ask for her. She is the Salesforce primary contact and the named budget owner, and the graph shows nobody who has left [c5][c12][c6]. Pitch: her request is the region add-on for Frankfurt, which the playbook lists at the add-on's list price. The order form (KW-OF-2026-0007) records $2,400 a month for the add-on, but a region add-on claim on the form is held back as unsure, so confirm it with Deal Desk. It also has an additional volume clause, so size a larger commit at $0.91/GB (overage $1.30/GB) from the run rate of about 2,000 GB a week plus Berlin's volume, rounded up to the next 5,000 GB. The current commit is 10,000 GB a month, the rate lock runs to 2027-12-31, renewal is 2028-12-31, and no fee cap is shown [c13].\n\nTaken off the list, and why:\n\n- Vellacott Retail Systems (rank 5): open SEV-1 INC-1482 [c14][c15]. The owner is the CSM.\n- Pellbrook Media (rank 6): Stripe subscription past_due, so collections owns it [c16].\n- Harrowmere Energy (rank 7): order form sets an annual fee cap of $620,000, so more volume brings in no more revenue [c17].\n- Sorrel Bay Foods (rank 8): renewal date 2026-12-31 is inside 90 days, so the renewals desk owns it [c17].\n- Ostlers Cold Chain (rank 2): the customer said the overage is a broker migration backfill that finishes on 6 Nov, after which usage falls to about 40%. That is a one-off, so it is out until two complete weeks after 6 Nov [c18].\n- Marrowgate Freight (rank 1): on 21 Oct the buyer said the vendor list goes to tender in Q1, nothing new gets signed until then, and \"Don't send me anything\" [c19].\n- Tallowbrook Payments (rank 3): finance froze all new vendor commits until the FY27 plan is signed, 1 Feb 2027 at the earliest. The proposal is on hold. Overage is still fine [c20].\n- Cadwick Insurance (rank 4): only 1 active team, below the 3 needed [c9]. Oakhanger Robotics, Jorvane Travel, Lowdham Broadcasting and Stanwick Rail have no active admin [c9]. Nethercote Medical (11 on the report) has 2 active teams. Greyfriars Logistics, Wetherden Energy, Underley Energy, Corvane Automation and Stanwick Logistics (12 to 20 on the report) also have 2 active teams [c9].\n\nLimits. The usage report is dated 26 Oct 2026, the latest week loaded. I did not rule these out from the graph alone: I read the Gong, Zendesk, customer-email, Salesforce-note and Slack sets by keyword search, and the Gong and Zendesk searches stopped before the end of the set. I did not search them for the names of accounts outside the report's qualifying list. Other accounts may therefore have stated intent I did not find. I did not check which accounts paid overage or how much. I also did not read the full text of the Tallowbrook and Quillhaven calls, only searched them by keyword. The warm-path check (who on our team has worked with Priya Raman) was not run. Alternative reading: if you want the report's raw top five regardless of holds, that is Marrowgate, Ostlers, Tallowbrook, Cadwick and Vellacott, and every one is blocked."
     },
     {
       "label": "thread-1.2",
-      "question": "Priya Raman comes up twice: she left Marrowgate on 2 Oct, and then she's writing to us as VP Data at Thornmere on 27 Oct. Is that the same person who moved? And for Marrowgate, our biggest account, who has actually taken over from her? Don't go on Slack's guess, check the Gong calls, Salesforce notes and emails.",
+      "question": "You used the report dated 26 Oct, but today is Monday 2 November 2026 and the new one is out. Is there really no week later than 26 Oct anywhere in what you have, including the usage tables and any report document? If there is, does it change the list?",
       "status": "answered",
-      "seconds": 45,
-      "usd": 0.22,
-      "answer": "Short answer: it is very probably the same Priya Raman, but no document says so outright, and the graph keeps her as two separate people. For Marrowgate, the 21 Oct Gong call has Tomasz Wieczorek as the account-side contact \"for now\", not as a permanent successor. Nobody has been named to take over her role.\n\nSame person? The graph holds two people: priya.raman@marrowgatefreight.example (Head of Data Platform, works at Marrowgate) and priya.raman@thornmerefoods.example (VP Data, works at Thornmere) [c1][c2]. Neither has a left-on date recorded. Her Marrowgate record's last CRM activity is 29 Sep, and the Thornmere record's title comes from her own email [c1][c2]. The evidence that they are one person:\n\n- Slack, 12 Oct: Hannah Brandt says Priya Raman has left Marrowgate Freight, last day the 2nd, and is VP Data at Thornmere Foods now. She heard it from Lena on the webhook call [c3].\n- Priya's own email of 27 Oct says she joined Thornmere as VP Data two weeks ago. That fits a start soon after 2 Oct [c4].\n- Same name, a matching timeline and a role move from data platform to data. Nothing I read contradicts it.\n\nBecause the evidence is Slack plus her own email, treat it as a confident match but not a confirmed one. Marrowgate's own staff haven't confirmed it in a call or note I read. I did not match the two records by anything other than name and timeline.\n\nWho has taken over at Marrowgate? The Gong call of 21 Oct is the only place anyone is named. Joanna Feld asked Tomasz whether he is the right person on the account side now. He answered \"For now. Probably for now.\" He said platform budget sits with him and data platform was rolled in with it. Lena Hofmann is Joanna's day-to-day person, and Tomasz is the one who gets the invoice [c5]. Tomasz is Head of Platform Engineering in the graph [c6]. So, going by the call:\n\n- Budget and invoices: Tomasz Wieczorek, on an interim footing. Slack's guess of \"prob tomasz\" holds up, but only in that hedged form [c3][c5].\n- Day to day: Lena Hofmann [c5].\n- Champion: not confirmed. Salesforce notes call Priya the champion who \"signs everything\", from the 18 Aug QBR [c7]. No document I read names a replacement champion or a new signer.\n\nThe Salesforce notes I read (the whole set) record Priya as the contact up to the Aug and Sep activities, with no note of her leaving or of a successor [c7]. The customer emails I read (the whole set, searched for Priya and Marrowgate) have nothing on her. For Marrowgate, the 21 Oct call is therefore the newest word.\n\nPractical effect: the open 75K uplift opportunity still lists Priya as primary contact [c1]. Joanna should re-point it to Tomasz and Lena, and confirm with Tomasz whether he is the permanent budget owner. Also, Lena said she needs to move jobs running on people's API keys, and Priya's key runs Marrowgate's nightly job [c3][c8].\n\nWhat I did not check: Gong was read only in part. The search stopped inside the 21 Oct call, after the sections I read, and some of Gong's later documents were not read. Slack, Salesforce notes and customer emails were read whole for the words I searched. I did not verify that Marrowgate is your biggest account here. I took that from your question.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "entity",
-          "type": "Person",
-          "key": "priya.raman@marrowgatefreight.example"
-        },
-        {
-          "marker": "c2",
-          "kind": "entity",
-          "type": "Person",
-          "key": "priya.raman@thornmerefoods.example"
-        },
-        {
-          "marker": "c3",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c4",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c5",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c6",
-          "kind": "entity",
-          "type": "Person",
-          "key": "tomasz.wieczorek@marrowgatefreight.example"
-        },
-        {
-          "marker": "c7",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c8",
-          "kind": "document quote"
-        }
-      ]
+      "seconds": 16,
+      "usd": 0.066,
+      "answer": "No. I found no week later than 26 Oct 2026 in the usage tables. All 157 usage report lines are for the week of 26 Oct [c1], and the newest week in the weekly usage table is also 26 Oct [c2]. The week of 26 Oct is the report that came out on Monday 2 Nov, because the report line is dated by the Monday of the week it covers. So the 26 Oct week is that report, not an old one. My earlier answer's \"report dated 26 Oct\" and the \"2 Nov\" report are the same report.\n\nThe documents agree. The #revops Slack post of 2 Nov says the Monday report is out, with the top five Marrowgate Freight, Ostlers Cold Chain, Tallowbrook Payments, Cadwick Insurance and Vellacott Retail Systems [c3]. That is the same top five I used. The other 2 Nov documents the search returned are exports of an account activity report. They are not a newer usage report. That search stopped partway through the documents, so it is not a complete read of every set.\n\nSo the list does not change. Thornmere Foods and Quillhaven Health Data stay as the two accounts to call, and the holds I gave stay as they were. Nothing from the week of 2 Nov or later is loaded, and today is 7 Dec. If a newer report exists, it has not been loaded into the graph."
     },
     {
       "label": "thread-1.3",
-      "question": "Before Elif rings Tallowbrook and Ostlers: did she actually send Tallowbrook the 50K proposal Renata asked for, and what happened with the invoice question at Ostlers? You said you only partly read the calls, Salesforce notes and emails, so go through them for both accounts. Is there anything there that would stop either deal: budget, procurement, unpaid or disputed invoices, a security review?",
+      "question": "You said the Gong and Zendesk searches stopped before the end, and you didn't look for stated intent outside the report's qualifying list. Thornmere only made it in on stated intent, so that gap matters. Finish reading those: as of Monday 2 November 2026, is there any other account where a buyer has said they want more volume, a region, or a bigger commit?",
       "status": "answered",
-      "seconds": 49,
-      "usd": 0.19,
-      "answer": "Short version: nothing I found says the Tallowbrook proposal went out, and for Ostlers the \"invoice question\" was an admin request, not a dispute. The bigger finding is that Ostlers' overage is a one-off backfill, which undercuts the expansion pitch. I read the Gong, Salesforce notes, customer emails, Slack and Zendesk sets whole for these two names. The Salesforce notes are an export dated 2 Nov, so anything after that is not in them.\n\nTallowbrook Payments. On the 5 Oct call Renata Carvalho asked Elif to put 50K in writing, showing what it saves against what they pay now. Elif said she would have it to her \"this week\" [c1]. Elif's own call note that day says \"Proposal to follow\" [c2]. I found no later record of it being sent. The opportunity (Commit uplift to 50K, Negotiation, $234,000) was last modified on 5 Oct and its next step still reads \"Send 50K proposal to Renata\" [c3]. The account's CRM next step says the same [c4]. No email in the customer emails set mentions Tallowbrook [c5]. So it is not confirmed as sent, and the records suggest it wasn't. Check with Elif, or send it before calling.\n\nWhat could stop Tallowbrook:\n\n- Budget: nothing found against it. Renata decides and said \"if the sums work it's an easy conversation\" [c1].\n- Procurement: Yusuf Aydin, the procurement manager, must be copied on all paperwork. It is paperwork only and Renata still decides [c6][c7]. Renata said there is nothing else on the process side [c7].\n- Invoices: the graph shows one open invoice, not yet due until 2026-12-01, with 2,877,905 remaining (as stored). All other invoices read are paid, and none is marked disputed [c8]. I read only the first 18 of 24 invoice rows. Renata said she doesn't love the overage line, but that is a price objection, not a dispute [c1].\n- Security: she asked for the SOC 2 bridge letter for her auditors, which Elif said is in the trust centre [c9]. The audit log ticket (Oct export missing) was solved [c10].\n- Vendor consolidation: in April Renata mentioned the board wants fewer vendors, and said she doesn't think it touches Kelpwire [c11].\n\nOstlers Cold Chain. On the 6 Oct call Bram Visser asked for invoices to go to the AP inbox, because the old finance contact (Marieke) left in the summer. He also said a PO is needed from January, and he would send PO details. Elif agreed [c12]. The Salesforce notes say the same: AP address change, PO from January [c13]. Nothing there is a dispute or unpaid bill. All six Ostlers invoices I saw were paid, with none disputed [c8]. Bram also said he would rather not pay the overage but accepted it is metered [c14]. Elif said she would look at what is possible, which is not a promise of a credit.\n\nWhat could stop Ostlers: the overage looks temporary. Kavita Rao said the spike is a one-off broker migration backfill that finishes on 6 Nov, after which usage drops to about 40% of allowance, and \"that's not the new normal\" [c14]. That cuts against pitching 25K. I would not lead with it without checking the latest usage. The 25K opportunity is still at Qualification with a next step of \"Proposal for 25K\" [c3]. Elif's task for it is open, with the draft sitting with Deal Desk [c15]. So that proposal has not gone out either. Budget, security and procurement: I found nothing in these sets, but they don't speak to Ostlers' budget either way. The PO from January is a process step, not a block. The Ostlers Kafka connector ticket was solved [c16].\n\nNot covered: the open incidents linked to each account (2 for Tallowbrook, 3 for Ostlers) were not read this time. Nothing here shows what happened after 2 Nov. Stated budget fields and review statuses are empty in the load, so absence of a blocker in these documents is not proof. The Playbooks set was not re-read.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c2",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c3",
-          "kind": "query result"
-        },
-        {
-          "marker": "c4",
-          "kind": "entity",
-          "type": "Account",
-          "key": "ACC-10988"
-        },
-        {
-          "marker": "c5",
-          "kind": "query result"
-        },
-        {
-          "marker": "c6",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c7",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c8",
-          "kind": "query result"
-        },
-        {
-          "marker": "c9",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c10",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c11",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c12",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c13",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c14",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c15",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c16",
-          "kind": "document quote"
-        }
-      ]
+      "seconds": 60,
+      "usd": 0.285,
+      "answer": "Short answer: I found no further account where a buyer clearly asked for more volume, a region or a bigger commit. The one new lead is Hollowick Freight, and it is a hedged remark. Thornmere Foods and Quillhaven Health Data remain the two accounts to call.\n\nWhat I read: every Gong transcript (27) and every Zendesk ticket (41) was searched whole by keyword, and Gong took two passes to get past the earlier stop. Customer emails, Salesforce notes and Slack also came back whole on the same phrases. These are keyword searches, so wording that avoids my phrases could still be missed. The Zendesk phrases for more volume, a bigger commit or a new region matched nothing [c1]; its other hits were technical, such as a Kafka connector upgrade for Ostlers Cold Chain [c2].\n\nAccounts where a buyer talked about more volume or a bigger commit. All three were already on the report's qualifying list and already off the call list:\n\n- Pellbrook Media (Gong, 9 Oct): Imogen Hart said she is open to a bigger commit if the numbers work, but Felix owns the money [c3]. Still off: its Stripe subscription is past_due.\n- Sorrel Bay Foods (Gong, 12 Oct): Alice Mbeki asked what more volume would cost [c4], and in an email asked for options with more volume in the same quote [c5]. Still off: its renewal date of 2026-12-31 is inside 90 days.\n- Vellacott Retail Systems (Gong, 19 Oct): the next step is for Dan to prepare options for more volume [c6]. Still off: open SEV-1 INC-1482.\n\nLeads outside the report's qualifying list:\n\n- Hollowick Freight (ACC-11051; AE Joanna Feld, CSM Aoife Geraghty): in a Salesforce note of 12 Oct, Agnes Danso mentioned a Rotterdam warehouse going live in the spring and asked whether Kelpwire does EU. She was told yes, Dublin and Frankfurt, and the note says \"Probably nothing\" [c7][c8]. It is hedged and asks for no volume or commit, so it is not stated intent, but a check-in with Agnes would settle it. I did not check its usage, holds or contract.\n- Tamblyn Brewing (ACC-10545): a Gong call on 11 Aug was a new-team onboarding [c9]. It asked for no extra volume or commit, so it is not stated intent. The graph shows 4 active teams and 2 active admins [c10]. I did not check its usage or holds.\n\nA Gong call of 28 Oct has a customer reviewing vendor costs ahead of next year's budget [c11]. That points to cutting spend, not expanding. The only other region-and-budget statement I found is Quillhaven's Ngozi Adeyemi asking for Frankfurt processing with \"Budget's mine and it's there\" [c12]. That is the one the earlier answer already used. Only one person has a stated-plan link in the graph itself, so all of this comes from document text [c13]. The Playbooks and Order forms sets were not re-read."
     },
     {
       "label": "thread-1.4",
-      "question": "OK, so Ostlers' overage is a one-off backfill. Check the open incidents on Tallowbrook and Ostlers that you skipped, then give me the final call list for this week in order: account, who to ask for, what to pitch and at what size. And tell me what would change it, i.e. what would make you drop or add an account.",
+      "question": "On Thornmere: Priya joined 14 Oct and isn't our primary contact, and our own Salesforce note dated 2 Nov says revisit at renewal. Why put her ahead of that note? Who wrote the note, and what was it based on? Does anything show Priya can sign, rather than just has budget? And run the warm-path check you skipped: has anyone on our side worked with her before?",
       "status": "answered",
-      "seconds": 72,
-      "usd": 0.23,
-      "answer": "Reading: the final call list in the playbook's order. Named buyers who have said money or a rollout is decided come first. After them come accounts that pass the product-qualified test with nothing in the way. One change from my earlier list: Quillhaven moves to the top, and Ostlers comes off.\n\nOpen incidents I skipped. Tallowbrook has one open: INC-1490, a SEV-2 on schema registry timeouts, opened 22 Oct [c1]. Its other incident, INC-1307, was completed in February [c1]. A SEV-2 does not disqualify. The AE tells the CSM before calling and opens by acknowledging it [c2]. Ostlers has no open incident. Its three linked issues (INC-1329, INC-1349 and SUP-648) are all completed [c1]. Marrowgate and Quillhaven have no open incidents [c3].\n\nOstlers. I take your word that the overage is a one-off backfill; it comes from the 6 Oct call, not from a field in the load. The playbook takes a one-off out of the list until two complete weeks after it ends [c2]. On the call's 6 Nov end date that clock ran out around 22 Nov. But the call said usage then falls to about 40% of allowance, so the account no longer qualifies on usage. I don't pitch 25K. The AE (Elif Demir, carried over from the earlier answer) checks back after the next report. The rules still list Ostlers as a candidate only because the one-off date field is empty in the load [c4]. The load's latest usage week is 26 Oct, at 127% [c5]. It holds nothing after the backfill ended.\n\nFinal list:\n\n- 1. Quillhaven Health Data (AE Marcus Oyelaran). Ask for Ngozi Adeyemi, VP Data. On 20 Oct she emailed Marcus: Sofia's Berlin team goes live in January, legal needs EU processing in Frankfurt, and 'Budget's mine and it's there'. She asked what the add-on costs and whether it fits the existing order form [c6]. That is stated intent, so it outranks the usage rank [c7]. It is also the account I missed earlier. Pitch: the Frankfurt region add-on at list, $2,400 a month, plus any extra volume the new region needs [c8][c9]. Size: that add-on price. The account is on a 10,000 GB commit, at 95% of allowance last week with no overage [c5]. I did not read its order-form clauses, so I can't confirm the add-on fits that form. Check whether Marcus has already replied.\n- 2. Thornmere Foods (AE Elif Demir). Ask for Priya Raman, VP Data. On 27 Oct she wrote that the other eight plants move onto Kelpwire in Q1, with first cutover on 11 January, and that the board signed off the budget [c10]. Pitch: a larger commit at the unit rate. Size: the last six weeks' run rate plus the eight plants, rounded up to the next 5,000 GB [c8]. I have not worked that figure out here, and I did not read its order-form clauses. Tell the CSM about the open SEV-2 first (carried over from the earlier answer, not re-read).\n- 3. Tallowbrook Payments (AE Elif Demir). Ask for Renata Carvalho, the opportunity's primary contact. It ran at 137% of allowance in the 26 Oct week, with 9,403.5 GB of overage over six near-allowance weeks, on a 25,000 GB commit [c5]. Acknowledge INC-1490 and notify the CSM [c1][c2]. Pitch: the 50K commit, which is the open $234,000 opportunity (from earlier answers). Send the written proposal she asked for, with the saving against overage; nothing I found shows it went out. Size: the playbook sizes it as run rate plus what they said is coming, rounded up to 5,000 GB. Last week's 7,903 GB is roughly 34,000 GB a month, which rounds to 35K. Confirm that 50K is backed by growth Renata has described [c8][c11].\n- 4. Marrowgate Freight (AE Joanna Feld). It ran at 141% in the 26 Oct week, with 21,691 GB of overage, on a 50,000 GB commit [c5]. Do not call Priya Raman, who has left [c12]. Ask for Tomasz Wieczorek, who is on the account interim, and Lena Hofmann day to day (earlier answer; Tomasz said 'for now'). Pitch: the 75K commit at the unit rate, the open $204,000 opportunity. Size: 75K is consistent with the run rate. Its renewal date, 31 Aug 2027, is outside the 90-day window, and it has no fee cap [c5].\n\nWhat would change the list:\n\n- Drop an account on any of these. An open SEV-1 (a Tallowbrook or Marrowgate SEV-2 is not enough). A past-due subscription. A fee cap on the order form. A stated spend freeze. A one-off volume statement. A renewal date inside 90 days, which hands it to the renewals desk. The named contact having left [c2][c11][c12].\n- Add an account back. Ostlers returns if the post-backfill usage stays high, or if Bram Visser or Kavita Rao say the volume is real. Any other account returns if a named buyer states a decided rollout or approved money, as Quillhaven and Thornmere did [c7].\n- Other product-qualified accounts. Harrowmere (a $620,000 fee cap on its order form) and Sorrel Bay (renewal 31 Dec 2026, so in the renewals window) are out on their order-form terms [c5]. Pellbrook and Vellacott qualify on usage but the rules do not list them. I did not check why [c4][c13]. Both are well under the 10,000 and 25,000 GB commits' overage, at 112% and 88%.\n- The load holds no budget-owner or champion links. Only documents state those. I did not re-read Gong calls, Salesforce notes or emails for dates after 2 Nov. The searches I ran after 3 Nov found nothing that changes this list. The rate card's plan prices I read only in part.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "query result"
-        },
-        {
-          "marker": "c2",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c3",
-          "kind": "query result"
-        },
-        {
-          "marker": "c4",
-          "kind": "query result"
-        },
-        {
-          "marker": "c5",
-          "kind": "query result"
-        },
-        {
-          "marker": "c6",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c7",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c8",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c9",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c10",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c11",
-          "kind": "query result"
-        },
-        {
-          "marker": "c12",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c13",
-          "kind": "query result"
-        }
-      ]
+      "seconds": 47,
+      "usd": 0.197,
+      "answer": "Short answer: Priya Raman should outrank the note, because the note is about eight months older than her email and rests on one March call with someone else. But nothing in the load shows she can sign.\n\nThe note: who wrote it and what it was based on. It is an 18 March 2026 call entry by Elif Demir, the account's AE. The '2 Nov' date is when Mira Castellan exported the activity history, not when the note was written [c1][c2]. It is based on that one call, with Dave Olsen as the only contact. It records a single site (Leeds), usage steady at about half of allowance, and 'Dave says no appetite, they run their own thing'. Elif's conclusion was 'Low priority account, no follow up needed. Revisit at renewal.' [c2] The graph carries 'Revisit at renewal' as next_step with a 2 Nov date, which is the export date [c3]. A last-activity claim from the same document is held back by the load as unsure [c3]. Elif said in Slack on 12 Oct that she hadn't spoken to Thornmere 'since spring' [c4]. So the note predates Priya, who joined on 14 Oct, and it is hearsay from Dave about his own plant. Her 27 Oct support email is later: the other eight plants move onto Kelpwire in Q1, with first cutover on 11 Jan 2027 [c5]. That email is her own unverified statement and nobody at Kelpwire has confirmed it on a call. The sensible step is to call her, and Dave too, to settle it.\n\nCan Priya sign? Nothing shows it. The graph holds no signed_by fact for her [c6]. The Thornmere order form (KW-OF-2025-0188) was signed on 21 Aug 2025 by Dave Olsen, IT Manager, for the customer [c7]. Priya wasn't there yet. The form says a committed-volume increase is an amendment countersigned by Kelpwire, in 5,000 GB steps, but it doesn't say who signs for the customer [c7]. On budget, she only reports that 'our board signed off the budget on 24 September' [c5]. That date is before she joined. The load holds a budget-approved date of 24 Sep 2026 on the account [c8], but it does not tie a budget-holder link to her. Her title, VP Data, is her own email signature [c5]. Her works-at link to Thornmere is held back by the load as unsure, awaiting review, and rests on the ticket header naming her as requester for Thornmere Foods [c9]. Ask her directly who signs the amendment. Dave Olsen is the only known signer.\n\nWarm path. The graph holds no 'worked with' fact for any Kelpwire employee [c10], but the documents show one. On 12 Oct, Hannah Brandt posted in #cs-emea that Priya Raman had left Marrowgate Freight (last day the 2nd) and is now VP Data at Thornmere [c4]. Joanna Feld, the Marrowgate AE, replied 'she's on my forecast' and 'if she's buying there i'll do the intro, priya and i did 3 years of QBRs together' [c4]. Hannah Brandt and Joanna both took the 18 Aug 2026 Marrowgate business review call with her [c11]. So Joanna Feld is the warm path, and Hannah Brandt a second one. Elif Demir, Thornmere's AE, has no prior history with her. Two Priya Raman people exist in the graph, one at Marrowgate and one at Thornmere. They are probably the same person per the Slack post, but the graph doesn't link them [c12][c4]. Priya also asked who her account manager is, and the activity export shows no CSM on the account [c5][c1]. Elif could ask Joanna to make the intro.\n\nWhat I read: the ticket, the Salesforce activity history, the #cs-emea Slack post, the 18 Aug Gong call header and the order form. I did not read the whole Gong call, and I did not search every document set for a Thornmere signatory."
     },
     {
       "label": "thread-1.5",
-      "question": "Two loose ends before I send this to the AEs. Tallowbrook: do we pitch the 50K that's in the opportunity or the 35K the run rate gives, going by what Renata actually said on the call? And read the order forms themselves: does Quillhaven's let us add the Frankfurt region mid-term, and what does Thornmere's say about adding volume before renewal?",
+      "question": "On Quillhaven, you held back the Frankfurt add-on price as unsure. What exactly is unsure: the $2,400 a month on order form KW-OF-2026-0007, or whether that form covers Frankfurt at all? What does the playbook's list price say, and what would you need to be sure before Marcus quotes Ngozi this week (Monday 2 November 2026)?",
       "status": "answered",
-      "seconds": 35,
-      "usd": 0.12,
-      "answer": "The Tallowbrook pitch is 50K, and the call supports it. The Quillhaven order form allows the Frankfurt region mid-term. The Thornmere order form lets them add volume before renewal.\n\nTallowbrook: 50K or 35K? The two figures are different things on the call. Elif said Renata's ramp takes her to 35K in January, but on the run rate she is through that by February, so Elif suggested something bigger [c1]. The 35K is the January ramp, not a size Renata asked for. The 50K was Elif's own suggestion ('Fifty?'). Renata didn't commit to it. She said: 'Put it in writing. Show me what it saves against what I'm paying now. If the sums work it's an easy conversation, the fraud team alone is going to double.' Elif replied she would have it to her that week [c1]. The call brief records the next step as a proposal for 50,000 GB a month [c2]. So pitch 50K as the written proposal she asked for. Centre it on the saving against her current overage, and show 35K as the January baseline it replaces. Renata agreed to look at it, not to buy it. The call is dated 5 Oct, and I have not re-checked whether the proposal has since been sent.\n\nQuillhaven: adding Frankfurt mid-term. Yes. The order form has a Region add-on line: EU (Frankfurt) processing region, $2,400 per month, on 30 days' notice [c3]. It is a priced option in the form itself. Extra volume is separate: it is available at the unit rate of $0.91 per GB during the term, co-terminating with the form, by signed amendment. The rate lock runs through 31 December 2027 and does not limit volume [c3]. The form also says nothing said on a call or in an email amends it. A change needs an amendment signed by both parties [c3].\n\nThornmere: adding volume before renewal. Section 4.2 says the customer may increase the Committed Volume at any time during the term, in increments of 5,000 GB per month, by amendment countersigned by Kelpwire. Additional volume is charged at the unit rate of $0.95 and co-terminates with the order form [c4]. A plan change takes effect on the first day of the next calendar month [c4]. Renewal is 31 August 2027, automatic for 12-month periods unless notice is given 60 days before, and the unit rate may rise by at most 5% on renewal [c4]. The form was signed for Thornmere by Dave Olsen, IT Manager, not by Priya Raman, so check who countersigns the amendment [c4]. The pitch is a 5,000 GB-step increase at $0.95 by amendment, with no wait for renewal.\n\nI read the Tallowbrook Gong call and these two order forms in full. I did not search other sets for anything newer than 2 Nov this time.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c2",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c3",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c4",
-          "kind": "document quote"
-        }
-      ]
-    },
-    {
-      "label": "thread-1.6",
-      "question": "Renata at Tallowbrook emailed Elif on Tuesday 3 November about their budget. Read that email. Does it change who we call first this week and what Elif pitches them?",
-      "status": "answered",
-      "seconds": 18,
-      "usd": 0.08,
-      "answer": "Yes, it changes things. Renata's 3 Nov email makes Tallowbrook a decided, time-boxed deal, so call her first this week. Elif should also reshape the pitch into a two-step ramp. Her email says: \"Finance came back last night: the freeze is lifted for us, ledger budget approved.\" [c1]\n\n- Who to call first: Tallowbrook, ahead of Quillhaven and Thornmere. Ask for Renata Carvalho, Director of Data Engineering. She asked Elif to call her mobile before 10 [c1]. The email is dated 3 Nov, so check that the deadline hasn't already passed. It is now 23 Nov.\n- The deadline: if she doesn't place it by Friday 6 November, it goes back in the pot until the FY27 plan [c1]. That date is already past. Elif should first find out whether she replied or the deal closed. If it lapsed, the pitch is a restart tied to the FY27 plan. I found no record in the sets I read of what happened after 3 Nov.\n- What to pitch: a ramp, not a single 50K step. Renata asked for 35,000 GB a month from 1 December and 50,000 GB a month from January [c1]. This answers the earlier question about 35K or 50K. Both figures are now Renata's own request. It matches Elif's 5 Oct note, where she promised a 50K proposal and said the January 35K ramp is used up by February on the current run rate [c2].\n- What stood in the way before: the freeze, which the email says is lifted and the budget approved [c1]. Yusuf Aydin (procurement) and Hannah Brandt are copied on the email, so route paperwork through Yusuf [c1]. The open SEV-2 INC-1490 is still worth acknowledging, as in the earlier answer.\n\nWhat I didn't cover: I read this thread and no other documents this time. The load's budget and spend-freeze fields are empty, so the rules still can't see that the freeze lifted. The graph's expansion rules therefore don't reflect the email.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c2",
-          "kind": "document quote"
-        }
-      ]
-    },
-    {
-      "label": "thread-1.7",
-      "question": "We're in the week of 2 November, so it's Tuesday the 3rd and her deadline is this Friday, not past. Before Elif calls her this morning: does Tallowbrook's order form let us do the early ramp to 35,000 from 1 December and 50,000 from January, at what rate and on how much notice, and what paperwork has to be signed by Friday?",
-      "status": "answered",
-      "seconds": 35,
-      "usd": 0.15,
-      "answer": "Yes for the first step, no for the second. The order form (No. 2025-0091, Tallowbrook Payments Ltd) covers the 35,000 GB ramp from 1 December. It has no 50,000 GB step, so the January 50,000 needs a signed amendment [c1].\n\n35,000 from 1 December. The ramp schedule already has Period 3 at 35,000 GB a month from 1 January 2027. Clause 3.3 lets the customer bring a later ramp period forward to the first day of any calendar month on 15 days' written notice; the later periods keep their dates [c1]. For 1 December, notice is due by 16 November. Taking it as Tuesday 3 November, that is in time. The load's own clock says 23 November, when that cut-off would already have passed.\n\nRate and notice: the early ramp does not change the unit rate, which stays at $0.78 per GB. Overage stays at $1.10 per GB above the committed volume. Notice is 15 days, in writing [c1].\n\n50,000 from January: the form has no step above 35,000 and no clause letting the customer raise volume. It says nothing said on a call or in an email amends it, and a change needs an amendment signed by both parties [c1]. Renata's 3 November email asks for the ramp but does not amend anything [c2]. The form gives no rate for 50,000 GB. I have not read the rate card for this.\n\n- A written early-ramp notice from Tallowbrook for 35,000 GB from 1 December. The form does not say who signs it. Renata signed the form for Tallowbrook [c1].\n- An amendment signed by both parties adding 50,000 GB a month from January, keeping the term and the 30 June 2027 renewal date [c1].\n\nRenata says that if she doesn't place it by Friday 6 November it goes back in the pot until the FY27 plan. She copied Yusuf Aydin (procurement), so route the paperwork through him [c2]. Theo Lund, VP Sales, signed for Kelpwire, so he is the likely signer [c1]. I read only this order form and Renata's email, and did not check whether a notice or amendment has already been sent.",
-      "citations": [
-        {
-          "marker": "c1",
-          "kind": "document quote"
-        },
-        {
-          "marker": "c2",
-          "kind": "document quote"
-        }
-      ]
+      "seconds": 33,
+      "usd": 0.109,
+      "answer": "Short answer: the $2,400 a month is not what's unsure. The held-back claim is the Frankfurt region name on the add-on. The form's text covers Frankfurt, and the playbook's list price matches $2,400.\n\nI need to correct my earlier answer. It said the $2,400 claim was held back. The load holds $2,400 a month as the form's add-on fee, quoted from the form [c1]. What it holds back is the region_addon claim, which names the region. That claim is marked unsure and dated 2024-02-02, the date of the Master Services Agreement the form refers to [c1].\n\nWhat the form says. Order form KW-OF-2026-0007 is for Quillhaven Health Data, ACC-11203. Its schedule reads 'EU (Frankfurt) processing region, $2,400 per month, on 30 days' notice'. The notes say Quillhaven may add Frankfurt at any time during the term, with 30 days' written notice and no new order form. The add-on is billed under this form from the first day of the month after the notice period ends. The base region is US East (Virginia), so Frankfurt would be an additional region. Ngozi Adeyemi, VP Data, signed the form for Quillhaven on 11 December 2025 [c2].\n\nWhat the playbook says. Its add-ons section lists 'EU (Frankfurt) or APAC (Singapore) processing region: $2,400 a month per additional region, whatever the plan' [c3]. Its pitch table says that when a customer has a region add-on and asked for a region, you pitch the add-on, with any extra volume the new region needs, at the add-on's list price [c4]. So the playbook list price and the form agree at $2,400.\n\n- The held-back field. Someone should confirm against the signed form that the region_addon value is Frankfurt. The text reads that way, but the load holds the claim back as unsure [c1][c2].\n- A written notice. The form says 'Nothing said on a call or in an email amends it'. Ngozi's request in her 20 October message is not a notice. The 30 days only start when she gives written notice [c2]. I haven't checked whether she has sent one.\n- The billing start. Billing begins on the first of the month after the notice period ends [c2]. That date follows from when notice is given, so it can't be fixed until she gives it.\n- The extra volume for Berlin. The add-on doesn't cover volume. Extra volume is available at the $0.91 unit rate by signed amendment, and the rate lock to 31 December 2027 fixes price, not volume [c2]. Ask Ngozi what volume the Berlin team will add.\n\nWhat I didn't check. I didn't check for any later amendment to the form. I also didn't recheck the rest of the contract's held-back claims, because the history shows only part of them."
     }
   ]
 }

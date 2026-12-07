@@ -1,17 +1,15 @@
-For Kelpwire's revenue team and account executives. We sell on usage: each customer commits to so many GB a month and pays overage above it. Every Monday, after the weekly usage report, the AEs decide which customers to call about expanding, who to ask for there and what to pitch.
+For Kelpwire's revenue team: every Monday, after the usage report, account executives decide which customers to call about expanding their committed GB a month, who to ask for there and what to pitch.
 
-Who should we call this week to expand, who do we ask for there, and what do we pitch?
-Which customers ran over their committed GB in the latest weekly usage report, by how much, and for how many weeks?
-Which customers are close to their commitment, or growing fastest?
-What does each customer's signed order form commit them to: GB a month, overage rate, term, renewal date?
-Who signs for more at each customer, who is our champion there, and has either changed role or left?
-What stands in the way of an expansion: open tickets or incidents, unpaid or disputed invoices, security or procurement reviews, budget?
-What have we already pitched, quoted or promised a customer, and what have they asked us for?
-Which customers renew soon, and which belong to the renewals desk rather than the AE?
+Which accounts should we call about expansion this Monday, in the order the usage expansion playbook ranks them, and why?
+Which accounts ran over 85% of their weekly allowance in most of the last six weeks, grew fastest over 12 weeks, or paid overage, and how much?
+Which accounts does the playbook take off the list this week (open SEV-1, unpaid invoice, renewals desk, or else), and why?
+Who should the AE ask for at each account: the contact on file, an active admin, or someone who spoke of new teams, regions or volume, and are they still there?
+What should we pitch each account, and what does its signed order form allow: renewal date, committed volume, unit and overage rates, rate lock, fee cap, ramp, additional volume clause, region add-on?
+Which accounts spoke of new teams, pipelines, regions or volume in calls, emails, tickets, Slack or Salesforce notes, and when?
+Who owns each account (AE, CSM), and who may call whom?
 
-The weekly usage report is the app's weekly usage table. The signed order form is the source of truth for a customer's commitment; Stripe invoices are what we actually billed.
-One customer appears in the app tables, Salesforce, Stripe and PostHog: match them into one account by ids and email domains, not by name alone, since several customers have similar names.
-People appear in Salesforce contacts, app seats, PostHog, calls, emails, tickets and Slack: match each to their account.
-The expansion playbook, the renewals desk charter and the 2026 rate card say how we decide who to call, who owns the account and how to price an expansion.
-Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails say what customers want, who is involved and what is in the way; when one is newer than a table and says something changed, the newer word wins.
-Leave out Kelpwire's own test and internal accounts.
+An account is the Kelpwire Account ID: the app's accounts, Salesforce Account's Kelpwire_Account_ID__c, PostHog's group_key and the id each order form names. Match Stripe customers by the app account's Stripe customer id, people by email (seats, PostHog persons, Salesforce contacts, Zendesk requesters, email senders), Linear issues by account_issue_links.
+Usage comes from the app's usage_weekly and account_usage_rollup, billing from Stripe (cents; overage is its own line item), contract terms from the signed order form where Salesforce disagrees.
+A SEV-1 is a Linear issue with priority 1, open while completed_at and canceled_at are empty.
+The playbooks and rate card say how the list ranks, what makes an account product qualified, what takes it off, who may call and what to pitch.
+Leave out Slack chatter and support questions that name no customer.

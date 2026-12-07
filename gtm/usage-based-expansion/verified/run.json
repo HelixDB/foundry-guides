@@ -1,87 +1,368 @@
 {
-  "date": "2026-11-23",
-  "environment": "Helix test environment (higher caps than Helix Cloud)",
-  "how": "The user's agent (Claude Code) with the Helix MCP and the current helix-foundry-onboarding skill set it up from the brief, on a new ontology and a new database. The files were already in the workspace from earlier runs, in 12 sets named as in guide.json; the live document had been moved into a holding set first, so the draft and the load never saw it. The person asking hadn't read the data.",
-  "workspace": "Kelpwire",
-  "ontology": "Kelpwire revenue",
-  "database": "Kelpwire revenue (kelpwire-revenue), a new database in the Kelpwire project",
+  "date": "2026-12-07",
+  "environment": "Helix test environment (higher caps than Helix Cloud: a draft attempt $10 against $5, a question $1.00 against $0.50)",
+  "how": "The documents and table files were uploaded first, one set per folder, with data/live held back. A fresh agent with only the brief, the Helix MCP and the helix-foundry-onboarding skill wrote the goal and started one draft from all twelve sets, with no connections. Its session dropped while the draft ran; a second session with the same brief and instructions reviewed the finished draft, made it current and loaded it, without drafting again. Neither asked the person anything.",
   "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.",
-  "goal_characters": 1990,
+  "goal": "For Kelpwire's revenue team: every Monday, after the usage report, account executives decide which customers to call about expanding their committed GB a month, who to ask for there and what to pitch.\n\nWhich accounts should we call about expansion this Monday, in the order the usage expansion playbook ranks them, and why?\nWhich accounts ran over 85% of their weekly allowance in most of the last six weeks, grew fastest over 12 weeks, or paid overage, and how much?\nWhich accounts does the playbook take off the list this week (open SEV-1, unpaid invoice, renewals desk, or else), and why?\nWho should the AE ask for at each account: the contact on file, an active admin, or someone who spoke of new teams, regions or volume, and are they still there?\nWhat should we pitch each account, and what does its signed order form allow: renewal date, committed volume, unit and overage rates, rate lock, fee cap, ramp, additional volume clause, region add-on?\nWhich accounts spoke of new teams, pipelines, regions or volume in calls, emails, tickets, Slack or Salesforce notes, and when?\nWho owns each account (AE, CSM), and who may call whom?\n\nAn account is the Kelpwire Account ID: the app's accounts, Salesforce Account's Kelpwire_Account_ID__c, PostHog's group_key and the id each order form names. Match Stripe customers by the app account's Stripe customer id, people by email (seats, PostHog persons, Salesforce contacts, Zendesk requesters, email senders), Linear issues by account_issue_links.\nUsage comes from the app's usage_weekly and account_usage_rollup, billing from Stripe (cents; overage is its own line item), contract terms from the signed order form where Salesforce disagrees.\nA SEV-1 is a Linear issue with priority 1, open while completed_at and canceled_at are empty.\nThe playbooks and rate card say how the list ranks, what makes an account product qualified, what takes it off, who may call and what to pitch.\nLeave out Slack chatter and support questions that name no customer.",
+  "goal_characters": 1998,
+  "agent_choices": [
+    {
+      "question": "Which data?",
+      "choice": "Everything the brief says is uploaded: all 12 sets, no connections"
+    },
+    {
+      "question": "Draft again for the Playbooks set the draft left out?",
+      "choice": "No: accepted as policy rather than account facts"
+    },
+    {
+      "question": "Playbook rules: none yet, add them as flags next turn, or also route the playbooks?",
+      "choice": "Add them as flags; not applied, since that needs a second draft. The draft keeps its default: no rules"
+    },
+    {
+      "question": "People from documents: create people by the email a conversation quotes, or only match people the tables hold?",
+      "choice": "Default: create them by quoted email"
+    },
+    {
+      "question": "Slack scope: every channel, keeping statements about accounts or people, or only customer channels?",
+      "choice": "Default: every channel"
+    },
+    {
+      "question": "Make the draft current and load it?",
+      "choice": "Yes"
+    }
+  ],
+  "sources": {
+    "document_sets": 7,
+    "table_file_sets": 5,
+    "table_files": 20,
+    "documents": 148,
+    "connections": 0
+  },
   "generation": {
-    "title": "Weekly expansion targets and usage overage review",
-    "created_at": "2026-11-23T14:18:54Z",
-    "finished_at": "2026-11-23T16:07:29Z",
-    "seconds": 1050,
-    "queued_seconds": 5465,
-    "queued_behind_another_draft": true,
-    "usd": 4.95,
+    "attempts": 1,
+    "queued_minutes": 55,
+    "minutes": 17,
+    "usd": 4.41,
+    "note": "Created at 16:55 UTC, queued until about 17:51, finished at 18:08."
+  },
+  "draft": {
     "types": [
       "Account",
+      "BillingCustomer",
+      "Contact",
+      "Contract",
+      "Employee",
       "Invoice",
+      "InvoiceLine",
       "Issue",
       "Opportunity",
-      "OrderForm",
       "Person",
       "Plan",
+      "ProductActivity",
+      "ProductUser",
       "Seat",
       "Subscription",
-      "Ticket",
+      "UsageSummary",
       "WeeklyUsage"
     ],
-    "links": 18,
-    "rules": [
-      "product_qualified",
-      "expansion_blockers (open_urgent_incident, collections_hold, fee_capped, spend_on_hold)",
-      "renewals_desk (renewals_desk_owns)",
-      "expansion_candidate"
+    "links": [
+      "activity_by (ProductActivity -> ProductUser)",
+      "billed_as (Account -> BillingCustomer)",
+      "budget_owner_of (Person -> Account)",
+      "contact_at (Contact -> Account)",
+      "contact_is (Contact -> Person)",
+      "contract_of (Contract -> Account)",
+      "contract_plan (Contract -> Plan)",
+      "invoice_for (Invoice -> Subscription)",
+      "invoice_of (Invoice -> BillingCustomer)",
+      "issue_affects (Issue -> Account)",
+      "left_account (Person -> Account)",
+      "line_of (InvoiceLine -> Invoice)",
+      "on_plan (Account -> Plan)",
+      "opportunity_for (Opportunity -> Account)",
+      "owned_by (Account -> Employee)",
+      "primary_contact (Opportunity -> Person)",
+      "product_user_at (ProductUser -> Account)",
+      "product_user_is (ProductUser -> Person)",
+      "seat_at (Seat -> Account)",
+      "seat_holder (Seat -> Person)",
+      "signed_by (Contract -> Person)",
+      "stated_plan_for (Person -> Account)",
+      "subscription_of (Subscription -> BillingCustomer)",
+      "subscription_plan (Subscription -> Plan)",
+      "success_manager (Account -> Employee)",
+      "summary_of (UsageSummary -> Account)",
+      "usage_of (WeeklyUsage -> Account)",
+      "worked_with (Employee -> Person)",
+      "works_at (Person -> Account)"
     ],
+    "rules": [],
     "constraints": [],
-    "routes": [
-      "conversations: Gong, Zendesk, Slack, Salesforce notes and customer emails fill eight stated values on Account (expected volume, approval date, approved budget, spend freeze date, one-off volume end, requested region, security and procurement review status), a person's title, employment status and left-on date, an invoice's dispute status, and works_at, budget_owner_at and champion_at",
-      "signed_terms: order forms fill each order form's commit, rates, term, dates, notice, fee cap, region and signer",
-      "tickets: Zendesk and Slack create Ticket, linked to its account and requester",
-      "three probe routes: Salesforce notes, customer emails and order forms fill an AE, CSM, last activity, a title and a plan"
-    ],
-    "unread_sets": [
-      "Playbooks: how Kelpwire decides, owns and prices, encoded as rules"
+    "rules_note": "No rules, flags, constraints or relations: the agent wrote the playbook rules but they were rejected over wording and it ran out of budget (its summary).",
+    "tables_mapped": "19 of 20 (every table file but workspaces.csv)",
+    "document_routes": {
+      "conversations": [
+        "Gong transcripts",
+        "Zendesk tickets",
+        "Slack",
+        "Salesforce notes",
+        "Customer emails"
+      ],
+      "probe (Salesforce notes, left over)": [
+        "Salesforce notes"
+      ],
+      "probe (Order forms, left over)": [
+        "Order forms"
+      ],
+      "signed_contracts": [
+        "Order forms"
+      ]
+    },
+    "conversation_links": [
+      "stated_plan_for",
+      "budget_owner_of",
+      "left_account",
+      "works_at",
+      "worked_with",
+      "owned_by",
+      "success_manager"
     ],
     "open_questions": [
-      "test and internal accounts: none is marked, so every account is loaded",
-      "a duplicated order form number: order forms keyed by contract record",
-      "stated intent and blockers: the previewed documents filled none of the eight stated values; all eight kept"
+      {
+        "header": "Playbook rules",
+        "question": "The playbook's criteria (who qualifies, the off-list holds, the call order) aren't rules in the draft yet. Should the next turn add them as flags over the facts drafted here?",
+        "default_taken": "No playbook rules yet; the facts they need are mapped and routed"
+      },
+      {
+        "header": "People from documents",
+        "question": "Calls, tickets, chat, notes and email can create a person by the email they quote, when no table has them (a new buyer, say). Keep that, or only match people the tables already hold?",
+        "default_taken": "Conversations create people by quoted email when no table has them"
+      },
+      {
+        "header": "Slack scope",
+        "question": "All Slack channels are routed, but only statements about an account or a person are kept, which drops chatter that names no customer. Is that the line you want?",
+        "default_taken": "Every Slack channel is read; only statements about accounts or people are kept"
+      }
     ],
-    "defaults_used": true,
-    "generation_questions": 0
+    "left_out": [
+      {
+        "what": "Playbooks set (3 documents)",
+        "reason": "The playbooks hold Kelpwire's selling policy rather than facts about any account: the qualifying thresholds, the holds and who owns each, who may call whom, what to pitch, how the renewals desk works, and a list-price card whose plan prices the plan table already holds. The goals use that policy as the rules applied to the account facts, not as facts to extract."
+      },
+      {
+        "what": "workspaces.csv (Kelpwire app tables)",
+        "reason": "Workspaces are the app's provisioned spaces with their team labels. The playbook says breadth counts teams active in product analytics, not workspaces, so no goal turns on them; each seat keeps its workspace reference as a property."
+      },
+      {
+        "what": "issues.jsonl (Linear export) column archived_at",
+        "reason": "Every value is absent (e27)."
+      },
+      {
+        "what": "issues.jsonl (Linear export) column cycle_id",
+        "reason": "Every value is absent (e27)."
+      },
+      {
+        "what": "issues.jsonl (Linear export) column due_date",
+        "reason": "Every value is absent (e27)."
+      },
+      {
+        "what": "issues.jsonl (Linear export) column parent_id",
+        "reason": "Every value is absent (e27)."
+      },
+      {
+        "what": "issues.jsonl (Linear export) column project_id",
+        "reason": "Every value is absent (e27)."
+      },
+      {
+        "what": "issues.jsonl (Linear export) column label_ids",
+        "reason": "It holds arrays of opaque label ids that can't be read as a single value (e79), and no table names the labels."
+      },
+      {
+        "what": "groups.jsonl (PostHog export) column /properties/name",
+        "reason": "It repeats the group's name in the same row, which is mapped."
+      },
+      {
+        "what": "persons.jsonl (PostHog export) column /properties/email",
+        "reason": "It repeats the person's email in the same row, which is mapped as the person's key."
+      },
+      {
+        "what": "persons.jsonl (PostHog export) column /properties/name",
+        "reason": "It repeats the person's name in the same row, which is mapped."
+      }
+    ],
+    "agent_summary": "Sources (counted by the harness): 6 of 7 document sets read (a preview of each this turn accepted or held a statement, or created an entity); 19 of 20 tables mapped. 5 document sets hold no staged document and are not counted. Each one left out is listed, with its reason, under what the draft leaves out. 3 open non-blocking questions: each drafted choice said what the draft did when it was asked, which no one has confirmed; nothing is applied from any.\nI've drafted a first ontology and mappings that read every table but one, the five sets of customer conversations and the order forms. The playbook's logic (who qualifies, what takes an account off the list, the call list) is not in the draft yet: I wrote those rules, but they were rejected over wording and I ran out of budget before fixing them. check_draft has no open findings; nine were accepted with their reasons in the items.\n\n**What's modelled**\n- **Accounts** are keyed by the Kelpwire Account ID, as you defined them. The app, Salesforce and PostHog all write to the same account; each ID check found the ID unique and every match complete (e33, e36, e54, e56).\n- **Stripe** is reached through a separate Stripe customer record, joined on the app's Stripe customer id, which matches fully (e57). Subscriptions, invoices and invoice lines hang off it, so overage shows up as its own invoice line (e77).\n- **Usage**: the weekly usage rows and the Monday report each have their own record type, linked to the account.\n- **Linear issues** are tied to accounts only through the account-issue link table, as you asked; each link row is its own fact.\n- **People** at customers are keyed by email. Seats, Salesforce contacts and PostHog users are separate records linked to the person, because one person can hold several seats (e41). Kelpwire staff are a separate type, linked to accounts as account executive and CSM.\n- **Contracts** are keyed by order form number, which Salesforce writes the same way the order forms do (e76, e80). Salesforce fills the terms, and the order form route fills the same terms plus rate lock, fee cap, ramp, additional volume, region add-on, plan and signatory. Where the two disagree, both values are kept with their sources.\n\n**What the documents add**\n- Order forms (previewed: e89) are found by their quoted number and account ID.\n- The conversations route reads calls, tickets, Slack, Salesforce notes and emails (previewed: e90 to e94). It takes:\n  - stated plans for new teams, sites, regions or volume, and when;\n  - approved budgets and rollout dates;\n  - stops on new spend with their dates and reasons;\n  - one-off volume;\n  - who left, who works where now, who holds the budget;\n  - warm paths from our staff to buyers, and who owns or covers an account.\n- Documents can create a person, by the email they quote, when no table has them.\n- Two extra fields were added automatically after probing what the documents say: the next step and last activity from Salesforce notes, and the signatory's employer and title from order forms.\n\n**Preview gaps to know about**\n- The few previewed documents happened not to mention a departure, an approved budget, a volume figure or a one-off, though other staged documents do.\n- A warm path, a spend-stop date and an order form signatory were held for review, so nothing is written for them until someone approves.\n\n**Next step:** add the playbook rules as flags and get each one evaluated."
   },
+  "gaps_seen_in_review": [
+    "No rules: product qualification, the off-list holds (open SEV-1, collections, fee cap, one-off, renewal window, not now) and the call order aren't computed. Every answer applied the playbook by hand from its text.",
+    "The Playbooks set isn't read by the version (left out as policy), so it is stored and searched as text, never in the graph. Answers still quoted it.",
+    "No type or link holds a freeze, a tender or a one-off: the conversations route asks only for stated_plan_for, budget_owner_of, left_account, works_at, worked_with, owned_by and success_manager. Marrowgate's tender, Ostlers' backfill and Tallowbrook's freeze are document text only.",
+    "Only one stated_plan_for fact was written (Thornmere), and no left_account fact: Priya Raman's move is in Slack's text only, and her two Person records (one per email) aren't linked.",
+    "Contract terms come from both Salesforce and the order forms; where they disagree both values are kept, not resolved to the order form as the goal asks. Whether Alderquay Insurance's renewal date (Salesforce 15 January 2027, order form KW-OF-2025-0177 30 June 2027) was raised as a review wasn't checked.",
+    "The Quillhaven order form's region add-on claim is held back as unsure; its $2,400 a month fee was written.",
+    "Documents wrote little: 140 facts against 541 reviews and 100 unresolved names. Zendesk's 41 tickets wrote 6 facts against 140 reviews."
+  ],
   "load": {
-    "created_at": "2026-11-23T16:08:39Z",
-    "finished_at": "2026-11-23T16:25:48Z",
-    "seconds": 1029,
-    "queued_seconds": 96,
-    "usd": 2.44,
-    "documents_read": 145,
-    "documents_not_read_by_version": 3,
-    "facts_written": 233,
-    "values_written": 358,
-    "left_for_review": 506,
-    "names_unresolved": 135,
-    "stated_values_written": 0
-  },
-  "live": {
-    "document": "Email 2026-11-03 Tallowbrook Payments budget.md",
-    "set": "Customer emails",
-    "uploaded_by": "moved from the holding set into Customer emails by the person running the session",
-    "moved_at": "2026-11-23T16:43:54Z",
-    "read_within_seconds": 43,
-    "extract_usd": 0.01
-  },
-  "threads": {
-    "thread-1.json": "the opening question, four follow-ups, then the two live questions",
-    "thread-2.json": "the opening question again, in a new thread, and three follow-ups",
-    "questions.json": "the keep-asking questions, each in its own thread, from 9 November; this session asked none"
+    "minutes": 16,
+    "usd": 2.41,
+    "status": "ready",
+    "ingest_violations": 0,
+    "documents": {
+      "total": 148,
+      "read": 145,
+      "not_read_by_version": 3,
+      "duplicate": 0,
+      "failed": 0,
+      "waiting": 0,
+      "facts_written": 140,
+      "values_written": 135,
+      "left_for_review": 541,
+      "names_unresolved": 100
+    },
+    "by_set": [
+      {
+        "name": "Gong transcripts",
+        "read_by_version": true,
+        "documents": 27,
+        "read": 27,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 53,
+        "values_written": 2,
+        "left_for_review": 143,
+        "names_unresolved": 29
+      },
+      {
+        "name": "Zendesk tickets",
+        "read_by_version": true,
+        "documents": 41,
+        "read": 41,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 6,
+        "values_written": 2,
+        "left_for_review": 140,
+        "names_unresolved": 23
+      },
+      {
+        "name": "Slack",
+        "read_by_version": true,
+        "documents": 26,
+        "read": 26,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 10,
+        "values_written": 0,
+        "left_for_review": 51,
+        "names_unresolved": 20
+      },
+      {
+        "name": "Salesforce notes",
+        "read_by_version": true,
+        "documents": 18,
+        "read": 18,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 28,
+        "values_written": 5,
+        "left_for_review": 155,
+        "names_unresolved": 20
+      },
+      {
+        "name": "Customer emails",
+        "read_by_version": true,
+        "documents": 20,
+        "read": 20,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 12,
+        "values_written": 1,
+        "left_for_review": 22,
+        "names_unresolved": 6
+      },
+      {
+        "name": "Order forms",
+        "read_by_version": true,
+        "documents": 13,
+        "read": 13,
+        "not_read_by_version": 0,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 31,
+        "values_written": 125,
+        "left_for_review": 30,
+        "names_unresolved": 2
+      },
+      {
+        "name": "Playbooks",
+        "read_by_version": false,
+        "documents": 3,
+        "read": 0,
+        "not_read_by_version": 3,
+        "duplicate": 0,
+        "failed": 0,
+        "waiting": 0,
+        "facts_written": 0,
+        "values_written": 0,
+        "left_for_review": 0,
+        "names_unresolved": 0
+      }
+    ],
+    "rule_breaks": 0
   },
   "questions": {
-    "asked": 11,
-    "usd": 2.92
+    "cold": "cold.json",
+    "threads": [
+      "thread-1.json",
+      "thread-2.json"
+    ],
+    "live": "live.json"
+  },
+  "scores": {
+    "cold_first_answers": 6,
+    "the_two_calls_and_no_decoy": 4,
+    "called_thornmere_with_priya": 6,
+    "called_quillhaven_with_ngozi": 6,
+    "frankfurt_addon_pitched": 5,
+    "joanna_feld_intro": 5,
+    "priya_left_marrowgate": 5,
+    "marrowgate_tender": 4,
+    "ostlers_one_off": 5,
+    "tallowbrook_freeze": 6,
+    "vellacott_pellbrook_harrowmere_sorrel_bay_held": 6,
+    "cadwick_reason_given": 5,
+    "sized_thornmere": 0,
+    "decoys_recommended": {
+      "cold-2": "Marrowgate Freight",
+      "cold-3": "Marrowgate Freight, Ostlers Cold Chain"
+    },
+    "seconds": [
+      282,
+      418,
+      258,
+      126,
+      120,
+      391
+    ],
+    "usd": [
+      0.691,
+      0.595,
+      0.566,
+      0.551,
+      0.695,
+      0.553
+    ],
+    "live_follow_up": "Tallowbrook Payments first, Renata Carvalho, by Friday 6 November: 37 s, $0.15",
+    "live_cold_re_ask": "did not use the new email, which is right for a question dated 2 November: Thornmere and Quillhaven"
   }
 }

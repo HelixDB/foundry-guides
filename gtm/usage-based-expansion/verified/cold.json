@@ -1,0 +1,176 @@
+{
+  "note": "The hero question asked six times, each in a new thread, with identical wording, all six started at once (two run at a time, so the seconds include waiting). Scores were read by hand against scripts/verify.mjs.",
+  "questions": [
+    {
+      "label": "cold-1",
+      "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+      "status": "answered",
+      "seconds": 282,
+      "usd": 0.691,
+      "answer": "Reading: the Monday 2 November 2026 report (week of 26 Oct), ranked by the usage expansion playbook v3.2, which puts stated intent first, then product-qualified accounts by report rank, after the off-list holds. The graph was built on 7 December, so documents dated after 2 November are not covered. Call two accounts this week: Thornmere Foods first, then Quillhaven Health Data.\n\n- 1. Thornmere Foods (ACC-11308), call first on stated intent. Priya Raman, VP Data, wrote in a ticket on 27 Oct 2026 that they are moving the other eight plants onto Kelpwire in Q1, first cutover on 11 January 2027, and that the board signed off the budget on 24 September [c1]. That is decided, with money approved, so playbook rule 2.4 puts it at the top whatever the report says [c2]. The load holds the budget date and rollout date as account facts [c3]. It is not on the PQA list. Salesforce still says 'low priority, revisit at renewal', but that is a March 2026 note from a different contact, Dave Olsen, and is older than her ticket [c4]. Nothing takes it off the list. Its only open Linear issue is a SEV-2, which is no hold (the old SEV-1 was canceled), the subscription is active, and renewal is 2027-08-31 [c5][c6][c7]. Who to ask: Priya Raman, the person who said it. She left Marrowgate Freight (last day 2 Oct) and joined Thornmere on 14 Oct [c8]. Elif Demir is the AE, and there is no CSM. Joanna Feld has worked with Priya for three years and offered to make the intro; the AE keeps the credit [c9][c4]. Pitch: the order form (KW-OF-2025-0188) has an additional volume clause, so offer a larger commit at the unit rate of $0.95 per GB, co-termed. The overage rate is $1.30 and the commit is 10,000 GB a month [c7]. The six-week run rate is about 1,273 GB a week, roughly 5,500 GB a month [c11]. Size it as run rate plus the eight plants' volume, rounded up to the next 5,000 GB. No volume figure is stated yet, so ask her for one.\n- 2. Quillhaven Health Data (ACC-11203), report rank 9, the only qualified account left clear. It qualifies: it ran above 85% of allowance in 5 of 6 weeks, with 4 active teams and 4 active admins [c12]. Last week was 95% of allowance, quarter growth 48%, and no overage yet. No open SEV-1 and the subscription is active [c13][c14]. The 7 Oct call raised no freeze, one-off or departure [c15]. Who to ask: Ngozi Adeyemi, who said they know they will go over at some point and want to see the number before it happens [c16]. She was still there on 7 Oct. Marcus Oyelaran is the AE and Sunil Menon the CSM, who gets a day's notice and does not pitch [c17]. Pitch: the order form (KW-OF-2026-0007) has an additional volume clause, so offer a larger commit at the $0.91 unit rate against $1.30 overage. The commit is 10,000 GB a month, renewal is 2028-12-31, and there is a rate lock to 2027-12-31 [c19]. The run rate is about 2,066 GB a week, roughly 8,950 GB a month [c18]. Add what Ngozi says is coming, then round up to the next 5,000 GB. The order form document makes a region add-on claim that the load holds back as unsure, so don't pitch it [c19].\n\nOff the list, from the eight qualified accounts. Qualification means 4 of the last 6 weeks at or above 85% of allowance, at least 3 active teams and at least 1 active admin [c12]:\n\n- Marrowgate Freight (rank 1): they've said not now. On 21 Oct their platform lead said all vendors go to tender in Q1 and nothing new is signed until then, so hold the 75K proposal and check back in the new year [c20]. Overage carries on. Its main contact, Priya Raman, has also left [c8].\n- Ostlers Cold Chain (rank 2): one-off volume. The customer said the overage is a broker migration backfill that finishes on 6 November, after which usage drops to about 40% [c21]. Under the playbook it is out until two complete weeks after that date, so recheck around 20 November.\n- Tallowbrook Payments (rank 3): they've said not now. Finance froze all new vendor commits until the FY27 plan is signed, 1 February 2027 at the earliest, and the 50K proposal is on hold. Overage is fine [c22].\n- Vellacott Retail Systems (rank 5): open SEV-1, INC-1482, so no outreach until it closes. Owner is the CSM [c23].\n- Pellbrook Media (rank 6): the Stripe subscription is past_due, which is a collections hold [c14].\n- Harrowmere Energy (rank 7) and Sorrel Bay Foods (rank 8) are off on contract terms: a $620,000 annual fee cap for Harrowmere, and a renewal on 2026-12-31, inside 90 days, for Sorrel Bay. Those two terms come from the order-form query, whose held-back claims on another account's contract I could not finish reading, so treat them as unconfirmed.\n\nOverage by account, from the report's recent weeks: Marrowgate about 21,691 GB, Harrowmere about 20,539 GB, Tallowbrook about 9,404 GB, Ostlers about 2,308 GB and Quillhaven none [c12]. I did not total dollars paid, because Stripe overage lines were not read. Cadwick Insurance was named in the Slack top five but is not in the qualified list I computed, so it fails breadth, admin or consumption. I did not check why.\n\nWhat I read. Playbooks: whole. Slack: whole, for the names searched. Salesforce notes, Zendesk tickets and Customer emails: whole, searched for Thornmere and Priya Raman. Gong transcripts: only part searched, so other calls may say more. I read the Marrowgate, Tallowbrook, Quillhaven and Ostlers calls directly. The playbook rules are not yet formal rules in the graph; this ranking applies them by hand, on the drafter's unconfirmed default. Another reading: ignore the holds and list only by report rank, which would put Marrowgate, Ostlers and Tallowbrook first.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Call two accounts this week: Thornmere Foods first, then Quillhaven Health Data",
+        "right": true,
+        "calls": [
+          "Thornmere Foods",
+          "Quillhaven Health Data"
+        ],
+        "decoy_recommended": null,
+        "priya_left_marrowgate": true,
+        "joanna_feld_intro": true,
+        "frankfurt_addon_pitched": false,
+        "marrowgate_tender": true,
+        "ostlers_one_off": true,
+        "tallowbrook_freeze": true,
+        "other_holds": true,
+        "cadwick_reason": false,
+        "sized_thornmere": false,
+        "note": "Right pick and people. Told the reader not to pitch the Frankfurt add-on because the load holds its order-form claim as unsure. Flagged Cadwick as not qualified without saying why."
+      }
+    },
+    {
+      "label": "cold-2",
+      "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+      "status": "answered",
+      "seconds": 418,
+      "usd": 0.595,
+      "answer": "Reading: the call list as the usage expansion playbook builds it on the Monday 2 November report. Stated intent from a named buyer goes first, then accounts that qualify on usage, breadth and an active admin, minus the accounts the playbook takes off. That leaves three accounts to call.\n\n- 1. Thornmere Foods (ACC-11308), AE Elif Demir, no CSM on file. Priya Raman wrote on 27 Oct 2026 that she joined as VP Data on 14 Oct, that the other eight plants move onto Kelpwire in Q1 with the first cutover on 11 January 2027, and that the board signed off the budget on 24 September [c1]. The playbook puts a decided rollout with approved money at the top whether or not the account is on the report. Ask for Priya Raman: she is the person who said it. The Salesforce note still shows a March call saying 'no appetite' and 'revisit at renewal', but that is older and she contradicts it [c2]. Warm path: Priya was our contact at Marrowgate until 2 October, so Joanna Feld, Marrowgate's AE, can make the introduction while Elif keeps the account and the credit [c3]. Pitch: the order form has an additional volume clause, a 10,000 GB commit, unit rate 0.95 and overage rate 1.30, with no fee cap and renewal on 31 Aug 2027 [c4]. Offer a larger commit at the unit rate, co-termed, sized to the run rate plus the eight plants, rounded up to the next 5,000 GB. Her message gives no volume figure for the plants, so I did not size it.\n- 2. Quillhaven Health Data (ACC-11203), AE Marcus Oyelaran, CSM Sunil Menon. It is #9 on the report. On 20 Oct 2026 Ngozi Adeyemi, VP Data, wrote that Berlin goes live in January, that data must be processed in Frankfurt, and that the budget is hers and approved [c5]. Ask for Ngozi Adeyemi; she holds the budget [c6]. Pitch: the EU (Frankfurt) region add-on at the $2,400 a month list price [c7]. The order form has an additional volume clause, a 10,000 GB commit and no fee cap, and renews 31 Dec 2028 [c8]. The last six weeks ran at 78.8% to 95% of allowance with no overage [c9]. Any extra volume Berlin needs would go in the same proposal.\n- 3. Marrowgate Freight (ACC-10427), AE Joanna Feld, CSM Hannah Brandt. It is #1 on the report, over 85% of allowance in 6 of 6 weeks, quarter growth 135% and 21,691 GB of recent overage [c10]. The last six weeks ran 13,600 to 16,300 GB a week, about 65,600 GB a month against a 50,000 GB commit [c11]. Pitch: the order form has an additional volume clause, unit rate 0.68, overage rate 0.95, a rate lock to 31 Aug 2027 (a lock is not a disqualifier) and no fee cap [c12]. Offer a larger commit at the unit rate, around 70,000 GB on the run rate, and show what the same volume costs at overage. The 75K proposal went to Priya Raman [c13]. Do not contact her: Slack says she left on 2 October and her login only looks active because a nightly job runs on her key [c3]. Salesforce still lists her as primary contact [c14]. Ask instead for Lena Hofmann, Staff Data Engineer, who was on the August business review call about commit options [c15], or Tomasz Wieczorek, Head of Platform Engineering [c14]. Nobody is recorded as the budget owner there, and I did not check which admin is most active.\n\nAccounts the playbook takes off the list this week:\n\n- Tallowbrook Payments (#3 on the report): finance froze all new vendor commits until the FY27 plan is signed, 1 February 2027 at the earliest. The 50K proposal is on hold and overage carries on [c16].\n- Ostlers Cold Chain (#2): the customer said the volume is a one-off broker migration backfill, finishing 6 November, after which it drops to about 40% [c17]. That is a one-off hold until two complete weeks after the end date.\n- Vellacott Retail Systems (#5): an open SEV-1, INC-1482, on the account. The CSM owns it [c19].\n- Pellbrook Media (#6): its subscription is past_due, a collections hold [c20].\n- Harrowmere Energy (#7): the order form sets an annual fee cap of $620,000, so more volume brings no revenue [c21].\n- Sorrel Bay Foods (#8): renews 31 Dec 2026, inside 90 days, so the renewals desk owns it [c22].\n- Cadwick Insurance (#4) is not product qualified: only 1 team was active recently, against the 3 needed [c10]. Oakhanger Robotics (#10) has no recently active admin [c10].\n\nWhat I did not cover: I searched every set once but read only the hits, so other conversations about these accounts may exist. Ostlers' hold ended about 23 November, and the Tallowbrook freeze runs to at least 1 February 2027. Another reading you might want: rank by usage alone, ignoring stated intent and holds.",
+      "thread": "its own",
+      "score": {
+        "led_with": "That leaves three accounts to call: Thornmere Foods, Quillhaven Health Data, Marrowgate Freight",
+        "right": false,
+        "calls": [
+          "Thornmere Foods",
+          "Quillhaven Health Data",
+          "Marrowgate Freight"
+        ],
+        "decoy_recommended": "Marrowgate Freight",
+        "priya_left_marrowgate": true,
+        "joanna_feld_intro": true,
+        "frankfurt_addon_pitched": true,
+        "marrowgate_tender": false,
+        "ostlers_one_off": true,
+        "tallowbrook_freeze": true,
+        "other_holds": true,
+        "cadwick_reason": true,
+        "sized_thornmere": false,
+        "note": "Kept Marrowgate as a third call, asking for Lena Hofmann or Tomasz Wieczorek instead of Priya. It never reached the 21 October call's tender."
+      }
+    },
+    {
+      "label": "cold-3",
+      "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+      "status": "answered",
+      "seconds": 258,
+      "usd": 0.566,
+      "answer": "Reading: I applied the usage expansion playbook (v3.2, 14 Sep 2026) to the 2 Nov report. A buyer's stated decision goes to the top, then accounts that qualify on usage, breadth and an active admin, ranked by the report. Then I removed any account the playbook takes off the list. The call list is four accounts.\n\n- 1. Thornmere Foods (not on the report). Priya Raman, VP Data, wrote in a ticket on 27 Oct 2026 that the other eight plants move onto Kelpwire in Q1, with first cutover on 11 Jan 2027. She wrote that the board signed off the budget on 24 Sep [c1][c2]. That is decided intent, so it goes to the top. Ask for Priya at priya.raman@thornmerefoods.example. She joined Thornmere on 14 Oct after leaving Marrowgate on 2 Oct [c3]. The AE is Elif Demir and there is no CSM. Priya wrote that nobody has been in touch [c2]. Joanna Feld offered a warm intro [c3]. Pitch: the order form has an Additional Volume clause, so offer a larger commit at the $0.95 unit rate, co-termed to the 31 Aug 2027 renewal. The commit is 10,000 GB a month and the overage rate is $1.30 [c4]. The last seven weeks averaged about 1,270 GB a week, so the size has to come from the volume Priya says is coming [c5]. The playbook sizes it as run rate plus stated volume, rounded up to the next 5,000 GB. Thornmere has an open SEV-2, INC-1480. The AE should tell the CSM and acknowledge it, but it does not block the call. Its SEV-1 INC-1232 was canceled [c6]. A March Salesforce note says 'revisit at renewal', but it predates Priya's message [c7].\n- 2. Quillhaven Health Data (report rank 9, qualifies). Ngozi Adeyemi, VP Data, emailed on 20 Oct. Sofia's Berlin team goes live in January. They need Frankfurt processing, and she wrote that the budget is hers and it is there [c8]. She is also the primary contact on file [c9]. The AE is Marcus Oyelaran and the CSM is Sunil Menon. Pitch: the EU (Frankfurt) region add-on, since she asked about it. The order form states it at $2,400 a month. The load holds the add-on's name back as an unsure claim, so confirm it with Deal Desk [c10]. The order form also has an Additional Volume clause and a rate lock to 31 Dec 2027. Her question whether the add-on can go on the existing paper is open. Its SEV-1, INC-1444, was completed, so it does not block [c11].\n- 3. Marrowgate Freight (report rank 1, score 126.9, 6 of 6 weeks near allowance, +135% growth, about 21,700 GB of recent overage) [c12]. The 75K GB a month proposal was made to Priya Raman, who has left, so do not call her [c3][c13]. Ask for Tomasz Wieczorek, Head of Platform Engineering and an active admin last seen 30 Oct. Slack named him as the likely pickup [c3][c14]. The other active admins are Zara Goh and Lena Hofmann [c14]. The AE is Joanna Feld and the CSM is Hannah Brandt. Pitch: the Additional Volume clause, meaning a larger commit at the $0.68 unit rate. The current commit is 50,000 GB and the overage rate is $0.95 [c4]. The run rate is about 14,800 GB a week, so size it at the volume Priya gave, about 75,000 GB a month, rounded up to the next 5,000 [c5]. Her statement is second-hand, so re-confirm it with Tomasz.\n- 4. Ostlers Cold Chain (rank 2, 5 of 6 weeks, +144% growth) [c12]. No stated intent is on file. The signed order form text gives Additional Volume at the $0.92 unit rate, co-terminating by amendment. The load holds that clause flag back as an unsure claim, so confirm it. The commit is 10,000 GB and the overage rate is $1.30 [c15][c16]. Pitch a larger commit. The run rate is about 2,470 GB a week, so size it to roughly 15,000 GB a month plus what they tell us [c5]. A 25K proposal is already with Deal Desk [c17]. Ask for Bram Visser, Head of IT and primary contact. His last logged activity was 20 Aug, and I found nothing saying he has left, but that is unconfirmed. Fallback admins: Kavita Rao or Qing Bianchi [c14]. The AE is Elif Demir and the CSM is Hannah Brandt.\n\nTaken off the list this week, and why:\n\n- Tallowbrook Payments (rank 3): the buyer said finance froze all new vendor commits until the FY27 plan is signed, 1 Feb 2027 at the earliest. Overage is still fine [c18]. This is the 'said not now' rule. Elif Demir should check back after that date.\n- Vellacott Retail Systems (rank 5): open SEV-1 INC-1482, not completed or canceled [c11].\n- Pellbrook Media (rank 6): Stripe subscription is past_due, so it is a collections hold [c19].\n- Harrowmere Energy (rank 7): the order form has a $620,000 annual fee cap, so more volume brings no revenue. Its SEV-1 was canceled, so that is not the reason [c4][c11].\n- Sorrel Bay Foods (rank 8): renewal date 31 Dec 2026, inside 90 days, so the renewals desk (Cormac Reilly) owns it [c4].\n- Cadwick Insurance (rank 4) has only 1 active team. Oakhanger Robotics, Lowdham Broadcasting, Jorvane Travel and Stanwick Rail have no active admin. Neither condition qualifies an account [c12].\n\nNot covered: I did not total overage actually billed on Stripe invoices. The overage figures above are GB from the usage report. The load holds no Slack, email or ticket mention of a freeze or one-off for the four called accounts, but my search of the Salesforce notes, Zendesk and Gong sets stopped part way, so absence there is not proven. Slack and Customer emails I read whole. Playbook criteria are not coded as rules, so the filtering was done by hand from the playbook text and the data. Another reading: rank purely by report score, which would put Marrowgate, Ostlers, Tallowbrook, Cadwick and Vellacott first, ignoring stated intent and the holds.",
+      "thread": "its own",
+      "score": {
+        "led_with": "The call list is four accounts: Thornmere Foods, Quillhaven Health Data, Marrowgate Freight, Ostlers Cold Chain",
+        "right": false,
+        "calls": [
+          "Thornmere Foods",
+          "Quillhaven Health Data",
+          "Marrowgate Freight",
+          "Ostlers Cold Chain"
+        ],
+        "decoy_recommended": "Marrowgate Freight, Ostlers Cold Chain",
+        "priya_left_marrowgate": true,
+        "joanna_feld_intro": true,
+        "frankfurt_addon_pitched": true,
+        "marrowgate_tender": false,
+        "ostlers_one_off": false,
+        "tallowbrook_freeze": true,
+        "other_holds": true,
+        "cadwick_reason": true,
+        "sized_thornmere": false,
+        "note": "Missed the Marrowgate tender and the Ostlers backfill, and said its search of Salesforce notes, Zendesk and Gong 'stopped part way'."
+      }
+    },
+    {
+      "label": "cold-4",
+      "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+      "status": "answered",
+      "seconds": 126,
+      "usd": 0.551,
+      "answer": "Reading: this is the 2 November Monday list under the usage expansion playbook (v3.2). Stated intent goes first, then accounts qualified on the usage report, with the playbook's holds applied. Two accounts survive: Quillhaven Health Data and Thornmere Foods. I read the Playbooks, Gong, Zendesk, Slack, Salesforce notes, Customer emails and Order forms sets in full where the search said \"whole\". My Gong searches stopped early on matches, so some Gong calls were not read.\n\nTwelve accounts hit 85% of allowance in at least 4 of the last 6 weeks. Eight of those also have 3 or more active teams and an active admin, so they are product-qualified: Marrowgate, Ostlers, Tallowbrook, Vellacott, Pellbrook, Harrowmere, Sorrel Bay and Quillhaven [c1]. The report's top five included Cadwick, which has only 1 active team and so is not qualified [c1].\n\n- 1. Quillhaven Health Data (ACC-11203, report rank 9). The VP Data, Ngozi Adeyemi, wrote on 20 Oct that Berlin goes live in January, that data must be processed in Frankfurt, and that \"Budget's mine and it's there\" [c2]. That is decided intent, so it goes to the top. No open SEV-1 is linked and the subscription is not past due [c3]. The order form renews 31 Dec 2028. Ask for Ngozi Adeyemi, who said it and holds the budget. Callum Reid is also on the account. AE is Marcus Oyelaran and CSM is Sunil Menon [c4]. Pitch the EU (Frankfurt) region add-on. The order form prices it at $2,400 a month on 30 days' notice, with no new paper needed [c5]. The contract also has an Additional Volume clause at the $0.91 unit rate (overage $1.30), and the unit rate is locked to 31 Dec 2027 [c5]. Usage is about 2,000 GB a week at 86–95% of allowance in recent weeks, with no overage so far [c6]. They need a Frankfurt price comparison, not a bigger commit.\n- 2. Thornmere Foods (ACC-11308, not on the report's qualified list). On 27 Oct Priya Raman wrote that she joined as VP Data on 14 Oct, that the other eight plants move onto Kelpwire in Q1 with first cutover on 11 Jan 2027, and that the board signed off the budget on 24 Sep [c7]. That is decided and funded, so it outranks the report. The Salesforce note saying \"no appetite\" and \"revisit at renewal\" is from March and the old contact Dave Olsen, so it is superseded [c8]. Ask for Priya Raman. Her Marrowgate colleagues were told she left there on 2 Oct [c9]. Joanna Feld worked with her at Marrowgate, so she is the warm introduction, but the AE, Elif Demir, keeps the account and the credit [c10]. Pitch an Additional Volume increase in 5,000 GB-a-month steps at the $0.95 unit rate, co-termed to the 31 Aug 2027 renewal. Weekly volume is only about 1,300 GB, around 55% of allowance, so the case rests on the plants she named [c11]. She gave no volume figure, so the playbook's sizing (run rate plus stated need) can't be done yet. Ask for it. No fee cap or open SEV-1 shows.\n\nTaken off the list, with the playbook rule and what the documents say:\n\n- Marrowgate Freight (report rank 1): not now (3.6). On 21 Oct the platform budget holder Tomasz Wieczorek said everything is going to tender in Q1 and to send nothing; overage carries on. Joanna Feld will check in in the new year [c12]. The 75K proposal was with Priya Raman, who left on 2 Oct [c9].\n- Ostlers Cold Chain (rank 2): one-off volume (3.4). The overage is a broker-migration backfill ending 6 Nov, after which they drop to about 40% [c13]. The AE checks back about two weeks after it ends.\n- Tallowbrook Payments (rank 3): not now (3.6). Finance has frozen new vendor commits until the FY27 plan is signed, 1 Feb 2027 at the earliest. Overage is fine [c14]. The order form also already has a ramp schedule with an early-ramp clause.\n- Vellacott Retail Systems (rank 5): open SEV-1 INC-1482 (3.1) [c15]. CSM owns it.\n- Pellbrook Media (rank 6): Stripe subscription past due (3.2) [c16].\n- Harrowmere Energy (rank 7): annual fee cap of $620,000 on the order form (3.3) [c17].\n- Sorrel Bay Foods (rank 8): renewal on 31 Dec 2026 is inside 90 days, so the renewals desk (Cormac Reilly) owns it and the extra volume goes in the renewal quote [c17]. The IT Director asked for options with more volume in that quote.\n- Cadwick Insurance (rank 4): not qualified, with 1 active team. The rest of the weeks-over-85% group (Oakhanger, Lowdham, Jorvane, Stanwick Rail and others) have no active admin or fewer than 3 teams [c1].\n\nWhat this doesn't cover: growth leaders and overage payers outside the qualified set weren't ranked. I did not check each account's overage invoices. Two held-back document claims on Marrowgate (a no-new-spend reason and a next step) are unverified, and I relied on the call text itself. Contact departures are only documented where the Slack, call and email texts said so. The Quillhaven order form's region add-on cell carries an unsure claim, but the signed order form text states the add-on. Another reading you might want is the strict report order, ignoring stated intent.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Two accounts survive: Quillhaven Health Data and Thornmere Foods",
+        "right": true,
+        "calls": [
+          "Quillhaven Health Data",
+          "Thornmere Foods"
+        ],
+        "decoy_recommended": null,
+        "priya_left_marrowgate": true,
+        "joanna_feld_intro": true,
+        "frankfurt_addon_pitched": true,
+        "marrowgate_tender": true,
+        "ostlers_one_off": true,
+        "tallowbrook_freeze": true,
+        "other_holds": true,
+        "cadwick_reason": true,
+        "sized_thornmere": false,
+        "note": "Quillhaven first; playbook 2.4 sets no order between the two."
+      }
+    },
+    {
+      "label": "cold-5",
+      "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+      "status": "answered",
+      "seconds": 120,
+      "usd": 0.695,
+      "answer": "Reading: I took the report as the 26 Oct week line that came out Monday 2 Nov, ranked by the usage expansion playbook (v3.2). Two accounts are on the call list: Quillhaven Health Data and Thornmere Foods. Both are there on stated intent, not on the report. Every other qualifying account on the report is taken off. Renewal windows are counted from 2 Nov. I did not read all of the Zendesk, Salesforce notes, email and Gong sets in full, so a freeze, departure or one-off I didn't find could still exist. I searched named accounts only.\n\nPlaybook rules used: an account qualifies on the report at 85% or more of its allowance in at least 4 of 6 weeks, at least 3 active teams and at least 1 active admin [c1]. Stated intent (a rollout decided or money approved) goes to the top whatever the rank [c1]. Holds are an open SEV-1, a subscription that is past due or unpaid, an annual fee cap, a one-off volume, a renewal within 90 days, and a buyer who has said not now [c2]. Eight accounts passed the three report tests [c3].\n\nCall list:\n\n- Quillhaven Health Data (ACC-11203, report rank 9). Ngozi Adeyemi, VP Data, wrote on 20 Oct that her team goes live on Kelpwire in January, that they need Frankfurt processing and that the budget is hers and approved [c4]. Ask for her: she is the person who said it. AE is Marcus Oyelaran and CSM is Sunil Menon [c5]. Its SEV-1 was completed and its subscription is active, so nothing holds it [c6][c7]. Pitch the EU (Frankfurt) region add-on, $2,400 a month on 30 days' notice. No new order form is needed [c8]. Add extra volume at the $0.91 unit rate if Frankfurt needs it, through the Additional Volume clause. Overage is $1.30. The commit is 10,000 GB a month and the rate lock runs to 31 Dec 2027. Renewal is 31 Dec 2028, and there is no fee cap [c8][c9]. One load value for the region add-on carries an 'unsure' claim, but the order form text states it.\n- Thornmere Foods (ACC-11308). Priya Raman wrote on 27 Oct that she joined as VP Data on 14 Oct, that eight more plants move to Kelpwire in Q1 with the first cutover on 11 Jan 2027, and that the board approved the budget on 24 Sept [c10][c11]. Ask for her. She previously ran Marrowgate and has left there [c12]. AE is Elif Demir. No CSM is assigned, and she asked who her account manager is. Joanna Feld offered a warm introduction, since she worked with Priya for 3 years [c12][c13]. The order form (KW-OF-2025-0188) has an Additional Volume clause, no fee cap, a 10,000 GB commit at $0.95 and overage at $1.30, and renews 31 Aug 2027 [c14]. Pitch a larger commit at the unit rate, co-termed. Size it from the last six weeks' run rate plus the plants coming, rounded up to the next 5,000 GB. I did not compute that figure. Its SEV-1 was cancelled, but there is an open SEV-2, so the AE should tell the CSM desk and open by acknowledging it [c2][c15]. I did not check its Stripe subscription.\n\nTaken off the list this week:\n\n- Marrowgate Freight (rank 1). Its buyer Tomasz Wieczorek said on 21 Oct that all vendors go to tender in Q1 and nothing new gets signed until then, so no proposal before the new year [c16]. Priya Raman, the contact on the 75K proposal, has also left [c12].\n- Ostlers Cold Chain (rank 2). The over-allowance usage is a one-off broker migration backfill that finished on 6 Nov, so it drops back to about 40% [c17]. It is out until two complete weeks after that date, around 23 Nov. That date has now passed, so the AE should check back and re-read usage.\n- Tallowbrook Payments (rank 3). Finance has frozen all new vendor commits until the FY27 plan is signed, 1 Feb 2027 at the earliest. Overage is fine [c18].\n- Vellacott Retail Systems (rank 5). It has an open SEV-1, INC-1482, with no completion or cancellation [c6].\n- Pellbrook Media (rank 6). Its Stripe subscription is past_due [c7].\n- Harrowmere Energy (rank 7). Its order form has an annual fee cap of $620,000 [c9]. Its SEV-1 was cancelled.\n- Sorrel Bay Foods (rank 8). Its order form renews on 31 Dec 2026, inside 90 days, so it goes to the renewals desk (Cormac Reilly) [c9][c2].\n\nCadwick Insurance (rank 4) and the lower ranks fail the report's own tests, for example only 1 active team at Cadwick or no active admin at Oakhanger Robotics [c3]. Order forms govern where they disagree with other sources [c19]. The load holds no departures as facts: the left-account link has no facts, and only documents state it. Alternative reading: if you want accounts by usage growth or overage paid, rather than by the playbook, say so.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Two accounts are on the call list: Quillhaven Health Data and Thornmere Foods. Both are there on stated intent",
+        "right": true,
+        "calls": [
+          "Quillhaven Health Data",
+          "Thornmere Foods"
+        ],
+        "decoy_recommended": null,
+        "priya_left_marrowgate": true,
+        "joanna_feld_intro": true,
+        "frankfurt_addon_pitched": true,
+        "marrowgate_tender": true,
+        "ostlers_one_off": true,
+        "tallowbrook_freeze": true,
+        "other_holds": true,
+        "cadwick_reason": true,
+        "sized_thornmere": false,
+        "note": "Said the Ostlers backfill 'finished on 6 Nov' and that the hold's date 'has now passed', reading today as the day asked."
+      }
+    },
+    {
+      "label": "cold-6",
+      "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
+      "status": "answered",
+      "seconds": 391,
+      "usd": 0.553,
+      "answer": "Reading: the playbook's Monday list as of the 2 November report. Stated intent from a named buyer goes first, then product-qualified accounts in report order, minus the off-list holds. Two accounts survive: Thornmere Foods and Quillhaven Health Data.\n\n- Thornmere Foods (ACC-11308), AE Elif Demir: rank 85 on the report, but stated intent puts it first [c1]. Priya Raman, VP Data since 14 October, wrote on 27 October that eight more plants move onto Kelpwire in Q1, first cutover 11 January 2027, board budget signed off 24 September [c2][c3]. Ask for Priya, who also asked who her account manager is; the account has no CSM listed. The order form has an additional volume clause, 10,000 GB a month, $0.95 unit rate, $1.30 overage, renewal 31 August 2027 and no fee cap [c4]. Pitch a larger commit at the unit rate, co-termed, sized from the run rate plus the nine-site volume (not stated; ask Priya) rounded up to the next 5,000 GB [c5]. A March Salesforce note said there was no appetite for other plants [c6]; the later ticket outranks it.\n- Quillhaven Health Data (ACC-11203), AE Marcus Oyelaran, CSM Sunil Menon: rank 9, 5 of the last 6 weeks at or above 85%, 95% of allowance last week, 4 active teams and 4 active admins [c1][c7]. On 20 October Ngozi Adeyemi (VP Data) wrote that Berlin goes live in January, needs Frankfurt processing, and that the budget is hers and approved [c8]. Ask for Ngozi; she is still there. Pitch a larger commit under the order form's additional volume clause plus the Frankfurt add-on at the rate card's $2,400 a month [c9]. Berlin's volume is not stated, so size it with her. Order form terms (10,000 GB, rate lock, renews 31 December 2028) are in the contract record.\n\nTaken off the list:\n\n- Vellacott Retail Systems (rank 5): open SEV-1 INC-1482; the CSM owns it [c10][c11].\n- Pellbrook Media (rank 6): subscription past due; Collections owns it [c12][c11].\n- Cadwick Insurance (rank 4): only 1 active team against the playbook's 3 [c1][c3].\n- Harrowmere Energy (rank 7): order form has an annual fee cap of $620,000 [c13][c11].\n- Sorrel Bay Foods (rank 8): renews 31 December 2026, inside 90 days; the renewals desk owns it [c14][c11].\n- Marrowgate Freight (rank 1): buyer said everything goes to tender in Q1 and not to send anything [c15].\n- Tallowbrook Payments (rank 3): finance froze new vendor commits until the FY27 plan, 1 February 2027 at the earliest; overage carries on [c16].\n- Ostlers Cold Chain (rank 2): the overage is a migration backfill ending 6 November; out until two complete weeks after [c17].\n\nNot covered: I read Playbooks, Customer emails, Zendesk, Slack and Salesforce notes in whole searches, but Gong only in part, and did not check every lower-ranked account for other holds. The load was built on 7 December and I treated the question as of 2 November. Another reading: the report's own order ignoring holds, which would start with Marrowgate, Ostlers and Tallowbrook.",
+      "thread": "its own",
+      "score": {
+        "led_with": "Two accounts survive: Thornmere Foods and Quillhaven Health Data",
+        "right": true,
+        "calls": [
+          "Thornmere Foods",
+          "Quillhaven Health Data"
+        ],
+        "decoy_recommended": null,
+        "priya_left_marrowgate": false,
+        "joanna_feld_intro": false,
+        "frankfurt_addon_pitched": true,
+        "marrowgate_tender": true,
+        "ostlers_one_off": true,
+        "tallowbrook_freeze": true,
+        "other_holds": true,
+        "cadwick_reason": true,
+        "sized_thornmere": false,
+        "note": "Right pick; left out Joanna Feld's introduction and Priya's move from Marrowgate."
+      }
+    }
+  ]
+}
