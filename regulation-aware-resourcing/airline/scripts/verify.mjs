@@ -1,10 +1,10 @@
 // Works this guide's answers out from data/, as a reader's systems hold it, and shares
 // nothing with build.mjs but _shared/lib.mjs. It reads the CSVs, the Markdown and the
 // PDFs' own text layers, finds the lines that decide the answer in the documents, checks
-// the Analyst can reach each one, and then decides the allocation with each source taken
+// an answer can reach each one, and then decides the allocation with each source taken
 // away in turn, to show which sources change the answer and which are haystack.
 //
-//   node guides/regulation-aware-resourcing/airline/scripts/verify.mjs
+//   node scripts/verify.mjs
 
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";

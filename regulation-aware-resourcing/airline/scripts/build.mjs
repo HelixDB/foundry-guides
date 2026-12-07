@@ -5,7 +5,7 @@
 // Regulation (EU) No 965/2012) is held here as literals, with its source and
 // checksum in data/SOURCES.md.
 //
-//   node guides/regulation-aware-resourcing/airline/scripts/build.mjs
+//   node scripts/build.mjs
 //
 // The PDFs need a Chrome (see htmlToPdf in _shared/lib.mjs). A run writes the same
 // files but for the PDFs' creation dates. Nothing in verify.mjs comes from here.

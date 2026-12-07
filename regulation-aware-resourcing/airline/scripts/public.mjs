@@ -6,7 +6,7 @@
 // Licence v3.0). It prints the SHA-256 of what it read, for data/SOURCES.md. build.mjs
 // leaves what this writes alone. Node 24 and its standard library only.
 //
-//   node guides/regulation-aware-resourcing/airline/scripts/public.mjs
+//   node scripts/public.mjs
 
 import { createHash } from "node:crypto";
 import { join } from "node:path";

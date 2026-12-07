@@ -1,9 +1,14 @@
-# Rules read table data. They say what the matrix and the roster show, and the Analyst's
-# reading of the documents overturns them. The goal states the first and the agent should
-# write its own from it: use these only for what its draft missed. They use the names
-# Pilot and Duty and the columns of qualification_matrix and duties, so rename them to
-# match your draft. A rule added this way makes a new version, which you make current and
-# load again.
+# Rules this guide's answer reads on table data. On 7 December 2026 the agent's draft
+# kept only its own matrix_behind; it dropped a training-clash check, a restricted-station
+# check and a duty-over-FDP check (like duty_over_fdp_limit below) after they timed out
+# in testing. Use these for what your draft missed, one item at a time in the version's
+# Edit tab (Add rule, Stage item, then Preview edits and Create version); then make the
+# new version current and load it. We haven't tested them on that draft. They use the
+# names Pilot and Duty and the columns of qualification_matrix and duties, so rename them
+# to match your draft: on that draft, Pilot's synced_on is qualifications_synced_on.
+#
+# They say what the matrix and the roster show, which an answer that reads the documents
+# can overturn.
 
 [rules.on_paper_for_london_city]
 description = "What the matrix alone says: status current, qualification, OPC, line check and medical in date at the last sync, and a landing within the 90 days of Part C EGLC 3.5. It knows nothing of what a form, a notice or an email has said since."
