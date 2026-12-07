@@ -11,16 +11,15 @@ Each of these decisions has the same shape:
 3. **The current state of the world**, in schedules and tables: who is where, what is committed, and what would break if you moved it.
 4. **A choice that minimises harm**, with reasons someone can defend afterwards.
 
-Foundry fits this because it reads all of them into one graph and lets you ask across them. Some of a manual becomes properties of what it governs: in the airline guide, London City's recency window and required qualification. The rest stays as text, which answers search and quote. Whether a rule becomes a rule on the graph depends on the draft: the airline guide's agent tried three checks, and they timed out and were dropped. Every answer points back to the row or the quote it rests on, which is what an audit, an inspector or a sceptical colleague asks for.
+Foundry fits this because it reads all of them into one graph and lets you ask across them. Some of a manual is routed onto what it governs: the airline guide's draft reads London City's recency window and required qualification from Part C onto the station. The rest stays as text, which answers search and quote. Whether a rule becomes a rule on the graph depends on the draft: the airline guide's agent tried three checks, and they timed out and were dropped. Each claim an answer cites points back to the row or the quote it rests on, which is what an audit, an inspector or a sceptical colleague asks for. Some inferences cite nothing: check those.
 
 Foundry reads the rules and shows its working. It doesn't take the decision, and it doesn't make anything compliant. In the airline guide every first answer found the right captain and missed what the choice did to her next morning. The accountable person stays accountable.
 
 ## The guides
 
-| Guide                                       | The decision                                                                                                              |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| [Airline crew cover](airline/README.md)     | A captain calls in sick on a London City flight. Who is legal to fly it, and who can get there with the least disruption? |
-| [Property and planning](property/README.md) | Which site should a fund buy, on the precedent of what the planning system has decided nearby?                            |
+| Guide                                   | The decision                                                                                                              |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [Airline crew cover](airline/README.md) | A captain calls in sick on a London City flight. Who is legal to fly it, and who can get there with the least disruption? |
 
 ## Where else it applies
 

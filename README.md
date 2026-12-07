@@ -7,6 +7,7 @@ Each guide is a folder of realistic data for one kind of team, and one question 
 | Vertical | Guide | The question | Sources |
 | --- | --- | --- | --- |
 | [Investigation agents](investigation-agents/README.md) | [Security triage](investigation-agents/security-triage/README.md) | An alert has fired. What did earlier runs find, what should this run do first, and what should it skip? | PostgreSQL alerts, assets and agent runs, CISA's exploited vulnerabilities, MITRE ATT&CK, postmortems, playbooks, Slack, email |
+| [Regulation-aware resourcing](regulation-aware-resourcing/README.md) | [Airline crew cover](regulation-aware-resourcing/airline/README.md) | A captain calls in sick on a London City rotation. Who is legal to fly it, and who can get there with the least disruption? | Crew ERP tables (or MySQL), training records, operations manual, UK Regulation 965/2012, AAIB reports, crew notices, line check forms, email, Slack, minutes |
 
 More guides are coming.
 
