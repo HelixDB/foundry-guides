@@ -168,7 +168,7 @@ To try it, add these in **Data**, one set per folder. Keep `data/live` back: it'
 
 | Source                         | What it holds                                                                                       | Add it                                             |
 | ------------------------------ | --------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| Crew ERP                       | Pilots, duties, flights, aircraft, passenger loads, positioning searches, duty counters, the matrix | Connect MySQL (below), or upload `data/tables/erp` |
+| Crew ERP                       | Pilots, duties, flights, aircraft, passenger loads, cover searches, duty counters, the matrix | Connect MySQL (below), or upload `data/tables/erp` |
 | Training records               | Courses and checks, including what's booked                                                         | Upload `data/tables/training`                      |
 | Operations manual              | Parts A, B and C, as PDFs                                                                           | Upload `data/documents/operations-manual`          |
 | Regulations                    | The UK law the manual quotes                                                                        | Upload `data/documents/regulations`                |

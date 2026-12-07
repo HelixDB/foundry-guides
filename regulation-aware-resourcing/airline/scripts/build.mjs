@@ -37,7 +37,24 @@ const SYNC_AT = "2026-10-30T05:00:00Z";
 
 // ---------------------------------------------------------------- Real: airports
 
-// OurAirports airports.csv, retrieved 2026-11-03 (public domain). crew_base is ours.
+// OurAirports airports.csv, retrieved 2026-11-03 (public domain). crew_base and
+// short_name, the name Fulmar's roster and crews use, are ours.
+const SHORT_NAME = {
+  EGPD: "Aberdeen",
+  EGPH: "Edinburgh",
+  EGAC: "Belfast City",
+  EGCC: "Manchester",
+  EGLC: "London City",
+  EGHI: "Southampton",
+  EGNT: "Newcastle",
+  EGNS: "Isle of Man",
+  EGPA: "Kirkwall",
+  EGPB: "Sumburgh",
+  EGPE: "Inverness",
+  EGJJ: "Jersey",
+  EIDW: "Dublin",
+  EGTE: "Exeter",
+};
 const STATIONS = [
   [
     "EGPD",
@@ -214,6 +231,7 @@ const STATIONS = [
     longitude_deg,
     elevation_ft,
     crew_base,
+    short_name: SHORT_NAME[icao],
   }),
 );
 
@@ -1914,69 +1932,15 @@ const duty_counters = PILOTS.map((p) => {
   };
 });
 
-// ---------------------------------------------------------------- Positioning search
+// ---------------------------------------------------------------- Cover searches
 
-// The crew system's positioning search, kept as a log: each time a controller runs it
-// for an open rotation, one row for each way of reaching it from each crew base, with
-// the FDP worked out as Part A 7.3 and ORO.FTL.215 have it. It knows nothing of who is
-// qualified or who is free.
-const positioning_search = [];
-const clockText = (m) =>
-  `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-const BASES = ["EGPD", "EGPH", "EGAC", "EGCC"];
+// Each time a controller runs the crew system's cover search for an open rotation, it
+// logs the run here; what it offered is worked out below, once the matrix copy it reads
+// exists.
+const searchRuns = [];
 const CONTROLLERS = ["90014", "90017"];
-function runSearch(rotation, runMs, runBy, earliestReport) {
-  const legs = flightRows
-    .filter((f) => f.rotation_ref === rotation)
-    .sort((a, b) => a.std_utc.localeCompare(b.std_utc));
-  if (!legs.length) return;
-  const first = Date.parse(legs[0].std_utc);
-  const end = legs.at(-1).sta_utc;
-  const dep = legs[0].dep_icao;
-  const date = legs[0].flight_date;
-  const row = (from, f, report, possible) => {
-    const fdp = minutes(report, Date.parse(end));
-    const max = maxFdp(report, legs.length);
-    const load = f
-      ? flight_loads.find((x) => x.flight_id === f.flight_id)
-      : null;
-    positioning_search.push({
-      option_id: `${rotation}-${from}${f ? `-${f.flight_no}` : ""}`,
-      run_utc: Z(runMs),
-      run_by_staff_no: runBy,
-      open_rotation_ref: rotation,
-      from_icao: from,
-      to_icao: dep,
-      positioning_flight_id: f?.flight_id ?? null,
-      positioning_flight_no: f?.flight_no ?? null,
-      positioning_std_utc: f?.std_utc ?? null,
-      positioning_sta_utc: f?.sta_utc ?? null,
-      seats_open: load?.seats_open ?? null,
-      report_utc: Z(report),
-      report_possible: possible ? "Y" : "N",
-      fdp_end_utc: end,
-      sectors_operated: legs.length,
-      fdp_minutes: fdp,
-      fdp: clockText(fdp),
-      max_fdp_minutes: max,
-      max_fdp: clockText(max),
-      within_limit: fdp <= max ? "Y" : "N",
-    });
-  };
-  row(dep, null, first - 3600000, first - 3600000 >= earliestReport);
-  for (const base of BASES.filter((x) => x !== dep))
-    for (const f of flightRows
-      .filter(
-        (x) =>
-          x.flight_date === date &&
-          x.dep_icao === base &&
-          x.arr_icao === dep &&
-          Date.parse(x.sta_utc) <= first - 3600000,
-      )
-      .sort((a, b) => a.std_utc.localeCompare(b.std_utc))) {
-      const report = Date.parse(f.std_utc) - 45 * 60000;
-      row(base, f, report, report >= earliestReport);
-    }
+function runSearch(rotation, runMs, runBy, earliestReport, absent) {
+  searchRuns.push({ rotation, runMs, runBy, earliestReport, absent });
 }
 // Earlier sick calls this programme: a controller ran the search for a rotation at that
 // crew member's base, on the day.
@@ -2003,6 +1967,7 @@ for (const a of absences.filter(
     ran + r.int(2, 14) * 60000,
     r.pick(CONTROLLERS),
     ran + 65 * 60000,
+    a.staff_no,
   );
 }
 // This morning's: Gregor Sim ran it three minutes after the sick call.
@@ -2011,15 +1976,8 @@ runSearch(
   Date.parse("2026-11-03T07:08:00Z"),
   "90014",
   AS_OF_MS + 65 * 60000, // called at 07:15, an hour to report
+  "30112",
 );
-{
-  // One row per way in, the newest run of a rotation standing for it.
-  const seen = new Map();
-  for (const row of positioning_search) seen.set(row.option_id, row);
-  positioning_search.length = 0;
-  positioning_search.push(...seen.values());
-  positioning_search.sort((a, b) => a.run_utc.localeCompare(b.run_utc));
-}
 
 // ---------------------------------------------------------------- Training records
 
@@ -2381,6 +2339,221 @@ training_events.sort(
     a.event_id.localeCompare(b.event_id),
 );
 
+// ---------------------------------------------------------------- Cover search
+
+// The crew system's cover search, kept as a log. For each run, one row for each option it
+// offers and each way that pilot can reach the rotation's first sector: a standby or
+// reserve called out, an office day given up, or a pilot rostered to fly moved across,
+// their own rotation taken by the standby at their base (a swap) or left open. It works
+// from the roster, the loads, the duty counters' rest and its own weekly copy of the
+// matrix, with the FDP as Part A 7.3 and ORO.FTL.215 have it, and ranks the options it
+// can report as Part A 7.13 orders them. It reads no notice, form, email or Part C.
+const cover_search = [];
+{
+  const clockText = (m) =>
+    `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+  const matrixOf = Object.fromEntries(
+    qualification_matrix.map((m) => [m.staff_no, m]),
+  );
+  const paxOf = Object.fromEntries(
+    flight_loads.map((x) => [x.flight_id, x.pax_booked]),
+  );
+  const legsOf = (rotation) =>
+    flightRows
+      .filter((f) => f.rotation_ref === rotation)
+      .sort((a, b) => a.std_utc.localeCompare(b.std_utc));
+  const intoLcy = (legs) =>
+    legs.some((f) => f.arr_icao === "EGLC" || f.dep_icao === "EGLC");
+  // What the matrix copy says of a pilot for these sectors.
+  const fit = (staff, legs) => {
+    const p = byStaff[staff];
+    const m = matrixOf[staff];
+    const date = legs[0].flight_date;
+    if (p.fleet !== legs[0].fleet) return false;
+    for (const to of [
+      m.lpc_valid_to,
+      m.opc_valid_to,
+      m.line_check_valid_to,
+      m.medical_valid_to,
+    ])
+      if (to < date) return false;
+    if (intoLcy(legs) && (m.lcy_status !== "CURRENT" || m.lcy_valid_to < date))
+      return false;
+    return true;
+  };
+  // Earliest report after rest, as the duty counters work it out.
+  const restedAt = (staff, cutoff) => {
+    const last = dutyRows
+      .filter(
+        (x) =>
+          x.staff_no === staff &&
+          ["FLT", "GND", "SIM"].includes(x.duty_code) &&
+          Date.parse(x.report_utc) < cutoff,
+      )
+      .sort((a, b) => a.release_utc.localeCompare(b.release_utc))
+      .at(-1);
+    if (!last) return 0;
+    const len = Date.parse(last.release_utc) - Date.parse(last.report_utc);
+    return Date.parse(last.release_utc) + Math.max(len, 12 * 3600000);
+  };
+  const KIND = {
+    SBY: "STANDBY",
+    RES: "RESERVE",
+    GND: "OFFICE DAY",
+  };
+  // The newest run of a rotation stands for it.
+  const runs = new Map();
+  for (const run of searchRuns.sort((a, b) => a.runMs - b.runMs))
+    runs.set(run.rotation, run);
+  for (const {
+    rotation,
+    runMs,
+    runBy,
+    earliestReport,
+    absent,
+  } of runs.values()) {
+    const legs = legsOf(rotation);
+    if (!legs.length) continue;
+    const first = Date.parse(legs[0].std_utc);
+    const end = legs.at(-1).sta_utc;
+    const dep = legs[0].dep_icao;
+    const date = legs[0].flight_date;
+    const now = date === HERO ? AS_OF_MS : runMs;
+    const rank = byStaff[absent].rank;
+    const ways = (base) =>
+      base === dep
+        ? [{ f: null, report: first - 3600000 }]
+        : flightRows
+            .filter(
+              (x) =>
+                x.flight_date === date &&
+                x.dep_icao === base &&
+                x.arr_icao === dep &&
+                Date.parse(x.sta_utc) <= first - 3600000,
+            )
+            .sort((a, b) => a.std_utc.localeCompare(b.std_utc))
+            .map((f) => ({ f, report: Date.parse(f.std_utc) - 45 * 60000 }));
+    const today = dutyRows.filter((x) => x.duty_date === date);
+    const rows = [];
+    for (const d of today) {
+      const p = byStaff[d.staff_no];
+      if (p.staff_no === absent || p.rank !== rank) continue;
+      if (d.rotation_ref === rotation) continue;
+      const moving = d.duty_code === "FLT" && Date.parse(d.report_utc) > now;
+      if (!KIND[d.duty_code] && !moving) continue;
+      if (!fit(p.staff_no, legs)) continue;
+      // A pilot moved across: the standby at their base takes their own rotation, if
+      // the matrix and the window allow, or it's left open.
+      let own = null;
+      if (moving) {
+        const ownLegs = legsOf(d.rotation_ref);
+        const taker = today.find(
+          (sb) =>
+            sb.duty_code === "SBY" &&
+            sb.staff_no !== p.staff_no &&
+            sb.base_icao === p.base &&
+            byStaff[sb.staff_no].rank === rank &&
+            Date.parse(sb.report_utc) <= Date.parse(d.report_utc) &&
+            Date.parse(sb.release_utc) >= Date.parse(d.report_utc) &&
+            restedAt(sb.staff_no, now) <= Date.parse(d.report_utc) &&
+            fit(sb.staff_no, ownLegs),
+        );
+        own = {
+          own_rotation_ref: d.rotation_ref,
+          own_report_utc: d.report_utc,
+          own_sectors: ownLegs.length,
+          own_taken_by_staff_no: taker?.staff_no ?? null,
+          sectors_left_open: taker ? 0 : ownLegs.length,
+          pax_left_open: taker
+            ? 0
+            : ownLegs.reduce((n, f) => n + paxOf[f.flight_id], 0),
+        };
+      }
+      const rested = restedAt(p.staff_no, now);
+      for (const { f, report } of ways(p.base)) {
+        const fdp = minutes(report, Date.parse(end));
+        const max = maxFdp(report, legs.length);
+        const blocked =
+          report < earliestReport
+            ? "CALL TIME"
+            : rested > report
+              ? "REST"
+              : d.duty_code === "SBY" &&
+                  (report < Date.parse(d.report_utc) ||
+                    report > Date.parse(d.release_utc))
+                ? "STANDBY WINDOW"
+                : d.duty_code === "RES" && report < runMs + 10 * 3600000
+                  ? "RESERVE NOTICE"
+                  : null;
+        rows.push({
+          option_id: `${rotation}-${p.staff_no}${f ? `-${f.flight_no}` : ""}`,
+          run_utc: Z(runMs),
+          run_by_staff_no: runBy,
+          open_rotation_ref: rotation,
+          option_order: null,
+          option_type: moving
+            ? own.own_taken_by_staff_no
+              ? "SWAP"
+              : "REASSIGN"
+            : KIND[d.duty_code],
+          staff_no: p.staff_no,
+          duty_code: d.duty_code,
+          from_icao: p.base,
+          to_icao: dep,
+          positioning_flight_id: f?.flight_id ?? null,
+          positioning_flight_no: f?.flight_no ?? null,
+          positioning_std_utc: f?.std_utc ?? null,
+          positioning_sta_utc: f?.sta_utc ?? null,
+          seats_open: f
+            ? flight_loads.find((x) => x.flight_id === f.flight_id).seats_open
+            : null,
+          report_utc: Z(report),
+          report_possible: blocked ? "N" : "Y",
+          report_blocked_by: blocked,
+          fdp_end_utc: end,
+          sectors_operated: legs.length,
+          fdp_minutes: fdp,
+          fdp: clockText(fdp),
+          max_fdp_minutes: max,
+          max_fdp: clockText(max),
+          within_limit: fdp <= max ? "Y" : "N",
+          own_rotation_ref: own?.own_rotation_ref ?? null,
+          own_report_utc: own?.own_report_utc ?? null,
+          own_sectors: own?.own_sectors ?? null,
+          own_taken_by_staff_no: own?.own_taken_by_staff_no ?? null,
+          sectors_left_open: own?.sectors_left_open ?? 0,
+          pax_left_open: own?.pax_left_open ?? 0,
+          crew_positioned: f ? 1 : 0,
+          crew_reassigned: own?.own_taken_by_staff_no ? 2 : 1,
+        });
+      }
+    }
+    // Part A 7.13, among the options it can report: the fewest sectors left open, the
+    // fewest passengers on them, the fewest crew positioned, the fewest reassigned; then
+    // a standby before a pilot with a duty to give up, then the later report.
+    const order = rows
+      .filter((x) => x.report_possible === "Y" && x.within_limit === "Y")
+      .sort(
+        (a, b) =>
+          a.sectors_left_open - b.sectors_left_open ||
+          a.pax_left_open - b.pax_left_open ||
+          a.crew_positioned - b.crew_positioned ||
+          a.crew_reassigned - b.crew_reassigned ||
+          (b.duty_code === "SBY") - (a.duty_code === "SBY") ||
+          b.report_utc.localeCompare(a.report_utc) ||
+          a.staff_no.localeCompare(b.staff_no),
+      );
+    order.forEach((x, i) => (x.option_order = i + 1));
+    rows.sort(
+      (a, b) =>
+        (a.option_order ?? 1e9) - (b.option_order ?? 1e9) ||
+        a.option_id.localeCompare(b.option_id),
+    );
+    cover_search.push(...rows);
+  }
+  cover_search.sort((a, b) => a.run_utc.localeCompare(b.run_utc));
+}
+
 // ---------------------------------------------------------------- Pilots, as the ERP holds them
 
 const NAMED_IN_DOCUMENTS = new Set([
@@ -2492,7 +2665,7 @@ const ERP = {
   flight_loads,
   duties: dutyRows,
   positioning_bookings,
-  positioning_search,
+  cover_search,
   duty_counters,
   qualification_matrix,
   crew_absences: absences,
@@ -2516,6 +2689,7 @@ const SCHEMA = {
     "longitude_deg DOUBLE",
     "elevation_ft INT",
     "crew_base CHAR(1)",
+    "short_name VARCHAR(20)",
   ],
   aircraft: [
     "registration VARCHAR(8) PRIMARY KEY",
@@ -2616,11 +2790,15 @@ const SCHEMA = {
     "FOREIGN KEY (flight_id) REFERENCES flights(flight_id)",
     "FOREIGN KEY (staff_no) REFERENCES pilots(staff_no)",
   ],
-  positioning_search: [
+  cover_search: [
     "option_id VARCHAR(40) PRIMARY KEY",
     "run_utc CHAR(20)",
     "run_by_staff_no CHAR(5)",
     "open_rotation_ref VARCHAR(20)",
+    "option_order INT",
+    "option_type VARCHAR(12)",
+    "staff_no CHAR(5)",
+    "duty_code VARCHAR(3)",
     "from_icao CHAR(4)",
     "to_icao CHAR(4)",
     "positioning_flight_id VARCHAR(16)",
@@ -2630,6 +2808,7 @@ const SCHEMA = {
     "seats_open INT",
     "report_utc CHAR(20)",
     "report_possible CHAR(1)",
+    "report_blocked_by VARCHAR(16)",
     "fdp_end_utc CHAR(20)",
     "sectors_operated INT",
     "fdp_minutes INT",
@@ -2637,6 +2816,16 @@ const SCHEMA = {
     "max_fdp_minutes INT",
     "max_fdp CHAR(5)",
     "within_limit CHAR(1)",
+    "own_rotation_ref VARCHAR(20)",
+    "own_report_utc CHAR(20)",
+    "own_sectors INT",
+    "own_taken_by_staff_no CHAR(5)",
+    "sectors_left_open INT",
+    "pax_left_open INT",
+    "crew_positioned INT",
+    "crew_reassigned INT",
+    "FOREIGN KEY (staff_no) REFERENCES pilots(staff_no)",
+    "FOREIGN KEY (own_taken_by_staff_no) REFERENCES pilots(staff_no)",
     "FOREIGN KEY (from_icao) REFERENCES stations(icao)",
     "FOREIGN KEY (to_icao) REFERENCES stations(icao)",
     "FOREIGN KEY (positioning_flight_id) REFERENCES flights(flight_id)",

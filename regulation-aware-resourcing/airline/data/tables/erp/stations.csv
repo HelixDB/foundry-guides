@@ -1,15 +1,15 @@
-icao,iata,name,city,country,latitude_deg,longitude_deg,elevation_ft,crew_base
-EGPD,ABZ,Aberdeen International Airport,Aberdeen,GB,57.2019,-2.19778,215,Y
-EGPH,EDI,Edinburgh Airport,"Ingliston, Edinburgh",GB,55.950145,-3.372288,135,Y
-EGAC,BHD,George Best Belfast City Airport,Belfast,GB,54.618099,-5.8725,15,Y
-EGCC,MAN,Manchester Airport,"Manchester, Greater Manchester",GB,53.349375,-2.279521,257,Y
-EGLC,LCY,London City Airport,London,GB,51.505299,0.055278,19,N
-EGHI,SOU,Southampton Airport,Southampton,GB,50.950298,-1.3568,44,N
-EGNT,NCL,Newcastle International Airport,"Newcastle upon Tyne, Tyne and Wear",GB,55.037958,-1.689577,266,N
-EGNS,IOM,Isle of Man Airport,"Castletown, Rushen",IM,54.083081,-4.623871,52,N
-EGPA,KOI,Kirkwall Airport,"Kirkwall, Orkney Islands",GB,58.957903,-2.905077,50,N
-EGPB,LSI,Sumburgh Airport,"Lerwick, Shetland",GB,59.878899,-1.29556,20,N
-EGPE,INV,Inverness Airport,"Inverness, Highland",GB,57.5425,-4.0475,31,N
-EGJJ,JER,Jersey Airport,St. Peter,JE,49.207901,-2.19551,277,N
-EIDW,DUB,Dublin Airport,Dublin,IE,53.428713,-6.262121,242,N
-EGTE,EXT,Exeter International Airport,"Exeter, Devon",GB,50.734261,-3.413984,102,N
+icao,iata,name,city,country,latitude_deg,longitude_deg,elevation_ft,crew_base,short_name
+EGPD,ABZ,Aberdeen International Airport,Aberdeen,GB,57.2019,-2.19778,215,Y,Aberdeen
+EGPH,EDI,Edinburgh Airport,"Ingliston, Edinburgh",GB,55.950145,-3.372288,135,Y,Edinburgh
+EGAC,BHD,George Best Belfast City Airport,Belfast,GB,54.618099,-5.8725,15,Y,Belfast City
+EGCC,MAN,Manchester Airport,"Manchester, Greater Manchester",GB,53.349375,-2.279521,257,Y,Manchester
+EGLC,LCY,London City Airport,London,GB,51.505299,0.055278,19,N,London City
+EGHI,SOU,Southampton Airport,Southampton,GB,50.950298,-1.3568,44,N,Southampton
+EGNT,NCL,Newcastle International Airport,"Newcastle upon Tyne, Tyne and Wear",GB,55.037958,-1.689577,266,N,Newcastle
+EGNS,IOM,Isle of Man Airport,"Castletown, Rushen",IM,54.083081,-4.623871,52,N,Isle of Man
+EGPA,KOI,Kirkwall Airport,"Kirkwall, Orkney Islands",GB,58.957903,-2.905077,50,N,Kirkwall
+EGPB,LSI,Sumburgh Airport,"Lerwick, Shetland",GB,59.878899,-1.29556,20,N,Sumburgh
+EGPE,INV,Inverness Airport,"Inverness, Highland",GB,57.5425,-4.0475,31,N,Inverness
+EGJJ,JER,Jersey Airport,St. Peter,JE,49.207901,-2.19551,277,N,Jersey
+EIDW,DUB,Dublin Airport,Dublin,IE,53.428713,-6.262121,242,N,Dublin
+EGTE,EXT,Exeter International Airport,"Exeter, Devon",GB,50.734261,-3.413984,102,N,Exeter

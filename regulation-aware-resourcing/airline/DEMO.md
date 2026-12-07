@@ -38,7 +38,7 @@ For a chief pilot, a head of crew planning or a duty controller, with their data
 
 ## The three objections
 
-**"My crew system already does legality."** It should, and keep it for that. The duty periods here come from the crew system's own positioning search, which the Analyst reads and doesn't work out. What your crew system doesn't hold is what your training captain said on Friday, or the remarks on a form that passed.
+**"My crew system already does legality."** It should, and keep it for that. The duty periods and the swaps here come from the crew system's own cover search, which the Analyst reads and doesn't work out. What your crew system doesn't hold is what your training captain said on Friday, or the remarks on a form that passed.
 
 **"I can't let AI make an FTL decision."** You shouldn't, and it doesn't. It makes a recommendation with every step and citation showing, and the allocation stays with your duty controller and approved scheme, as Fulmar's own Part A 7.13 says: "Crew Control's advice, however it was prepared, does not replace that decision". On dev its picks varied between sessions, and one answer said of its own: "My earlier answer put her first. That was wrong under this rule". Foundry doesn't make anything compliant.
 

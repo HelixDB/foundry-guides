@@ -28,7 +28,7 @@ const counters = Object.fromEntries(
   csv("erp", "duty_counters").map((x) => [x.staff_no, x]),
 );
 const limits = csv("erp", "fdp_limits");
-const search = csv("erp", "positioning_search");
+const search = csv("erp", "cover_search");
 const aircraft = csv("erp", "aircraft");
 const stations = csv("erp", "stations");
 const staff = csv("erp", "staff");
@@ -362,6 +362,19 @@ for (const row of openSearch) {
   );
 }
 check(
+  openSearch.length > 0 &&
+    openSearch.every(
+      (x) =>
+        Number(x.seats_open || 0) ===
+        Number(
+          x.positioning_flight_id
+            ? loads[x.positioning_flight_id].seats_open
+            : 0,
+        ),
+    ),
+  `Every way in carries its flight's open seats, YF312's ${loads["YF312-20261103"].seats_open} among them`,
+);
+check(
   new Set(search.map((x) => x.open_rotation_ref)).size > 10,
   `The search is a log of ${new Set(search.map((x) => x.open_rotation_ref)).size} open rotations, not a table for this one`,
 );
@@ -612,6 +625,43 @@ const nothing = decide({ erp: true });
 check(
   nothing.winner === GEDDES,
   `With only the tables: ${nameOf(nothing.winner)}, the standby at Aberdeen, in one look`,
+);
+// The crew system's cover search reads the same tables, so what it offers is what they
+// give alone, in Part A 7.13's order: the swap is there, behind what the documents rule out.
+const offered = openSearch
+  .filter((x) => x.option_order)
+  .sort((a, b) => Number(a.option_order) - Number(b.option_order));
+const offeredBy = [...new Set(offered.map((x) => x.staff_no))];
+check(
+  offeredBy.join(" ") === nothing.standing.map((x) => x.s).join(" ") &&
+    nothing.standing.every((x) => {
+      const o = offered.find((y) => y.staff_no === x.s);
+      return (
+        Number(o.sectors_left_open) === x.uncovered &&
+        Number(o.pax_left_open) === x.pax &&
+        Number(o.crew_positioned) === x.positioned &&
+        Number(o.crew_reassigned) === x.reassigned &&
+        o.own_taken_by_staff_no === (x.cover ?? "") &&
+        o.positioning_flight_no === (x.way.flight?.flight_no ?? "") &&
+        Number(o.fdp_minutes) === x.way.fdp
+      );
+    }),
+  `The cover search offers ${offeredBy.map(nameOf).join(", ")}, in that order, as the tables alone give them`,
+);
+const kOffer = offered.find((x) => x.staff_no === KINNEAR);
+check(
+  offered[0].staff_no === GEDDES &&
+    kOffer.option_type === "SWAP" &&
+    kOffer.positioning_flight_no === "YF312" &&
+    kOffer.own_rotation_ref === dutyOf(KINNEAR).rotation_ref &&
+    kOffer.own_taken_by_staff_no === DRUMMOND,
+  `Its first option is Geddes; Kinnear's is option ${kOffer.option_order}, a swap on YF312 with Drummond taking ${dutyOf(KINNEAR).rotation_ref}`,
+);
+check(
+  openSearch
+    .filter((x) => x.staff_no === ASHWORTH)
+    .every((x) => !x.option_order && x.within_limit === "N"),
+  "Ashworth's ways in from Manchester are both over the limit, so it ranks neither",
 );
 check(without("email") === GEDDES, "Without the email: Geddes");
 check(

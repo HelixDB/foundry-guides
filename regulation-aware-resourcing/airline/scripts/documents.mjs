@@ -98,7 +98,7 @@ function partA7({ SECTORS, TABLE_2 }) {
       ],
     ),
     p(
-      "Positioning report time: 45 minutes. Operating report time: 60 minutes. Post-flight duty: 30 minutes. Connection after positioning: 60 minutes. The crew system's duty record carries the report time each rostered duty works out to. For a rotation that is open, its positioning search works out the same thing from each base and logs what it found (positioning_search): the flight, the report time, the FDP and its limit. The FDP ends at the last sector's on-blocks: post-flight duty counts as duty but not as FDP.",
+      "Positioning report time: 45 minutes. Operating report time: 60 minutes. Post-flight duty: 30 minutes. Connection after positioning: 60 minutes. The crew system's duty record carries the report time each rostered duty works out to. For a rotation that is open, its cover search works out the same thing for each pilot it can offer and logs what it found (cover_search): the way in, the report time, the FDP and its limit, and what moving that pilot does to their own rotation. It works from the roster, the duty counters and its weekly copy of the matrix (5.7). The FDP ends at the last sector's on-blocks: post-flight duty counts as duty but not as FDP.",
     ),
     h2("7.4 Basic maximum daily FDP"),
     law(
@@ -195,7 +195,7 @@ function partA7({ SECTORS, TABLE_2 }) {
     ),
     p(
       "Taking a crew member off their own rotation counts as uncovering it unless someone qualified and legal can take it. A standby crew member who takes the rotation released this way is one crew member reassigned. An office or ground day may be given up for flying, and uncovers nothing. A controller may not leave a position open while an option above remains.",
-      "The duty controller makes the allocation and records it in the crew system. Crew Control's advice, however it was prepared, does not replace that decision, and the commander retains their authority under ORO.FC.105 and CAT.GEN.MPA.",
+      "The crew system's cover search (7.3) lists the options it can see, swaps included, in this order. The duty controller makes the allocation and records it in the crew system. Crew Control's advice, however it was prepared, does not replace that decision, and the commander retains their authority under ORO.FC.105 and CAT.GEN.MPA.",
     ),
     h2("7.14 Fatigue"),
     p(

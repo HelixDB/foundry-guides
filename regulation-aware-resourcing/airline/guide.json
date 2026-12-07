@@ -110,7 +110,7 @@
         "flight_loads",
         "duties",
         "positioning_bookings",
-        "positioning_search",
+        "cover_search",
         "duty_counters",
         "qualification_matrix",
         "crew_absences",
@@ -119,7 +119,7 @@
       ],
       "tables_set": {
         "name": "Crew ERP tables",
-        "description": "The crew ERP's tables as table files, as of 2026-11-03T07:10:00Z: stations by ICAO code; aircraft by registration; pilots by staff_no; the timetable; flights by flight_id, with tail, rotation_ref, times in UTC and the staff numbers of the captain and first officer; flight_loads by flight_id; duties, one per pilot per day, with duty_code (FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK) and report and release times; positioning_bookings; positioning_search, the crew system's log of its searches for open rotations: each way of reaching one from each crew base, for whichever pilot is based there, with its report time, FDP and limit; duty_counters by staff_no, with running totals; qualification_matrix by staff_no, a weekly copy from the training system with the time of its sync; crew_absences; fdp_limits, the maximum FDP by report time and sectors from ORO.FTL.205(b)(1); and staff, the office staff.",
+        "description": "The crew ERP's tables as table files, as of 2026-11-03T07:10:00Z: stations by ICAO code, with the short name crews use; aircraft by registration; pilots by staff_no; the timetable; flights by flight_id, with tail, rotation_ref, times in UTC and the staff numbers of the captain and first officer; flight_loads by flight_id; duties, one per pilot per day, with duty_code (FLT, SBY standby, GND office, SIM, RES reserve, OFF, LVE, SCK) and report and release times; positioning_bookings; cover_search, the crew system's log of its cover searches for open rotations, worked from the roster and its copy of the matrix: one row for each option it offers and each way that pilot can get there (a standby, reserve or office day called in, or a pilot rostered to fly moved across, with the standby at their base taking their own rotation (SWAP) or leaving it open (REASSIGN)), with the report time, FDP and limit, the sectors and passengers left open, the crew positioned and reassigned, and its order under Part A 7.13; duty_counters by staff_no, with running totals; qualification_matrix by staff_no, a weekly copy from the training system with the time of its sync; crew_absences; fdp_limits, the maximum FDP by report time and sectors from ORO.FTL.205(b)(1); and staff, the office staff.",
         "dir": "data/tables/erp"
       }
     }
@@ -157,7 +157,7 @@
       {
         "name": "Thomas Ashworth",
         "ruled_out_by": "Manchester's standby and clear, but YF553 is the only way in and positioning counts: FDP 13:10 against 12:00",
-        "source": "Crew ERP: positioning_search, which applies Part A 7.3 and ORO.FTL.215"
+        "source": "Crew ERP: cover_search, which applies Part A 7.3 and ORO.FTL.215"
       },
       {
         "name": "Conor McAteer",
@@ -283,7 +283,7 @@
       "questions_usd": 2.76,
       "notes": "Both threads opened on Deirdre Calder, an Aberdeen captain on a rostered day off. Thread 1 set Geddes aside in its first answer (crediting Ruth Ogilvie's line to Alasdair Moir, whose reply sits above it) and called Drummond barred from London City; asked about the day off it quoted Part A 7.10, but checked YF417 for 23 November, the day asked, until told the date; it ended asking Calder to volunteer, then Ross Imlach, having skipped positioning ('I did not rerun those searches'). Thread 2 quoted 7.10 and retracted its pick ('That was wrong under this rule'), worked the 7.13 order, quoted Drummond's line check remarks and offered YF312 to Donald Dickson, a day-off captain, as the fallback, and still ended on Calder. Neither looked for a captain rostered elsewhere whose flights a standby could take, so Morag Kinnear, YF233 and YF234 appear in no answer. Both kept Geddes, Drummond and Urquhart off London City and found the Manchester positioning over the duty limit. The draft's split is approximate: the generation records no start time, and the session put the queue at about 40 of its 52 minutes. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from 10 November.",
       "stale": true,
-      "stale_note": "Recorded on the data before 7 December 2026. Since then Drummond's line check remarks, the line checks' validity dates, a second captain's name (both were Blair Brodie), the crew codes and addresses, and some haystack lines have changed, so the draft, load and threads need running again. Later still the brief and the opening question came to name Part A 7.13 and swaps, the remarks and Ruth Ogilvie's email name London City, the forms' header fields are label lines and each Slack day is one section."
+      "stale_note": "Recorded on the data before 7 December 2026. Since then Drummond's line check remarks, the line checks' validity dates, a second captain's name (both were Blair Brodie), the crew codes and addresses, and some haystack lines have changed, so the draft, load and threads need running again. Later still the brief and the opening question came to name Part A 7.13 and swaps, the remarks and Ruth Ogilvie's email name London City, the forms' header fields are label lines and each Slack day is one section. The positioning search then became the crew system's cover search, which lists each pilot it can offer, swaps included, and stations gained the short names crews use."
     },
     "database_route": {
       "stale": true
