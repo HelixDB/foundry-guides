@@ -11,9 +11,9 @@ Each of these decisions has the same shape:
 3. **The current state of the world**, in schedules and tables: who is where, what is committed, and what would break if you moved it.
 4. **A choice that minimises harm**, with reasons someone can defend afterwards.
 
-Foundry fits this because it reads all of them into one graph. A requirement in a manual becomes a thing with properties, linked to the people and assets it governs. The rule itself becomes a rule on the graph, which the Analyst can apply. Every answer points back to the row or the quote it rests on, which is what an audit, an inspector or a sceptical colleague asks for.
+Foundry fits this because it reads all of them into one graph and lets you ask across them. Some of a manual becomes properties of what it governs: in the airline guide, London City's recency window and required qualification. The rest stays as text, which answers search and quote. Whether a rule becomes a rule on the graph depends on the draft: the airline guide's agent tried three checks, and they timed out and were dropped. Every answer points back to the row or the quote it rests on, which is what an audit, an inspector or a sceptical colleague asks for.
 
-Foundry reads the rules and shows its working. It doesn't take the decision, and it doesn't make anything compliant. The accountable person stays accountable.
+Foundry reads the rules and shows its working. It doesn't take the decision, and it doesn't make anything compliant. In the airline guide every first answer found the right captain and missed what the choice did to her next morning. The accountable person stays accountable.
 
 ## The guides
 
@@ -30,4 +30,4 @@ Foundry reads the rules and shows its working. It doesn't take the decision, and
 - **Energy and infrastructure siting:** consent precedent and grid constraints, against a pipeline of projects.
 - **Insurance capital:** which risks a syndicate may write, under its mandate and its regulator's limits.
 
-To adapt a guide, keep its shape: bring in your own candidates and the documents that hold your rules, and tell your agent about your work in your own words. It writes the goal and the rules from that.
+To adapt a guide, keep its shape: bring in your own candidates and the documents that hold your rules, and tell your agent about your work in your own words. It writes the goal from that and drafts what it can; check which rules it wrote. Put what a real system already works out, such as a crew system's cover options, in a table: the airline guide's answers reached the swap only once its crew system's search listed swaps.
