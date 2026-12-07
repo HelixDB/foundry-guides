@@ -989,10 +989,41 @@ const LAST = [
   "Young",
 ];
 
+// The office staff, by staff number, department and role. No pilot shares a name with them.
+const OFFICE = [
+  ["90011", "Moira Dunbar", "Crew Control", "Crew Control Manager"],
+  ["90014", "Gregor Sim", "Crew Control", "Duty Crew Controller"],
+  ["90017", "Laura Petrie", "Crew Control", "Duty Crew Controller"],
+  ["90021", "Anna Kerr", "Rostering", "Rostering Lead"],
+  ["90025", "Karen Whyte", "Training Records", "Training Records Officer"],
+  ["90031", "Tom Baxter", "Maintenance Control", "Duty Maintenance Controller"],
+  ["90033", "Jas Sandhu", "Technical Services", "Modifications Engineer"],
+  ["90041", "David Ross", "Flight Operations", "Director of Flight Operations"],
+  ["90044", "Fiona Greig", "Safety", "Safety Manager"],
+  ["90046", "Sam Okafor", "Safety", "FDM Analyst"],
+  ["90052", "Mark Hendry", "Ground Operations", "Station Manager Aberdeen"],
+  ["90055", "Eilidh Munro", "Crew Services", "Crew Services Coordinator"],
+  ["90061", "Rachel Stewart", "People", "People Partner"],
+  ["90065", "Iain Cowie", "Network Planning", "Network Planner"],
+  ["90071", "Beth Anderson", "Movement Control", "Duty Movement Controller"],
+  ["90074", "Owen Rennie", "Movement Control", "Duty Movement Controller"],
+  ["90081", "Hazel Nicol", "Finance", "Finance Business Partner"],
+];
+// Names given by hand further down, which no draw may take first. A draw that lands on
+// one is drawn again from a stream of its own, so the main stream, and everything
+// drawn after, stays as it was.
+const RESERVED = new Set([
+  "Iain Barclay",
+  "Blair Brodie",
+  ...OFFICE.map(([, name]) => name),
+]);
+const aside = random(20261118);
 const usedNames = new Set();
 function newName() {
   for (;;) {
-    const n = `${r.pick(FIRST)} ${r.pick(LAST)}`;
+    let n = `${r.pick(FIRST)} ${r.pick(LAST)}`;
+    while (RESERVED.has(n) && !usedNames.has(n))
+      n = `${aside.pick(FIRST)} ${aside.pick(LAST)}`;
     if (!usedNames.has(n)) {
       usedNames.add(n);
       return n;
@@ -1488,7 +1519,7 @@ const REMARKS = [
 ];
 function opsRemark(flightNo, d, st) {
   if (flightNo === "YF431" && d === "2026-10-28")
-    return "GA LCY rwy 27, ldg 2nd app. ASR raised by cmdr";
+    return "GA LCY rwy 27 below 500 ft, ldg 2nd app. ASR by cmdr";
   if (st === "SCHEDULED") return null;
   return r.bool(0.05) ? r.pick(REMARKS) : null;
 }
@@ -2184,7 +2215,7 @@ const LCY_VALID = {
   52117: "2027-02-14",
   52163: "2027-06-16",
   30147: "2027-03-17",
-  30295: "2027-10-17",
+  30295: "2027-09-21",
   61042: "2027-01-17",
   70356: "2027-04-16",
   30186: "2027-05-17",
@@ -2248,10 +2279,18 @@ for (const p of PILOTS) {
       "Initial qualification complete after four supervised sectors.",
       FSTD.E190,
     );
+    // Part C 3.3: the qualification lasts 12 months from the LCY-REF detail, so the last
+    // one is a year before lcy_valid_to: the one a training form records, if any, and
+    // the one before it in the events. The draw is kept so the stream stays as it was.
+    r.int(0, 20);
+    const yearBefore = (s) => `${Number(s.slice(0, 4)) - 1}${s.slice(4)}`;
+    const reported = REPORTS.find(
+      (x) => x.staff === p.staff_no && x.code === "LCY-REF",
+    );
     event(
       p,
       "LCY-REF",
-      addDays(refresher, -r.int(0, 20)),
+      yearBefore(reported ? reported.date : lcy_valid_to),
       "PASS",
       "",
       FSTD.E190,
@@ -2361,8 +2400,6 @@ const messy = (name, i) => {
   return name;
 };
 const pilots = PILOTS.map((p, i) => {
-  const [first, ...rest] = p.name.split(" ");
-  const last = rest.join("").replace(/'/g, "").toLowerCase();
   return {
     staff_no: p.staff_no,
     full_name: NAMED_IN_DOCUMENTS.has(p.staff_no) ? p.name : messy(p.name, i),
@@ -2372,36 +2409,54 @@ const pilots = PILOTS.map((p, i) => {
     seniority_no: 0,
     date_joined: addDays("2011-04-04", r.int(0, 5300)),
     employment_status: p.grounded ? "ABSENT" : "ACTIVE",
-    crew_code: `${first[0]}${last.slice(0, 2)}`.toUpperCase(),
-    email: `${first[0].toLowerCase()}.${last}@fulmarairways.example`,
+    crew_code: null,
+    email: null,
     line_training_captain: p.ltc ? "Y" : "N",
   };
 }).sort((a, b) => a.date_joined.localeCompare(b.date_joined));
 pilots.forEach((p, i) => (p.seniority_no = i + 1));
 pilots.sort((a, b) => a.staff_no.localeCompare(b.staff_no));
+// A crew code is the first initial and two letters of the surname, and an address the
+// first initial and the surname. Whoever the documents name keeps the plain one, then
+// the lowest staff number; anyone after takes the next that's free: another letter of
+// the surname for a code, the whole first name and then a digit for an address. The
+// office staff's addresses come first, since the email uses them.
+const forename = (name) => name.split(" ")[0].toLowerCase();
+const surname = (name) =>
+  name.split(" ").slice(1).join("").replace(/'/g, "").toLowerCase();
+const DOMAIN = "@fulmarairways.example";
+const takenCodes = new Set();
+const takenAddresses = new Set(
+  OFFICE.map(([, name]) => `${forename(name)[0]}.${surname(name)}${DOMAIN}`),
+);
+for (const p of [...pilots].sort(
+  (a, b) =>
+    NAMED_IN_DOCUMENTS.has(b.staff_no) - NAMED_IN_DOCUMENTS.has(a.staff_no) ||
+    a.staff_no.localeCompare(b.staff_no),
+)) {
+  const name = byStaff[p.staff_no].name;
+  const [f, l] = [forename(name), surname(name)];
+  const codes = [
+    ...[...l.slice(1)].map((c) => `${f[0]}${l[0]}${c}`),
+    `${f[0]}${f[1]}${l[0]}`,
+  ].map((c) => c.toUpperCase());
+  const addresses = [
+    `${f[0]}.${l}`,
+    `${f}.${l}`,
+    ...[2, 3, 4].map((n) => `${f}.${l}${n}`),
+  ].map((a) => `${a}${DOMAIN}`);
+  p.crew_code = codes.find((c) => !takenCodes.has(c));
+  p.email = addresses.find((a) => !takenAddresses.has(a));
+  if (!p.crew_code || !p.email)
+    throw new Error(`no free code or address for ${name}`);
+  takenCodes.add(p.crew_code);
+  takenAddresses.add(p.email);
+}
 
 // ---------------------------------------------------------------- Everyone else
 
 // The office staff the email, minutes and Slack name. The ERP holds them too.
-const staff = [
-  ["90011", "Moira Dunbar", "Crew Control", "Crew Control Manager"],
-  ["90014", "Gregor Sim", "Crew Control", "Duty Crew Controller"],
-  ["90017", "Laura Petrie", "Crew Control", "Duty Crew Controller"],
-  ["90021", "Anna Kerr", "Rostering", "Rostering Lead"],
-  ["90025", "Karen Whyte", "Training Records", "Training Records Officer"],
-  ["90031", "Tom Baxter", "Maintenance Control", "Duty Maintenance Controller"],
-  ["90033", "Jas Sandhu", "Technical Services", "Modifications Engineer"],
-  ["90041", "David Ross", "Flight Operations", "Director of Flight Operations"],
-  ["90044", "Fiona Greig", "Safety", "Safety Manager"],
-  ["90046", "Sam Okafor", "Safety", "FDM Analyst"],
-  ["90052", "Mark Hendry", "Ground Operations", "Station Manager Aberdeen"],
-  ["90055", "Eilidh Munro", "Crew Services", "Crew Services Coordinator"],
-  ["90061", "Rachel Stewart", "People", "People Partner"],
-  ["90065", "Iain Cowie", "Network Planning", "Network Planner"],
-  ["90071", "Beth Anderson", "Movement Control", "Duty Movement Controller"],
-  ["90074", "Owen Rennie", "Movement Control", "Duty Movement Controller"],
-  ["90081", "Hazel Nicol", "Finance", "Finance Business Partner"],
-].map(([staff_no, full_name, department, role]) => {
+const staff = OFFICE.map(([staff_no, full_name, department, role]) => {
   const [first, ...rest] = full_name.split(" ");
   return {
     staff_no,
@@ -2662,6 +2717,8 @@ const sql = [
   "-- scripts/build.mjs; edit that, not this. Times are UTC, ISO 8601 text, as the crew",
   "-- system's interface exports them. The same tables are in data/tables/erp.",
   "SET NAMES utf8mb4;",
+  "CREATE DATABASE IF NOT EXISTS erp;",
+  "USE erp;",
   "",
   ...order.map((name) => {
     const cols = SCHEMA[name];

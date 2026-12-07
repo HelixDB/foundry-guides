@@ -447,7 +447,7 @@ function partCEglc() {
       "2026-10-15",
     ),
     p(
-      "Aerodrome facts in this brief were read from the UK AIP, AIRAC effective 2026-10-15, EGLC AD 2. They are given for reference only: the current AIP and NOTAMs govern. The requirements for Fulmar's crew are Fulmar's own.",
+      "Aerodrome facts in this brief were read from the UK AIP, AIRAC effective 2026-10-01, EGLC AD 2. They are given for reference only: the current AIP and NOTAMs govern. The requirements for Fulmar's crew are Fulmar's own.",
     ),
     h2("1. Aerodrome summary"),
     table(
