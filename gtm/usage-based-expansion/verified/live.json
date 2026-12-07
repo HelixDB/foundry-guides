@@ -39,10 +39,7 @@
     },
     "cold_re_ask": {
       "found_the_new_email": false,
-      "calls": [
-        "Thornmere Foods",
-        "Quillhaven Health Data"
-      ],
+      "calls": ["Thornmere Foods", "Quillhaven Health Data"],
       "right_for_2_november": true,
       "note": "The question is dated Monday 2 November, before the 07:40 Tuesday email, so keeping Tallowbrook off on the 19 October freeze is right. It said Ostlers' hold had passed 'by your 7 December asking date'."
     }

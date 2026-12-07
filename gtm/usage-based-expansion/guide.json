@@ -1,7 +1,7 @@
 {
   "slug": "usage-based-expansion",
   "vertical": "gtm",
-  "title": "Know who to call this week to expand, who to ask for, what to pitch and what not to do",
+  "title": "Know who to call this week to expand, who to ask for and what to pitch",
   "scenario_date": "2026-11-02",
   "ontology": {
     "name": "Usage expansion",
@@ -138,7 +138,7 @@
     }
   ],
   "hero": {
-    "question": "It's Monday 2 November 2026. Who should we call this week to expand, who do we ask for there, and what do we pitch? Go by what customers have told us, not just the usage report.",
+    "question": "It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?",
     "must_mention": [
       "Thornmere",
       "Priya Raman",
@@ -206,23 +206,6 @@
     ],
     "must_lead_with": [["Thornmere", "Quillhaven"]]
   },
-  "questions": [
-    {
-      "id": "held",
-      "question": "Which accounts look hot on usage but shouldn't be pitched, and why?",
-      "must_mention": ["Vellacott", "Pellbrook", "Harrowmere", "Sorrel Bay"]
-    },
-    {
-      "id": "fee_cap",
-      "question": "Which customers have a fee cap in their order form, and how close are they to it?",
-      "must_mention": ["Harrowmere", "620,000"]
-    },
-    {
-      "id": "budget_owner",
-      "question": "Who at Quillhaven Health Data holds the budget, and what exactly did they ask us for?",
-      "must_mention": ["Ngozi Adeyemi", "Frankfurt"]
-    }
-  ],
   "expect": {
     "answer": {
       "report_top_five": [
@@ -232,11 +215,7 @@
         "Cadwick Insurance",
         "Vellacott Retail Systems"
       ],
-      "tables_alone": [
-        "Marrowgate Freight",
-        "Ostlers Cold Chain",
-        "Tallowbrook Payments"
-      ],
+      "tables_alone": ["Marrowgate Freight", "Ostlers Cold Chain", "Tallowbrook Payments"],
       "calls": [
         {
           "account": "Quillhaven Health Data",
@@ -261,11 +240,7 @@
         "Pellbrook Media": "collections hold",
         "Sorrel Bay Foods": "renewal window"
       },
-      "after_live": [
-        "Tallowbrook Payments",
-        "Thornmere Foods",
-        "Quillhaven Health Data"
-      ]
+      "after_live": ["Tallowbrook Payments", "Thornmere Foods", "Quillhaven Health Data"]
     },
     "types": [
       ["account"],
@@ -279,52 +254,91 @@
     ],
     "reviews": {
       "at_least": 1,
-      "must_include": "Alderquay Insurance's renewal date: the Salesforce Contract row's 15 January 2027 against order form KW-OF-2025-0177's 30 June 2027, held back as a conflict"
+      "must_include": "Alderquay Insurance's renewal date: the Salesforce Contract row's 15 January 2027 against order form KW-OF-2025-0177's 30 June 2027, held back as a conflict",
+      "must_include_checked_on_verified_run": false,
+      "recorded": 541
     }
   },
   "verified": {
     "data": true,
     "real_stack": {
-      "date": "2026-11-23",
+      "date": "2026-12-07",
       "environment": "Helix test environment (higher caps than Helix Cloud)",
-      "stale": true,
-      "stale_because": "Run on the data before the Tallowbrook order form's ramp was dated to match Stripe, the Alderquay conflict was moved into the Salesforce Contract row, Linear's issues were numbered in the order they were made and the open uplifts were priced as the playbook says. Since then, the Thornmere ticket and the Tallowbrook note give their dates in full (first cutover 11 January 2027, budget signed off 24 September, freeze to February 2027 at the earliest), Quillhaven's order form states its Frankfurt add-on as a clause, Joanna Feld offers the introduction in the Slack thread about Priya's move, the freeze is the account executive's own note on the 50K proposal rather than an aside in a CSM's note about an audit log, the playbook's Monday list says to look for stated intent on every account before the report and to read each PQA's calls, tickets, notes and email before dialling, the brief says what takes an account off the list, and the question no longer starts from the report. The hero, its decoys and the answer are unchanged.",
       "flow": "agent",
-      "route": "table files, uploaded in Foundry on an earlier run and kept, the live email held in a set the draft didn't read; set up by Claude Code with the Helix MCP and the current helix-foundry-onboarding skill, on a new ontology (Kelpwire revenue) and a new database",
-      "draft_seconds": 1050,
-      "draft_queue_seconds": 5465,
-      "draft_usd": 4.95,
-      "load_seconds": 1029,
-      "load_usd": 2.44,
-      "thread": {
-        "runs": 2,
-        "first_answer_leads_with_stated_intent": 1,
-        "quillhaven_with_ngozi_and_frankfurt_in_first_answer": 0,
-        "rules_out_marrowgate_ostlers_tallowbrook": 1,
-        "finds_both_stated_intent_calls": 2,
-        "reaches_the_data_answer": 1,
-        "warm_intro_from_joanna_feld": 0,
-        "sizes_thornmere": 0,
-        "seconds": [35, 115],
-        "usd": [0.12, 0.58]
+      "route": "documents and table files uploaded, one set per folder, data/live held back; set up by a fresh agent with only the brief, the Helix MCP and the helix-foundry-onboarding skill (its session dropped mid-draft, and a second with the same brief loaded the finished draft without drafting again)",
+      "draft_attempts": 1,
+      "draft_queue_seconds": 3300,
+      "draft_seconds": 1020,
+      "draft_usd": 4.41,
+      "draft": {
+        "types": 17,
+        "links": 29,
+        "rules": 0,
+        "constraints": 0,
+        "open_questions": 3
+      },
+      "load_seconds": 960,
+      "load_usd": 2.41,
+      "load_documents": {
+        "total": 148,
+        "read": 145,
+        "not_read": 3,
+        "not_read_set": "Playbooks",
+        "facts_written": 140,
+        "reviews": 541,
+        "names_unresolved": 100
+      },
+      "rule_breaks": 0,
+      "cold": {
+        "cold_first_answers": 6,
+        "the_two_calls_and_no_decoy": 4,
+        "called_thornmere_with_priya": 6,
+        "called_quillhaven_with_ngozi": 6,
+        "frankfurt_addon_pitched": 5,
+        "joanna_feld_intro": 5,
+        "priya_left_marrowgate": 5,
+        "marrowgate_tender": 4,
+        "ostlers_one_off": 5,
+        "tallowbrook_freeze": 6,
+        "vellacott_pellbrook_harrowmere_sorrel_bay_held": 6,
+        "cadwick_reason_given": 5,
+        "sized_thornmere": 0,
+        "decoys_recommended": {
+          "cold-2": "Marrowgate Freight",
+          "cold-3": "Marrowgate Freight, Ostlers Cold Chain"
+        },
+        "seconds": [282, 418, 258, 126, 120, 391],
+        "usd": [0.691, 0.595, 0.566, 0.551, 0.695, 0.553]
+      },
+      "threads": {
+        "count": 2,
+        "questions": 9,
+        "first_answer_right": [true, false],
+        "seconds": [159, 16, 60, 47, 33, 119, 59, 57, 41],
+        "usd": [0.714, 0.066, 0.285, 0.197, 0.109, 0.484, 0.208, 0.253, 0.197]
       },
       "live": {
-        "passed": true,
-        "read_seconds": 43,
-        "seconds_to_answer": 18,
-        "usd": 0.08,
-        "note": "Tallowbrook first, ahead of Quillhaven and Thornmere, on Renata Carvalho's ramp (35,000 GB from 1 December, 50,000 from January), but took 23 November as today and called the Friday 6 November deadline already past; told it was Tuesday 3 November, the next answer (35 s, $0.15) said it was in time: clause 3.3's early-ramp notice is due by 16 November, and 50,000 GB needs a signed amendment. Neither live answer withdrew thread 1's Marrowgate pitch"
+        "read_seconds": 44,
+        "read_usd": 0.016,
+        "follow_up": {
+          "passed": true,
+          "seconds": 37,
+          "usd": 0.15,
+          "note": "Asked in thread 2, naming Renata's email and the date: Tallowbrook first, Renata Carvalho, the 'freeze is lifted' line and the Friday 6 November deadline, pitching a 35,000 GB early-ramp notice and an amendment to 50,000 GB. It didn't restate Thornmere and Quillhaven, or say why Renata goes before Priya."
+        },
+        "cold_re_ask": {
+          "found_the_email": false,
+          "right_for_its_date": true,
+          "seconds": 133,
+          "usd": 0.509,
+          "note": "The hero question in a new thread, dated Monday 2 November, before the email: Thornmere and Quillhaven, Tallowbrook off on the freeze. Right for that date."
+        }
       },
-      "notes": "Thread 1: the first answer led with Thornmere (Priya Raman's ticket and playbook 2.4), then kept Tallowbrook 50K, Marrowgate 75K (don't call Priya) and Ostlers 25K, with Quillhaven last and Ngozi only as a contact; follow-ups found the Ostlers backfill and Ngozi's Frankfurt email (final list Quillhaven, Thornmere, Tallowbrook 50K, Marrowgate 75K), but stopped one section short of Tomasz's tender and missed the Tallowbrook freeze while saying it had read the notes whole. Thread 2: the first answer kept only Tallowbrook (Marrowgate out on the tender, Ostlers on the backfill) and hadn't searched for stated intent; asked to search for budget or rollouts, it found Quillhaven, Thornmere and the freeze; its last answer was the data's answer, Quillhaven and Thornmere as the real asks, Tallowbrook, Marrowgate and Ostlers kept warm, without the warm intro or a size. The load wrote none of the routed stated values (freeze, one-off end, region, budget, departure, budget owner), so the rules held only what the tables hold. Answers took 23 November, the day asked, as today until told otherwise. Draft queued about 90 minutes before running about 17. Records: verified/run.json, thread-1.json, thread-2.json; questions.json is from 9 November."
+      "notes": "Four of six cold first answers gave the data's two calls and no decoy (cold-1, 4, 5, 6); cold-2 added Marrowgate (it missed the tender) and cold-3 added Marrowgate and Ostlers (its Gong, Zendesk and notes searches stopped part way). All six called Thornmere (Priya Raman) and Quillhaven (Ngozi Adeyemi) and held off Tallowbrook, Vellacott, Pellbrook, Harrowmere and Sorrel Bay. Five pitched the Frankfurt add-on (cold-1 said not to, because the load holds the region claim as unsure) and five named Joanna Feld's introduction. None sized Thornmere. Every cold first answer cost $0.55 to $0.70, over Helix Cloud's $0.50 question cap. The draft has no rules (the agent's playbook rules were refused over wording and it ran out of budget), leaves the Playbooks set out as policy, and wrote 140 facts against 541 reviews: the tender, the freeze, the backfill and Priya's move are document text only, and answers applied the playbook by hand. Thread 1's first answer was right; thread 2's led with Marrowgate and Tallowbrook and came right after one follow-up. Two earlier runs, on earlier versions of the documents, didn't land. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
     },
     "database_route": {
-      "install": "local, foundry 0.1.1",
-      "date": "2026-11-03",
-      "kind": "postgres",
-      "connected_and_synced": true,
-      "row_counts_match": true,
-      "draft_and_load": false,
-      "stale": true
+      "stale": true,
+      "note": "Connected and synced on a local install (foundry 0.1.1) on 3 November 2026, on an earlier version of the data, and never drafted or loaded. We haven't tested this route on the current data."
     }
   },
   "live": {
@@ -334,5 +348,5 @@
     "must_not_mention": []
   },
   "flow": "agent",
-  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The usage report only says who to look at; what customers have told us decides it. A buyer who says a rollout is decided or the money is there goes first, on the report or not, and when a champion moves to another customer, we follow them there. A freeze, a tender, a one-off migration or an open incident takes an account off the list however high it ranks, and we never call someone who has left. Most of that is only in calls, tickets, Slack, Salesforce notes and email. Our expansion playbook has the rules. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
+  "brief": "Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace."
 }

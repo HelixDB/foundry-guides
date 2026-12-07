@@ -108,15 +108,9 @@
         "Salesforce notes",
         "Customer emails"
       ],
-      "probe (Salesforce notes, left over)": [
-        "Salesforce notes"
-      ],
-      "probe (Order forms, left over)": [
-        "Order forms"
-      ],
-      "signed_contracts": [
-        "Order forms"
-      ]
+      "probe (Salesforce notes, left over)": ["Salesforce notes"],
+      "probe (Order forms, left over)": ["Order forms"],
+      "signed_contracts": ["Order forms"]
     },
     "conversation_links": [
       "stated_plan_for",
@@ -322,10 +316,7 @@
   },
   "questions": {
     "cold": "cold.json",
-    "threads": [
-      "thread-1.json",
-      "thread-2.json"
-    ],
+    "threads": ["thread-1.json", "thread-2.json"],
     "live": "live.json"
   },
   "scores": {
@@ -346,22 +337,8 @@
       "cold-2": "Marrowgate Freight",
       "cold-3": "Marrowgate Freight, Ostlers Cold Chain"
     },
-    "seconds": [
-      282,
-      418,
-      258,
-      126,
-      120,
-      391
-    ],
-    "usd": [
-      0.691,
-      0.595,
-      0.566,
-      0.551,
-      0.695,
-      0.553
-    ],
+    "seconds": [282, 418, 258, 126, 120, 391],
+    "usd": [0.691, 0.595, 0.566, 0.551, 0.695, 0.553],
     "live_follow_up": "Tallowbrook Payments first, Renata Carvalho, by Friday 6 November: 37 s, $0.15",
     "live_cold_re_ask": "did not use the new email, which is right for a question dated 2 November: Thornmere and Quillhaven"
   }
