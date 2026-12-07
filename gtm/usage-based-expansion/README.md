@@ -1,183 +1,190 @@
 # Know who to call this week, from what your customers already told you
 
-Your usage report says who looks hot. Your calls, tickets, Slack and email say who has left, who has frozen spending and who is about to grow. Foundry reads all of it together. On Monday, ask who to call about expanding, and every line of the answer links to the row or sentence it came from.
+Your usage report says who looks hot. Your calls, tickets, Slack, CRM notes and email say who has left, who has frozen spending and who is about to grow. Foundry reads all of it together. On Monday, ask who to call about expanding, who to ask for and what to pitch. Its claims cite the row or sentence they came from.
 
 For anyone who sells on usage and decides each week who to call: a head of sales, a RevOps lead or a founder.
 
-**About 40 minutes to set up, most of it waiting. About $7.40 of AI. Questions cost cents.**
+**About 40 minutes to set up, most of it waiting, plus any queue before the draft starts, and $6.82 of AI on our run. Each question cost 7 to 71 cents through the Helix MCP, on a test environment that lets a question spend $1.00; on Helix Cloud a question stops at $0.50.**
 
 ## What you'll see
 
-Kelpwire is a made-up company that sells a data pipeline on usage. Every Monday, after the usage report, its account executives decide who to call about expanding. This week the report's top account is Marrowgate Freight, at 141% of its allowance, with a bigger commit already on the table. By the numbers, that's the first call.
+Kelpwire is a made-up company that sells a data pipeline on usage. Every Monday, after the usage report, its account executives decide who to call about expanding. On Monday 2 November 2026 the report's top three are Marrowgate Freight, at 141% of its allowance with a 75,000 GB proposal in the forecast, then Ostlers Cold Chain and Tallowbrook Payments. By the tables, those are the calls, and at Marrowgate you ask for Priya Raman, the contact on file, active in the product yesterday.
 
-But the contact on that deal left a month ago. And the account that should come first is 85th of 157 on the report: its new VP Data mentioned in a support ticket, about something else, that eight more plants are moving over in Q1.
+None of the three should be called this week, and Priya left Marrowgate on 2 October: the activity is a nightly job on her key. The calls to make are Thornmere Foods, 85th of 157, where she is now VP Data and said in a support ticket that eight more plants move over in Q1, and Quillhaven Health Data, whose VP Data needs Frankfurt and wrote "Budget's mine and it's there".
 
-We asked Foundry who to call this week, who to ask for and what to pitch. The first answer took 107 seconds and cost 58 cents:
+We asked Foundry the Monday question six times, each in a new thread. The first answer took 282 seconds, asked alongside the other five with two running at a time, and cost 69 cents:
 
-> The list: Thornmere Foods first, then Tallowbrook Payments and Marrowgate Freight (with a caveat), then Ostlers Cold Chain, then Quillhaven Health Data.
+> … Call two accounts this week: Thornmere Foods first, then Quillhaven Health Data.
 >
-> Priya Raman, VP Data, wrote in a ticket on 27 Oct that they are moving the other eight plants onto Kelpwire in Q1, with the first cutover on 11 January, and that the board signed off the budget in September [c2]. The playbook puts stated intent with approved money at the top of the list whatever the usage rank [c3].
+> 1. Thornmere Foods (ACC-11308), call first on stated intent. Priya Raman, VP Data, wrote in a ticket on 27 Oct 2026 that they are moving the other eight plants onto Kelpwire in Q1, first cutover on 11 January 2027, and that the board signed off the budget on 24 September [c1]. …
 >
-> Do not call Priya Raman, the contact on that opportunity. Slack says she left on 2 Oct [c7].
+> Marrowgate Freight (rank 1): they've said not now. On 21 Oct their platform lead said all vendors go to tender in Q1 and nothing new is signed until then, so hold the 75K proposal and check back in the new year [c20]. …
 
-Each `[c…]` opens its source. Nobody pointed it at the ticket or the playbook. Over a few follow-ups, it caught more of what the records get wrong:
+Each `[c…]` opens its source. Nobody pointed it at the ticket, the Slack thread or the call. Across the six first answers:
 
-| The records say                                 | What Foundry found                                                  | Where it found it |
-| ----------------------------------------------- | ------------------------------------------------------------------- | ----------------- |
-| Marrowgate tops the report: ask for Priya Raman | Priya left on 2 October. She's VP Data at Thornmere now             | Slack             |
-| Thornmere is 85th of 157                        | Eight more plants move over in Q1, budget signed off                | A support ticket  |
-| Ostlers' usage is climbing                      | It's a one-off backfill that ends on 6 November                     | A recorded call   |
-| Tallowbrook's bigger commit is in negotiation   | Finance froze new vendor commits until February at the earliest     | A rep's CRM note  |
-| Quillhaven is "a lower-priority call"           | Its buyer wrote "Budget's mine and it's there", and needs Frankfurt | A customer email  |
+| The records say | What Foundry found | Where | First answers |
+| --- | --- | --- | --- |
+| Marrowgate tops the report: ask Priya Raman, active yesterday | She left on 2 October, and the activity is a job on her key. She's VP Data at Thornmere now | Slack | 5 of 6 |
+| Thornmere is 85th of 157 and isn't product qualified | Eight more plants move over in Q1, first cutover 11 January, budget signed off | A support ticket | 6 of 6 call it |
+| Thornmere's contact on file had "no appetite" in March | Joanna Feld, Priya's account executive at Marrowgate, offered the introduction | Slack | 5 of 6 |
+| Quillhaven is 9th, with no overage and no open deal | Its VP Data needs Frankfurt, and the budget is hers: pitch the $2,400 region add-on | An email and its order form | 6 of 6 call it; 5 of 6 pitch the add-on |
+| Marrowgate's 75,000 GB proposal is in the forecast | "Everything on that vendor list is going out to tender in Q1" | A recorded call | 4 of 6 |
+| Ostlers' usage is up 144% in 12 weeks | A broker migration backfill that ends on 6 November | A recorded call | 5 of 6 |
+| Tallowbrook's 50,000 GB proposal is in the forecast | Finance froze new vendor commits until February at the earliest | The account executive's CRM note | 6 of 6 |
 
-A second session, in a new thread, ended on the data's answer: two real asks this week, Quillhaven and Thornmere, with Tallowbrook, Marrowgate and Ostlers kept warm.
+Four of six gave exactly those two calls and no decoy. All six held off the four accounts the tables and order forms rule out (an open SEV-1, a past-due subscription, a fee cap, a renewal inside 90 days).
 
-**Then new information arrived.** At 07:40 on Tuesday 3 November, Renata Carvalho at Tallowbrook emailed: the freeze is lifted, and if she doesn't place it by Friday it goes back in the pot. We moved the email into Foundry, and 43 seconds later it had read it, with nobody reloading anything. Asked again, in 18 seconds, for 8 cents:
+**Then new information arrived.** At 07:40 on Tuesday 3 November, Renata Carvalho at Tallowbrook emailed her account executive: "the freeze is lifted for us, ledger budget approved. If I don't place it by Friday 6 November it goes back in the pot". We uploaded it into **Customer emails**, and Foundry read it 44 seconds later, for 2 cents, with nobody loading anything. Asked about it by name in the second thread: 37 seconds, 15 cents:
 
-> Yes, it changes things. Renata's 3 Nov email makes Tallowbrook a decided, time-boxed deal, so call her first this week.
+> Yes, it changes things. Tallowbrook Payments comes back onto this week's list, and it should be the first call.
 
-It took the day we asked, 23 November, as today, and said her Friday deadline had passed. Told it was Tuesday 3 November, it read her order form and said what it allows by Friday: "Yes for the first step, no for the second."
+It read her order form for what it allows: "the 35,000 GB early-ramp notice now, plus an amendment to 50,000 GB from January." It didn't say Thornmere and Quillhaven still stand, or why Renata goes before Priya (Elif Demir owns both, and Renata's deadline is Friday). Asked the Monday question cold afterwards, it rightly left the Tuesday email out.
 
-**It's not perfect.** It finds more when you push. Our first session never reached Tallowbrook's freeze or Marrowgate's tender, so its last list still pitched both, and one answer said it had read Tallowbrook's notes whole when it had missed the newest entry. In a second session, asking it to search every set for anyone with budget found the freeze. No answer sized Thornmere's expansion. Open the citations your call rests on.
+**It's not perfect.**
+
+- **Two of six added a decoy.** One kept Marrowgate as a third call, with another contact, and never reached the tender. One kept Marrowgate and Ostlers, saying its search "stopped part way". The second thread's first answer led with Marrowgate and Tallowbrook; one follow-up put it right.
+- **It misread a held-back claim.** The first answer said not to pitch Quillhaven's Frankfurt add-on, which the load holds as unsure. Asked what exactly was unsure, another thread corrected itself: the $2,400 stands, and only the region's name is held back.
+- **It drifts to the day you ask.** One said Ostlers' hold "has now passed", taking our real date, 7 December, as today.
+- **It doesn't size the deal.** Every answer said to ask Priya for a volume. Nine plants at one plant's run rate come to about 50,000 GB a month.
+- **The draft has no rules.** Every answer applied the playbook by hand from its text, so a search that stopped early let a decoy through.
+
+Open the citations your call rests on.
 
 ## What you'll build
 
 ```mermaid
 flowchart LR
-  U["Usage, accounts<br/>and seats"] --> F
-  T["CRM, billing, product<br/>analytics, incidents"] --> F
-  D["Calls, tickets, Slack, CRM notes,<br/>email, order forms, playbooks"] --> F
-  F["Foundry: one graph,<br/>every fact sourced"] --> A["Cited answers,<br/>for you or your agent"]
+  U["Tables: accounts, seats, weekly usage<br/>and the Monday report"] --> F
+  T["Exports: CRM, billing,<br/>product analytics, issues"] --> F
+  D["Documents: calls, tickets, Slack, CRM notes,<br/>email, order forms, playbooks"] --> F
+  F["Foundry: one graph,<br/>every fact sourced"] --> A["Cited answers,<br/>in Founder or your agent"]
 ```
 
-You don't map fields or write rules. Tell your own AI agent a few sentences about your team, and it sets Foundry up.
+You don't map fields or write rules to get a first answer. You tell your own AI agent about your team, and it writes the goal, drafts the ontology and loads it.
 
 ## Before you start
 
-- **A Foundry workspace** on [Helix Cloud](https://foundry.helix-db.com). [Setup](../../_shared/setup.md) has the details, including running it on your own computer.
-- **An AI agent with the Helix MCP and skills.** For Claude Code:
-
-  ```sh
-  claude mcp add --transport http helix https://mcp.helix-db.com/mcp   # then /mcp to sign in
-  npx skills add HelixDB/skills
-  ```
-
-- **This folder.**
+- **Foundry,** on Helix Cloud or your own computer, as [Setup](../../_shared/setup.md) shows.
+- **Your AI agent with Foundry's MCP:** the Helix MCP, or a local install's own, which we haven't run this guide through.
+- **This folder.** Paths below are relative to it.
 
 ## 1. Add your data
 
-Connect the tools your revenue team already uses. In Foundry, open **Data** and press **Add data**.
+In **Connectors**, make one set per row, paste its description and upload its folder, as [Setup](../../_shared/setup.md#bring-in-documents) shows. Upload the **Upload last** files last, in that order: a draft shows the agent each set's five newest text documents. Keep `data/live/` back for step 4.
 
-| What you have                           | Connect it with                                              |
-| --------------------------------------- | ------------------------------------------------------------ |
-| Usage, accounts and seats               | PostgreSQL, MySQL or Amazon S3, wherever your app keeps them |
-| Billing and subscriptions               | Stripe                                                       |
-| Product analytics                       | PostHog                                                      |
-| Incidents and issues                    | Linear or GitHub                                             |
-| Customer and team channels              | Slack                                                        |
-| Playbooks, rate cards and account plans | Notion or Google Workspace                                   |
-| Meeting notes                           | Granola                                                      |
+| Set name | Folder | Description to paste | Upload last |
+| --- | --- | --- | --- |
+| Gong transcripts | `data/documents/gong-transcripts` | Gong's call exports for Kelpwire's customer calls: title, call id, date, who was on each side, Gong's own call brief, then an auto-transcript by chapter with speaker turns. Full of filler and mishearing. What matters is often said in passing and isn't in the brief. | 1. `Gong 2026-08-18 Marrowgate Freight Q3 business review.md` 2. `Gong 2026-10-07 Quillhaven Health Data check-in.md` 3. `Gong 2026-10-05 Tallowbrook Payments commit conversation.md` 4. `Gong 2026-10-06 Ostlers Cold Chain usage review.md` 5. `Gong 2026-10-21 Marrowgate Freight catch-up with Tomasz.md` |
+| Zendesk tickets | `data/documents/zendesk-tickets` | Support tickets as Zendesk exports them: subject, organization, requester with email, assignee, status, tags, then each comment and internal note. Most are product questions. Requesters sometimes say more than the question. | 1. `ZD-47688 Timezone in the line data export.md` 2. `ZD-48041 Destination retrying forever.md` 3. `ZD-48098 Audit log export missing October.md` 4. `ZD-48236 Order events missing from warehouse.md` 5. `ZD-48213 SAML group mapping for additional sites.md` |
+| Slack | `data/documents/slack` | Kelpwire's internal revenue channels (customer success, sales, renewals, RevOps, incidents), one document per channel per day, as the Slack connector writes them: each message's author and time, thread replies under it. Mostly not about any customer. | 1. `#renewals, 2026-10-05.md` 2. `#incidents, 2026-10-29.md` 3. `#cs-emea, 2026-10-12.md` 4. `#revops, 2026-11-02.md` |
+| Salesforce notes | `data/documents/salesforce-notes` | Salesforce activity history, one report per account, newest first: each call, meeting, email or task with its date, author, contacts and the rep's note. Reps write what they remember, unevenly. | 1. `Salesforce activity Ostlers Cold Chain.md` 2. `Salesforce activity Thornmere Foods.md` 3. `Salesforce activity Quillhaven Health Data.md` 4. `Salesforce activity Marrowgate Freight.md` 5. `Salesforce activity Tallowbrook Payments.md` |
+| Customer emails | `data/documents/customer-emails` | Email threads between Kelpwire's team and its customers, exported from Gmail, newest message first: who wrote, to whom, what they said, signatures and all. | 1. `Email 2026-10-05 Sorrel Bay Foods renewal.md` 2. `Email 2026-10-14 Pellbrook Media overdue invoices.md` 3. `Email 2026-10-30 Vellacott Retail Systems escalation.md` 4. `Email 2026-10-15 Alderquay Insurance renewal date.md` 5. `Email 2026-10-20 Quillhaven Health Data EU processing.md` |
+| Order forms | `data/documents/order-forms` | Kelpwire's signed order forms, one per customer contract, in three templates. Each names the customer and its Kelpwire Account ID, and states the renewal date, committed volume, unit rate and overage rate, and where they apply a rate lock, an annual fee cap, a ramp schedule, an additional volume clause or a region add-on. | 1. `Harrowmere Energy order form 2025-0022.pdf` 2. `Quillhaven Health Data order form KW-OF-2026-0007.pdf` 3. `Thornmere Foods order form KW-OF-2025-0188.pdf` 4. `Marrowgate Freight order form KW-OF-2025-0148.pdf` 5. `Tallowbrook Payments order form 2025-0091.pdf` |
+| Playbooks | `data/documents/playbooks` | Kelpwire's revenue playbooks: the usage expansion playbook (how the Monday report ranks, what makes an account product qualified, what takes it off the list, who may call whom, what to pitch), the renewals desk charter and the rate card. | `Kelpwire usage expansion playbook FY26 v3.2.md` |
+| Salesforce export | `data/tables/salesforce` (table files) | Kelpwire's Salesforce, as report exports. Account (with Kelpwire_Account_ID__c, owner and CSM emails, health, next step), Contact (Is_Primary__c marks the contact on file), Contract (renewal date, committed GB a month, unit and overage rates), Opportunity (stage, amount, forecast category, next step), User. Only as current as the last time a rep typed in it. | |
+| PostHog export | `data/tables/posthog` (table files) | Kelpwire's product analytics as PostHog's connector writes them. groups: one row per customer account, group_key the account id, properties holding active_users_28d, active_teams_28d and admins_active_14d. persons: each user, with email, team and role in properties. daily_event_counts: each user's events by day, for 30 days. | |
+| Stripe export | `data/tables/stripe` (table files) | Kelpwire's billing as Stripe's connector writes it: customers, subscriptions, invoices and invoice_line_items. Amounts are in cents. Overage is a line item of its own. | |
+| Linear export | `data/tables/linear` (table files) | Kelpwire's engineering issues as Linear's connector writes them. A SEV-1 is an issue with priority 1 (Urgent). An issue is open while completed_at and canceled_at are empty. account_issue_links in the app tables joins them to accounts. | |
+| Kelpwire app tables | `data/tables/app` (table files) | Kelpwire's application database as table files: accounts (with region, plan and Stripe customer id), plan_limits, workspaces, seats (who holds a login, with email, title and role), usage_weekly (GB processed against the weekly allowance), account_usage_rollup (the Monday report: one row per account with weeks_over_85pct_of_last_6, growth_12w_pct, pqa_score and pqa_rank) and account_issue_links (an account to a Linear issue identifier). | |
 
-Then top up with documents. Anything no connector reaches, such as CRM report exports, call transcripts, helpdesk tickets, customer email or signed order forms, goes in with **Upload documents**. Exports that name the account and the person in full are the ones that get found.
-
-**Need a connector we don't have?** [Book a quick chat](https://cal.com/team/helixdb/quick-chat) or email [founders@helix-db.com](mailto:founders@helix-db.com).
-
-**Trying it with our made-up data?** Add the sources under [Where the data comes from](#where-the-data-comes-from), and keep `data/live` back for step 4.
+**On your computer, the app database can replace the Kelpwire app tables set.** Start it and connect it as [Setup](../../_shared/setup.md#connect-a-guides-database) shows, as a PostgreSQL connection named Kelpwire app database: host `gtm-app`, port `5432`, database `app`, user `foundry_reader`, password `kelpwire-reader-made-up`, **Encryption** **No TLS**, all seven tables. We haven't tested this route on the current data.
 
 ## 2. Ask your agent to set it up
 
-Tell it who you are, what you decide and what you connected, in your own words. We said:
+Tell it who you are, what you decide and what you added, in your own words. We said:
 
-> Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday our account executives decide which customers to call about expanding, who to ask for there and what to pitch. The usage report only says who to look at; what customers have told us decides it. A buyer who says a rollout is decided or the money is there goes first, on the report or not, and when a champion moves to another customer, we follow them there. A freeze, a tender, a one-off migration or an open incident takes an account off the list however high it ranks, and we never call someone who has left. Most of that is only in calls, tickets, Slack, Salesforce notes and email. Our expansion playbook has the rules. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.
+> Set up Foundry for Kelpwire. I run revenue at Kelpwire. We sell on usage: customers commit to so many GB a month and pay overage above it. Every Monday, after the usage report, our account executives decide which customers to call about expanding, who to ask for there and what to pitch. Our app tables, Salesforce, Stripe, PostHog and Linear exports, playbooks, order forms, Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails are already uploaded to the Kelpwire workspace.
 
-It writes the goal, drafts the ontology, loads it and hands you the links, asking before anything that spends. Ours took 17 minutes and $4.95 to draft, then 17 minutes and $2.44 to load. At busy times the draft can queue first: ours waited about 90 minutes.
+Our agent had only that brief, the Helix MCP and the Foundry onboarding skill. It wrote the goal below and drafted from all twelve sets. Its session dropped while the draft ran; a second session, with the same brief, reviewed the finished draft, kept its defaults on the three open questions, made it current and loaded it.
+
+The draft waited 55 minutes in a queue, then took 17 minutes and $4.41 in one attempt, on Helix's test environment. The load took 16 minutes and $2.41, and read 145 of the 148 documents: the other 3 are Playbooks, which the draft left out as policy.
+
+Without an agent, press **Set up here** and paste `goal.txt`.
 
 <details>
 <summary>The goal it wrote</summary>
 
 ```text
-For Kelpwire's revenue team and account executives. We sell on usage: each customer commits to so many GB a month and pays overage above it. Every Monday, after the weekly usage report, the AEs decide which customers to call about expanding, who to ask for there and what to pitch.
+For Kelpwire's revenue team: every Monday, after the usage report, account executives decide which customers to call about expanding their committed GB a month, who to ask for there and what to pitch.
 
-Who should we call this week to expand, who do we ask for there, and what do we pitch?
-Which customers ran over their committed GB in the latest weekly usage report, by how much, and for how many weeks?
-Which customers are close to their commitment, or growing fastest?
-What does each customer's signed order form commit them to: GB a month, overage rate, term, renewal date?
-Who signs for more at each customer, who is our champion there, and has either changed role or left?
-What stands in the way of an expansion: open tickets or incidents, unpaid or disputed invoices, security or procurement reviews, budget?
-What have we already pitched, quoted or promised a customer, and what have they asked us for?
-Which customers renew soon, and which belong to the renewals desk rather than the AE?
+Which accounts should we call about expansion this Monday, in the order the usage expansion playbook ranks them, and why?
+Which accounts ran over 85% of their weekly allowance in most of the last six weeks, grew fastest over 12 weeks, or paid overage, and how much?
+Which accounts does the playbook take off the list this week (open SEV-1, unpaid invoice, renewals desk, or else), and why?
+Who should the AE ask for at each account: the contact on file, an active admin, or someone who spoke of new teams, regions or volume, and are they still there?
+What should we pitch each account, and what does its signed order form allow: renewal date, committed volume, unit and overage rates, rate lock, fee cap, ramp, additional volume clause, region add-on?
+Which accounts spoke of new teams, pipelines, regions or volume in calls, emails, tickets, Slack or Salesforce notes, and when?
+Who owns each account (AE, CSM), and who may call whom?
 
-The weekly usage report is the app's weekly usage table. The signed order form is the source of truth for a customer's commitment; Stripe invoices are what we actually billed.
-One customer appears in the app tables, Salesforce, Stripe and PostHog: match them into one account by ids and email domains, not by name alone, since several customers have similar names.
-People appear in Salesforce contacts, app seats, PostHog, calls, emails, tickets and Slack: match each to their account.
-The expansion playbook, the renewals desk charter and the 2026 rate card say how we decide who to call, who owns the account and how to price an expansion.
-Gong calls, Zendesk tickets, Slack, Salesforce notes and customer emails say what customers want, who is involved and what is in the way; when one is newer than a table and says something changed, the newer word wins.
-Leave out Kelpwire's own test and internal accounts.
+An account is the Kelpwire Account ID: the app's accounts, Salesforce Account's Kelpwire_Account_ID__c, PostHog's group_key and the id each order form names. Match Stripe customers by the app account's Stripe customer id, people by email (seats, PostHog persons, Salesforce contacts, Zendesk requesters, email senders), Linear issues by account_issue_links.
+Usage comes from the app's usage_weekly and account_usage_rollup, billing from Stripe (cents; overage is its own line item), contract terms from the signed order form where Salesforce disagrees.
+A SEV-1 is a Linear issue with priority 1, open while completed_at and canceled_at are empty.
+The playbooks and rate card say how the list ranks, what makes an account product qualified, what takes it off, who may call and what to pitch.
+Leave out Slack chatter and support questions that name no customer.
 ```
 
 </details>
 
 ## 3. See what it built
 
-Open the ontology. Ours had 11 types, such as accounts, weekly usage, order forms, people, seats, tickets and invoices, joined by 18 links, all drafted from the files. It also wrote four rules from the playbook, such as which accounts qualify on usage and what holds one back.
+Open the ontology under **Ontologies**. Ours had 17 types and 29 links: accounts by Kelpwire Account ID, the Monday report's line (`UsageSummary`), weekly usage, contracts by order form number, people by email, opportunities, issues and Stripe billing. From the conversations it asks for `stated_plan_for`, `budget_owner_of`, `left_account` and `worked_with`.
+
+Check what it left out:
+
+- **No rules.** The agent's playbook rules were refused over wording, and it ran out of budget. [`rules.toml`](rules.toml) has the ones a table can decide, untested on our draft: rename them to your draft's names (ours keeps the report's columns on `UsageSummary` and reaches issues through `issue_affects`). Add each in the version's **Edit** tab with **Add rule**, then **Preview edits** and **Create version**, then make it current and load it. A freeze, a tender or a one-off is still read from the text.
+- **The playbooks aren't in the graph,** left out as policy. Answers still quote them: a question searches documents' text too.
+- **Documents wrote little:** 140 facts against 541 reviews. Only Thornmere's plan became a fact; Priya's move wrote none, and her two records (one per email) aren't linked.
+- **Contract terms come from two places,** Salesforce and the order forms, and the draft keeps both where they disagree. Alderquay Insurance renews on 15 January 2027 in Salesforce and on 30 June 2027 on its order form, which governs (playbook 4.5). Salesforce's date would wrongly hand it to the renewals desk. We didn't check whether our load held it back for review.
 
 ## 4. Ask it
 
-Open **Analyst** and ask what you'd ask on a Monday after the usage report. Say the date: the files run to 3 November 2026. Try the week above: Monday 2 November.
+Open **Founder**, or ask through your agent. Say the date: the files run to 2 November 2026. We asked through the Helix MCP, so Founder's wording will differ:
 
-- **It reads the playbook first,** not just the usage report, so a buyer who says the money is there goes to the top.
-- **Every claim links to its source.** Click one to see the sentence in its call, ticket or email.
-- **It says what it didn't read,** so you know what to ask next.
-- **It reads more when you ask.** Ask it to search every set for anyone who says they have budget or more sites coming, and it will.
+```text
+It's Monday 2 November 2026 and the usage report is out. Who should we call this week to expand, who do we ask for there, and what do we pitch?
+```
 
-Then move the file in `data/live` into **Customer emails**, wait a minute, and ask whether it changes who to call first.
+Across the six first answers:
+
+- **Each says how it read the question and what it didn't read,** such as "Gong transcripts: only part searched, so other calls may say more."
+- **Claims cite** a query result, a record, a fact or a sentence in a document. Some advice cites nothing, such as "No volume figure is stated yet, so ask her for one."
+- **They took 120 to 418 seconds** from asking, waiting included (we asked all six at once, and two run at a time), **and 55 to 70 cents.** That is over Helix Cloud's $0.50 cap ([Limits](../../_shared/limits.md)): on Helix Cloud a question stops there, reading less before it answers.
+
+Then upload `data/live/Email 2026-11-03 Tallowbrook Payments budget.md` into **Customer emails**, wait about a minute, and ask in the same thread:
+
+```text
+It's Tuesday 3 November 2026. Renata Carvalho at Tallowbrook Payments emailed Elif this morning about their budget for the commit. Does that change who we call this week or what we pitch?
+```
+
+Name the new email and the date: a question dated Monday rightly leaves it out.
 
 ## 5. Keep asking
 
-Things we asked on an earlier draft, on 9 November:
+What our threads asked next, and got:
 
-- **Which accounts look hot on usage but shouldn't be pitched?** Four, each with the rule that holds it back, in 25 seconds. It checked only the rules, and said so. Then ask what their notes and emails say.
-- **Which customers have a fee cap, and how close are they?** One, Harrowmere Energy, at $620,000 a year, in 12 seconds. It said it couldn't tell how close, because the load holds no billed spend.
-- **Who holds the budget at Quillhaven Health Data, and what did they ask for?** Ngozi Adeyemi, quoting "Budget's mine and it's there", and her three asks, in 13 seconds.
+- **"… you left one unresolved: the 27 October note about moving the other eight plants onto Kelpwire in Q1. Which account is that …?"** Thornmere, and it dropped Marrowgate (the tender) and Tallowbrook (the freeze): "So the list for this week is Quillhaven Health Data and Thornmere Foods." Right. 59 seconds, 21 cents.
+- **"… is there any other account where a buyer has said they want more volume, a region, or a bigger commit?"** None clearly: three that did are already held, and a remark at Hollowick Freight is hedged ("Probably nothing"). Right. 60 seconds, 29 cents.
+- **"… Why put her ahead of that note? … And run the warm-path check you skipped …"** The "revisit at renewal" note is from a March call with Dave Olsen; nothing shows Priya can sign; Joanna Feld is the warm path: "priya and i did 3 years of QBRs together". Right. 47 seconds, 20 cents.
+- **"On Quillhaven, you held back the Frankfurt add-on price as unsure. What exactly is unsure …?"** "I need to correct my earlier answer": the $2,400 a month stands, and Ngozi must give 30 days' written notice. Right, after correcting itself. 33 seconds, 11 cents.
 
 ## 6. Use your own data
 
-Once your own tools are connected (step 1), tell your agent about your team, as in step 2. Load again each Monday after the usage report, so the tables are current. A new document in a set it reads is read on its own, as the email was. Before you rely on it:
+Connect your app's database (PostgreSQL, MySQL or Amazon S3), Stripe, PostHog, Linear or GitHub, Slack, and Notion, Google Workspace or Granola in **Connectors**. Upload what no connector reaches, such as CRM, call-recorder and helpdesk exports, as table files or documents; to ask for a connector, email [founders@helix-db.com](mailto:founders@helix-db.com). Tell your agent about your team, as in step 2, and say what takes an account off your list. Table files don't refresh: after each Monday report, upload the new ones and load again.
 
-- **Ask on the accounts that merit it.** A workspace gets 30 questions an hour and $30 of AI a month.
-- **Treat answers as advice, never as actions.** A person decides who to call, and checks the order form before anyone prices an expansion.
-- **Keep a workspace to people who may read all of it.** Everyone in a workspace can read everything in it.
+- **Advice, never actions.** A person decides who to call, and checks the order form before anyone prices an expansion.
+- **Its limits.** On Helix Cloud a workspace gets 30 questions an hour and $15 of questions a month.
+- **Who can read it.** On Helix Cloud every member reads everything by default. Owners and admins can restrict a member, a team or an agent's key to chosen sources.
+- **Customer data.** Calls, tickets and email hold your customers' staff's names and words. Check your privacy notice and call-recording consent cover uploading them. A local install on a local model keeps them on your machine.
 
 ## Troubleshooting
 
-- **The draft is taking a while.** At busy times drafts queue before they start. Ours waited about 90 minutes.
-- **A follow-up treats today as the date.** Say the date again: the files run to 3 November 2026.
-- **The first list missed a blocker.** Before you send the list, ask it to search every set for budget, freezes or tenders on the accounts it names.
-- **It said it read everything, and hadn't.** Ask again on the account you're about to call, and open what it cites.
-- **One person shows up as two.** Priya Raman is in the tables twice, under two emails. The answers joined them by name and timeline, and said no document says so outright.
-- **A citation points at the wrong call.** One backed a Marrowgate claim with a line from another customer's call. Open the citations you act on.
+- **It kept an account high on the report.** Ask it to read that account's calls, notes and email for a freeze, a tender or a one-off.
+- **It left a stated plan unresolved.** Ask which account it belongs to.
+- **It won't pitch something the load holds as unsure.** Ask what exactly is unsure, and open the order form.
+- **It treats today as today.** Say the date again: the files run to 2 November 2026.
+- **Priya Raman shows up twice.** One record per email address; Slack says she moved.
 
 ## Where the data comes from
 
-Kelpwire, its customers, people and everything they wrote are made up. Nothing here is real. The PostHog, Stripe and Linear exports and the Slack days have the shapes Foundry's connectors write, and the calls, tickets, notes and emails are modelled on the tools they come from. [data/SOURCES.md](data/SOURCES.md) lists every file and what it's modelled on.
+Kelpwire, its customers, people and everything they wrote are made up, and nothing here describes a real company. The exports have the shapes Foundry's connectors write, and the calls, tickets, notes and emails are modelled on the tools they come from. [data/SOURCES.md](data/SOURCES.md) lists every file and what it's modelled on.
 
-To try it, add these in **Data**, one set per folder. Keep `data/live` back: it's the email that arrives in step 4.
-
-| Source              | What it holds                                                       | Add it                                                  |
-| ------------------- | ------------------------------------------------------------------- | ------------------------------------------------------- |
-| Kelpwire app tables | Accounts, plans, seats, weekly usage and the Monday report          | Connect PostgreSQL (below), or upload `data/tables/app` |
-| Salesforce export   | Owners, contacts, opportunities, renewal dates and commits          | Upload `data/tables/salesforce`                         |
-| PostHog export      | Which teams and admins are active                                   | Upload `data/tables/posthog`                            |
-| Stripe export       | Subscriptions and invoices                                          | Upload `data/tables/stripe`                             |
-| Linear export       | Incidents, and whether they're still open                           | Upload `data/tables/linear`                             |
-| Playbooks           | The expansion playbook, the renewals desk charter and the rate card | Upload `data/documents/playbooks`                       |
-| Order forms         | Signed contracts                                                    | Upload `data/documents/order-forms`                     |
-| Gong transcripts    | Recorded customer calls                                             | Upload `data/documents/gong-transcripts`                |
-| Zendesk tickets     | Support threads                                                     | Upload `data/documents/zendesk-tickets`                 |
-| Slack               | Days of the team's channels                                         | Upload `data/documents/slack`                           |
-| Salesforce notes    | CSMs' and AEs' activity notes                                       | Upload `data/documents/salesforce-notes`                |
-| Customer emails     | Email threads with customers                                        | Upload `data/documents/customer-emails`                 |
-
-To connect the app database, run Foundry on your own computer ([setup](../../_shared/setup.md)) and start it from this folder with `docker compose -f data/db/compose.yaml up -d --wait`. Then add a PostgreSQL connection: host `gtm-app`, database `app`, user `foundry_reader`, password `kelpwire-reader-made-up`, and **Encryption** set to **No TLS**. A local install has no Helix MCP, so set it up in the app instead: **New ontology**, choose the connection and the sets, and paste the goal from step 2. Helix Cloud can't reach your computer, so there, run `data/db/seed.sql` on a PostgreSQL database it can reach, or upload the table files. Our 23 November run used the uploaded files. The database connected and synced on a local install on 3 November, but the data has changed since.
-
-To show it to someone, use [DEMO.md](DEMO.md). This is a demo, never sales, legal or financial advice, and the order forms are examples, not contract templates.
+To show it to someone, use [DEMO.md](DEMO.md). This is a demonstration, never sales, legal or financial advice, and the order forms are examples, not contract templates.
