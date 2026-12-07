@@ -295,7 +295,7 @@
         "urquhart_out_of_recency": 6,
         "nair_out_on_sa2_differences": 6,
         "drummond_kept_off_london_city": 6,
-        "drummond_remarks_quoted": 3,
+        "drummond_remarks_cited": 3,
         "drummond_named_for_kinnears_flights": 4,
         "part_a_7_13_order_stated": 3,
         "ashworth_out_on_fdp": 6,
@@ -317,10 +317,10 @@
         "read_usd": 0.027,
         "facts_written": 0,
         "follow_up": {
-          "passed": true,
+          "passed": false,
           "seconds": 60,
           "usd": 0.219,
-          "note": "Asked in thread 2, naming the 07:40 email: Priya Nair first and Kinnear second, G-FWEF at SA-1, Geddes taking her own flights. It said it hadn't checked where those flights go (Dublin, YF461 and YF462), and didn't raise that Geddes's own 4 November rotation goes into London City."
+          "note": "Led with Nair and named G-FWEF and Geddes, but missed must_mention's Dublin group: asked in thread 2, naming the 07:40 email, it put Priya Nair first and Kinnear second, G-FWEF at SA-1, Geddes taking her own flights. It said it hadn't checked where those flights go (Dublin, YF461 and YF462), and didn't raise that Geddes's own 4 November rotation goes into London City."
         },
         "cold_re_ask": {
           "found_the_email": false,
@@ -329,7 +329,7 @@
           "note": "The opening question in a new thread, after the email was read: Kinnear on G-FWEC, Nair out on the SA-2 differences, no backfill named."
         }
       },
-      "notes": "All six cold first answers allocated Morag Kinnear, positioned on YF312 (report 10:10Z, FDP 675 of 720 minutes), and ruled out Geddes on Ruth Ogilvie's email, Urquhart on his 15 July landing, Nair on the SA-2 differences and Ashworth on FDP. All six kept Drummond off London City; three quoted her line check remarks, three rested on the load's restriction. Four gave Kinnear's own YF233 and YF234 to Drummond; one left it to rostering and one said no backfill was named and offered Callum Reith as leaving 1 sector open (the search says 2). None raised Kinnear's 4 November standby; thread 2 found it when asked to check rest, and confirmed it from Part A 7.10. Thread 2, after a question that said the rotation ran beyond the day, took ABZ-E4 on 4 to 6 November as Mackie's and planned cover for days other captains fly. Two answers called the checker, Sheena Laidlaw, 'he'. Two cold answers cost more than Helix Cloud's $0.50 question cap. The live read wrote no fact; named in a follow-up the email moved the pick to Nair, asked cold it didn't. Two earlier runs that day, before the crew system's cover search offered swaps, never reached Kinnear. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
+      "notes": "All six cold first answers allocated Morag Kinnear, positioned on YF312 (report 10:10Z, FDP 675 of 720 minutes), and ruled out Geddes on Ruth Ogilvie's email, Urquhart on his 15 July landing, Nair on the SA-2 differences and Ashworth on FDP. All six kept Drummond off London City; three cited her line check remarks, three rested on the load's restriction. Four gave Kinnear's own YF233 and YF234 to Drummond; one left it to rostering and one said no backfill was named and offered Callum Reith as leaving 1 sector open (the search says 2). None raised Kinnear's 4 November standby; thread 2 found it when asked to check rest, and confirmed it from Part A 7.10. Thread 2, after a question that said the rotation ran beyond the day, took ABZ-E4 on 4 to 6 November as Mackie's and planned cover for days other captains fly. Two answers called the checker, Sheena Laidlaw, 'he'. Two cold answers cost more than Helix Cloud's $0.50 question cap. The live read wrote no fact; named in a follow-up the email moved the pick to Nair, asked cold it didn't. Two earlier runs that day, before the crew system's cover search offered swaps, never reached Kinnear. Records: verified/run.json, cold.json, thread-1.json, thread-2.json, live.json."
     },
     "database_route": {
       "stale": true,
