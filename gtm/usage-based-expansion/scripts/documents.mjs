@@ -215,8 +215,8 @@ const forms = [
     notice: 90,
     uplift: 4,
     ramp: [
-      { from: "1 July 2025", to: "30 June 2026", gb: "15,000" },
-      { from: "1 July 2026", to: "31 December 2026", gb: "25,000" },
+      { from: "1 July 2025", to: "31 October 2025", gb: "15,000" },
+      { from: "1 November 2025", to: "31 December 2026", gb: "25,000" },
       { from: "1 January 2027", to: "30 June 2027", gb: "35,000" },
     ],
     signer: "Renata Carvalho",

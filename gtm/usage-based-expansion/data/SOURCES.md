@@ -32,7 +32,7 @@ Foundry has no connector for a call recorder, a helpdesk or a CRM's notes, so th
 
 Nothing in a document was written for the machine. There is no record section and no sentence that restates a fact for a verifier. The lines that decide the answer are asides from people busy with something else: a QBR template reminder on Slack, a SAML question on a ticket, the last line of a note about an audit log.
 
-What was done for the machine is structure, and only as far as real exports already go. The Analyst reads the first 400 bytes of a section, and a Markdown heading starts one, so each deciding line sits near the top of its chapter, comment or activity. `scripts/verify.mjs` checks each with `reach()`, and they can be read as people wrote them. Tickets and notes name their account in a header, and the people on a call name theirs when it comes up, as someone reading a report off a screen would.
+What was done for the machine is structure, and only as far as real exports already go. Earlier versions of Foundry read only the first 400 bytes of a section when answering, and a Markdown heading starts one, so each deciding line sits near the top of its chapter, comment or activity. Foundry now reads a section it finds whole; `scripts/verify.mjs` still checks each line with `reach()` against the stricter bound, and they can be read as people wrote them. Tickets and notes name their account in a header, and the people on a call name theirs when it comes up, as someone reading a report off a screen would.
 
 The twelve transcripts of the accounts the guide talks about, and the documents that decide the answer, were written first. The other documents are the haystack, written one at a time with their own topics, and no two share a main topic. Roughly one in six of them holds a small aside that doesn't matter ("our finance person's leaving in December"), so that the deciding lines aren't the only asides in the corpus.
 
@@ -48,6 +48,12 @@ Kelpwire's playbook, order forms and thresholds are invented, and are this guide
 
 We found no public source for holding commercial outreach during an open SEV-1, a collections hold or a stated budget freeze, or for putting stated intent above a usage rank. Sections 2.4, 3 and 4 of the playbook are this guide's invention, from how such a policy would plausibly read. A practitioner should treat them as an example to replace with their own.
 
+## What disagrees on purpose
+
+One value is planted to disagree, so a load has a conflict to hold back for review: Alderquay Insurance's renewal date. Its signed order form, KW-OF-2025-0177, says 30 June 2027. Its Salesforce `Contract` row says 15 January 2027, typed over after the CPQ tool copied the form (`CONTRACT_EDITS` in `scripts/crm.mjs`), and its procurement team's email works to the same wrong date. The playbook's 4.5 says the order form governs. Alderquay isn't product qualified, so the hero question doesn't turn on it; Salesforce's date would hand it to the renewals desk. `scripts/verify.mjs` checks that it is the only renewal date that disagrees.
+
+Everything else agrees across sources: Stripe bills each month the volume the order form commits that month (Tallowbrook's ramp included), each team's Linear issues are numbered in the order they were made, seats are given before their holders show up in PostHog, and each open commit uplift in Salesforce is priced as the playbook's section 5 says. `scripts/verify.mjs` checks each.
+
 ## People and companies
 
 Every person and company is invented, and every address is on an `.example` domain. Kelpwire was searched on 3 November 2026 and Thornmere Foods on 4 November 2026, and no company of that name turned up in its industry. The other named accounts were searched on 3 November 2026. The other account names are made by the seeded generator from invented place-like words, and weren't searched one by one. Any resemblance is a coincidence, and nothing here is a claim about a real company.
@@ -56,4 +62,4 @@ On purpose, the documents name a few people the tables don't hold: Kelpwire's en
 
 ## Rebuilding
 
-`node guides/gtm/usage-based-expansion/scripts/build.mjs` rewrites `data/` from seed 20261102 and `scripts/corpus/`, the same on every machine but for the PDFs' creation dates. It needs Playwright's Chromium for the PDFs. `scripts/verify.mjs` works every answer out from `data/` again, without using `build.mjs`, reading the PDFs by their text layer.
+`node gtm/usage-based-expansion/scripts/build.mjs` rewrites `data/` from seed 20261102 and `scripts/corpus/`, the same on every machine but for the PDFs' creation dates. It needs a headless Chrome for the PDFs: Playwright's Chromium, or any Chrome named by `CHROME_BIN`. `scripts/verify.mjs` works every answer out from `data/` again, without using `build.mjs`, reading the PDFs by their text layer.

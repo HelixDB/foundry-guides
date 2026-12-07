@@ -4,16 +4,17 @@
 // its order forms as PDFs. Everything else in data/documents is written by hand
 // in scripts/corpus/ and copied as it is. Everything is made up.
 //
-//   node guides/gtm/usage-based-expansion/scripts/build.mjs
+//   node gtm/usage-based-expansion/scripts/build.mjs
 //
 // Seeded, so a run writes the same files, but for the PDFs' creation dates.
 
-import { cpSync, mkdirSync, rmSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 import {
   addDays,
+  daysBetween,
   htmlToPdf,
   random,
   sqlInserts,
@@ -30,7 +31,7 @@ import {
   WEEKS,
 } from "./company.mjs";
 import { ORDER_FORMS } from "./documents.mjs";
-import { CRM } from "./crm.mjs";
+import { CONTRACT_EDITS, CRM } from "./crm.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = join(HERE, "..", "data");
@@ -51,9 +52,33 @@ const round1 = (x) => Math.round(x * 10) / 10;
 const jsonl = (rows) => rows.map((o) => JSON.stringify(o)).join("\n") + "\n";
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
+const MONTH_NUMBER = Object.fromEntries(
+  "January February March April May June July August September October November December"
+    .split(" ")
+    .map((m, i) => [m, String(i + 1).padStart(2, "0")]),
+);
+const isoDate = (text) => {
+  const [d, m, y] = text.split(" ");
+  return `${y}-${MONTH_NUMBER[m]}-${d.padStart(2, "0")}`;
+};
+
 const PLAN = Object.fromEntries(PLANS.map((p) => [p.plan_code, p]));
 const weeklyAllowance = (code) =>
   Math.round((PLAN[code].monthly_included_gb * 12) / 52);
+// A ramp's committed volume for a month: the Ramp Period the month starts in.
+const RAMPS = Object.fromEntries(
+  ORDER_FORMS.filter((f) => f.facts.ramp).map((f) => [
+    f.id,
+    f.facts.ramp.map((p) => ({
+      from: isoDate(p.from),
+      to: isoDate(p.to),
+      gb: Number(p.gb.replace(/,/g, "")),
+    })),
+  ]),
+);
+const committedIn = (id, month, plan) =>
+  RAMPS[id]?.find((p) => p.from <= month && month <= p.to)?.gb ??
+  plan.monthly_included_gb;
 
 const weekStarts = Array.from({ length: WEEKS }, (_, i) =>
   addDays(LAST_WEEK, -7 * (WEEKS - 1 - i)),
@@ -63,6 +88,9 @@ const eventDays = Array.from({ length: EVENT_DAYS }, (_, i) =>
 );
 const FROM_28D = addDays(SCENARIO_DATE, -28);
 const FROM_14D = addDays(SCENARIO_DATE, -14);
+// The last day a seat can be given without its holder showing up in PostHog's
+// window before it existed.
+const LATEST_SEAT = addDays(SCENARIO_DATE, -(EVENT_DAYS + 1));
 
 // ---------------------------------------------------------------- Accounts
 
@@ -230,7 +258,15 @@ const usageByAccount = {};
 
 for (const a of accounts) {
   if (!live(a)) continue;
-  const allowance = weeklyAllowance(a.plan);
+  // A ramp's allowance is its period's, which the whole report window sits in.
+  const allowance = Math.round(
+    (committedIn(a.id, weekStarts[0], PLAN[a.plan]) * 12) / 52,
+  );
+  if (
+    committedIn(a.id, weekStarts.at(-1), PLAN[a.plan]) !==
+    committedIn(a.id, weekStarts[0], PLAN[a.plan])
+  )
+    throw new Error(`${a.name}'s commit changes inside the report's weeks`);
   const six =
     a.pct6 ??
     (() => {
@@ -422,11 +458,25 @@ for (const a of accounts) {
   a.primary ??= (people.find((p) => p.role === "owner") ?? people[0]).email;
   a.resolved = people;
 
-  // Seats: one per person per workspace; some people sit in two.
+  // Seats: one per person per workspace; some people sit in two. A seat is
+  // given before its holder's first event in PostHog's window, and before the
+  // day someone was last seen; a seat on an account that left is removed after
+  // it was given, and both of a person's seats go together. Each draw is still
+  // one draw, in the same order, so the seed's sequence holds.
   for (const p of people) {
     const home = wsByTeam[p.team];
-    const assigned = p.assigned ?? addDays(a.created, r.int(1, 500));
-    seats.push({
+    const latest = p.assigned
+      ? addDays(SCENARIO_DATE, -1)
+      : [LATEST_SEAT, p.lastSeen, p.lastActive].filter(Boolean).sort()[0];
+    const assigned =
+      p.assigned ??
+      addDays(
+        a.created,
+        r.int(1, Math.max(1, Math.min(500, daysBetween(a.created, latest)))),
+      );
+    p.seatAssigned = assigned;
+    const back = Math.min(300, daysBetween(assigned, SCENARIO_DATE) - 1);
+    const seat = {
       seat_id: `seat_${token(10)}`,
       account_id: a.id,
       workspace_id: home,
@@ -435,9 +485,20 @@ for (const a of accounts) {
       title: p.title,
       role: p.role,
       assigned_at: at(assigned),
-      removed_at: !live(a) ? at(addDays(SCENARIO_DATE, -r.int(40, 300))) : null,
-    });
+      removed_at: !live(a)
+        ? at(addDays(SCENARIO_DATE, -r.int(Math.min(40, back), back)))
+        : null,
+    };
+    seats.push(seat);
     const others = Object.values(wsByTeam).filter((w) => w !== home);
+    const room = Math.max(
+      0,
+      Math.min(
+        90,
+        daysBetween(assigned, latest),
+        seat.removed_at ? daysBetween(assigned, seat.removed_at) : 90,
+      ),
+    );
     if (others.length && r.bool(0.18))
       seats.push({
         seat_id: `seat_${token(10)}`,
@@ -447,8 +508,8 @@ for (const a of accounts) {
         full_name: p.name,
         title: p.title,
         role: p.role === "owner" ? "admin" : p.role,
-        assigned_at: at(addDays(assigned, r.int(1, 90))),
-        removed_at: null,
+        assigned_at: at(addDays(assigned, r.int(Math.min(1, room), room))),
+        removed_at: seat.removed_at,
       });
   }
 
@@ -520,7 +581,29 @@ for (const a of accounts) {
         : p.email;
     posthogPersons.push({
       person_id: personId,
-      created_at: at(p.assigned ?? addDays(a.created, r.int(1, 400))),
+      // PostHog makes a person at their first event: within a fortnight of
+      // their seat, and never after the first or last day it saw them.
+      created_at: at(
+        p.assigned ??
+          addDays(
+            p.seatAssigned,
+            r.int(
+              0,
+              Math.max(
+                0,
+                Math.min(
+                  14,
+                  daysBetween(
+                    p.seatAssigned,
+                    [active[0], lastSeen, addDays(SCENARIO_DATE, -1)]
+                      .filter(Boolean)
+                      .sort()[0],
+                  ),
+                ),
+              ),
+            ),
+          ),
+      ),
       is_identified: true,
       email: shownEmail,
       name: p.name,
@@ -658,11 +741,12 @@ for (const a of accounts) {
           const date = addDays(w.week_start, d);
           if (date >= month && date < issued) monthGb += w.gb_processed / 7;
         }
-      const overageGb = round1(Math.max(0, monthGb - plan.monthly_included_gb));
+      const committedGb = committedIn(a.id, month, plan);
+      const overageGb = round1(Math.max(0, monthGb - committedGb));
       const cap = CAPS[a.id];
       const commitCents = cap
         ? Math.round((cap * 100) / 12)
-        : Math.round(plan.monthly_included_gb * rates.unit * 100);
+        : Math.round(committedGb * rates.unit * 100);
       const overageCents = cap
         ? 0
         : Math.round(overageGb * rates.overage * 100);
@@ -708,10 +792,10 @@ for (const a of accounts) {
         subscription_id: subscriptionId,
         description: cap
           ? `Fixed annual fee, monthly instalment (${plan.plan_name})`
-          : `Committed volume: ${plan.monthly_included_gb.toLocaleString("en-US")} GB (${plan.plan_name})`,
+          : `Committed volume: ${committedGb.toLocaleString("en-US")} GB (${plan.plan_name})`,
         amount: commitCents,
         currency: "usd",
-        quantity: plan.monthly_included_gb,
+        quantity: committedGb,
         type: "subscription",
         proration: false,
         period: { start: at(month, 0, 0), end: at(issued, 0, 0) },
@@ -1073,6 +1157,45 @@ accountIssueLinks.push({
   linked_at: at("2026-10-31"),
   linked_by_email: "sunil.menon@kelpwire.example",
 });
+// Linear numbers a team's issues in the order they were made. The issues above
+// were drawn with any number, so number each team's again by created_at, the
+// Incidents team's from where Vellacott's SEV-1 is INC-1482, as the documents
+// call it, and carry the new numbers into the links.
+const renumbered = new Map();
+for (const team of linearTeams) {
+  const own = issues
+    .map((issue, i) => ({ issue, i }))
+    .filter(({ issue }) => issue.team_id === team.team_id)
+    .sort(
+      (a, b) =>
+        a.issue.created_at.localeCompare(b.issue.created_at) || a.i - b.i,
+    )
+    .map(({ issue }) => issue);
+  const pinned = own.findIndex((i) => i.identifier === "INC-1482");
+  let next = pinned >= 0 ? 1482 - pinned : counters[team.key] - own.length;
+  for (const issue of own) {
+    const identifier = `${team.key}-${next}`;
+    renumbered.set(issue.identifier, identifier);
+    Object.assign(issue, {
+      identifier,
+      number: next++,
+      url: `https://linear.example/kelpwire/issue/${identifier}`,
+    });
+  }
+}
+for (const l of accountIssueLinks)
+  l.linear_identifier = renumbered.get(l.linear_identifier);
+// The documents name two incidents by number: each must be its account's.
+for (const [name, file] of [
+  ["Vellacott", "customer-emails/Email 2026-10-30 Vellacott Retail Systems escalation.md"],
+  ["Quillhaven", "salesforce-notes/Salesforce activity Quillhaven Health Data.md"],
+]) {
+  const sev1 = issues.find((i) => i.title.startsWith(`[SEV-1] ${name}:`));
+  const text = readFileSync(join(HERE, "corpus", file), "utf8");
+  if (!new RegExp(`\\b${sev1.identifier}\\b`).test(text))
+    throw new Error(`${file} should name ${sev1.identifier}`);
+}
+
 // Links are unique per account and issue.
 const uniqueLinks = [
   ...new Map(
@@ -1111,15 +1234,6 @@ const sfUsers = [
   IsActive: true,
 }));
 
-const MONTH_NUMBER = Object.fromEntries(
-  "January February March April May June July August September October November December"
-    .split(" ")
-    .map((m, i) => [m, String(i + 1).padStart(2, "0")]),
-);
-const isoDate = (text) => {
-  const [d, m, y] = text.split(" ");
-  return `${y}-${MONTH_NUMBER[m]}-${d.padStart(2, "0")}`;
-};
 
 const sfAccounts = [];
 const sfContacts = [];
@@ -1204,6 +1318,8 @@ for (const a of accounts) {
       Unit_Rate__c: form.unit ? Number(form.unit) : "",
       Overage_Rate__c: form.overage ? Number(form.overage) : "",
       Notice_Days__c: form.notice,
+      // Where someone typed over what the CPQ tool copied from the form.
+      ...CONTRACT_EDITS[a.id],
     });
   else if (a.status === "active" && a.segment !== "smb" && r.bool(0.7)) {
     const months = r.pick([12, 12, 24, 36]);
@@ -1211,10 +1327,16 @@ for (const a of accounts) {
       SCENARIO_DATE,
       -r.int(20, Math.max(40, months * 30 - 130)),
     );
+    const id = sfId("800"); // drawn first, as the row's first field always was
+    // Order form numbers never repeat: a taken one moves to the next free.
+    let n = r.int(300, 980);
+    const number = () =>
+      `KW-OF-${start.slice(0, 4)}-${String(n).padStart(4, "0")}`;
+    while (sfContracts.some((c) => c.Order_Form_No__c === number())) n++;
     sfContracts.push({
-      Id: sfId("800"),
+      Id: id,
       AccountId: accountId,
-      Order_Form_No__c: `KW-OF-${start.slice(0, 4)}-${String(r.int(300, 980)).padStart(4, "0")}`,
+      Order_Form_No__c: number(),
       Start_Date: start,
       Term_Months__c: months,
       Renewal_Date__c: addDays(start, months * 30),
@@ -1263,14 +1385,23 @@ for (const a of accounts) {
     });
   if (!CRM[a.id] && a.status === "active" && r.bool(0.28)) {
     const open = r.bool(0.55);
+    const id = sfId("006"); // drawn first, as the row's first field always was
+    const what = r.pick([
+      "Commit uplift",
+      "Plan upgrade",
+      "Add region",
+      "Renewal",
+      "Multi-year",
+    ]);
+    const stage = open
+      ? r.pick(STAGES)
+      : r.pick(["Closed Won", "Closed Lost", "Closed Lost"]);
     sfOpportunities.push({
-      Id: sfId("006"),
+      Id: id,
       AccountId: accountId,
-      Name: `${a.name} - ${r.pick(["Commit uplift", "Plan upgrade", "Add region", "Renewal", "Multi-year"])}`,
-      Type: "Expansion",
-      StageName: open
-        ? r.pick(STAGES)
-        : r.pick(["Closed Won", "Closed Lost", "Closed Lost"]),
+      Name: `${a.name} - ${what}`,
+      Type: what === "Renewal" ? "Renewal" : "Expansion",
+      StageName: stage,
       Amount: r.bool(0.1)
         ? ""
         : Math.round(
@@ -1279,9 +1410,16 @@ for (const a of accounts) {
       CloseDate: open
         ? addDays(SCENARIO_DATE, r.int(5, 120))
         : addDays(SCENARIO_DATE, -r.int(10, 300)),
+      // Salesforce's categories: a lost deal is Omitted, a won one Closed, and
+      // nothing at Qualification or Discovery is Commit yet.
       ForecastCategory: open
-        ? r.pick(["Pipeline", "Pipeline", "Best Case", "Commit"])
-        : "Closed",
+        ? ((pick) =>
+            pick === "Commit" && STAGES.indexOf(stage) < 2 ? "Best Case" : pick)(
+            r.pick(["Pipeline", "Pipeline", "Best Case", "Commit"]),
+          )
+        : stage === "Closed Won"
+          ? "Closed"
+          : "Omitted",
       Primary_Contact_Email__c: a.primary ?? "",
       Next_Step__c: open
         ? r.pick([

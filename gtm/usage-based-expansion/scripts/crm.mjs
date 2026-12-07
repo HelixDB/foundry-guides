@@ -1,6 +1,12 @@
 // What Salesforce holds on the accounts the guide's documents talk about: what a
 // rep last typed. It is out of date where a person has moved on or a plan has
 // changed, as a CRM is. Every name is invented.
+//
+// An open uplift's Amount is its annual value, as the playbook's section 7
+// credits it: what the customer would pay a month once it is signed, priced as
+// section 5 says (the larger commit at the Unit Rate, or the plan that fits at
+// its list rate where that is cheaper), less what the order form already
+// commits them to then, times 12.
 
 export const CRM = {
   "ACC-10427": {
@@ -17,6 +23,7 @@ export const CRM = {
       {
         name: "Marrowgate Freight - Commit uplift to 75K",
         stage: "Proposal",
+        // 25,000 GB more at its $0.68 Unit Rate, under Additional Volume.
         amount: 204000,
         close: "2026-11-30",
         forecast: "Commit",
@@ -49,7 +56,9 @@ export const CRM = {
       {
         name: "Tallowbrook Payments - Commit uplift to 50K",
         stage: "Negotiation",
-        amount: 234000,
+        // 50,000 GB on Scale 50K at list ($35,000 a month) against the ramp's
+        // 35,000 GB at $0.78 from January ($27,300 a month).
+        amount: 92400,
         close: "2026-12-15",
         forecast: "Commit",
         next: "Send 50K proposal to Renata",
@@ -69,7 +78,8 @@ export const CRM = {
       {
         name: "Ostlers Cold Chain - Commit uplift to 25K",
         stage: "Qualification",
-        amount: 165600,
+        // Scale 25K at list ($20,000 a month) against 10,000 GB at $0.92.
+        amount: 129600,
         close: "2026-12-31",
         forecast: "Best Case",
         next: "Proposal for 25K",
@@ -85,7 +95,8 @@ export const CRM = {
       {
         name: "Vellacott Retail Systems - Commit uplift to 50K",
         stage: "Discovery",
-        amount: 237000,
+        // Scale 50K at list ($35,000 a month) against 25,000 GB at $0.79.
+        amount: 183000,
         close: "2027-01-29",
         forecast: "Pipeline",
         next: "Volume conversation with Anneke",
@@ -117,7 +128,8 @@ export const CRM = {
       {
         name: "Pellbrook Media - Commit uplift to 25K",
         stage: "Discovery",
-        amount: 167400,
+        // Scale 25K at list ($20,000 a month) against 10,000 GB at $0.93.
+        amount: 128400,
         close: "2026-12-18",
         forecast: "Best Case",
         next: "Follow up on bigger commit",
@@ -166,4 +178,12 @@ export const CRM = {
       },
     ],
   },
+};
+
+// Contract rows someone typed over after the CPQ tool copied them from the
+// order form. Alderquay's renewal date was changed to the date its procurement
+// team works to; the signed order form still says 30 June 2027, and the
+// playbook's 4.5 says the order form governs.
+export const CONTRACT_EDITS = {
+  "ACC-10345": { Renewal_Date__c: "2027-01-15" },
 };

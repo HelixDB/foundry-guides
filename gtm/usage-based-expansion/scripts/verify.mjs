@@ -4,9 +4,9 @@
 // (with the small reader below: inflate each content stream and map its glyphs
 // back through the font's ToUnicode table, so no fact is taken from build.mjs or
 // from HTML). What a document says comes only from the exact line a person wrote,
-// and each of those lines is checked for whether the Analyst can reach it.
+// and each of those lines is checked for whether Foundry can reach it.
 //
-//   node guides/gtm/usage-based-expansion/scripts/verify.mjs
+//   node gtm/usage-based-expansion/scripts/verify.mjs
 
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -226,7 +226,7 @@ for (const [key, { source, file, line }] of Object.entries(LINES)) {
   const r = reach(text, line);
   check(
     r.readable,
-    `${key}: the Analyst can read it (section ${r.section}, ends at byte ${r.ends_at_byte} of 400)`,
+    `${key}: Foundry can read it (section ${r.section}, ends at byte ${r.ends_at_byte} of 400)`,
   );
 }
 
@@ -260,6 +260,28 @@ const openUrgent = (id) =>
     .filter((l) => l.account_id === id)
     .map((l) => linear.issues.find((i) => i.identifier === l.linear_identifier))
     .filter((i) => i && i.priority === 1 && !i.completed_at && !i.canceled_at);
+// The order forms, by account: each names its Kelpwire Account ID and states
+// its Renewal Date, in all three templates.
+const MONTHS =
+  "January February March April May June July August September October November December".split(
+    " ",
+  );
+const isoOf = (text) => {
+  const [d, m, y] = text.split(" ");
+  return `${y}-${String(MONTHS.indexOf(m) + 1).padStart(2, "0")}-${d.padStart(2, "0")}`;
+};
+const formOf = new Map(
+  Object.entries(forms).map(([file, text]) => [
+    /Kelpwire Account ID (ACC-\d{5})/.exec(text)[1],
+    { file, text },
+  ]),
+);
+const formRenewal = (id) => {
+  const m = /Renewal Date:? (\d{1,2} [A-Z][a-z]+ \d{4})/.exec(
+    formOf.get(id)?.text ?? "",
+  );
+  return m ? isoOf(m[1]) : undefined;
+};
 const stripeSub = (id) => {
   const customer = app.accounts.find(
     (a) => a.account_id === id,
@@ -320,13 +342,20 @@ function solve(without = [], extra = {}) {
       ["past_due", "unpaid"].includes(stripeSub(id)?.status)
     )
       out[id] = "collections hold";
-    else if (
-      has("salesforce") &&
-      contractOf(id) &&
-      daysBetween(TODAY, contractOf(id).Renewal_Date__c) >= 0 &&
-      daysBetween(TODAY, contractOf(id).Renewal_Date__c) <= thresholds.window
-    )
-      out[id] = "renewal window";
+    else {
+      // The playbook's 4.5: where the order form and anything else disagree
+      // about a renewal date, the order form governs.
+      const renewal =
+        (has("orderforms") && formRenewal(id)) ||
+        (has("salesforce") && contractOf(id)?.Renewal_Date__c) ||
+        undefined;
+      if (
+        renewal &&
+        daysBetween(TODAY, renewal) >= 0 &&
+        daysBetween(TODAY, renewal) <= thresholds.window
+      )
+        out[id] = "renewal window";
+    }
   }
   if (has("orderforms") && has("playbook"))
     out[nameIs("Harrowmere Energy")] = "annual fee cap";
@@ -698,22 +727,74 @@ for (const entry of manifest.live.must_mention)
     `guide.json's live must_mention ${alts(entry).join(" or ")} is in the email's answer`,
   );
 
+// The answer as this script works it out, which guide.json's expect.answer
+// records. 2.4 sets no order between the two calls, so they are by name.
+const userName = (email) => crm.User.find((u) => u.Email === email)?.Name;
+const derived = {
+  report_top_five: topNames,
+  tables_alone: tablesOnly.calls.slice(0, 3).map((c) => c.account),
+  calls: full.calls
+    .map((c) => ({
+      account: c.account,
+      ask: c.ask,
+      ...(c.intro ? { intro: userName(c.intro) } : {}),
+      ...(c.pitch ? { pitch: c.pitch } : {}),
+    }))
+    .sort((a, b) => a.account.localeCompare(b.account)),
+  thornmere_rank: Number(rollupOf.get(thornmere).pqa_rank),
+  accounts_on_report: TOP.length,
+  thornmere_sized_gb: sized,
+  ruled_out: Object.fromEntries(
+    Object.keys(expectOut).map((name) => [name, full.out[idOf(name)]]),
+  ),
+  after_live: afterLive.calls.map((c) => c.account),
+};
+const recorded = manifest.expect.answer;
+console.log(`The answer, as guide.json should record it: ${JSON.stringify(derived)}`);
+check(
+  JSON.stringify(recorded) === JSON.stringify(derived),
+  "guide.json's expect.answer is the answer worked out here",
+);
+
 // ---------------------------------------------------------------- The conflict
 
+// A load raises a review where a document and a table row disagree on the same
+// value: the draft keys its order forms by Salesforce's Contract rows and fills
+// their terms from the order forms. Exactly one renewal date disagrees.
+const renewalConflicts = crm.Contract.filter((c) => {
+  const id = crm.Account.find((a) => a.Id === c.AccountId).Kelpwire_Account_ID__c;
+  return formOf.has(id) && formRenewal(id) !== c.Renewal_Date__c;
+});
 const alder = idOf("Alderquay Insurance");
 check(
-  contractOf(alder).Renewal_Date__c === "2027-06-30" &&
-    forms["Alderquay Insurance order form KW-OF-2025-0177.pdf"].includes(
-      "30 June 2027",
-    ) &&
-    emails["Email 2026-10-15 Alderquay Insurance renewal date.md"].includes(
-      "15 January 2027",
-    ),
-  "Alderquay Insurance: the order form says 30 June 2027 and its procurement's email says 15 January 2027",
+  renewalConflicts.length === 1 &&
+    renewalConflicts[0] === contractOf(alder) &&
+    contractOf(alder).Order_Form_No__c === "KW-OF-2025-0177" &&
+    formOf.get(alder).text.includes("Order Form No. KW-OF-2025-0177") &&
+    contractOf(alder).Renewal_Date__c === "2027-01-15" &&
+    formRenewal(alder) === "2027-06-30",
+  "one renewal date disagrees: Alderquay Insurance's order form KW-OF-2025-0177 says 30 June 2027, its Salesforce Contract row 15 January 2027",
 );
 check(
-  daysBetween(TODAY, "2027-01-15") <= thresholds.window,
-  "the email's date would put it inside the renewal window, which is why settling it matters",
+  emails["Email 2026-10-15 Alderquay Insurance renewal date.md"].includes(
+    "They have the renewal date of our Kelpwire contract as 15 January 2027",
+  ),
+  "its procurement's email works to Salesforce's date, not the order form's",
+);
+check(
+  daysBetween(TODAY, contractOf(alder).Renewal_Date__c) <=
+    thresholds.window &&
+    daysBetween(TODAY, formRenewal(alder)) > thresholds.window &&
+    full.out[alder] === undefined &&
+    solve(["orderforms"]).out[alder] === "renewal window",
+  "Salesforce's date would hand Alderquay to the renewals desk; the order form, which governs (4.5), keeps it with its AE",
+);
+check(
+  manifest.expect.reviews.at_least >= 1 &&
+    ["Alderquay Insurance", "15 January 2027", "30 June 2027", "KW-OF-2025-0177"].every(
+      (s) => manifest.expect.reviews.must_include.includes(s),
+    ),
+  "guide.json expects that review",
 );
 
 // ---------------------------------------------------------------- Documents name what the tables hold
@@ -768,6 +849,229 @@ if (strangers.size) console.log([...strangers].slice(0, 40).join("\n"));
 check(
   strangers.size === 0,
   `every speaker and address in the documents is in the tables (${namedPeople} speakers read)`,
+);
+
+// ---------------------------------------------------------------- The records agree with themselves
+
+// Seats: none given after the report's Monday, none removed before it was
+// given, and none left on an account that has gone.
+const gone = new Set(
+  app.accounts.filter((a) => a.status === "churned").map((a) => a.account_id),
+);
+check(
+  app.seats.every(
+    (s) =>
+      s.assigned_at.slice(0, 10) <= TODAY &&
+      (!s.removed_at || s.removed_at >= s.assigned_at) &&
+      (!gone.has(s.account_id) || s.removed_at),
+  ),
+  `all ${app.seats.length} seats were given by ${TODAY}, removed after they were given, and removed on every account that left`,
+);
+
+// PostHog: a person is made at their first event, after their seat, and is
+// never last seen before that.
+const firstSeat = new Map();
+for (const s of app.seats) {
+  const key = `${s.account_id} ${s.email.toLowerCase()}`;
+  if (!firstSeat.has(key) || s.assigned_at < firstSeat.get(key))
+    firstSeat.set(key, s.assigned_at.slice(0, 10));
+}
+const firstEvent = new Map();
+for (const e of posthog.daily_event_counts)
+  if (!firstEvent.has(e.person_id) || e.day < firstEvent.get(e.person_id))
+    firstEvent.set(e.person_id, e.day);
+const badPeople = posthog.persons.filter((p) => {
+  const made = p.created_at.slice(0, 10);
+  const seat = firstSeat.get(
+    `${p.properties.account_id} ${p.email.toLowerCase()}`,
+  );
+  return (
+    made > TODAY ||
+    !seat ||
+    made < seat ||
+    (p.properties.last_seen_on && p.properties.last_seen_on < made) ||
+    (firstEvent.has(p.person_id) && firstEvent.get(p.person_id) < made)
+  );
+});
+check(
+  badPeople.length === 0,
+  `all ${posthog.persons.length} PostHog persons were made after their seat, by ${TODAY}, and before their first and last events${badPeople.length ? `, but not ${badPeople.slice(0, 3).map((p) => p.email).join(", ")}` : ""}`,
+);
+
+// Linear numbers each team's issues in the order they were made.
+const byTeam = new Map();
+for (const i of linear.issues) {
+  const [key, n] = i.identifier.split("-");
+  check(Number(n) === i.number, `${i.identifier} carries its own number`);
+  byTeam.set(key, [...(byTeam.get(key) ?? []), i]);
+}
+for (const [key, list] of byTeam) {
+  const sorted = list.slice().sort((a, b) => a.number - b.number);
+  check(
+    sorted.every(
+      (i, k) =>
+        k === 0 ||
+        (i.number === sorted[k - 1].number + 1 &&
+          i.created_at >= sorted[k - 1].created_at),
+    ),
+    `${key}'s ${list.length} issues run ${key}-${sorted[0].number} to ${key}-${sorted.at(-1).number} with no gap, in the order they were made`,
+  );
+}
+// An incident a document names by number is that account's.
+const incidentNamed = [];
+for (const set of [gong, zendesk, slack, notes, emails])
+  for (const [file, text] of Object.entries(set))
+    for (const m of new Set(text.match(/\bINC-\d{4}\b/g) ?? [])) {
+      const issue = linear.issues.find((i) => i.identifier === m);
+      const account = issue && /^\[SEV-\d\] ([A-Z][a-z]+):/.exec(issue.title)?.[1];
+      const linked = app.account_issue_links.some(
+        (l) =>
+          l.linear_identifier === m &&
+          NAMES[l.account_id]?.startsWith(account ?? "-"),
+      );
+      if (!issue || !account || !text.includes(account) || !linked)
+        incidentNamed.push(`${m} in ${file}`);
+    }
+check(
+  incidentNamed.length === 0,
+  `every incident a document names by number is in Linear, about the account the document is about, and linked to it${incidentNamed.length ? `, but not ${incidentNamed.join(", ")}` : ""}`,
+);
+
+// Salesforce: order form numbers are unique; forecast categories are
+// Salesforce's (Omitted when lost, Closed when won, never Commit before
+// Proposal); a renewal is a Renewal.
+const formNumbers = crm.Contract.map((c) => c.Order_Form_No__c);
+check(
+  new Set(formNumbers).size === formNumbers.length,
+  `the ${formNumbers.length} Contract rows have ${formNumbers.length} different order form numbers`,
+);
+check(
+  crm.Opportunity.every(
+    (o) =>
+      (o.StageName !== "Closed Lost" || o.ForecastCategory === "Omitted") &&
+      (o.StageName !== "Closed Won" || o.ForecastCategory === "Closed") &&
+      (!["Qualification", "Discovery"].includes(o.StageName) ||
+        o.ForecastCategory !== "Commit") &&
+      (!/Renewal/.test(o.Name) || o.Type === "Renewal"),
+  ),
+  `all ${crm.Opportunity.length} opportunities have a forecast category their stage allows, and every renewal is Type Renewal`,
+);
+
+// What was billed is what the order form commits, period by period (a ramp
+// included), and the report's allowance is the same commit.
+const RATE_CARD = playbooks["Kelpwire rate card 2026.md"];
+const listPlans = [
+  ...RATE_CARD.matchAll(/\| ([A-Z][a-z]+ \d+K) \| ([\d,]+) \| \$([\d.]+) \|/g),
+].map((m) => ({
+  name: m[1],
+  gb: Number(m[2].replace(/,/g, "")),
+  list: Number(m[3]),
+}));
+const commitIn = (id, month) => {
+  const text = formOf.get(id).text;
+  const ramp = [
+    ...text.matchAll(
+      /Period \d+ (\d{1,2} [A-Z][a-z]+ \d{4}) (\d{1,2} [A-Z][a-z]+ \d{4}) ([\d,]+) GB per month/g,
+    ),
+  ].map((m) => ({
+    from: isoOf(m[1]),
+    to: isoOf(m[2]),
+    gb: Number(m[3].replace(/,/g, "")),
+  }));
+  if (ramp.length)
+    return ramp.find((p) => p.from <= month && month <= p.to)?.gb;
+  const m =
+    /Committed Volume:? ([\d,]+) GB per month/.exec(text) ??
+    /Committed Volume is ([\d,]+) GB per month/.exec(text);
+  return Number(m[1].replace(/,/g, ""));
+};
+const customerOf = new Map(
+  app.accounts.map((a) => [a.stripe_customer_id, a.account_id]),
+);
+const commitLines = new Map(
+  stripe.invoice_line_items
+    .filter((l) => l.type === "subscription")
+    .map((l) => [l.invoice_id, l]),
+);
+let billed = 0;
+const misbilled = [];
+for (const inv of stripe.invoices) {
+  const id = customerOf.get(inv.customer_id);
+  const text = formOf.get(id)?.text;
+  if (!text || /Annual Fee Cap/.test(text)) continue;
+  const line = commitLines.get(inv.id ?? inv.invoice_id);
+  const want = commitIn(id, inv.period_start.slice(0, 10));
+  billed++;
+  if (
+    !line ||
+    line.quantity !== want ||
+    !line.description.includes(`${want.toLocaleString("en-US")} GB`)
+  )
+    misbilled.push(`${NAMES[id]} ${inv.period_start.slice(0, 7)}`);
+}
+check(
+  billed > 100 && misbilled.length === 0,
+  `all ${billed} Stripe invoices on an order form bill the volume the form commits that month, ramps included${misbilled.length ? `, but not ${misbilled.slice(0, 5).join(", ")}` : ""}`,
+);
+const misallowed = app.usage_weekly.filter(
+  (w) =>
+    formOf.has(w.account_id) &&
+    !/Annual Fee Cap/.test(formOf.get(w.account_id).text) &&
+    Number(w.weekly_allowance_gb) !==
+      Math.round((commitIn(w.account_id, w.week_start) * 12) / 52),
+);
+check(
+  misallowed.length === 0,
+  "every weekly allowance on an order form is its commit that week, times 12, over 52",
+);
+const tallow = idOf("Tallowbrook Payments");
+check(
+  commitIn(tallow, "2026-11-01") === 25000 &&
+    commitIn(tallow, "2027-01-01") === 35000,
+  "Tallowbrook's ramp commits 25,000 GB now and 35,000 GB from January, as Stripe bills and the transcript says",
+);
+
+// An open uplift's Amount is its annual value, priced as the playbook's section
+// 5 says: the larger commit at the Unit Rate, or the plan that fits at its list
+// rate where that is cheaper, less what the form commits by then, times 12.
+const uplifts = crm.Opportunity.filter((o) =>
+  / - Commit uplift to (\d+)K$/.test(o.Name),
+);
+const mispriced = uplifts.filter((o) => {
+  const id = crm.Account.find((a) => a.Id === o.AccountId)
+    .Kelpwire_Account_ID__c;
+  const c = contractOf(id);
+  const gb = Number(/to (\d+)K$/.exec(o.Name)[1]) * 1000;
+  const unit = Number(c.Unit_Rate__c);
+  const plans = listPlans.filter((p) => p.gb >= gb).map((p) => p.gb * p.list);
+  const month = (() => {
+    const d = new Date(`${o.CloseDate}T00:00:00Z`);
+    d.setUTCMonth(d.getUTCMonth() + 1, 1);
+    return d.toISOString().slice(0, 10);
+  })();
+  const now = commitIn(id, month) * unit;
+  const after = Math.min(gb * unit, ...plans);
+  return Math.round((after - now) * 12) !== Number(o.Amount);
+});
+check(
+  uplifts.length === 5 && mispriced.length === 0,
+  `the ${uplifts.length} open commit uplifts are priced as the playbook says${mispriced.length ? `, but not ${mispriced.map((o) => o.Name).join(", ")}` : ""}`,
+);
+
+// The manifest's decoys say what the data says.
+const cadwickDecoy = manifest.hero.decoys.find(
+  (d) => d.name === "Cadwick Insurance",
+);
+const [, seatCount, wsCount] = /(\d+) seats across (\d+) workspaces/.exec(
+  cadwickDecoy.ruled_out_by,
+);
+check(
+  Number(seatCount) ===
+    app.seats.filter((s) => s.account_id === cadwick && !s.removed_at)
+      .length &&
+    Number(wsCount) ===
+      app.workspaces.filter((w) => w.account_id === cadwick).length,
+  `Cadwick Insurance has ${seatCount} seats across ${wsCount} workspaces, as guide.json says`,
 );
 
 // ---------------------------------------------------------------- The database
