@@ -1,46 +1,47 @@
 # Showing it to a revenue team
 
-For a head of sales, RevOps lead or founder at a usage-priced company, with their data person. There's no script: set it up, then let them ask what they'd ask on a Monday after the usage report.
+For a head of sales, a RevOps lead or a founder at a usage-priced company, with whoever runs their data. There's no script: set it up, then let them ask what they'd ask on a Monday after the usage report.
 
 ## Before the call
 
-- **Set it up the day before**, as the README's steps 1 to 3 say: upload the folders, tell your agent about the company, and let it build and load the ontology. About 40 minutes of drafting and loading, and on dev the draft can wait in a queue first: ours waited about 90 minutes.
-- **Keep `data/live/Email 2026-11-03 Tallowbrook Payments budget.md` back.** It's the email that arrives at 07:40 on Tuesday. Leave it off, or in a set of its own that the draft doesn't read, as our run did. If it went into **Customer emails** while you were trying things out, delete it and load again, so the load you show hasn't read it.
-- **Try it yourself once, in a thread of its own.** Ask a few things a revenue lead would, so you know how long answers take (18 seconds to 2 minutes on dev) and what this data holds. Our two sessions' first answers differed: one led with Thornmere Foods and kept the report's four after it, the other kept only Tallowbrook Payments. Know what yours says.
-- **Keep the agent's conversation open** in a tab: your brief, the goal it wrote and its summary of what it built, including its open question about the stated values the documents hadn't filled. Have the report at hand too: `data/tables/app/account_usage_rollup.csv` sorted by `pqa_rank`, or Marrowgate Freight in the **Explorer**.
+- **Set it up the day before,** as the README's steps 1 and 2 say: upload the sets, give your agent the brief, and let it draft and load. Our draft waited 55 minutes in a queue before its 17 minutes of work, so don't leave it to the morning.
+- **Keep `data/live/Email 2026-11-03 Tallowbrook Payments budget.md` back.** It's the email that arrives at 07:40 on Tuesday. If a load has already read it, delete it and load again.
+- **Keep the agent's conversation open:** the brief, the goal it wrote, and its summary of what it built and left out, including that it wrote no rules.
+- **Have the report at hand:** `data/tables/app/account_usage_rollup.csv` sorted by `pqa_rank`, or Marrowgate Freight in the **Explorer**.
+- **Ask the Monday question once yourself,** so you know what this data holds and how an answer reads.
 
 ## On the call
 
-**Show how it got there.** The agent's conversation: what you told it about Kelpwire, the goal it wrote from that, and what it built. Nobody mapped a field or wrote a rule.
+**Show how it got there.** Show the brief, then the goal the agent wrote from it: it decided an account is the Kelpwire Account ID across four systems, that people match by email, and that the signed order form wins where Salesforce disagrees. Nobody mapped a field or wrote a rule.
 
-**Hand them the question.** Ask them who they'd call this week, or let them type, and have them say the date. The report's answer is Marrowgate Freight, at 141% of its allowance last week, in the forecast at Commit, its contact on file last seen on 1 November. The first answer reads the playbook as well as the report, so it may lead with an account well down the report, or drop some of the top. Either way it says what it didn't read.
+**Let them ask.** Hand them Monday 2 November 2026 and let them ask who to call, in their own words, or type for them. Say the date in the question. The report says Marrowgate Freight, Ostlers Cold Chain and Tallowbrook Payments.
 
-**Follow what it flags.** The answers say what they didn't read and what they're unsure of. Let them pick at that, in their own words. In this data, the threads worth pulling are:
+**Follow what the answers flag.** Each answer says how it read the question and what it read only in part. Let them pick at that. The threads worth pulling in this data:
 
-- the report's top three, each ruled out by a line in a document: a departure in Slack and a tender on a call at Marrowgate, a backfill that ends on 6 November at Ostlers, a freeze in the account executive's note on Tallowbrook's proposal;
-- anyone who has said the money is there or a rollout is coming, which the playbook puts first whatever the rank: a new VP Data's support ticket at Thornmere, 85th of 157 on the report, and a buyer's email at Quillhaven asking for a Frankfurt region;
-- the person who left Marrowgate, where she went, and who on Kelpwire's side knew her there;
-- how big Thornmere's rollout is: eight more plants on one plant's run rate.
+- **The report's top three.** If one is still on the list, ask what its calls, notes and email say: a tender on a Marrowgate call, a backfill that ends on 6 November at Ostlers, a freeze in the account executive's note on Tallowbrook's proposal.
+- **The contact on file.** Marrowgate's is Priya Raman, active in the product the day before. Ask whether she's still there. Slack says she left on 2 October, and the activity is a nightly job on her key.
+- **Where she went.** Thornmere Foods, 85th of 157, where she wrote in a support ticket that eight more plants move over in Q1. Ask who on the team knows her: Joanna Feld, her account executive at Marrowgate, offered the introduction.
+- **The other buyer with money.** Quillhaven's VP Data needs Frankfurt and wrote "Budget's mine and it's there". Ask what her order form allows: the region add-on at $2,400 a month.
+- **The size.** Ask how big Thornmere's rollout is. No answer of ours worked it out: nine plants at one plant's run rate come to about 50,000 GB a month.
 
-Where an answer says it read a set "whole", check it against what it cites. Asking it to search every set for one thing (budget, new teams or sites) got further than asking it to go account by account.
+**Open the citations.** Claims cite a query result, a record, a fact or the sentence in its document. Open the ones that changed the answer, and let them read the line in place: the Slack aside in a message about a QBR template, the SAML ticket support closed as solved, the tender at the end of a call.
 
-**Open the citations.** Every claim opens the row, or the sentence in the document. Open the ones that changed the answer, and let them read the line in its place: the Slack aside in a message about a QBR template, the SAML ticket support closed as solved, the CFO's tender at the end of a call.
-
-**Drop in the email.** Upload `Email 2026-11-03 Tallowbrook Payments budget.md` to **Customer emails**, or move it there. The load reads it with nobody starting anything: on dev, 43 seconds after it went in. Then ask whether it changes the week's calls, saying it's Tuesday 3 November.
+**Drop in the email.** Upload it into **Customer emails** and carry on until it has been read; ours took 44 seconds. Then, in the same thread, ask whether Renata's email changes who to call, saying it's Tuesday 3 November. Ours put Tallowbrook first and read her order form: the 35,000 GB early ramp now, and an amendment for 50,000 GB from January.
 
 ## What to be straight about
 
-- **The draft's rules hold nothing from the documents.** It routed the freeze, the tender, the backfill and the departure to fields the load left empty, so the rules qualify accounts on the tables alone. What the documents decide comes from the Analyst reading them, when asked or when the playbook sends it there.
-- **Answers take the real date as today.** In our session the first answer to the email called Renata's Friday deadline "already past". Say the date in each question, and again if an answer drifts: restating it put the answer right.
-- **A read can stop short.** One answer stopped a section before the tender and said so; another said it had read a set whole and missed the freeze. That session's last list still pitched Marrowgate and Tallowbrook.
-- **No answer used the introduction or gave a size.** The data has Joanna Feld, Priya's account executive at Marrowgate, introduce Kelpwire at Thornmere, and nine plants at about 50,000 GB a month. Say so if the answer doesn't.
-- **Thornmere or Quillhaven first is the team's call.** The playbook puts both at the top and doesn't order them, and different account executives own them. Our session put Thornmere first in its first answer and Quillhaven first in both final lists.
-- **Check citations.** One answer backed a line about Marrowgate with a quote from a Ketterby Retail call.
+- **Our answers came through the Helix MCP.** Founder asks the same questions for you, but its wording will differ.
+- **Four of six cold answers gave the data's two calls and no decoy.** Two added Marrowgate, one Ostlers too, after searches that stopped early. All six found Thornmere and Quillhaven and held off Tallowbrook.
+- **The draft has no rules.** The agent wrote the playbook's rules, but they were refused and it ran out of budget. Every answer applied the playbook by hand from its text, and the tender, the freeze and the backfill are only text, not facts in the graph.
+- **Documents wrote little to the graph:** 140 facts against 541 reviews. Answers still quote the documents, because a question searches their text.
+- **It slips.** One answer said not to pitch Quillhaven's add-on because the load holds its region's name as unsure; asked, another thread corrected itself. One took our real date, 7 December, as today. The live answer didn't say Thornmere and Quillhaven still stand.
+- **Thornmere or Quillhaven first is the team's call.** The playbook puts both at the top and sets no order; different account executives own them.
+- **Costs ran over Helix Cloud's question cap.** Each cold answer cost 55 to 70 cents on Helix's test environment, where a question may spend $1.00. On Helix Cloud a question stops at $0.50, and reads less. The draft cost $4.41 and the load $2.41, both under Helix Cloud's caps.
 
 ## The three objections
 
 **"We already have a health score and a PQL model."** Keep them. In this data they'd all say Marrowgate. None of what changed the list is in a column: a departure in Slack, a tender on a call, a freeze in a rep's note, a rollout in a support ticket, a region in an email. Your score can be a table here, read beside the text. Foundry reads your systems and writes nothing back to them.
 
-**"Can I trust what it read from a call or a Slack message?"** Check it, as you would a new rep's work. Every claim carries a citation, and a quote opens the sentence in the document. It says what it didn't read: "Those searches are keyword matches, so a customer who put it in other words could be missed." It can also overstate what it read, so open the citations a call rests on. And it knows only what people wrote down: one line in Slack says Priya left. Treat "nothing found" as nothing found, not as all clear.
+**"You wrote those documents so it would find them."** Yes: the data is made up, and each deciding line was checked to be readable. This was our third run; two before it, on earlier versions of the documents, missed more. What it did with them is the test: four of six answers reached the two calls unasked, and two let a decoy through. What's fair to test is your own data: a month of call notes, tickets and CRM activity would show quickly whether this holds. Don't take this demo as proof that it does.
 
-**"Our notes aren't this tidy, and we don't have time to model anything."** You don't model anything: your agent writes the goal from what you tell it, and Foundry drafts the model from your files. The documents here have filler, mishearing, first names and asides. What helps is structure and names: a heading per chapter, comment or activity, and an account or a person named the way your systems name them somewhere in each.
+**"Our call recordings and customer emails can't go just anywhere."** On Helix Cloud, your documents and tables are stored by Helix and read by Helix's Claude or your own key's provider. Owners and admins can restrict a member, a team or an agent's key to chosen sources. A local install keeps everything on your machine, and with a local model nothing goes to a provider; we haven't run this guide that way. Check that your privacy notice and call-recording consent cover it before uploading.
